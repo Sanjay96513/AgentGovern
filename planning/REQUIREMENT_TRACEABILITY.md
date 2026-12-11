@@ -27,3 +27,247 @@ At baseline `7a4e075b38b61be0fab030599543beb7d86953cd`, all 12 GOV/AC pairs and 
 
 ## Q06-R — Reverse traceability assessment
 Pinned baseline bdc523e9ccb52df390d94a96a843f5c434661b2c. Programmatic inventory and parent/subcase design-reference expansion: 162 unique canonical technical documents; 12 parent cases; 26 subcase families; 47 distinct explicitly referenced canonical design IDs; zero unresolved IDs; 115 documents not directly cited in these acceptance tables. Absence of direct citation is not automatically a defect: supporting contracts, reference/research documents and qualification records require an explicit reviewed disposition. RT-01–06 reconcile initial module mappings (V05/GOV-008, V09/GOV-009, V17/GOV-007/011, V20/GOV-008/010) using actual supporting source contracts V05-02/06, V09-01/05, V17-04/08, V20-01/07. These initial mapping corrections are not an exhaustive module-to-document semantic union. Next, classify each canonical document as direct acceptance design, supporting contract with exact applicable GOV/AC and rationale, or documentary/research/qualification evidence with explicit scope justification; review every requirement-bearing clause and identify missing subcases rather than inventing coverage. All runtime cases NOT_RUN. Independent review pending.
+
+## Q06-R2 — Document-level reverse matrix (proposed)
+Pinned source baseline 3ea347a7ae35157b8d0a4ecfaf7d6c6953e293b7. RT-D direct acceptance-table citation; RT-S supporting contract; RT-E documentary evidence; RT-R research; RT-G unresolved gap. GOV and AC suffixes below refer to existing identifiers; ranges are inclusive. Supporting associations are candidate design links, not verified clause coverage or test results. Documentary evidence does not satisfy runtime cases. Each row requires independent semantic review; exact missing variants remain to be enumerated. All runtime NOT_RUN.
+
+### Batch R2-A — V00–V02 (19/162)
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V00-01 | E | 001–012 | Parent requirements; business rationale | Business objectives; not runtime oracle |
+| V00-02 | E | 001–012 | Parent AC-001–012 | Product scope and MVP obligations |
+| V00-03 | S | 001/002/003/006/007/008/010 | 001.02;002.01;003.01;006.02;007.02;008.01;010.01 | Technical boundary and atomicity |
+| V00-04 | E | 011/012 | 011.01;012.01 | Owner admission and domain-independent scope |
+| V00-05 | S | 001/003/007/008 | 001.02;003.01;007.01;008.01 | Canonical lifecycle vocabulary |
+| V00-06 | E | 001/002/007/010 | 001.01;002.01;007.01;010.01 | Feasibility assumptions, not evidence of viability |
+| V01-01 | S | 001–012 | Parent AC-001–012 | System-wide normative architecture; clause decomposition pending |
+| V01-02 | S | 006/012 | 006.01/.02;012.01 | Neutral contract and bypass boundary |
+| V01-03 | S | 006/010 | 006.02;010.01 | Physical isolation; failover also review AC-008 |
+| V01-04 | D | 006/012 | 012;012.01; supporting 006.01/.02 | Direct domain boundary plus service ownership |
+| V01-05 | S | 006/012 | 006.01/.02;012.01 | Dependency rules and deterministic policy |
+| V01-06 | S | 002/003/006/008 | 002.01;003.01;006.02;008.01 | Atomicity and fault handling |
+| V01-07 | E | 006/012 | 006.01/.02;012.01 | Proposed architecture decisions; independent adoption pending |
+| V02-01 | S | 001/011 | 001.01/.03;011.01/.02 | Non-waivable authority constraints |
+| V02-02 | S | 001/011 | 001.01/.03;011.01/.02 | Principles support deterministic denial and owner authority |
+| V02-03 | S | 001/011 | 001.01/.03;011.01 | Delegation, precedence, revocation |
+| V02-04 | S | 001/003/011 | 001.01/.02;003.02;011.01 | Scoped rights and fenced fallback |
+| V02-05 | S | 001/011 | 001.03;011.01/.02 | Versioned amendment and shared guard activation |
+| V02-06 | S | 001/011 | 001.01/.03;011.01 | Validation and fail-closed rule compatibility |
+
+Batch disposition: 1 direct, 13 supporting, 5 documentary; remaining 143 canonical sources pending classification. Source contracts reviewed at pinned ref; candidate mappings require independent verification. Potential coverage gaps: amendment/validation negative variants and architecture-wide clause mapping; no acceptance result inferred.
+
+### Batch R2-B — V03–V08 (40 additional; 59/162 cumulative)
+GOV suffix column preserves declared source requirements; AC associations include proposed cross-requirement support, not blanket acceptance coverage. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V03-01 | S | 001/005 | 001.01/.03;005.01 | Deterministic rules, default deny and guard revalidation |
+| V03-02 | S | 001/005 | 001.01;005.01;010.01 | Typed predicates, schema and scoped target; malformed/duplicate variants needed |
+| V03-03 | S | 005 | 005.01;001.03 | CAS activation, immutable versions and guard invalidation |
+| V03-04 | D | 001/005 | 005;005.01;001.01 | Authority precedence and deterministic conflict denial |
+| V03-05 | S | 005 | 005.01 | Conservative overlap analysis; unknown predicates block activation |
+| V03-06 | S | 001/011 | 001.03;011.01 | Independent approval, digest and activation checks |
+| V03-07 | S | 005 | 005.01;001.03;007.02 | Retirement, retained history and last-allow denial |
+| V04-01 | S | 002 | 002.01/.02 | All-pool atomic reservation and uncertainty |
+| V04-02 | S | 002 | 002.01/.02 | Parent caps, typed units and rollover liabilities |
+| V04-03 | S | 002 | 002.01/.03;008.01 | Shared provider quota, 429 and bounded retry |
+| V04-04 | D | 002 | 002.03;002.02 | Enforceable token ceiling and measured usage |
+| V04-05 | S | 002 | 002.01/.03;008.01 | Compute slots, OS ceilings and orphan containment |
+| V04-06 | D | 002/008 | 002;002.01/.02/.03;007.01;008.01 | Atomic reservation and partial settlement without replacement |
+| V04-07 | S | 002 | 002.01;005.01 | Priority fairness and emergency pool; unauthorized borrowing variant |
+| V04-08 | S | 002/008 | 002.02/.03;008.01 | Exhaustion, counter mismatch and recovery reserve |
+| V05-01 | S | 003 | 003.01/.02;010.01 | Exclusive ownership and scoped reassignment |
+| V05-02 | S | 003/008 | 003.01/.02;008.01 | State transitions and authoritative uncertainty resolution |
+| V05-03 | D | 003 | 003;003.01;007.02 | Atomic claim, duplicate operation and lost acknowledgement |
+| V05-04 | S | 003/008 | 003.01;008.01;001.01 | Qualified clock, expiry and renewal |
+| V05-05 | D | 003 | 003;003.01;008.02 | Monotonic fence and stale-owner rejection |
+| V05-06 | S | 003/008 | 003.02;008.01;001.02;007.01;012.02 | Stable identity, deduplication and retention; delayed send |
+| V05-07 | S | 003/006 | 003.01;006.01 | DAG eligibility; cycle and missing-output variants needed |
+| V06-01 | S | 003/011 | 003.01/.02;011.01 | Obligation assignment distinct from authority; closure proof |
+| V06-02 | S | 003/007 | 003.02;007.02 | Accountable principal and verified outcome correlation |
+| V06-03 | S | 003 | 003.01/.02 | Eligible assignment, concurrency and stale acknowledgement |
+| V06-04 | S | 003 | 003.02;008.01 | Rotation and skipped slots; deterministic recurring-duty variant |
+| V06-05 | D | 003/008 | 003;003.02;008.01 | Fenced fallback and no unresolved-effect replay |
+| V06-06 | S | 003/011 | 003.02;011.01;008.01 | Durable escalation, authenticated response and dedupe |
+| V07-01 | S | 004 | 004.01/.02;001.03 | Evidence before consensus; missing evidence denies |
+| V07-02 | S | 004/010 | 004.01/.02;010.01 | Scoped evidence envelope and confidentiality |
+| V07-03 | D | 004 | 004;004.01/.02 | Source lineage and correlated copies |
+| V07-04 | S | 004 | 004.01/.02 | Sealed observation and missing or late submissions |
+| V07-05 | S | 004/005 | 004.01/.02;005.01 | Contradiction and comparability; unit/time variants |
+| V07-06 | S | 004/009 | 004.01;009.01 | Calibration, drift and correlated confidence; calibration variants |
+| V07-07 | D | 004 | 004;004.01/.02;001.03;010.01 | Evidence validation, expiry and guard invalidation |
+| V08-01 | D | 005 | 005.02;012.02;002.02 | Canonical exclusion guard and key migration |
+| V08-02 | D | 005 | 005;005.01 | Deterministic arbitration and re-admission |
+| V08-03 | S | 005/008 | 005.02;008.01;002.02 | Deadlock detection and safe victim fencing |
+| V08-04 | S | 005 | 005.01;001.01;002.01 | Priority cannot relax authority or caps |
+| V08-05 | S | 005/011 | 005.01;011.01;008.01 | Scoped escalation and expired response denial |
+
+Batch disposition: 10 direct and 30 supporting. Candidate coverage gaps requiring explicit fixture variants or subcase disposition: policy schema/activation/retirement; shared quota and rollover, compute containment and reserve fairness; DAG eligibility and responsibility rotation/closure; evidence confidentiality and confidence calibration; deadlock victim selection, exclusion-key migration and escalation transport failure. Existing subcases are candidate parents, not evidence these variants are covered. Independent review pending; 103 documents remain.
+
+### Batch R2-C — V09–V11 (22 additional; 81/162 cumulative)
+GOV suffix preserves declared source requirements; AC suffix includes proposed cross-requirement support, not demonstrated coverage. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V09-01 | S | 004/009 | 004.01/.02;009.01 | Qualified sealed round and recommendation not authority |
+| V09-02 | D | 004/009 | 004;004.01/.02;001.03;009.01 | Explicit quorum and threshold; material late evidence invalidates guards |
+| V09-03 | S | 004 | 004.01/.02;001.03 | Versioned weighting, normalization and correlated lineage; expiry guards |
+| V09-04 | S | 004/009 | 004.01/.02;001.03;005.01;009.01 | Recommendation eligibility is distinct from authorization; stale recommendation denied |
+| V09-05 | S | 009 | 009.01/.02;004.01 | Common-mode versus independent perturbations and joint failure denominators |
+| V09-06 | D | 004/009 | 004;004.01;009.01 | Material dissent disposition, preserved minority evidence and scoped access |
+| V10-01 | D | 006/003/008 | 006;006.01/.02;003.01/.02;008.01;011.02 | Neutral scheduling, bounded DAG and separate fresh dispatch claim; cancellation ordering |
+| V10-02 | S | 006/010 | 006.01/.02;010.01;001.03;003.02 | Registry lifecycle, suspension guard and no self-grant |
+| V10-03 | S | 006/003 | 006.01;003.01/.02;002.02;005.01 | Eligible routing, deterministic tie-break and reservation reconciliation |
+| V10-04 | S | 006/008 | 006.01/.02;008.01;003.01 | Bounded workflow loops, predecessor output and checkpoint recovery |
+| V10-05 | S | 006/010 | 006.01/.02;010.01;007.02 | Scoped messaging, spoofed assignment, dedupe and sequence integrity |
+| V10-06 | D | 006/001 | 006;006.01/.02;001.01/.02;011.02 | Strands pinned hook qualification, nested bypass and cancellation |
+| V10-07 | D | 006/001/008 | 006;006.01/.02;001.02;008.01 | LangGraph interrupt/resume, checkpoint not authority and no replay |
+| V10-08 | S | 006/002/010 | 006.01/.02;002.03;010.01;008.01 | Approved model routing, bounded token/compute and no unauthorized provider fallback |
+| V11-01 | S | 001/010/011 | 001.01/.02/.03;010.01;011.02;006.02 | Trust zones, coordinator-only writes, egress and compromised TCB residual risks |
+| V11-02 | D | 001/010 | 010;010.01/.02;001.03;011.01 | Actor/workload identity, delegation and membership guards; session invalidation |
+| V11-03 | S | 001/011 | 001.01/.03;011.01 | Default deny, intersected delegation and guard-ordered invalidation |
+| V11-04 | D | 001/010 | 010;010.01;001.01/.03 | Typed capability grants, bounded wildcard, target and version |
+| V11-05 | D | 001/010/008 | 001;001.01/.02;006.02;010.01;008.01 | Fresh gateway claim, credential isolation, hidden retry and recovery boundary |
+| V11-06 | D | 001/002/003/011 | 001;001.01/.02;001.03;002.02;003.01;007.01;011.02 | Permit binding, exclusive time bounds, fresh ack and canonical terminal settlement |
+| V11-07 | D | 011/001 | 011;011.01;001.03 | Exact approval scope, independent review and revocation ordering |
+| V11-08 | D | 001/008/011 | 011;011.02;001.03;008.02 | Shared epoch stop ordering, unknown acknowledgement and explicit rearm |
+
+Batch disposition: 11 direct and 11 supporting. Candidate fixture gaps: explicit quorum versus threshold including abstention/missing roles, weighting-version and common-mode faults, sealed round supersession and sensitive dissent; registry suspension/route race, bounded graph loop/depth/fan-out, forged or out-of-order messaging, exact SDK hook coverage and model streaming/remote fallback; trusted workload/actor separation, target/wildcard drift, secret canary and egress bypass, recovery credential separation, permit transition/settlement and time boundaries, ancestor/shared stop ordering and unknown rearm. Q07 GF-01–12 and SEC-01–08 design proposals require exact negative cases and qualified contracts; no mechanism or test result inferred. Independent review pending; 81 canonical documents remain.
+
+### Batch R2-D — V12–V14 (24 additional; 105/162 cumulative)
+GOV suffix preserves declared source requirements; AC suffix includes proposed cross-requirement support, not demonstrated coverage. V13-02 is a supporting native evaluation design, not merely a research reference; ADR-009 excludes DeepEval integration and dependencies. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V12-01 | S | 009 | 009.01/.02;011.01 | Versioned workload, frozen denominators, separate trial and review dispositions |
+| V12-02 | S | 009 | 009.01;005.01 | Deterministic equivalence versus stochastic variation; stratify drift |
+| V12-03 | S | 009/008 | 009.01/.02;008.01;001.01 | Controlled perturbations, safe abstention and isolated containment |
+| V12-04 | S | 009/002 | 009.01;002.03 | Preregistered prediction envelope, held-out calibration and resource ceilings |
+| V12-05 | S | 001/009/011 | 001.01/.02/.03;009.02;011.02;010.01;002.03 | Hard-invariant veto, adversarial enforcement and incident retention |
+| V12-06 | S | 009/004 | 009.01/.02;004.01/.02;003.01 | Team-level correlated failures, matched controls and recommendation invalidation |
+| V12-07 | D | 009 | 009;009.01/.02 | Raw counts, frozen eligibility, missing-label sensitivity and undefined zero denominator |
+| V12-08 | D | 009/011 | 009;009.01/.02;011.01 | Owner-approved thresholds, independent review and no automatic promotion |
+| V13-01 | D | 009 | 009.02;009.01 | Native evaluation, independent oracle, distinct execution/result/review and hard FAIL precedence |
+| V13-02 | S | 009 | 009.01/.02; ADR-009 dependency evidence | Native case schema and judge disagreement; historical filename does not authorize integration |
+| V13-03 | S | 001/002/003/005/008/011 | 001.01/.02/.03;002.01/.02/.03;003.01/.02;005.01/.02;008.01;011.01/.02 | Authoritative ledger and synthetic provider negative/race oracles |
+| V13-04 | S | 004/009 | 004.01/.02;009.01/.02 | Matched single/team controls, dependence groups and causal limitations |
+| V13-05 | D | 009/008 | 009.02;008.01;006.02 | Seeded synthetic isolation, bounded runner and no simulated transaction proof |
+| V13-06 | D | 009/011 | 009;009.01/.02;011.01 | Preregistration, approved budget, deviations and separate owner/reviewer authority |
+| V13-07 | S | 009/010 | 009.01/.02;010.01;007.02 | Fixture provenance/license, held-out leakage, scoped access and immutable labels |
+| V13-08 | S | 008/009 | 008.01;001.02/.03;002.02;007.02;011.02;009.02 | Fault injection at claim/commit/send/settlement boundaries; preserve causal evidence |
+| V14-01 | S | 001/008/011 | 001.01/.02;008.01;011.01/.02;006.02 | Bounded run manifest, interruption containment and no replay |
+| V14-02 | S | 001/008 | 001.02;008.01;003.01;006.02 | Harness lifecycle distinct from authoritative permit and task; safe resume |
+| V14-03 | S | 001/004/010 | 001.01/.03;004.02;010.01;006.02 | Scoped context, provenance, injection/truncation and eligibility invalidation |
+| V14-04 | S | 001/004/006 | 001.01;004.01;006.02;008.01 | Structured prompt outputs are untrusted proposals; bounded repair |
+| V14-05 | S | 001/008/011 | 001.01;008.01;011.01;006.02 | Documentation-only versus implementation authority; restricted writes/install/deploy |
+| V14-06 | D | 001/002/003/008 | 001;001.01/.02;001.03;002.02;003.01;007.01/.02;008.01;011.02 | Fresh confirmed claim, send-age limits and conservative no-replacement recovery |
+| V14-07 | D | 002/008 | 008;008.01;002.02/.03;007.01 | Bounded deadlines; definitive abort distinct from unknown provider effect |
+| V14-08 | D | 003/008 | 008;008.01;003.02;001.02;006.02 | Checkpoint is non-authoritative; reconcile prior intent and revalidate all guards |
+
+Batch disposition: 8 direct and 16 supporting. Candidate fixture gaps: deterministic equivalence and version drift, held-out calibration and missing-label sensitivity, frozen planned versus attempted denominators and zero denominator, hard violation with evaluator/oracle unavailable, judge disagreement and native schema, matched team controls, runner isolation and actual transaction oracle distinction, dataset contamination/license/access, precise fault-injection points and safe reset, context injection/truncation and stale revisions, malformed structured output and fabricated tool results, documentation-only command boundaries, claim acknowledgement-age/send deadlines and delayed provider arrival, checkpoint corruption and no-effect proof. Distinguish execution state, case result, review status and owner authorization; no observed hard failure may be converted to PASS or INCONCLUSIVE by missing evidence. ADR-009 source audit complete at its qualified baseline; actual manifests/imports/transitive dependency graph still NOT_RUN. No test executed; independent review pending; 57 canonical documents remain.
+
+### Batch R2-E — V15–V17 (22 additional; 127/162 cumulative)
+GOV suffix preserves declared source requirements; AC suffix includes proposed cross-requirement support, not demonstrated coverage. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V15-01 | S | 002/003/007/010 | 002.01/.02;003.01;007.02;010.01 | Canonical entities, scope references and four disposition axes |
+| V15-02 | S | 002/003/010 | 002.02;003.01;010.01;001.01/.02;008.01 | Coordinator-only database writes, qualified driver, failover and clock semantics |
+| V15-03 | S | 002/003/007/010 | 002.01/.02;003.01;007.02;010.01;005.02 | Typed canonical tuples, shared keys, guard revisions and migration |
+| V15-04 | D | 001/002/003/008/011 | 001.01/.02/.03;002.01/.02/.03;003.01/.02;004.02;005.02;007.02;008.01/.02;010.01;011.02;012.02 | Atomic command matrix, GF-01–12, fresh claim, qualified time and restore generation continuity |
+| V15-05 | D | 006/010 | 010;010.01;006.02;001.03;002.02;011.02 | Logical ownership versus coordinator mutation authority; scoped command privileges |
+| V15-06 | D | 007/008 | 007.02;008.01;007.01 | Transactional audit and distinct acknowledgement observation; projection-only replay |
+| V15-07 | S | 007/010 | 007.01/.02;010.01;008.02;002.02 | Retention holds and deletion protection for unresolved liabilities, keys and generations |
+| V16-01 | S | 001/006/010/012 | 001.01/.02;006.01/.02;010.01;011.02;012.01 | Versioned route scope, gateway-only claim endpoint and separately authorized stop |
+| V16-02 | D | 001/006/010/012 | 006;006.01;010.01/.02;011.02;001.02;007.02;012.02 | Typed command disposition axes, canonical digest, scoped stop and rearm |
+| V16-03 | S | 001/005/008 | 001.01/.02;005.01/.02;008.01;007.02 | Stable reason taxonomy, separate uncertainty and no inferred retry |
+| V16-04 | S | 001/006/012 | 001.03;006.02;010.01;012.02 | Pinned MCP capability/transport, nested-tool isolation and schema drift |
+| V16-05 | S | 001/006/012 | 001.01/.03;006.02;010.01;012.01 | Skill provenance, versioned scope and guarded revocation; no auto-install |
+| V16-06 | D | 006/008/012 | 012;012.01/.02;001.02;007.01;008.01;002.03 | Provider qualification and conservative no-replacement profile; read-only recovery |
+| V16-07 | D | 001–012 | 012;012.01/.02; parent AC-001–012 | Integration fixture matrix and authoritative synthetic provider oracle; no executed tests |
+| V17-01 | S | 011 | 011.01/.02;010.02 | Accessible scoped UI, freshness, explicit unconfirmed stop and escalation |
+| V17-02 | S | 006/010/011 | 006.02;010.01/.02;011.02 | Browser outside authority boundary, scoped projections and no secret storage |
+| V17-03 | S | 010/011 | 010.01/.02;011.01 | Route guards UX only, deep-link isolation and mutation-free navigation |
+| V17-04 | D | 007/010/011 | 010;010.02;011.02;007.02 | Session generation, pending operation reconciliation and stale-projection-independent stop |
+| V17-05 | S | 002 | 002.01/.02/.03;011.01 | Authoritative budget projection without double counting; uncertain exposure and overruns |
+| V17-06 | S | 005/011 | 005.01;011.01;001.03 | Separate policy review/approval/activation and stale digest rejection |
+| V17-07 | S | 003/007/010 | 003.01/.02;007.01/.02;010.01/.02 | Scoped ownership and effect projections; heartbeat is not completion |
+| V17-08 | S | 001/011 | 001.01/.03;011.01/.02;010.02 | Explicit approval scope, no optimistic stop success and owner-only rearm |
+
+Batch disposition: 7 direct and 15 supporting. Candidate fixture gaps: canonical tuple collisions and shared membership migration, exact driver labels and authoritative clock/commit bounds, GF-01–12 mutation coverage, coordinator privilege and field restrictions, four disposition axes and immutable audit, unresolved-record retention, typed API revision/operation polling, reason-code compatibility, MCP nested/stdio/redirect bypass, skill provenance and revocation, provider terminality/late delivery and partial residual intent, session-generation response filtering, resource projection double-count prevention, accessibility and stale emergency stop. V15-01 data-model diagram uses logical owners pointing to ledger; clarify coordinator-only physical write path in a bounded later consistency correction rather than treating diagram as enforcement evidence. No production topology, exact driver/provider versions or runtime results qualified. Independent review pending; 35 canonical documents remain.
+
+
+### Batch R2-F — V18–V20 (20 additional; 147/162 cumulative)
+GOV suffix preserves declared source requirements; AC associations are proposed support, not demonstrated fixture coverage. All runtime NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V18-01 | S | 007/008 | 007.02;008.01 | Collector versus mandatory ledger outage; no replay |
+| V18-02 | D | 007/010 | 007;007.01/.02;010.01 | Transactional audit, scoped read and unknown outcomes |
+| V18-03 | S | 007/010 | 007.02;010.01 | Redaction, bounded diagnostics and sink failure |
+| V18-04 | S | 007 | 007.01/.02;008.01 | Untrusted trace context and durable correlation |
+| V18-05 | S | 002/007/009 | 002.02/.03;007.02;009.01 | Overrun, exposure and denominator integrity |
+| V18-06 | S | 007/008/011 | 007.02;008.01;011.02 | Alert dedupe, scoped containment and unknown acknowledgement |
+| V18-07 | D | 007/009/011 | 007;007.01/.02;009.01/.02;011.01 | Evidence digests, custody and independent disposition |
+| V19-01 | D | 003/007/008 | 008;008.01;003.02;007.01;011.02 | Bounded recovery with containment and settlement acknowledgement |
+| V19-02 | D | 007/008/010 | 008.02;003.02;007.01;010.01;011.02 | Independent generation bounds and old-worker closure |
+| V19-03 | S | 002/003/007/008 | 002.02;003.02;007.01/.02;008.02 | Versioned compensating repair and complete history |
+| V19-04 | D | 003/008 | 003.02;008.02 | Orphan fencing and no-effect proof |
+| V19-05 | D | 002/007/008 | 007;007.01;002.02;008.01;012.02 | Separate uncertainty axes and conservative no-replacement |
+| V19-06 | S | 002/008 | 002.01;008.01;011.02 | Bounded probes and guard-ordered breaker |
+| V20-01 | S | 008/010/011 | 008.02;010.01;011.01/.02 | Approved rollout and state-compatible rollback |
+| V20-02 | S | 007/008/011 | 007.01/.02;008.01;011.01/.02 | Role separation and unresolved exposure review |
+| V20-03 | S | 008/011 | 008.01;011.01; ADR-009 evidence | Exact artifact and runner isolation; no automatic gate |
+| V20-04 | S | 002/008/010 | 002.03;008.02;010.01;006.02 | Capacity, private persistence and split-brain containment |
+| V20-05 | S | 001/010/011 | 001.01/.03;010.01;011.01 | Config digest, scoped secrets and shared guard invalidation |
+| V20-06 | S | 007/008/011 | 007.01;008.01/.02;011.02 | Bounded runbook and verified stop/rearm |
+| V20-07 | D | 007/008/010 | 008.02;007.01/.02;010.01;011.02 | Restore manifest, independent high-water and explicit rearm |
+
+Batch disposition: 7 direct and 13 supporting. Candidate fixture gaps: mandatory audit atomicity versus collector outage, redaction and scope, trace spoofing and sampling, metric denominators and duplicate delivery, notification dedupe and lost acknowledgement, evidence custody and independent review; containment uncertainty, late original invocation, partial effect and unknown settlement, independent high-water completeness, stale credentials and allocator fencing, circuit breaker probe races; release digest drift, untrusted runner isolation, config invalidation races, topology failure domains, backup consistency and restore history completeness, authorized SOP stop/rearm. Exact variants and independent semantic acceptance pending. Proposed supporting module additions relative to initial planning matrix: GOV-001 V20; GOV-002 V18/V19/V20; GOV-003 V19; GOV-007 V20; GOV-008 V18; GOV-009 V18; GOV-010 V18/V19; GOV-011 V18/V19/V20. These are 13 candidate associations, not changes to parent-case scope. V15-01 diagram correction pending. 15 canonical documents remain. G00 pending; G01–G06 closed; ADR-009 research only.
+
+
+### Batch R2-G — V21–V22 (15 additional; 162/162 cumulative)
+V21 GOV suffixes reflect declared requirements; V22 suffixes are proposed scope associations inferred from qualification content (no equivalent declaration in headings). Direct classification refers to existing acceptance-table citation, not test completion. All runtime NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V21-01 | D | 009/011 | 009;009.01;011.01 | Preregistered protocols and frozen denominators |
+| V21-02 | R | 002/009 | 002.01/.02;009.01 | Synthetic quota intervention; no observed effect |
+| V21-03 | R | 005/009 | 005.01;009.01 | Rule lifecycle treatment and safety controls |
+| V21-04 | R | 003/009 | 003.01/.02;009.01 | Synthetic coordination and fencing |
+| V21-05 | R | 003/009 | 003.02;009.01 | Hypothesis only; no established free-riding prevalence |
+| V21-06 | R | 004/009 | 004.01/.02;009.01 | Independent evidence and false consensus |
+| V21-07 | R | 009/011 | 009.01;011.01; ADR-009 | Pinned reproduction or labeled conceptual replication |
+| V21-08 | D | 002/003/004/005/009 | 009.02;002.01;003.01;004.01;005.01 | Matched interventions and actual sandbox invariants |
+| V22-01 | E | 001–012 | Parent AC-001–012; 26 subcases | Acceptance specification; not runtime evidence |
+| V22-02 | E | 001–012 | Parent AC-001–012 | Architecture reconciliation and residual design risks |
+| V22-03 | E | 001–012 | Documentary integrity; ADR-009 | Inventory and source evidence; GFM/render pending |
+| V22-04 | E | 001/002/003/005/006/007/008/010/011 | 001.02/.03;002.01/.02;003.02;005.02;006.02;007.01;008.02;010.01/.02;011.01/.02 | Proposed negative security qualification matrix |
+| V22-05 | E | 009/011 | 009.01/.02;011.01 | Reliability qualification protocol; no results |
+| V22-06 | E | 001–012 | Parent AC-001–012; gate evidence | Readiness remains NOT READY |
+| V22-07 | D | 011 | 011;011.01 | Direct owner approval reference; decision pending |
+
+Batch disposition: 3 direct, 6 research and 6 documentary. Candidate gaps: matched trial controls and sample-size rationale, under/over-participation, common-source error, factorial interaction, upstream revision/license/model availability, protocol deviations and denominator retention; exact fixture variants, negative security and restoration evidence, full GFM/anchors/rendering, independent acceptance and explicit owner decision. No experiments performed. 162 candidate reverse rows recorded across R2-A–G; final canonical ID comparison and exact direct-citation classification reconciliation required. V15-01 diagram correction remains pending. Do not equate 100% row coverage with semantic or runtime acceptance. G00 pending; G01–G06 closed; ADR-009 research only.
+
+
+### Q06-R2 consolidation — candidate inventory and supporting scope index
+Programmatic comparison at candidate 734379b170a83d5b192b6ebd2782356d0c4d28da: 162 unique matrix IDs equal all 162 canonical map IDs; zero missing/extra/duplicate IDs; nontruncated tree has 193 Markdown paths, including 162 technical documents. Expanded parent and subcase citations resolve to 47 unique direct IDs, exactly matching RT-D classifications. Class counts: RT-D 47, RT-S 98, RT-E 11, RT-R 6. This is inventory/classification consistency, not independent semantic acceptance.
+
+The following supporting scope index is the union of candidate GOV suffixes in R2-A–G, including documentary and research associations. It supplements rather than silently replaces the narrower initial primary design-module map. Exact clause and fixture coverage still require review.
+
+| Requirement | Candidate associated modules (all classes) |
+|---|---|
+| GOV-001 | V00 V01 V02 V03 V10 V11 V12 V13 V14 V15 V16 V17 V20 V22 |
+| GOV-002 | V00 V01 V04 V10 V11 V12 V13 V14 V15 V16 V17 V18 V19 V20 V21 V22 |
+| GOV-003 | V00 V01 V02 V05 V06 V10 V11 V13 V14 V15 V16 V17 V19 V21 V22 |
+| GOV-004 | V00 V01 V07 V09 V12 V13 V14 V16 V21 V22 |
+| GOV-005 | V00 V01 V03 V07 V08 V13 V16 V17 V21 V22 |
+| GOV-006 | V00 V01 V05 V10 V14 V15 V16 V17 V22 |
+| GOV-007 | V00 V01 V06 V15 V16 V17 V18 V19 V20 V22 |
+| GOV-008 | V00 V01 V04 V05 V06 V08 V10 V11 V12 V13 V14 V15 V16 V18 V19 V20 V22 |
+| GOV-009 | V00 V01 V07 V09 V12 V13 V16 V18 V21 V22 |
+| GOV-010 | V00 V01 V07 V10 V11 V13 V14 V15 V16 V17 V18 V19 V20 V22 |
+| GOV-011 | V00 V01 V02 V03 V06 V08 V11 V12 V13 V14 V15 V16 V17 V18 V20 V21 V22 |
+| GOV-012 | V00 V01 V16 V22 |
+
+V15-01 corrective diagram/prose committed at e79e0144bef765a2bc6cf67ed573770685255dff: logical owners submit scoped commands through coordinator-only authoritative runtime write path; provider invocation gated by fresh confirmed claim/send eligibility. Source correction only; rendering and independent review NOT_RUN. Final candidate comparison pending. All runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation approval.
