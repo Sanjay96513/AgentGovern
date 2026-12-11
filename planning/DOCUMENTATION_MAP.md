@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天17 drafts prepared; V18窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天20 drafts prepared; V21窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -161,26 +161,26 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶
 | V17-06 | `docs/V17-governance-dashboard/POLICY_DASHBOARD.md` | DRAFTED |
 | V17-07 | `docs/V17-governance-dashboard/AGENT_MONITOR.md` | DRAFTED |
 | V17-08 | `docs/V17-governance-dashboard/APPROVAL_CENTER.md` | DRAFTED |
-| V18-01 | `docs/V18-observability-and-audit/OBSERVABILITY.md` | PLANNED |
-| V18-02 | `docs/V18-observability-and-audit/AUDIT_TRAIL.md` | PLANNED |
-| V18-03 | `docs/V18-observability-and-audit/STRUCTURED_LOGGING.md` | PLANNED |
-| V18-04 | `docs/V18-observability-and-audit/DISTRIBUTED_TRACING.md` | PLANNED |
-| V18-05 | `docs/V18-observability-and-audit/GOVERNANCE_METRICS.md` | PLANNED |
-| V18-06 | `docs/V18-observability-and-audit/ALERTING.md` | PLANNED |
-| V18-07 | `docs/V18-observability-and-audit/AUDIT_EVIDENCE.md` | PLANNED |
-| V19-01 | `docs/V19-recovery-and-resilience/RECOVERY_PROTOCOL.md` | PLANNED |
-| V19-02 | `docs/V19-recovery-and-resilience/DISASTER_RECOVERY.md` | PLANNED |
-| V19-03 | `docs/V19-recovery-and-resilience/STATE_RECONCILIATION.md` | PLANNED |
-| V19-04 | `docs/V19-recovery-and-resilience/ORPHANED_TASK_RECOVERY.md` | PLANNED |
-| V19-05 | `docs/V19-recovery-and-resilience/UNCERTAIN_EXECUTION.md` | PLANNED |
-| V19-06 | `docs/V19-recovery-and-resilience/CIRCUIT_BREAKER.md` | PLANNED |
-| V20-01 | `docs/V20-deployment-and-operations/DEPLOYMENT.md` | PLANNED |
-| V20-02 | `docs/V20-deployment-and-operations/OPERATIONS.md` | PLANNED |
-| V20-03 | `docs/V20-deployment-and-operations/CI_CD.md` | PLANNED |
-| V20-04 | `docs/V20-deployment-and-operations/INFRASTRUCTURE.md` | PLANNED |
-| V20-05 | `docs/V20-deployment-and-operations/CONFIGURATION.md` | PLANNED |
-| V20-06 | `docs/V20-deployment-and-operations/SOP.md` | PLANNED |
-| V20-07 | `docs/V20-deployment-and-operations/BACKUP_AND_RESTORE.md` | PLANNED |
+| V18-01 | `docs/V18-observability-and-audit/OBSERVABILITY.md` | DRAFTED |
+| V18-02 | `docs/V18-observability-and-audit/AUDIT_TRAIL.md` | DRAFTED |
+| V18-03 | `docs/V18-observability-and-audit/STRUCTURED_LOGGING.md` | DRAFTED |
+| V18-04 | `docs/V18-observability-and-audit/DISTRIBUTED_TRACING.md` | DRAFTED |
+| V18-05 | `docs/V18-observability-and-audit/GOVERNANCE_METRICS.md` | DRAFTED |
+| V18-06 | `docs/V18-observability-and-audit/ALERTING.md` | DRAFTED |
+| V18-07 | `docs/V18-observability-and-audit/AUDIT_EVIDENCE.md` | DRAFTED |
+| V19-01 | `docs/V19-recovery-and-resilience/RECOVERY_PROTOCOL.md` | DRAFTED |
+| V19-02 | `docs/V19-recovery-and-resilience/DISASTER_RECOVERY.md` | DRAFTED |
+| V19-03 | `docs/V19-recovery-and-resilience/STATE_RECONCILIATION.md` | DRAFTED |
+| V19-04 | `docs/V19-recovery-and-resilience/ORPHANED_TASK_RECOVERY.md` | DRAFTED |
+| V19-05 | `docs/V19-recovery-and-resilience/UNCERTAIN_EXECUTION.md` | DRAFTED |
+| V19-06 | `docs/V19-recovery-and-resilience/CIRCUIT_BREAKER.md` | DRAFTED |
+| V20-01 | `docs/V20-deployment-and-operations/DEPLOYMENT.md` | DRAFTED |
+| V20-02 | `docs/V20-deployment-and-operations/OPERATIONS.md` | DRAFTED |
+| V20-03 | `docs/V20-deployment-and-operations/CI_CD.md` | DRAFTED |
+| V20-04 | `docs/V20-deployment-and-operations/INFRASTRUCTURE.md` | DRAFTED |
+| V20-05 | `docs/V20-deployment-and-operations/CONFIGURATION.md` | DRAFTED |
+| V20-06 | `docs/V20-deployment-and-operations/SOP.md` | DRAFTED |
+| V20-07 | `docs/V20-deployment-and-operations/BACKUP_AND_RESTORE.md` | DRAFTED |
 | V21-01 | `docs/V21-research-and-experiments/RESEARCH_METHOD.md` | PLANNED |
 | V21-02 | `docs/V21-research-and-experiments/TRAGEDY_OF_COMMONS.md` | PLANNED |
 | V21-03 | `docs/V21-research-and-experiments/RULE_PROLIFERATION.md` | PLANNED |
