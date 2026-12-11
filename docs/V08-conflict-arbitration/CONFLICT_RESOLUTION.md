@@ -15,3 +15,5 @@ Persist unresolved conflict and affected holds; re-evaluate after authoritative 
 Conflicting authorized requests cannot both proceed when mutual exclusion applies. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+Q07-B: approved capability contract derives canonical conflict keys on the server, using shared scope identity independent of requester. Acquire every required hold atomically in deterministic key order; claim conditionally touches owned holds and exclusion-policy guard. Contract/key migration must serialize on old/new keys or a common scope guard; otherwise contain scope until reconciled. Unknown effect retains hold; no expiry-only release. See [guard matrix](../V15-data-and-persistence/TRANSACTION_SEMANTICS.md). Proposed; NOT_RUN.
