@@ -55,3 +55,51 @@ Pinned source baseline 3ea347a7ae35157b8d0a4ecfaf7d6c6953e293b7. RT-D direct acc
 | V02-06 | S | 001/011 | 001.01/.03;011.01 | Validation and fail-closed rule compatibility |
 
 Batch disposition: 1 direct, 13 supporting, 5 documentary; remaining 143 canonical sources pending classification. Source contracts reviewed at pinned ref; candidate mappings require independent verification. Potential coverage gaps: amendment/validation negative variants and architecture-wide clause mapping; no acceptance result inferred.
+
+### Batch R2-B — V03–V08 (40 additional; 59/162 cumulative)
+GOV suffix column preserves declared source requirements; AC associations include proposed cross-requirement support, not blanket acceptance coverage. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V03-01 | S | 001/005 | 001.01/.03;005.01 | Deterministic rules, default deny and guard revalidation |
+| V03-02 | S | 001/005 | 001.01;005.01;010.01 | Typed predicates, schema and scoped target; malformed/duplicate variants needed |
+| V03-03 | S | 005 | 005.01;001.03 | CAS activation, immutable versions and guard invalidation |
+| V03-04 | D | 001/005 | 005;005.01;001.01 | Authority precedence and deterministic conflict denial |
+| V03-05 | S | 005 | 005.01 | Conservative overlap analysis; unknown predicates block activation |
+| V03-06 | S | 001/011 | 001.03;011.01 | Independent approval, digest and activation checks |
+| V03-07 | S | 005 | 005.01;001.03;007.02 | Retirement, retained history and last-allow denial |
+| V04-01 | S | 002 | 002.01/.02 | All-pool atomic reservation and uncertainty |
+| V04-02 | S | 002 | 002.01/.02 | Parent caps, typed units and rollover liabilities |
+| V04-03 | S | 002 | 002.01/.03;008.01 | Shared provider quota, 429 and bounded retry |
+| V04-04 | D | 002 | 002.03;002.02 | Enforceable token ceiling and measured usage |
+| V04-05 | S | 002 | 002.01/.03;008.01 | Compute slots, OS ceilings and orphan containment |
+| V04-06 | D | 002/008 | 002;002.01/.02/.03;007.01;008.01 | Atomic reservation and partial settlement without replacement |
+| V04-07 | S | 002 | 002.01;005.01 | Priority fairness and emergency pool; unauthorized borrowing variant |
+| V04-08 | S | 002/008 | 002.02/.03;008.01 | Exhaustion, counter mismatch and recovery reserve |
+| V05-01 | S | 003 | 003.01/.02;010.01 | Exclusive ownership and scoped reassignment |
+| V05-02 | S | 003/008 | 003.01/.02;008.01 | State transitions and authoritative uncertainty resolution |
+| V05-03 | D | 003 | 003;003.01;007.02 | Atomic claim, duplicate operation and lost acknowledgement |
+| V05-04 | S | 003/008 | 003.01;008.01;001.01 | Qualified clock, expiry and renewal |
+| V05-05 | D | 003 | 003;003.01;008.02 | Monotonic fence and stale-owner rejection |
+| V05-06 | S | 003/008 | 003.02;008.01;001.02;007.01;012.02 | Stable identity, deduplication and retention; delayed send |
+| V05-07 | S | 003/006 | 003.01;006.01 | DAG eligibility; cycle and missing-output variants needed |
+| V06-01 | S | 003/011 | 003.01/.02;011.01 | Obligation assignment distinct from authority; closure proof |
+| V06-02 | S | 003/007 | 003.02;007.02 | Accountable principal and verified outcome correlation |
+| V06-03 | S | 003 | 003.01/.02 | Eligible assignment, concurrency and stale acknowledgement |
+| V06-04 | S | 003 | 003.02;008.01 | Rotation and skipped slots; deterministic recurring-duty variant |
+| V06-05 | D | 003/008 | 003;003.02;008.01 | Fenced fallback and no unresolved-effect replay |
+| V06-06 | S | 003/011 | 003.02;011.01;008.01 | Durable escalation, authenticated response and dedupe |
+| V07-01 | S | 004 | 004.01/.02;001.03 | Evidence before consensus; missing evidence denies |
+| V07-02 | S | 004/010 | 004.01/.02;010.01 | Scoped evidence envelope and confidentiality |
+| V07-03 | D | 004 | 004;004.01/.02 | Source lineage and correlated copies |
+| V07-04 | S | 004 | 004.01/.02 | Sealed observation and missing or late submissions |
+| V07-05 | S | 004/005 | 004.01/.02;005.01 | Contradiction and comparability; unit/time variants |
+| V07-06 | S | 004/009 | 004.01;009.01 | Calibration, drift and correlated confidence; calibration variants |
+| V07-07 | D | 004 | 004;004.01/.02;001.03;010.01 | Evidence validation, expiry and guard invalidation |
+| V08-01 | D | 005 | 005.02;012.02;002.02 | Canonical exclusion guard and key migration |
+| V08-02 | D | 005 | 005;005.01 | Deterministic arbitration and re-admission |
+| V08-03 | S | 005/008 | 005.02;008.01;002.02 | Deadlock detection and safe victim fencing |
+| V08-04 | S | 005 | 005.01;001.01;002.01 | Priority cannot relax authority or caps |
+| V08-05 | S | 005/011 | 005.01;011.01;008.01 | Scoped escalation and expired response denial |
+
+Batch disposition: 10 direct and 30 supporting. Candidate coverage gaps requiring explicit fixture variants or subcase disposition: policy schema/activation/retirement; shared quota and rollover, compute containment and reserve fairness; DAG eligibility and responsibility rotation/closure; evidence confidentiality and confidence calibration; deadlock victim selection, exclusion-key migration and escalation transport failure. Existing subcases are candidate parents, not evidence these variants are covered. Independent review pending; 103 documents remain.
