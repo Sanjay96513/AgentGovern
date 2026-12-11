@@ -80,3 +80,6 @@ Baseline 96aff20dcc751848c57993e107ac61c31ba7d310. Q07-B–F corrective drafts c
 | Restore | V19-02/03/04; V20-07; V22-04 | Independent issuance protocol, scope closure and history completeness |
 
 Cross-document propagation of the new conservative Q07-D retry restriction and coordinator-only writes must be verified before acceptance; abbreviated or older descriptions do not waive the stricter proposed conditions. No external store, provider, numerical clock bound, identity protocol or production dependency selected. Q03–Q05 and exhaustive reverse mapping remain pending. Independent acceptance and all runtime cases NOT_RUN; no gate opened.
+
+## Q07-H residual reconciliation
+All 25 PR #25 changed sources retrieved with matching blob SHAs at bd719c623293a1e0afff9d026375ac138865f367; 168 unchanged paths carry prior limited source evidence. Q07-R01/02: conservative retry and business identity clarified in V01/V05/V14/V16. Q07-R03: coordinator-only database write topology propagated into V01/V11/V15 diagrams and prose. Q07-R04: durable disposition, observed acknowledgement, reconciliation and external outcome separated in V15 and V16. Proposed contract corrections only; wider semantic audit and independent acceptance remain pending. No gate opened.
