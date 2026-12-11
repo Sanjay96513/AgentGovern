@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天02 drafts prepared; V03窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天08 drafts prepared; V09窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -53,46 +53,46 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶
 | V02-04 | `docs/V02-agent-constitution/AGENT_RIGHTS_AND_DUTIES.md` | DRAFTED |
 | V02-05 | `docs/V02-agent-constitution/CONSTITUTION_AMENDMENT.md` | DRAFTED |
 | V02-06 | `docs/V02-agent-constitution/CONSTITUTION_VALIDATION.md` | DRAFTED |
-| V03-01 | `docs/V03-policy-governance/POLICY_ENGINE.md` | PLANNED |
-| V03-02 | `docs/V03-policy-governance/POLICY_SCHEMA.md` | PLANNED |
-| V03-03 | `docs/V03-policy-governance/POLICY_LIFECYCLE.md` | PLANNED |
-| V03-04 | `docs/V03-policy-governance/POLICY_PRECEDENCE.md` | PLANNED |
-| V03-05 | `docs/V03-policy-governance/POLICY_CONFLICT_DETECTION.md` | PLANNED |
-| V03-06 | `docs/V03-policy-governance/POLICY_APPROVAL.md` | PLANNED |
-| V03-07 | `docs/V03-policy-governance/POLICY_RETIREMENT.md` | PLANNED |
-| V04-01 | `docs/V04-resource-governance/RESOURCE_GOVERNANCE.md` | PLANNED |
-| V04-02 | `docs/V04-resource-governance/RESOURCE_BUDGETS.md` | PLANNED |
-| V04-03 | `docs/V04-resource-governance/API_QUOTA_MANAGEMENT.md` | PLANNED |
-| V04-04 | `docs/V04-resource-governance/TOKEN_BUDGET_MANAGEMENT.md` | PLANNED |
-| V04-05 | `docs/V04-resource-governance/COMPUTE_ALLOCATION.md` | PLANNED |
-| V04-06 | `docs/V04-resource-governance/RESOURCE_RESERVATION.md` | PLANNED |
-| V04-07 | `docs/V04-resource-governance/PRIORITY_SCHEDULING.md` | PLANNED |
-| V04-08 | `docs/V04-resource-governance/RESOURCE_EXHAUSTION_RECOVERY.md` | PLANNED |
-| V05-01 | `docs/V05-task-ownership/TASK_OWNERSHIP.md` | PLANNED |
-| V05-02 | `docs/V05-task-ownership/TASK_STATE_MACHINE.md` | PLANNED |
-| V05-03 | `docs/V05-task-ownership/ATOMIC_TASK_CLAIMS.md` | PLANNED |
-| V05-04 | `docs/V05-task-ownership/OWNERSHIP_LEASES.md` | PLANNED |
-| V05-05 | `docs/V05-task-ownership/FENCING_TOKENS.md` | PLANNED |
-| V05-06 | `docs/V05-task-ownership/IDEMPOTENCY.md` | PLANNED |
-| V05-07 | `docs/V05-task-ownership/TASK_DEPENDENCIES.md` | PLANNED |
-| V06-01 | `docs/V06-responsibility-governance/RESPONSIBILITY_MODEL.md` | PLANNED |
-| V06-02 | `docs/V06-responsibility-governance/AGENT_ACCOUNTABILITY.md` | PLANNED |
-| V06-03 | `docs/V06-responsibility-governance/RESPONSIBILITY_ASSIGNMENT.md` | PLANNED |
-| V06-04 | `docs/V06-responsibility-governance/ROTATING_RESPONSIBILITY.md` | PLANNED |
-| V06-05 | `docs/V06-responsibility-governance/FALLBACK_OWNERSHIP.md` | PLANNED |
-| V06-06 | `docs/V06-responsibility-governance/ESCALATION_PROTOCOL.md` | PLANNED |
-| V07-01 | `docs/V07-evidence-governance/EVIDENCE_PROTOCOL.md` | PLANNED |
-| V07-02 | `docs/V07-evidence-governance/EVIDENCE_SCHEMA.md` | PLANNED |
-| V07-03 | `docs/V07-evidence-governance/SOURCE_PROVENANCE.md` | PLANNED |
-| V07-04 | `docs/V07-evidence-governance/INDEPENDENT_OBSERVATION.md` | PLANNED |
-| V07-05 | `docs/V07-evidence-governance/CONTRADICTION_DETECTION.md` | PLANNED |
-| V07-06 | `docs/V07-evidence-governance/CONFIDENCE_CALIBRATION.md` | PLANNED |
-| V07-07 | `docs/V07-evidence-governance/EVIDENCE_VALIDATION.md` | PLANNED |
-| V08-01 | `docs/V08-conflict-arbitration/CONFLICT_RESOLUTION.md` | PLANNED |
-| V08-02 | `docs/V08-conflict-arbitration/ARBITRATION_ENGINE.md` | PLANNED |
-| V08-03 | `docs/V08-conflict-arbitration/DEADLOCK_DETECTION.md` | PLANNED |
-| V08-04 | `docs/V08-conflict-arbitration/PRIORITY_PRECEDENCE.md` | PLANNED |
-| V08-05 | `docs/V08-conflict-arbitration/DISPUTE_ESCALATION.md` | PLANNED |
+| V03-01 | `docs/V03-policy-governance/POLICY_ENGINE.md` | DRAFTED |
+| V03-02 | `docs/V03-policy-governance/POLICY_SCHEMA.md` | DRAFTED |
+| V03-03 | `docs/V03-policy-governance/POLICY_LIFECYCLE.md` | DRAFTED |
+| V03-04 | `docs/V03-policy-governance/POLICY_PRECEDENCE.md` | DRAFTED |
+| V03-05 | `docs/V03-policy-governance/POLICY_CONFLICT_DETECTION.md` | DRAFTED |
+| V03-06 | `docs/V03-policy-governance/POLICY_APPROVAL.md` | DRAFTED |
+| V03-07 | `docs/V03-policy-governance/POLICY_RETIREMENT.md` | DRAFTED |
+| V04-01 | `docs/V04-resource-governance/RESOURCE_GOVERNANCE.md` | DRAFTED |
+| V04-02 | `docs/V04-resource-governance/RESOURCE_BUDGETS.md` | DRAFTED |
+| V04-03 | `docs/V04-resource-governance/API_QUOTA_MANAGEMENT.md` | DRAFTED |
+| V04-04 | `docs/V04-resource-governance/TOKEN_BUDGET_MANAGEMENT.md` | DRAFTED |
+| V04-05 | `docs/V04-resource-governance/COMPUTE_ALLOCATION.md` | DRAFTED |
+| V04-06 | `docs/V04-resource-governance/RESOURCE_RESERVATION.md` | DRAFTED |
+| V04-07 | `docs/V04-resource-governance/PRIORITY_SCHEDULING.md` | DRAFTED |
+| V04-08 | `docs/V04-resource-governance/RESOURCE_EXHAUSTION_RECOVERY.md` | DRAFTED |
+| V05-01 | `docs/V05-task-ownership/TASK_OWNERSHIP.md` | DRAFTED |
+| V05-02 | `docs/V05-task-ownership/TASK_STATE_MACHINE.md` | DRAFTED |
+| V05-03 | `docs/V05-task-ownership/ATOMIC_TASK_CLAIMS.md` | DRAFTED |
+| V05-04 | `docs/V05-task-ownership/OWNERSHIP_LEASES.md` | DRAFTED |
+| V05-05 | `docs/V05-task-ownership/FENCING_TOKENS.md` | DRAFTED |
+| V05-06 | `docs/V05-task-ownership/IDEMPOTENCY.md` | DRAFTED |
+| V05-07 | `docs/V05-task-ownership/TASK_DEPENDENCIES.md` | DRAFTED |
+| V06-01 | `docs/V06-responsibility-governance/RESPONSIBILITY_MODEL.md` | DRAFTED |
+| V06-02 | `docs/V06-responsibility-governance/AGENT_ACCOUNTABILITY.md` | DRAFTED |
+| V06-03 | `docs/V06-responsibility-governance/RESPONSIBILITY_ASSIGNMENT.md` | DRAFTED |
+| V06-04 | `docs/V06-responsibility-governance/ROTATING_RESPONSIBILITY.md` | DRAFTED |
+| V06-05 | `docs/V06-responsibility-governance/FALLBACK_OWNERSHIP.md` | DRAFTED |
+| V06-06 | `docs/V06-responsibility-governance/ESCALATION_PROTOCOL.md` | DRAFTED |
+| V07-01 | `docs/V07-evidence-governance/EVIDENCE_PROTOCOL.md` | DRAFTED |
+| V07-02 | `docs/V07-evidence-governance/EVIDENCE_SCHEMA.md` | DRAFTED |
+| V07-03 | `docs/V07-evidence-governance/SOURCE_PROVENANCE.md` | DRAFTED |
+| V07-04 | `docs/V07-evidence-governance/INDEPENDENT_OBSERVATION.md` | DRAFTED |
+| V07-05 | `docs/V07-evidence-governance/CONTRADICTION_DETECTION.md` | DRAFTED |
+| V07-06 | `docs/V07-evidence-governance/CONFIDENCE_CALIBRATION.md` | DRAFTED |
+| V07-07 | `docs/V07-evidence-governance/EVIDENCE_VALIDATION.md` | DRAFTED |
+| V08-01 | `docs/V08-conflict-arbitration/CONFLICT_RESOLUTION.md` | DRAFTED |
+| V08-02 | `docs/V08-conflict-arbitration/ARBITRATION_ENGINE.md` | DRAFTED |
+| V08-03 | `docs/V08-conflict-arbitration/DEADLOCK_DETECTION.md` | DRAFTED |
+| V08-04 | `docs/V08-conflict-arbitration/PRIORITY_PRECEDENCE.md` | DRAFTED |
+| V08-05 | `docs/V08-conflict-arbitration/DISPUTE_ESCALATION.md` | DRAFTED |
 | V09-01 | `docs/V09-collective-intelligence/COLLECTIVE_INTELLIGENCE.md` | PLANNED |
 | V09-02 | `docs/V09-collective-intelligence/CONSENSUS_PROTOCOL.md` | PLANNED |
 | V09-03 | `docs/V09-collective-intelligence/EVIDENCE_AGGREGATION.md` | PLANNED |
