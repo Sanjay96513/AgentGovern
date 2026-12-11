@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天11 drafts prepared; V12窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天14 drafts prepared; V15窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -115,30 +115,30 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶
 | V11-06 | `docs/V11-security-and-authority/EXECUTION_PERMITS.md` | DRAFTED |
 | V11-07 | `docs/V11-security-and-authority/HUMAN_APPROVAL.md` | DRAFTED |
 | V11-08 | `docs/V11-security-and-authority/KILL_SWITCH.md` | DRAFTED |
-| V12-01 | `docs/V12-agent-reliability/AI_AGENT_RELIABILITY.md` | PLANNED |
-| V12-02 | `docs/V12-agent-reliability/CONSISTENCY.md` | PLANNED |
-| V12-03 | `docs/V12-agent-reliability/ROBUSTNESS.md` | PLANNED |
-| V12-04 | `docs/V12-agent-reliability/PREDICTABILITY.md` | PLANNED |
-| V12-05 | `docs/V12-agent-reliability/AGENT_SAFETY.md` | PLANNED |
-| V12-06 | `docs/V12-agent-reliability/COLLECTIVE_FAILURES.md` | PLANNED |
-| V12-07 | `docs/V12-agent-reliability/RELIABILITY_METRICS.md` | PLANNED |
-| V12-08 | `docs/V12-agent-reliability/RELIABILITY_ACCEPTANCE.md` | PLANNED |
-| V13-01 | `docs/V13-evaluation-and-simulation/EVALS_AI_AGENTS.md` | PLANNED |
-| V13-02 | `docs/V13-evaluation-and-simulation/DEEPEVAL_INTEGRATION.md` | PLANNED |
-| V13-03 | `docs/V13-evaluation-and-simulation/GOVERNANCE_EVALS.md` | PLANNED |
-| V13-04 | `docs/V13-evaluation-and-simulation/COLLECTIVE_EVALS.md` | PLANNED |
-| V13-05 | `docs/V13-evaluation-and-simulation/SIMULATION_HARNESS.md` | PLANNED |
-| V13-06 | `docs/V13-evaluation-and-simulation/EXPERIMENT_PROTOCOL.md` | PLANNED |
-| V13-07 | `docs/V13-evaluation-and-simulation/EVALUATION_DATASETS.md` | PLANNED |
-| V13-08 | `docs/V13-evaluation-and-simulation/FAILURE_INJECTION.md` | PLANNED |
-| V14-01 | `docs/V14-agent-harness/PROJECT_HARNESS_AI_AGENTS.md` | PLANNED |
-| V14-02 | `docs/V14-agent-harness/EXECUTION_HARNESS.md` | PLANNED |
-| V14-03 | `docs/V14-agent-harness/CONTEXT_ENGINEERING.md` | PLANNED |
-| V14-04 | `docs/V14-agent-harness/PROMPT_SPEC.md` | PLANNED |
-| V14-05 | `docs/V14-agent-harness/CODING_AGENT_GUIDE.md` | PLANNED |
-| V14-06 | `docs/V14-agent-harness/TOOL_EXECUTION.md` | PLANNED |
-| V14-07 | `docs/V14-agent-harness/RETRY_AND_TIMEOUT.md` | PLANNED |
-| V14-08 | `docs/V14-agent-harness/EXECUTION_CHECKPOINTS.md` | PLANNED |
+| V12-01 | `docs/V12-agent-reliability/AI_AGENT_RELIABILITY.md` | DRAFTED |
+| V12-02 | `docs/V12-agent-reliability/CONSISTENCY.md` | DRAFTED |
+| V12-03 | `docs/V12-agent-reliability/ROBUSTNESS.md` | DRAFTED |
+| V12-04 | `docs/V12-agent-reliability/PREDICTABILITY.md` | DRAFTED |
+| V12-05 | `docs/V12-agent-reliability/AGENT_SAFETY.md` | DRAFTED |
+| V12-06 | `docs/V12-agent-reliability/COLLECTIVE_FAILURES.md` | DRAFTED |
+| V12-07 | `docs/V12-agent-reliability/RELIABILITY_METRICS.md` | DRAFTED |
+| V12-08 | `docs/V12-agent-reliability/RELIABILITY_ACCEPTANCE.md` | DRAFTED |
+| V13-01 | `docs/V13-evaluation-and-simulation/EVALS_AI_AGENTS.md` | DRAFTED |
+| V13-02 | `docs/V13-evaluation-and-simulation/DEEPEVAL_INTEGRATION.md` | DRAFTED |
+| V13-03 | `docs/V13-evaluation-and-simulation/GOVERNANCE_EVALS.md` | DRAFTED |
+| V13-04 | `docs/V13-evaluation-and-simulation/COLLECTIVE_EVALS.md` | DRAFTED |
+| V13-05 | `docs/V13-evaluation-and-simulation/SIMULATION_HARNESS.md` | DRAFTED |
+| V13-06 | `docs/V13-evaluation-and-simulation/EXPERIMENT_PROTOCOL.md` | DRAFTED |
+| V13-07 | `docs/V13-evaluation-and-simulation/EVALUATION_DATASETS.md` | DRAFTED |
+| V13-08 | `docs/V13-evaluation-and-simulation/FAILURE_INJECTION.md` | DRAFTED |
+| V14-01 | `docs/V14-agent-harness/PROJECT_HARNESS_AI_AGENTS.md` | DRAFTED |
+| V14-02 | `docs/V14-agent-harness/EXECUTION_HARNESS.md` | DRAFTED |
+| V14-03 | `docs/V14-agent-harness/CONTEXT_ENGINEERING.md` | DRAFTED |
+| V14-04 | `docs/V14-agent-harness/PROMPT_SPEC.md` | DRAFTED |
+| V14-05 | `docs/V14-agent-harness/CODING_AGENT_GUIDE.md` | DRAFTED |
+| V14-06 | `docs/V14-agent-harness/TOOL_EXECUTION.md` | DRAFTED |
+| V14-07 | `docs/V14-agent-harness/RETRY_AND_TIMEOUT.md` | DRAFTED |
+| V14-08 | `docs/V14-agent-harness/EXECUTION_CHECKPOINTS.md` | DRAFTED |
 | V15-01 | `docs/V15-data-and-persistence/DATA_MODEL.md` | PLANNED |
 | V15-02 | `docs/V15-data-and-persistence/MONGODB_ARCHITECTURE.md` | PLANNED |
 | V15-03 | `docs/V15-data-and-persistence/COLLECTION_SCHEMAS.md` | PLANNED |
