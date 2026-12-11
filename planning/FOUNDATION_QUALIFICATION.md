@@ -1,0 +1,25 @@
+# P00 foundation qualification record
+
+Status: documentary drafts prepared; independent qualification pending. Baseline before this PR: 307d2a362d636b84e274e3322d9e7bc6f7044c09. Exact head and comparison evidence belong to the PR record; no guessed self-referential commit.
+
+| Package | Evidence | Status |
+|---|---|---|
+| P00-01 | Initial repository commit | Merged |
+| P00-02 | Root documents PR #1 | Merged |
+| P00-03 | Planning PR #2 | Merged |
+| P00-04 | Ordered map V00–V22 | Drafted |
+| P00-05 | Standards and reusable templates | Drafted |
+| P00-06 | Candidate research references | Drafted; source qualification pending |
+| P00-07 | GOV-001–012 / AC-001–012 | Initial mapping drafted |
+| P00-08 | This record and owner decision | Pending acceptance |
+
+| Check | Status |
+|---|---|
+| Exact changed paths | Verify in PR comparison |
+| Exhaustive GFM links and anchors | NOT_RUN |
+| Mermaid rendering | NOT_RUN |
+| Independent semantic review | NOT_RUN |
+| Exact upstream source versions | NOT_RUN |
+| Runtime/security/reliability qualification | NOT_RUN |
+
+No implementation gate opened. Planned technical paths are not missing-link defects; they are not authored as hyperlinks. License remains proposed. Foundation completion means preparation, not independent acceptance. See [decision packet](FOUNDATION_OWNER_DECISION.md).

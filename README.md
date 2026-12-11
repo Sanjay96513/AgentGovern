@@ -46,3 +46,12 @@ Documentation foundation proposed. No runtime implementation, operational guaran
 ## Research
 - [Anthropic multi-agent political economy](https://github.com/anthropics/multi-agent-political-economy)
 - [DeepEval](https://github.com/confident-ai/deepeval)
+
+## Foundation documentation
+
+- [Complete ordered documentation map](planning/DOCUMENTATION_MAP.md)
+- [Planning and scope](planning/PROJECT_SCOPE.md)
+- [Documentation standards](planning/DOCUMENTATION_STANDARDS.md)
+- [Research index](references/RESEARCH_INDEX.md)
+- [Foundation qualification](planning/FOUNDATION_QUALIFICATION.md)
+- [V00 product requirements](docs/V00-project-foundation/PRD.md)

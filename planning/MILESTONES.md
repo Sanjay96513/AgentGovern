@@ -1,6 +1,6 @@
 # Milestones
 
-Status as of planning branch preparation: P00-01 and P00-02 merged; P00-03 proposed for review. Remaining milestones pending.
+Status as of planning branch preparation: P00-01–03 merged; P00-04–08 and V00 drafts prepared for consolidated review. Remaining qualification pending.
 
 | Milestone | Acceptance condition | Status |
 |---|---|---|
