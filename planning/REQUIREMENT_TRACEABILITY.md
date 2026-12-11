@@ -224,3 +224,27 @@ GOV suffix preserves declared source requirements; AC associations are proposed 
 | V20-07 | D | 007/008/010 | 008.02;007.01/.02;010.01;011.02 | Restore manifest, independent high-water and explicit rearm |
 
 Batch disposition: 7 direct and 13 supporting. Candidate fixture gaps: mandatory audit atomicity versus collector outage, redaction and scope, trace spoofing and sampling, metric denominators and duplicate delivery, notification dedupe and lost acknowledgement, evidence custody and independent review; containment uncertainty, late original invocation, partial effect and unknown settlement, independent high-water completeness, stale credentials and allocator fencing, circuit breaker probe races; release digest drift, untrusted runner isolation, config invalidation races, topology failure domains, backup consistency and restore history completeness, authorized SOP stop/rearm. Exact variants and independent semantic acceptance pending. Proposed supporting module additions relative to initial planning matrix: GOV-001 V20; GOV-002 V18/V19/V20; GOV-003 V19; GOV-007 V20; GOV-008 V18; GOV-009 V18; GOV-010 V18/V19; GOV-011 V18/V19/V20. These are 13 candidate associations, not changes to parent-case scope. V15-01 diagram correction pending. 15 canonical documents remain. G00 pending; G01–G06 closed; ADR-009 research only.
+
+
+### Batch R2-G — V21–V22 (15 additional; 162/162 cumulative)
+V21 GOV suffixes reflect declared requirements; V22 suffixes are proposed scope associations inferred from qualification content (no equivalent declaration in headings). Direct classification refers to existing acceptance-table citation, not test completion. All runtime NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V21-01 | D | 009/011 | 009;009.01;011.01 | Preregistered protocols and frozen denominators |
+| V21-02 | R | 002/009 | 002.01/.02;009.01 | Synthetic quota intervention; no observed effect |
+| V21-03 | R | 005/009 | 005.01;009.01 | Rule lifecycle treatment and safety controls |
+| V21-04 | R | 003/009 | 003.01/.02;009.01 | Synthetic coordination and fencing |
+| V21-05 | R | 003/009 | 003.02;009.01 | Hypothesis only; no established free-riding prevalence |
+| V21-06 | R | 004/009 | 004.01/.02;009.01 | Independent evidence and false consensus |
+| V21-07 | R | 009/011 | 009.01;011.01; ADR-009 | Pinned reproduction or labeled conceptual replication |
+| V21-08 | D | 002/003/004/005/009 | 009.02;002.01;003.01;004.01;005.01 | Matched interventions and actual sandbox invariants |
+| V22-01 | E | 001–012 | Parent AC-001–012; 26 subcases | Acceptance specification; not runtime evidence |
+| V22-02 | E | 001–012 | Parent AC-001–012 | Architecture reconciliation and residual design risks |
+| V22-03 | E | 001–012 | Documentary integrity; ADR-009 | Inventory and source evidence; GFM/render pending |
+| V22-04 | E | 001/002/003/005/006/007/008/010/011 | 001.02/.03;002.01/.02;003.02;005.02;006.02;007.01;008.02;010.01/.02;011.01/.02 | Proposed negative security qualification matrix |
+| V22-05 | E | 009/011 | 009.01/.02;011.01 | Reliability qualification protocol; no results |
+| V22-06 | E | 001–012 | Parent AC-001–012; gate evidence | Readiness remains NOT READY |
+| V22-07 | D | 011 | 011;011.01 | Direct owner approval reference; decision pending |
+
+Batch disposition: 3 direct, 6 research and 6 documentary. Candidate gaps: matched trial controls and sample-size rationale, under/over-participation, common-source error, factorial interaction, upstream revision/license/model availability, protocol deviations and denominator retention; exact fixture variants, negative security and restoration evidence, full GFM/anchors/rendering, independent acceptance and explicit owner decision. No experiments performed. 162 candidate reverse rows recorded across R2-A–G; final canonical ID comparison and exact direct-citation classification reconciliation required. V15-01 diagram correction remains pending. Do not equate 100% row coverage with semantic or runtime acceptance. G00 pending; G01–G06 closed; ADR-009 research only.
