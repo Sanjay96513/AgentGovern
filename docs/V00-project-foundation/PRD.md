@@ -17,3 +17,6 @@ flowchart TD
 
 ## Acceptance
 GOV-001–012 and AC-001–012 are initial requirements; MVP prioritizes applicable safety invariants. Usability, latency, throughput and reliability thresholds remain unqualified and require workloads. Technical P/S/SM/D/R details deferred to V01–V19; W shown above and L in TRD. No product release approved. [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md).
+
+## P01 reconciliation
+MVP keeps safety prerequisites: gateway enforcement, authority, ownership, budgets, audit and safe reconciliation. Advanced evidence aggregation may follow; baseline evidence required by high-impact policy cannot be deferred. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md) and [constitution](../V02-agent-constitution/AGENT_CONSTITUTION.md). Status remains PROPOSED; independent review and runtime acceptance NOT_RUN.
