@@ -16,3 +16,5 @@ No runtime releases, deployments or evaluation results yet.
 - Prepared 22 V09–V11 drafts for collective intelligence, orchestration adapters, security, execution permits, human approval and emergency stop. Qualification pending.
 
 - Prepared 24 V12–V14 reliability, evaluation/simulation and bounded agent harness drafts; retained canonical P03 merge and closed competing PR #7. Qualification pending.
+
+- Prepared 22 V15–V17 data/persistence, API/integration and optional governance dashboard drafts. Qualification pending.

@@ -35,3 +35,6 @@ PR #5 merged at 4cceac650abd562110eac8cf67cd9d16f83e3b09. V09–V11 drafted agai
 
 ## P04 status
 P03 canonical merge PR #6 at df903a4c614bea7bde15582677b3967d57036bc1; competing PR #7 closed as superseded after exact 26-path comparison and four critical contract comparisons. Full semantic equivalence NOT_RUN; branch preserved. V12–V14 drafts prepared. Outstanding exact SDK versions, evaluation protocols and thresholds, atomic admission and dispatch semantics, provider idempotency, exhaustive source/link/anchor checks, Mermaid rendering and independent acceptance. All runtime cases NOT_RUN; G04–G06 closed.
+
+## P05 status
+PR #8 merged at 34f762c791f81f00f0eb1997c4e08530357a4925. V15–V17 drafts prepared. Transaction design proposes shared authority guards for stop/dispatch and invalidation ordering, conditional admission and settlement, and explicit unknown-commit reconciliation. Exact guard coverage, MongoDB topology/driver semantics, schemas/indexes, provider and MCP contracts, UI dependencies and end-to-end verification remain open. Full source audit, exhaustive GFM links/anchors, Mermaid rendering and independent acceptance remain NOT_RUN. All runtime cases NOT_RUN; G04–G06 closed.
