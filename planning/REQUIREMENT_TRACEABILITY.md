@@ -27,3 +27,31 @@ At baseline `7a4e075b38b61be0fab030599543beb7d86953cd`, all 12 GOV/AC pairs and 
 
 ## Q06-R — Reverse traceability assessment
 Pinned baseline bdc523e9ccb52df390d94a96a843f5c434661b2c. Programmatic inventory and parent/subcase design-reference expansion: 162 unique canonical technical documents; 12 parent cases; 26 subcase families; 47 distinct explicitly referenced canonical design IDs; zero unresolved IDs; 115 documents not directly cited in these acceptance tables. Absence of direct citation is not automatically a defect: supporting contracts, reference/research documents and qualification records require an explicit reviewed disposition. RT-01–06 reconcile initial module mappings (V05/GOV-008, V09/GOV-009, V17/GOV-007/011, V20/GOV-008/010) using actual supporting source contracts V05-02/06, V09-01/05, V17-04/08, V20-01/07. These initial mapping corrections are not an exhaustive module-to-document semantic union. Next, classify each canonical document as direct acceptance design, supporting contract with exact applicable GOV/AC and rationale, or documentary/research/qualification evidence with explicit scope justification; review every requirement-bearing clause and identify missing subcases rather than inventing coverage. All runtime cases NOT_RUN. Independent review pending.
+
+## Q06-R2 — Document-level reverse matrix (proposed)
+Pinned source baseline 3ea347a7ae35157b8d0a4ecfaf7d6c6953e293b7. RT-D direct acceptance-table citation; RT-S supporting contract; RT-E documentary evidence; RT-R research; RT-G unresolved gap. GOV and AC suffixes below refer to existing identifiers; ranges are inclusive. Supporting associations are candidate design links, not verified clause coverage or test results. Documentary evidence does not satisfy runtime cases. Each row requires independent semantic review; exact missing variants remain to be enumerated. All runtime NOT_RUN.
+
+### Batch R2-A — V00–V02 (19/162)
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V00-01 | E | 001–012 | Parent requirements; business rationale | Business objectives; not runtime oracle |
+| V00-02 | E | 001–012 | Parent AC-001–012 | Product scope and MVP obligations |
+| V00-03 | S | 001/002/003/006/007/008/010 | 001.02;002.01;003.01;006.02;007.02;008.01;010.01 | Technical boundary and atomicity |
+| V00-04 | E | 011/012 | 011.01;012.01 | Owner admission and domain-independent scope |
+| V00-05 | S | 001/003/007/008 | 001.02;003.01;007.01;008.01 | Canonical lifecycle vocabulary |
+| V00-06 | E | 001/002/007/010 | 001.01;002.01;007.01;010.01 | Feasibility assumptions, not evidence of viability |
+| V01-01 | S | 001–012 | Parent AC-001–012 | System-wide normative architecture; clause decomposition pending |
+| V01-02 | S | 006/012 | 006.01/.02;012.01 | Neutral contract and bypass boundary |
+| V01-03 | S | 006/010 | 006.02;010.01 | Physical isolation; failover also review AC-008 |
+| V01-04 | D | 006/012 | 012;012.01; supporting 006.01/.02 | Direct domain boundary plus service ownership |
+| V01-05 | S | 006/012 | 006.01/.02;012.01 | Dependency rules and deterministic policy |
+| V01-06 | S | 002/003/006/008 | 002.01;003.01;006.02;008.01 | Atomicity and fault handling |
+| V01-07 | E | 006/012 | 006.01/.02;012.01 | Proposed architecture decisions; independent adoption pending |
+| V02-01 | S | 001/011 | 001.01/.03;011.01/.02 | Non-waivable authority constraints |
+| V02-02 | S | 001/011 | 001.01/.03;011.01/.02 | Principles support deterministic denial and owner authority |
+| V02-03 | S | 001/011 | 001.01/.03;011.01 | Delegation, precedence, revocation |
+| V02-04 | S | 001/003/011 | 001.01/.02;003.02;011.01 | Scoped rights and fenced fallback |
+| V02-05 | S | 001/011 | 001.03;011.01/.02 | Versioned amendment and shared guard activation |
+| V02-06 | S | 001/011 | 001.01/.03;011.01 | Validation and fail-closed rule compatibility |
+
+Batch disposition: 1 direct, 13 supporting, 5 documentary; remaining 143 canonical sources pending classification. Source contracts reviewed at pinned ref; candidate mappings require independent verification. Potential coverage gaps: amendment/validation negative variants and architecture-wide clause mapping; no acceptance result inferred.
