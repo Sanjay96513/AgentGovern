@@ -1,0 +1,17 @@
+# Event ledger — V15-06
+
+Status: PROPOSED. GOV-007/008. Runtime acceptance NOT_RUN.
+
+## L · W — Persistence contract
+Append-oriented events bind event ID, operation ID, tenant/project, aggregate ID/version, event type, actor, policy/fence/epoch, correlation, timestamps and redacted payload digest. Persist invariant-changing event within corresponding local transaction. Consumers deduplicate by event ID and track aggregate sequence gaps; delivery may be at least once. Append-only application policy is not tamper-proof storage; stronger evidence requires separate controls.
+
+## P · S · SM · D
+Reference MongoDB persistence inside governance trust boundary; logical owners use narrow authorized operations. Request → validate scope/version → conditional transaction → durable commit → projection or external dispatch only when eligible. Local operation states PENDING/COMMITTED/UNKNOWN/RECONCILED are distinct from external effects. Canonical task, permit and resource lifecycles remain in respective modules. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md), [resource reservation](../V04-resource-governance/RESOURCE_RESERVATION.md), [atomic task claims](../V05-task-ownership/ATOMIC_TASK_CLAIMS.md), [execution permits](../V11-security-and-authority/EXECUTION_PERMITS.md), [kill switch](../V11-security-and-authority/KILL_SWITCH.md).
+
+## R — Recovery
+Replay projections only, not external effects; missing sequence or conflicting digest quarantines projection and triggers reconciliation.
+
+## Acceptance
+Duplicate/out-of-order events, transaction rollback and audit linkage tested. NOT_RUN.
+
+[Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
