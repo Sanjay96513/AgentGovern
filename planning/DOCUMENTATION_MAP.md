@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天14 drafts prepared; V15窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天17 drafts prepared; V18窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -139,28 +139,28 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶
 | V14-06 | `docs/V14-agent-harness/TOOL_EXECUTION.md` | DRAFTED |
 | V14-07 | `docs/V14-agent-harness/RETRY_AND_TIMEOUT.md` | DRAFTED |
 | V14-08 | `docs/V14-agent-harness/EXECUTION_CHECKPOINTS.md` | DRAFTED |
-| V15-01 | `docs/V15-data-and-persistence/DATA_MODEL.md` | PLANNED |
-| V15-02 | `docs/V15-data-and-persistence/MONGODB_ARCHITECTURE.md` | PLANNED |
-| V15-03 | `docs/V15-data-and-persistence/COLLECTION_SCHEMAS.md` | PLANNED |
-| V15-04 | `docs/V15-data-and-persistence/TRANSACTION_SEMANTICS.md` | PLANNED |
-| V15-05 | `docs/V15-data-and-persistence/DATA_OWNERSHIP.md` | PLANNED |
-| V15-06 | `docs/V15-data-and-persistence/EVENT_LEDGER.md` | PLANNED |
-| V15-07 | `docs/V15-data-and-persistence/RETENTION_POLICY.md` | PLANNED |
-| V16-01 | `docs/V16-api-and-integration/API_SPEC.md` | PLANNED |
-| V16-02 | `docs/V16-api-and-integration/API_CONTRACT.md` | PLANNED |
-| V16-03 | `docs/V16-api-and-integration/REASON_CODES.md` | PLANNED |
-| V16-04 | `docs/V16-api-and-integration/MCP_REGISTRY.md` | PLANNED |
-| V16-05 | `docs/V16-api-and-integration/SKILLS_REGISTRY.md` | PLANNED |
-| V16-06 | `docs/V16-api-and-integration/PROVIDER_ADAPTERS.md` | PLANNED |
-| V16-07 | `docs/V16-api-and-integration/INTEGRATION_TESTS.md` | PLANNED |
-| V17-01 | `docs/V17-governance-dashboard/UI_WIREFRAME.md` | PLANNED |
-| V17-02 | `docs/V17-governance-dashboard/UI_ARCHITECTURE.md` | PLANNED |
-| V17-03 | `docs/V17-governance-dashboard/ROUTING_SPEC.md` | PLANNED |
-| V17-04 | `docs/V17-governance-dashboard/STATE_MANAGEMENT.md` | PLANNED |
-| V17-05 | `docs/V17-governance-dashboard/RESOURCE_DASHBOARD.md` | PLANNED |
-| V17-06 | `docs/V17-governance-dashboard/POLICY_DASHBOARD.md` | PLANNED |
-| V17-07 | `docs/V17-governance-dashboard/AGENT_MONITOR.md` | PLANNED |
-| V17-08 | `docs/V17-governance-dashboard/APPROVAL_CENTER.md` | PLANNED |
+| V15-01 | `docs/V15-data-and-persistence/DATA_MODEL.md` | DRAFTED |
+| V15-02 | `docs/V15-data-and-persistence/MONGODB_ARCHITECTURE.md` | DRAFTED |
+| V15-03 | `docs/V15-data-and-persistence/COLLECTION_SCHEMAS.md` | DRAFTED |
+| V15-04 | `docs/V15-data-and-persistence/TRANSACTION_SEMANTICS.md` | DRAFTED |
+| V15-05 | `docs/V15-data-and-persistence/DATA_OWNERSHIP.md` | DRAFTED |
+| V15-06 | `docs/V15-data-and-persistence/EVENT_LEDGER.md` | DRAFTED |
+| V15-07 | `docs/V15-data-and-persistence/RETENTION_POLICY.md` | DRAFTED |
+| V16-01 | `docs/V16-api-and-integration/API_SPEC.md` | DRAFTED |
+| V16-02 | `docs/V16-api-and-integration/API_CONTRACT.md` | DRAFTED |
+| V16-03 | `docs/V16-api-and-integration/REASON_CODES.md` | DRAFTED |
+| V16-04 | `docs/V16-api-and-integration/MCP_REGISTRY.md` | DRAFTED |
+| V16-05 | `docs/V16-api-and-integration/SKILLS_REGISTRY.md` | DRAFTED |
+| V16-06 | `docs/V16-api-and-integration/PROVIDER_ADAPTERS.md` | DRAFTED |
+| V16-07 | `docs/V16-api-and-integration/INTEGRATION_TESTS.md` | DRAFTED |
+| V17-01 | `docs/V17-governance-dashboard/UI_WIREFRAME.md` | DRAFTED |
+| V17-02 | `docs/V17-governance-dashboard/UI_ARCHITECTURE.md` | DRAFTED |
+| V17-03 | `docs/V17-governance-dashboard/ROUTING_SPEC.md` | DRAFTED |
+| V17-04 | `docs/V17-governance-dashboard/STATE_MANAGEMENT.md` | DRAFTED |
+| V17-05 | `docs/V17-governance-dashboard/RESOURCE_DASHBOARD.md` | DRAFTED |
+| V17-06 | `docs/V17-governance-dashboard/POLICY_DASHBOARD.md` | DRAFTED |
+| V17-07 | `docs/V17-governance-dashboard/AGENT_MONITOR.md` | DRAFTED |
+| V17-08 | `docs/V17-governance-dashboard/APPROVAL_CENTER.md` | DRAFTED |
 | V18-01 | `docs/V18-observability-and-audit/OBSERVABILITY.md` | PLANNED |
 | V18-02 | `docs/V18-observability-and-audit/AUDIT_TRAIL.md` | PLANNED |
 | V18-03 | `docs/V18-observability-and-audit/STRUCTURED_LOGGING.md` | PLANNED |
