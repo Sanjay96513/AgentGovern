@@ -1,0 +1,28 @@
+# Execution permits — V11-06
+
+Status: PROPOSED. GOV-001/002/003/011. Runtime acceptance NOT_RUN.
+
+## L · W
+Permit is bounded authorization record, not general credential. Bind permit ID, authenticated principal, tenant/project/task/attempt, capability version, canonical argument and target digest, constitution/policy snapshot, required evidence/approval refs, fence, reservation ID, authority epoch, issued_at, expires_at and usage limit. Atomically admit or deny across required state. Proposed single-use dispatch default; multi-use requires explicit contract. Gateway conditional dispatch claim rechecks current authoritative versions and records intent. No local atomic transaction can guarantee exactly-once remote effects.
+
+## P · S · SM · D
+Authority and policy services own versioned grants, approval and revocation records; coordination owns lease/fence; resource service owns reservations; gateway owns dispatch intent and outcome; identity provider owns authentication assertions. Agent runtime has no raw external-effect credentials. Request → authenticate → evaluate → atomic admission → scoped permit → gateway revalidation/conditional claim → provider effect → reconciliation. Lifecycle boundaries are distinct; a grant, approval, decision or recommendation alone never permits dispatch. Reference topology in [system design](../V01-system-architecture/SYSTEM_DESIGN.md); authority order in [hierarchy](../V02-agent-constitution/AUTHORITY_HIERARCHY.md); [resource reservation](../V04-resource-governance/RESOURCE_RESERVATION.md), [fencing](../V05-task-ownership/FENCING_TOKENS.md), [orchestration](../V10-agent-orchestration/MULTI_AGENT_ORCHESTRATION.md). Exact trust boundaries and persistence semantics require V14–V16 qualification.
+
+## R
+State ISSUED → DISPATCH_CLAIMED → SETTLED or UNCERTAIN; ISSUED may expire/revoke. Claimed effects require reconciliation; expiry/revocation blocks new dispatch, not recovery. Lost transaction acknowledgement resolved by permit/operation ID and authoritative read.
+
+## Acceptance
+Concurrent use, digest mismatch, expired permit, revoked epoch, stale lease and uncertain commit tests. Exact transaction and remote-provider semantics pending. NOT_RUN.
+
+```mermaid
+stateDiagram-v2
+ [*] --> ISSUED
+ ISSUED --> EXPIRED
+ ISSUED --> REVOKED
+ ISSUED --> DISPATCH_CLAIMED
+ DISPATCH_CLAIMED --> SETTLED
+ DISPATCH_CLAIMED --> UNCERTAIN
+ UNCERTAIN --> SETTLED: authoritative outcome
+ UNCERTAIN --> ESCALATED
+```
+[Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
