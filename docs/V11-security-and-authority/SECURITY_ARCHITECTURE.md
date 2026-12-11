@@ -18,10 +18,11 @@ Negative authorization, tenant isolation, secret exposure, direct egress/bypass 
 flowchart LR
  A[Untrusted agent runtime] --> B[Authenticated API]
  B --> C[Authority and admission]
- C --> D[(Authoritative ledger)]
+ C --> K[Scoped transaction coordinator]
+ K --> D[(Authoritative ledger)]
  C --> E[Scoped permit]
  E --> F[Isolated gateway]
- F --> D
+ F --> K
  F --> G[Allowlisted provider]
  F --> H[Audit and reconciliation]
 ```

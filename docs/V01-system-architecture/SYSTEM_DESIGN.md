@@ -15,13 +15,15 @@ flowchart TD
 ```
 
 ## P — Physical
-Proposed modular monolith API plus isolated credential-bearing gateway worker; MongoDB replica-set transaction capability subject to qualification; no Redis. Separate deployment only when justified by isolation or scale.
+Proposed modular monolith API with scoped transaction coordinator plus isolated credential-bearing gateway worker; coordinator alone holds authoritative runtime database write credentials; MongoDB replica-set transaction capability subject to qualification; no Redis. Separate deployment only when justified by isolation or scale.
 
 ```mermaid
 flowchart LR
  A[Agent runtime] --> B[API trust zone]
- B --> C[(MongoDB)]
+ B --> K[Scoped transaction coordinator]
+ K --> C[(MongoDB)]
  B --> D[Gateway trust zone]
+ D --> K
  D --> E[Provider]
 ```
 
@@ -46,7 +48,7 @@ flowchart TD
 sequenceDiagram
  participant A as Adapter
  participant G as Governance
- participant D as Ledger
+ participant D as Scoped transaction coordinator and ledger
  participant T as Gateway
  participant P as Provider
  A->>G: Intent and identity
@@ -103,9 +105,12 @@ Request states are a coarse view, not independent authorization. PERMITTED corre
 
 ```mermaid
 flowchart LR
- A[Authority] --> B[(Policy versions)]
- C[Governance admission] --> D[(Lease budget permit ledger)]
- E[Gateway] --> F[(Intent outcome audit)]
+ A[Authority] --> K[Scoped transaction coordinator]
+ C[Governance admission] --> K
+ E[Gateway] --> K
+ K --> B[(Policy versions)]
+ K --> D[(Lease budget permit ledger)]
+ K --> F[(Intent outcome audit)]
  G[Domain owner] --> H[(Business state)]
 ```
 
@@ -122,7 +127,7 @@ flowchart TD
  E -->|No| G[Hold exposure and escalate]
 ```
 
-External effects cannot be atomic with MongoDB transactions. No replay absent proven provider idempotency and authorization.
+External effects cannot be atomic with MongoDB transactions. Under proposed Q07-D, no replacement invocation during unresolved original effect or exposure, even with provider idempotency. Definitive no-effect and delayed-send exclusion, reconciled accounting and fresh admission are required; terminal partial effect requires distinct residual intent. See [provider adapters](../V16-api-and-integration/PROVIDER_ADAPTERS.md).
 ## Acceptance
 AC-001–012; negative authorization, concurrency, isolation and fault injection. Provider semantics, capacity and independent acceptance pending.
 
