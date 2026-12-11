@@ -15,3 +15,16 @@ On projection divergence rebuild from authoritative versions/events; if authorit
 Unauthorized cross-module write, tenant crossover and stale projection tests. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Q07-B proposed command authorization boundary
+| Command | Authorized logical requester | Prohibited shortcut |
+|---|---|---|
+| Admit | Scoped admission/permit authority after policy and resource checks | Agent or scheduler directly issuing permit |
+| Claim | Assigned isolated gateway attempt | Recovered/duplicate claim authorizing send |
+| Invalidate | Owner of affected authoritative record, within authenticated grant | Coordinator inventing authority or arbitrary collection writes |
+| Release unused | Scoped resource/permit command with authoritative no-claim/no-effect proof | TTL or operator-only release |
+| Settle | Scoped settlement command with gateway outcome evidence and resource authority | Unverified result or independent hold deletion |
+| Stop | Explicitly authorized emergency principal for exact scope | Stale client expanding scope |
+| Resume | Explicit owner authorization and reconciled current scope | Automatic rearm or prior permit reuse |
+| Reconcile | Separately scoped recovery principal, read-only provider query and authorized settlement | New business invocation from recovery |
+Every command binds authenticated caller, scope, command kind, operation identity, digest and relevant revisions; transaction coordinator only executes approved mutation sets. Actual MongoDB collection permissions and service isolation require Q07-E qualification; logical authorization is not a database enforcement proof. See [guard matrix](TRANSACTION_SEMANTICS.md). All tests NOT_RUN.
