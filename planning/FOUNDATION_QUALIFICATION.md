@@ -44,3 +44,6 @@ PR #9 merged at f24404acc2240819ab3fa98636e7756defb88f66. V18–V20 drafts prepa
 
 ## P07 status
 PR #10 merged at 75443f2b0141466a406603bd637fed248b58c291. V21 research designs prepared. Anthropic publication and repository checked 2026-12-11; exact source revision, dependency/license review, replication, sample sizes and thresholds remain unqualified. Free riding not established as observed failure in upstream study. Full source audit, exhaustive GFM links/anchors, Mermaid rendering and independent acceptance remain NOT_RUN. All runtime cases and experiments NOT_RUN; G04–G06 closed.
+
+## P08 status
+PR #11 merged at fc51af8c570d0027a8249589853a8a7011bfc34d. Nontruncated baseline tree verified 186 Markdown blobs, 155/162 canonical technical paths present, exactly seven V22 paths planned, no unexpected technical paths. V22 drafts prepared. Candidate tree verification recorded in PR. Exhaustive source/link/anchor checks, Mermaid rendering, independent acceptance and runtime tests remain NOT_RUN. G00 pending, G01–G06 closed. See [implementation readiness](../docs/V22-final-qualification/IMPLEMENTATION_READINESS.md).
