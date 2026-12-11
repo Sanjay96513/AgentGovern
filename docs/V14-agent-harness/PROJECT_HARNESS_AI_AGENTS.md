@@ -21,7 +21,8 @@ flowchart TD
  C --> D{Permit valid}
  D -->|No| E[Stop defer escalate]
  D -->|Yes| Q{Fresh confirmed claim}
- Q -->|Denied or unknown| E
+ Q -->|Denied| E
+ Q -->|Unknown| I
  Q -->|Yes| F[Gateway invocation]
  F --> G{Outcome known}
  G -->|Yes| H[Verify and checkpoint]

@@ -3,7 +3,7 @@
 Status: PROPOSED. GOV-004/009. Runtime acceptance NOT_RUN.
 
 ## L · W
-Versioned round: OPEN → SEALED → VALIDATING → AGGREGATED → QUALIFIED, REJECTED, DEFERRED or ESCALATED. Require distinct authenticated eligible principals and evidence groups per policy. Quorum and decision threshold are separate; abstentions and missing submissions explicit. No default majority rule for high-impact tasks.
+Versioned round: OPEN → SEALED → VALIDATING → AGGREGATED → QUALIFIED, REJECTED, DEFERRED or ESCALATED. Require distinct authenticated eligible principals and evidence groups per policy. Quorum and decision threshold are separate; abstentions and missing submissions explicit. No default majority rule for any task; explicit versioned policy defines eligible evidence, quorum and threshold regardless of impact class.
 
 ## P · S · SM · D
 Collective decision module runs in proposed governance API; independent agent runtime submits scoped observations through authenticated ingress. Round coordinator seals submissions; evidence service validates; aggregator evaluates policy-permitted alternatives; admission consumes qualified recommendation reference. Round owns membership, cutoff, revisions and recommendation; evidence service owns observations and qualification; authorization service owns permits. See [evidence protocol](../V07-evidence-governance/EVIDENCE_PROTOCOL.md), [arbitration](../V08-conflict-arbitration/ARBITRATION_ENGINE.md), [system design](../V01-system-architecture/SYSTEM_DESIGN.md). No new deployment commitment.
