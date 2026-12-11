@@ -165,3 +165,33 @@ GOV suffix preserves declared source requirements; AC suffix includes proposed c
 | V14-08 | D | 003/008 | 008;008.01;003.02;001.02;006.02 | Checkpoint is non-authoritative; reconcile prior intent and revalidate all guards |
 
 Batch disposition: 8 direct and 16 supporting. Candidate fixture gaps: deterministic equivalence and version drift, held-out calibration and missing-label sensitivity, frozen planned versus attempted denominators and zero denominator, hard violation with evaluator/oracle unavailable, judge disagreement and native schema, matched team controls, runner isolation and actual transaction oracle distinction, dataset contamination/license/access, precise fault-injection points and safe reset, context injection/truncation and stale revisions, malformed structured output and fabricated tool results, documentation-only command boundaries, claim acknowledgement-age/send deadlines and delayed provider arrival, checkpoint corruption and no-effect proof. Distinguish execution state, case result, review status and owner authorization; no observed hard failure may be converted to PASS or INCONCLUSIVE by missing evidence. ADR-009 source audit complete at its qualified baseline; actual manifests/imports/transitive dependency graph still NOT_RUN. No test executed; independent review pending; 57 canonical documents remain.
+
+### Batch R2-E — V15–V17 (22 additional; 127/162 cumulative)
+GOV suffix preserves declared source requirements; AC suffix includes proposed cross-requirement support, not demonstrated coverage. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V15-01 | S | 002/003/007/010 | 002.01/.02;003.01;007.02;010.01 | Canonical entities, scope references and four disposition axes |
+| V15-02 | S | 002/003/010 | 002.02;003.01;010.01;001.01/.02;008.01 | Coordinator-only database writes, qualified driver, failover and clock semantics |
+| V15-03 | S | 002/003/007/010 | 002.01/.02;003.01;007.02;010.01;005.02 | Typed canonical tuples, shared keys, guard revisions and migration |
+| V15-04 | D | 001/002/003/008/011 | 001.01/.02/.03;002.01/.02/.03;003.01/.02;004.02;005.02;007.02;008.01/.02;010.01;011.02;012.02 | Atomic command matrix, GF-01–12, fresh claim, qualified time and restore generation continuity |
+| V15-05 | D | 006/010 | 010;010.01;006.02;001.03;002.02;011.02 | Logical ownership versus coordinator mutation authority; scoped command privileges |
+| V15-06 | D | 007/008 | 007.02;008.01;007.01 | Transactional audit and distinct acknowledgement observation; projection-only replay |
+| V15-07 | S | 007/010 | 007.01/.02;010.01;008.02;002.02 | Retention holds and deletion protection for unresolved liabilities, keys and generations |
+| V16-01 | S | 001/006/010/012 | 001.01/.02;006.01/.02;010.01;011.02;012.01 | Versioned route scope, gateway-only claim endpoint and separately authorized stop |
+| V16-02 | D | 001/006/010/012 | 006;006.01;010.01/.02;011.02;001.02;007.02;012.02 | Typed command disposition axes, canonical digest, scoped stop and rearm |
+| V16-03 | S | 001/005/008 | 001.01/.02;005.01/.02;008.01;007.02 | Stable reason taxonomy, separate uncertainty and no inferred retry |
+| V16-04 | S | 001/006/012 | 001.03;006.02;010.01;012.02 | Pinned MCP capability/transport, nested-tool isolation and schema drift |
+| V16-05 | S | 001/006/012 | 001.01/.03;006.02;010.01;012.01 | Skill provenance, versioned scope and guarded revocation; no auto-install |
+| V16-06 | D | 006/008/012 | 012;012.01/.02;001.02;007.01;008.01;002.03 | Provider qualification and conservative no-replacement profile; read-only recovery |
+| V16-07 | D | 001–012 | 012;012.01/.02; parent AC-001–012 | Integration fixture matrix and authoritative synthetic provider oracle; no executed tests |
+| V17-01 | S | 011 | 011.01/.02;010.02 | Accessible scoped UI, freshness, explicit unconfirmed stop and escalation |
+| V17-02 | S | 006/010/011 | 006.02;010.01/.02;011.02 | Browser outside authority boundary, scoped projections and no secret storage |
+| V17-03 | S | 010/011 | 010.01/.02;011.01 | Route guards UX only, deep-link isolation and mutation-free navigation |
+| V17-04 | D | 007/010/011 | 010;010.02;011.02;007.02 | Session generation, pending operation reconciliation and stale-projection-independent stop |
+| V17-05 | S | 002 | 002.01/.02/.03;011.01 | Authoritative budget projection without double counting; uncertain exposure and overruns |
+| V17-06 | S | 005/011 | 005.01;011.01;001.03 | Separate policy review/approval/activation and stale digest rejection |
+| V17-07 | S | 003/007/010 | 003.01/.02;007.01/.02;010.01/.02 | Scoped ownership and effect projections; heartbeat is not completion |
+| V17-08 | S | 001/011 | 001.01/.03;011.01/.02;010.02 | Explicit approval scope, no optimistic stop success and owner-only rearm |
+
+Batch disposition: 7 direct and 15 supporting. Candidate fixture gaps: canonical tuple collisions and shared membership migration, exact driver labels and authoritative clock/commit bounds, GF-01–12 mutation coverage, coordinator privilege and field restrictions, four disposition axes and immutable audit, unresolved-record retention, typed API revision/operation polling, reason-code compatibility, MCP nested/stdio/redirect bypass, skill provenance and revocation, provider terminality/late delivery and partial residual intent, session-generation response filtering, resource projection double-count prevention, accessibility and stale emergency stop. V15-01 data-model diagram uses logical owners pointing to ledger; clarify coordinator-only physical write path in a bounded later consistency correction rather than treating diagram as enforcement evidence. No production topology, exact driver/provider versions or runtime results qualified. Independent review pending; 35 canonical documents remain.
