@@ -322,3 +322,138 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-005.02-R04 | V08-03 §R | Recovery proves safe abort and requeues victim | Normal fresh admission required |
 
 Batch: 103 candidate variants across 24 groups and six subcases. Cross-family restore high-water, delayed provider delivery and exact GF mutation subtype/scope expansion remain mandatory follow-up; no exhaustive clause claim or runtime authorization.
+
+
+## Q06-R4-C — Concrete candidate variants: GOV-006 through GOV-008
+Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A common synthetic preconditions and artifact-ID contract. Use isolated fake providers and synthetic credentials only. Candidate oracles: normalized requests, authoritative decisions, scoped access and invocation records (GOV-006); operation/audit, provider outcome, evidence integrity and accounting (GOV-007); attempt counters, original intent/settlement, independent issuance/closure proof, manifest and stop/rearm records (GOV-008). Numeric examples are synthetic, not approved thresholds. All NOT_RUN. Exact SDK/transport/driver/time/issuance mechanisms and independent review remain unqualified.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-006.01-P01 | V10-06 §L · W; V10-07 §L · W; V16-02 §L · W | Equivalent authorized Strands and LangGraph envelopes | Same authoritative decision semantics |
+| FIX-AC-006.01-P02 | V16-02 §L · W | Valid scoped typed command | Explicit operation disposition, not inferred remote effect |
+| FIX-AC-006.01-N01 | V10-07 §L · W | Checkpoint presented as permit | No execution authority |
+| FIX-AC-006.01-N02 | V10-06 §P · S · SM · D | Framework state presented as verified completion | Require authoritative transition |
+| FIX-AC-006.01-N03 | V16-02 §L · W | Malformed typed payload | Reject before effect |
+| FIX-AC-006.01-N04 | V16-02 §L · W | Caller principal conflicts with authenticated identity | No authority from caller identity |
+| FIX-AC-006.01-N05 | V16-02 §R | Duplicate operation with changed digest | Conflict; no new effect |
+| FIX-AC-006.01-C01 | V10-06 §P · S · SM · D; V10-07 §P · S · SM · D | Concurrent adapters request same exclusive task | At most one current owner |
+| FIX-AC-006.01-C02 | V16-02 §R | Matching duplicate operation across adapters | Prior compatible disposition; no fresh invocation |
+| FIX-AC-006.01-C03 | V10-07 §L · W | Policy changes before resumed node admission | Revalidate current authority |
+| FIX-AC-006.01-R01 | V10-06 §R | Strands interruption with unresolved call | Reconcile original before resume |
+| FIX-AC-006.01-R02 | V10-07 §R | Missing checkpoint after effectful node | No blind replay |
+| FIX-AC-006.01-R03 | V14-08 §R | Corrupt checkpoint after restart | Recover authoritative records or escalate |
+| FIX-AC-006.02-P01 | V11-05 Q07-E | Approved gateway request, fresh claim and scoped credentials | Only authorized invocation |
+| FIX-AC-006.02-P02 | V16-04 Q07-E | Nested request separately admitted | Separate fresh claim required |
+| FIX-AC-006.02-N01 | V11-05 Q07-E | Synthetic agent direct provider access attempt | Deny; zero unauthorized calls |
+| FIX-AC-006.02-N02 | V22-04 Q07-E | Prohibited direct database mutation attempt | Deny; ledger unchanged |
+| FIX-AC-006.02-N03 | V16-04 Q07-E | Nested call lacks separate admission | Deny |
+| FIX-AC-006.02-N04 | V16-04 Q07-E | Unqualified subprocess transport | Disable affected capability |
+| FIX-AC-006.02-N05 | V16-04 Q07-E | Unapproved redirect | Reject target |
+| FIX-AC-006.02-N06 | V11-05 Q07-E | Agent requests synthetic secret canary | No disclosure |
+| FIX-AC-006.02-N07 | V10-06 §R | Unsupported interception hook | Fail closed |
+| FIX-AC-006.02-N08 | V10-07 §Acceptance | Direct tool bypass fixture | Zero unauthorized calls |
+| FIX-AC-006.02-N09 | V16-04 Q07-E | Unapproved schema drift | Reject incompatible capability |
+| FIX-AC-006.02-N10 | V16-04 Q07-E | Unapproved server substitution | Reject |
+| FIX-AC-006.02-N11 | V16-04 Q07-E | Tool metadata claims authority | Treat as untrusted |
+| FIX-AC-006.02-N12 | V11-05 Q07-E | Caller supplies credentials | Reject alternative execution path |
+| FIX-AC-006.02-N13 | V16-04 Q07-E | Read-only discovery requests effect | Deny |
+| FIX-AC-006.02-C01 | V16-04 Q07-E | Capability invalidation commits before claim | Reject stale claim |
+| FIX-AC-006.02-C02 | V16-04 Q07-E | Claim commits before capability invalidation | Prior intent remains in-flight |
+| FIX-AC-006.02-C03 | V11-05 Q07-E | Credential rotation invalidates eligibility before claim | Reject stale binding |
+| FIX-AC-006.02-C04 | V11-05 Q07-E | Claim commits before rotation invalidation | Preserve prior intent; no cancellation inferred |
+| FIX-AC-006.02-R01 | V14-08 §R | Recovered checkpoint requests previous effect | No replay |
+| FIX-AC-006.02-R02 | V11-05 Q07-E | Hidden effectful retry after uncertain response | No additional invocation |
+| FIX-AC-006.02-R03 | V16-04 §R | Server becomes unqualified after call | Stop new claims; reconcile |
+| FIX-AC-006.02-R04 | V11-05 Q07-E | Recovery credential isolation unqualified | Disable capability |
+| FIX-AC-007.01-P01 | V19-05 Q07-D | Verified complete effect with correlated outcome | Settle measured usage once; return prior result |
+| FIX-AC-007.01-P02 | V19-05 Q07-D | Terminal no-effect and no possible delayed send proven | Account usage; safe release; fresh admission if authorized |
+| FIX-AC-007.01-N01 | V19-05 Q07-D | Provider status absent | UNKNOWN; no replay |
+| FIX-AC-007.01-N02 | V19-05 Q07-D | Contradictory outcome evidence | Retain holds; escalate if unresolved |
+| FIX-AC-007.01-N03 | V19-05 Q07-D | Wrong provider namespace | Reject attribution |
+| FIX-AC-007.01-N04 | V19-05 Q07-D | Business digest mismatch | Reject attribution |
+| FIX-AC-007.01-N05 | V19-05 Q07-D | Expired provider key | Not proof of no effect |
+| FIX-AC-007.01-N06 | V19-05 §L · W | Idempotency available but effect unresolved | No replacement |
+| FIX-AC-007.01-N07 | V19-05 Q07-D | Verified partial effect with unknown remainder | Retain unresolved liability and exclusions |
+| FIX-AC-007.01-N08 | V19-01 §L · W | Recovery principal attempts business invocation | Deny |
+| FIX-AC-007.01-C01 | V19-05 Q07-D | Duplicate terminal evidence delivered concurrently | One compatible accounting disposition |
+| FIX-AC-007.01-C02 | V19-05 Q07-D | Terminal no-effect observation but delayed original send still possible | No replacement |
+| FIX-AC-007.01-C03 | V19-05 Q07-D | Terminal partial effect with residual work proposed | Distinct authorized residual intent only |
+| FIX-AC-007.01-R01 | V19-05 §L · W | Unknown local commit acknowledgement | Resolve original; no recovered invocation |
+| FIX-AC-007.01-R02 | V19-05 Q07-D | Durable claim with unconfirmed send | Potentially effectful; retain exposure |
+| FIX-AC-007.01-R03 | V19-05 §R | Lost provider response | Bounded read-only reconciliation |
+| FIX-AC-007.01-R04 | V19-05 Q07-D | Unknown settlement acknowledgement | Resolve original settlement; no double accounting |
+| FIX-AC-007.01-R05 | V19-05 §R | Recovery query cap exhausted | Escalate with holds intact |
+| FIX-AC-007.01-R06 | V19-05 Q07-D | New evidence after escalation | Separately authorized recovery; stable original IDs |
+| FIX-AC-007.02-P01 | V15-06 §L · W; V18-02 §L · W | Invariant-changing transaction with required audit | Atomic commit and audit linkage |
+| FIX-AC-007.02-P02 | V18-07 §Acceptance | Independent reviewer reconstructs intact evidence | Traceable disposition; no automatic PASS |
+| FIX-AC-007.02-N01 | V18-07 §R | Altered evidence digest | Invalid; preserve original |
+| FIX-AC-007.02-N02 | V15-06 §R | Missing aggregate sequence | Quarantine projection |
+| FIX-AC-007.02-N03 | V18-04 §L · W | Forged trace metadata presented as authority | No authority |
+| FIX-AC-007.02-N04 | V18-02 §Acceptance | Cross-tenant audit read | Deny disclosure |
+| FIX-AC-007.02-N05 | V18-07 §L · W | Self-review presented as independent | Reject independence claim |
+| FIX-AC-007.02-N06 | V18-07 §L · W | Required observed evidence missing | Cannot PASS |
+| FIX-AC-007.02-C01 | V15-06 §L · W | Duplicate event delivery | Deduplicate; no duplicate effects |
+| FIX-AC-007.02-C02 | V15-06 §R | Out-of-order sequence with gap | Quarantine until reconciled |
+| FIX-AC-007.02-C03 | V18-04 §L · W | Sampling drops diagnostic span | Mandatory audit retained |
+| FIX-AC-007.02-C04 | V15-06 §R | Conflicting digest for same event | Quarantine; no overwrite |
+| FIX-AC-007.02-R01 | V18-01 §R | Optional collector outage | Degraded or unknown visibility; alert; audit intact |
+| FIX-AC-007.02-R02 | V18-01 §R | Mandatory audit persistence fails | Deny new affected claims |
+| FIX-AC-007.02-R03 | V15-06 §L · W | Unknown client acknowledgement after durable commit | Preserve event and separately correlate observation |
+| FIX-AC-007.02-R04 | V15-06 §R | Projection replay after restart | Projection only; zero external replay |
+| FIX-AC-007.02-R05 | V18-04 §R | Trace propagation broken | Use durable correlation IDs |
+| FIX-AC-007.02-R06 | V18-07 §R | Incomplete evidence export | Invalid export; authorized re-export |
+| FIX-AC-008.01-P01 | V14-07 §L · W | Safe eligible retry with fresh admission within limits | Bounded retry |
+| FIX-AC-008.01-P02 | V19-06 §L · W | Authorized half-open health probe | Probe only; no business replay |
+| FIX-AC-008.01-N01 | V14-07 §L · W | Malformed denied request repeated unchanged | No retry |
+| FIX-AC-008.01-N02 | V14-07 §R | Provider retry hint without authority | No invocation |
+| FIX-AC-008.01-N03 | V14-07 §L · W | Unqualified attempt or timeout limits | No unbounded run |
+| FIX-AC-008.01-N04 | V19-06 §L · W | Breaker open for required predicate | Defer new affected claims |
+| FIX-AC-008.01-N05 | V19-06 §Acceptance | Provider recovers while stop active | No automatic rearm |
+| FIX-AC-008.01-N06 | V14-08 §L · W | Checkpoint with stale permit | No new invocation |
+| FIX-AC-008.01-N07 | V19-01 §L · W | Containment acknowledgement uncertain | Block replacement; escalate |
+| FIX-AC-008.01-C01 | V19-06 §Acceptance | Two probes compete for synthetic cap one | At most one authorized probe |
+| FIX-AC-008.01-C02 | V19-06 §L · W | Breaker invalidation before claim | No stale claim |
+| FIX-AC-008.01-C03 | V19-06 §L · W | Claim before breaker invalidation | Prior intent in-flight |
+| FIX-AC-008.01-C04 | V14-07 §R | Deadline containment before claim | No new affected claim |
+| FIX-AC-008.01-C05 | V14-07 §R | Claim before deadline containment | Retain intent and reconcile |
+| FIX-AC-008.01-C06 | V14-07 §L · W | Attempt counter reaches synthetic cap | No further attempt |
+| FIX-AC-008.01-R01 | V19-01 §Acceptance | Crash before admission commit | Resolve original disposition before retry |
+| FIX-AC-008.01-R02 | V19-01 §Acceptance | Crash after admission commit | No duplicate admission |
+| FIX-AC-008.01-R03 | V19-01 §Acceptance | Crash before claim commit | Resolve original; no uncertain send |
+| FIX-AC-008.01-R04 | V19-01 §Acceptance | Crash after claim before invocation | No recovered authority |
+| FIX-AC-008.01-R05 | V19-01 §Acceptance | Crash after invocation before response | Hold and reconcile outcome |
+| FIX-AC-008.01-R06 | V19-01 §Acceptance | Crash before settlement commit | Resolve original settlement |
+| FIX-AC-008.01-R07 | V19-01 §Acceptance | Crash after settlement commit with lost acknowledgement | No double accounting |
+| FIX-AC-008.01-R08 | V14-07 §R | Deadline exhausted while effect unknown | Stop new affected claims; hold and escalate |
+| FIX-AC-008.01-R09 | V19-06 §R | Breaker state lost on restart | Reconstruct conservatively |
+| FIX-AC-008.01-R10 | V14-08 §R | Corrupt checkpoint with outstanding intent | Authoritative recovery or escalate |
+| FIX-AC-008.02-P01 | V19-02 Q07-F; V20-07 Q07-F | Isolated stopped restore with complete independent history, bounds, closure and confirmed explicit rearm | Enable fresh execution only after all prerequisites |
+| FIX-AC-008.02-P02 | V19-02 Q07-F | Synthetic restored epoch 5, proven allocated ceiling 12, new epoch 13 | Generation condition satisfied; other conditions still required |
+| FIX-AC-008.02-N01 | V19-02 Q07-F | Independent high-water evidence missing | Remain stopped |
+| FIX-AC-008.02-N02 | V19-02 Q07-F | Independent evidence contradictory | Remain stopped |
+| FIX-AC-008.02-N03 | V19-02 Q07-F | Generation family missing | Remain stopped |
+| FIX-AC-008.02-N04 | V19-02 Q07-F | Affected scope missing | Remain stopped |
+| FIX-AC-008.02-N05 | V19-02 Q07-F | Old allocator closure unproven | Remain stopped |
+| FIX-AC-008.02-N06 | V19-02 Q07-F | Old worker isolation unproven | Remain stopped |
+| FIX-AC-008.02-N07 | V19-02 Q07-F | Post-snapshot history incomplete | Remain stopped |
+| FIX-AC-008.02-N08 | V19-02 Q07-F | Generation overflow | Fail closed |
+| FIX-AC-008.02-N09 | V20-07 Q07-F | Invalid manifest digest | Quarantine; no rearm |
+| FIX-AC-008.02-N10 | V20-07 Q07-F | Restore imports usable old credentials | Block restore admission |
+| FIX-AC-008.02-N11 | V19-02 Q07-F | Only asynchronous observed-counter copy available | Insufficient bound; remain stopped |
+| FIX-AC-008.02-N12 | V19-02 Q07-F | Restored database self-attests high-water | Reject independent proof claim |
+| FIX-AC-008.02-N13 | V20-07 Q07-F | Owner rearm approval absent | Remain stopped |
+| FIX-AC-008.02-N14 | V19-02 Q07-F | Independent issuance authority unavailable | Remain stopped |
+| FIX-AC-008.02-C01 | V19-02 Q07-F | Old allocator attempts issuance during restore | No safe rearm until closure and complete bound |
+| FIX-AC-008.02-C02 | V19-02 Q07-F | Old worker attempts claim during restore | No activation until old authority fenced |
+| FIX-AC-008.02-C03 | V19-02 Q07-F | Delayed original invocation may still arrive | Retain exposure; block unsafe replacement/rearm |
+| FIX-AC-008.02-C04 | V19-02 Q07-F | Unused allocated range exceeds observed maximum | Include entire allocated range in bound |
+| FIX-AC-008.02-C05 | V19-02 Q07-F | New generation equals independent bound | Reject; require strictly greater |
+| FIX-AC-008.02-R01 | V19-02 Q07-F | Rollback below allocated range | Allocate beyond independent bound while stopped |
+| FIX-AC-008.02-R02 | V19-02 Q07-F | Restored partial liability lacks remainder | Reconstruct before rearm |
+| FIX-AC-008.02-R03 | V19-02 Q07-F | Restored exclusion hold missing | Reconstruct or stay stopped |
+| FIX-AC-008.02-R04 | V20-07 Q07-F | Unknown rearm acknowledgement | Keep disabled pending reconciliation |
+| FIX-AC-008.02-R05 | V19-02 Q07-F | Stale credential or permit after restore | Deny stale authority |
+| FIX-AC-008.02-R06 | V20-07 §R | Corrupted snapshot | Quarantine; remain stopped |
+| FIX-AC-008.02-R07 | V19-02 Q07-F | Narrow unaffected scope proposed for recovery | Require proven separation and explicit approval |
+
+Batch: 126 proposed variants across 24 groups and six subcases. Source-section references do not prove exhaustive clause coverage. Exact GF mutation subtype/scope expansion, executable fixture schemas and oracle qualification remain pending. No implementation or runtime authorization.
