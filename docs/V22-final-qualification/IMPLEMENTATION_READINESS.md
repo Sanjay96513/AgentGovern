@@ -30,3 +30,5 @@ AUD-05 batches 01–02 scanned 31/193 documents at baseline f7cbdc511727337bc381
 AUD-05 batch 03 retrieved 19/19 foundation sources; eight corrective drafts applied. Sequential batches 01–03 cover 50 distinct paths; changed sources require revalidation. No full GFM, Mermaid rendering or independent acceptance. G00 pending; G01–G06 closed.
 
 AUD-05 batch 04 retrieved all 40 V03–V08 sources; 12 corrective drafts applied. Sequential coverage 90/193 across exact baselines. Full GFM/anchor/render qualification, changed-source revalidation, guard/exclusion semantics and independent acceptance pending. G00 pending; G01–G06 closed.
+
+AUD-05 batch 05 retrieved all 22 V09–V11 sources; 15 corrective drafts applied. Sequential coverage 112/193 across exact baselines. Full GFM/anchor/render qualification, PR #7 full equivalence assessment, changed-source revalidation, exact guard and exclusion semantics, and independent acceptance remain pending. G00 pending; G01–G06 closed.
