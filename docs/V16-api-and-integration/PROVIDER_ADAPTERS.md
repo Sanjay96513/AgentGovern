@@ -15,3 +15,17 @@ Lost response classified uncertain; query qualified authoritative outcome or esc
 Synthetic contract fixtures for two domains, duplicate operation, partial outcome and provider unavailable. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Q07-D — Provider capability qualification (proposed)
+Each approved capability version binds the provider account/namespace, endpoint/action, canonical business intent digest, effect cardinality and atomicity, deduplication scope, key retention lower bound, request-equivalence rules, concurrent duplicate behavior, timeout/late-send behavior, authoritative status lookup and visibility lag, partial-effect and final-usage semantics, resource ceilings, transport retry/redirect behavior, and evidence provenance. Missing or unverified fields block any operation depending on them. No vendor is certified by this contract.
+
+| Provider class | Required evidence | New invocation after uncertainty |
+|---|---|---|
+| Qualified durable idempotency | Same namespace/key/digest deduplicated across concurrent and delayed requests; retention covers all possible arrivals and retry horizon; authoritative final outcome available | Only through separately approved recovery admission with atomic continuity of exposure and exclusion ownership |
+| Qualified definitive no-effect oracle | Authoritative terminal no-effect result and proof that all original sends/workers are fenced or cannot arrive later | Fresh scoped admission and claim after safe original disposition |
+| Partial effect | Authoritative completed and outstanding components, final or conservatively bounded usage | No replay of original whole intent; separately approved residual intent only after reconciliation |
+| Unqualified or ambiguous | Missing retention, namespace, delivery or outcome guarantees | No retry; hold exposure and escalate |
+
+Q07-D adopts the conservative initial profile: even qualified provider idempotency does not permit a replacement invocation while original local commit, remote outcome or exposure remains unresolved. The first row defines prerequisites for a possible later explicitly approved continuity extension, not current permission; no implementation of overlapping attempts or reservation transfer is authorized. Once reconciled, a completed business effect is not retried. A terminal no-effect outcome plus proven absence of delayed original invocation allows fresh admission. If the provider key cannot be safely reused after a definitive no-effect outcome, any new provider key requires a reviewed provider contract and explicit linkage to the original business intent; never rotate a key merely to bypass uncertainty or a retained result.
+
+Provider I/O is limited to the assigned gateway attempt; disable implicit SDK, HTTP client, proxy and queue retries/redelivery or redirects that can repeat effectful sends. Read-only recovery query is a separately scoped capability with its own resource limit and cannot create business effects. Qualified transport and provider behavior are prerequisites, not assumptions. AC-001.02, AC-007.01, AC-008.01, AC-012.02 NOT_RUN.
