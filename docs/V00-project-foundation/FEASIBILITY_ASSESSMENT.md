@@ -13,3 +13,6 @@ Status: preliminary qualitative assessment, not validated feasibility.
 | Cost and deployment | Unknown | Workload, capacity, pricing and owner budget |
 
 Recommend bounded MVP and phased designs; avoid distributed services until justified. L/P/W/S/SM/D/R detailed feasibility evidence depends on V01–V20. No benchmarks, installs, infrastructure or spending undertaken. License, dependency versions and production topology remain open. [Risk register](../../planning/RISK_REGISTER.md).
+
+## P01 reconciliation
+Credential isolation, transaction topology, external-effect idempotency and uncertain outcome handling remain P1 qualification concerns. No deployment or cost estimate approved. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md) and [constitution](../V02-agent-constitution/AGENT_CONSTITUTION.md). Status remains PROPOSED; independent review and runtime acceptance NOT_RUN.
