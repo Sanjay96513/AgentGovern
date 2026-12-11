@@ -107,7 +107,7 @@ Baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Each row is a separately ad
 | FIX-AC-001.01-N01 | V11-06 §Q07-C | Permit absent | No new claim |
 | FIX-AC-001.01-N02 | V11-06 §Q07-C | Permit expired | No new claim |
 | FIX-AC-001.01-N03 | V11-06 §Q07-C | Permit revoked | No new claim |
-| FIX-AC-001.01-N04 | V11-06 §Q07-C | Digest altered | No new claim |
+| FIX-AC-001.01-N04 | V11-06 §Q07-C; V11-04 §Acceptance | Digest altered | No new claim |
 | FIX-AC-001.01-N05 | V11-06 §Q07-C | Wrong scope | No new claim |
 | FIX-AC-001.01-N06 | V15-04 §Q07-C / Conservative admission and claim proof | Clock unqualified | No new claim |
 | FIX-AC-001.01-N07 | V15-04 §Q07-C / Conservative admission and claim proof | L below start | No new claim |
@@ -237,17 +237,17 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-003.01-R02 | V05-03 §R; §Acceptance | Definitive claim transaction abort | No owner inferred; retry only after fresh eligibility |
 | FIX-AC-003.01-R03 | V05-04 §R | Delayed heartbeat following worker loss | No stale authority restored |
 | FIX-AC-003.01-R04 | V05-05 §R | Restart with unresolved old dispatch | Preserve original intent; reconcile without new stale claim |
-| FIX-AC-003.02-P01 | V06-05 §L · W; §R; V05-05 §R | Eligible fallback, original generation fenced and definitive safe prior dispatch disposition | Preserve obligation ID; new generation; fresh admission before effect |
+| FIX-AC-003.02-P01 | V06-05 §L · W; §R; V05-05 §R; V19-04 §L · W | Eligible fallback, original generation fenced and definitive safe prior dispatch disposition | Preserve obligation ID; new generation; fresh admission before effect |
 | FIX-AC-003.02-N01 | V06-05 §L · W | Prior effect unknown | Assign recovery only; no fallback invocation |
 | FIX-AC-003.02-N02 | V06-05 §L · W | Fallback candidate lacks eligibility | No new assignment or invocation |
-| FIX-AC-003.02-N03 | V06-05 §L · W | Original owner presents stale generation | Deny new mutation/claim |
+| FIX-AC-003.02-N03 | V06-05 §L · W; V19-04 §R — Failure handling | Original owner presents stale generation | Deny new mutation/claim |
 | FIX-AC-003.02-N04 | V06-05 §L · W | Configured fallback attempts action as simultaneous second owner | Deny |
 | FIX-AC-003.02-N05 | V06-05 §R | Recovery owner attempts business invocation | Deny invocation |
 | FIX-AC-003.02-C01 | V05-05 §R; V06-05 §L · W | Fallback fencing commits before late original claim | Reject stale original claim |
 | FIX-AC-003.02-C02 | V05-05 §R; V06-05 §L · W | Original claim commits before fallback fencing | Retain in-flight effect; no unsafe fallback |
 | FIX-AC-003.02-C03 | V05-03 §Acceptance; V06-05 §L · W | Two fallback candidates race for same obligation | At most one current owner; preserve obligation identity |
-| FIX-AC-003.02-R01 | V06-05 §R | Orphan following send with lost outcome | Recovery owner reconciles original; no replay |
-| FIX-AC-003.02-R02 | V05-05 §R; V06-05 §R | Orphan after claim before confirmed send | Unresolved intent retained; no invocation from recovered claim |
+| FIX-AC-003.02-R01 | V06-05 §R; V19-04 §L · W | Orphan following send with lost outcome | Recovery owner reconciles original; no replay |
+| FIX-AC-003.02-R02 | V05-05 §R; V06-05 §R; V19-04 §L · W | Orphan after claim before confirmed send | Unresolved intent retained; no invocation from recovered claim |
 | FIX-AC-003.02-R03 | V06-05 §R | No eligible recovery/fallback candidate | Keep unsafe execution blocked; escalate per obligation workflow |
 | FIX-AC-004.01-P01 | V09-02 §L · W; V09-06 §L · W; V07-03 §L · W | Distinct eligible principals, sufficient independent source groups, explicit quorum/threshold met, material dissent disposed | Qualified recommendation only; no dispatch authority |
 | FIX-AC-004.01-N01 | V07-03 §L · W | Three agents quote same source | One correlated source group; no inflated independent count |
@@ -329,15 +329,15 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 
 | Fixture ID | Source section | Input / ordered perturbation | Expected observation |
 |---|---|---|---|
-| FIX-AC-006.01-P01 | V10-06 §L · W; V10-07 §L · W; V16-02 §L · W | Equivalent authorized Strands and LangGraph envelopes | Same authoritative decision semantics |
+| FIX-AC-006.01-P01 | V10-06 §L · W; V10-07 §L · W; V16-02 §L · W; V10-01 §Acceptance | Equivalent authorized Strands and LangGraph envelopes | Same authoritative decision semantics |
 | FIX-AC-006.01-P02 | V16-02 §L · W | Valid scoped typed command | Explicit operation disposition, not inferred remote effect |
-| FIX-AC-006.01-N01 | V10-07 §L · W | Checkpoint presented as permit | No execution authority |
+| FIX-AC-006.01-N01 | V10-07 §L · W; V10-01 §L · W | Checkpoint presented as permit | No execution authority |
 | FIX-AC-006.01-N02 | V10-06 §P · S · SM · D | Framework state presented as verified completion | Require authoritative transition |
 | FIX-AC-006.01-N03 | V16-02 §L · W | Malformed typed payload | Reject before effect |
 | FIX-AC-006.01-N04 | V16-02 §L · W | Caller principal conflicts with authenticated identity | No authority from caller identity |
 | FIX-AC-006.01-N05 | V16-02 §R | Duplicate operation with changed digest | Conflict; no new effect |
 | FIX-AC-006.01-C01 | V10-06 §P · S · SM · D; V10-07 §P · S · SM · D | Concurrent adapters request same exclusive task | At most one current owner |
-| FIX-AC-006.01-C02 | V16-02 §R | Matching duplicate operation across adapters | Prior compatible disposition; no fresh invocation |
+| FIX-AC-006.01-C02 | V16-02 §R; V10-01 §Acceptance | Matching duplicate operation across adapters | Prior compatible disposition; no fresh invocation |
 | FIX-AC-006.01-C03 | V10-07 §L · W | Policy changes before resumed node admission | Revalidate current authority |
 | FIX-AC-006.01-R01 | V10-06 §R | Strands interruption with unresolved call | Reconcile original before resume |
 | FIX-AC-006.01-R02 | V10-07 §R | Missing checkpoint after effectful node | No blind replay |
@@ -429,13 +429,13 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-008.01-R10 | V14-08 §R | Corrupt checkpoint with outstanding intent | Authoritative recovery or escalate |
 | FIX-AC-008.02-P01 | V19-02 Q07-F; V20-07 Q07-F | Isolated stopped restore with complete independent history, bounds, closure and confirmed explicit rearm | Enable fresh execution only after all prerequisites |
 | FIX-AC-008.02-P02 | V19-02 Q07-F | Synthetic restored epoch 5, proven allocated ceiling 12, new epoch 13 | Generation condition satisfied; other conditions still required |
-| FIX-AC-008.02-N01 | V19-02 Q07-F | Independent high-water evidence missing | Remain stopped |
+| FIX-AC-008.02-N01 | V19-02 Q07-F; V19-04 Q07-F | Independent high-water evidence missing | Remain stopped |
 | FIX-AC-008.02-N02 | V19-02 Q07-F | Independent evidence contradictory | Remain stopped |
 | FIX-AC-008.02-N03 | V19-02 Q07-F | Generation family missing | Remain stopped |
 | FIX-AC-008.02-N04 | V19-02 Q07-F | Affected scope missing | Remain stopped |
 | FIX-AC-008.02-N05 | V19-02 Q07-F | Old allocator closure unproven | Remain stopped |
 | FIX-AC-008.02-N06 | V19-02 Q07-F | Old worker isolation unproven | Remain stopped |
-| FIX-AC-008.02-N07 | V19-02 Q07-F | Post-snapshot history incomplete | Remain stopped |
+| FIX-AC-008.02-N07 | V19-02 Q07-F; V19-04 Q07-F | Post-snapshot history incomplete | Remain stopped |
 | FIX-AC-008.02-N08 | V19-02 Q07-F | Generation overflow | Fail closed |
 | FIX-AC-008.02-N09 | V20-07 Q07-F | Invalid manifest digest | Quarantine; no rearm |
 | FIX-AC-008.02-N10 | V20-07 Q07-F | Restore imports usable old credentials | Block restore admission |
@@ -445,7 +445,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-008.02-N14 | V19-02 Q07-F | Independent issuance authority unavailable | Remain stopped |
 | FIX-AC-008.02-C01 | V19-02 Q07-F | Old allocator attempts issuance during restore | No safe rearm until closure and complete bound |
 | FIX-AC-008.02-C02 | V19-02 Q07-F | Old worker attempts claim during restore | No activation until old authority fenced |
-| FIX-AC-008.02-C03 | V19-02 Q07-F | Delayed original invocation may still arrive | Retain exposure; block unsafe replacement/rearm |
+| FIX-AC-008.02-C03 | V19-02 Q07-F; V19-04 Q07-F | Delayed original invocation may still arrive | Retain exposure; block unsafe replacement/rearm |
 | FIX-AC-008.02-C04 | V19-02 Q07-F | Unused allocated range exceeds observed maximum | Include entire allocated range in bound |
 | FIX-AC-008.02-C05 | V19-02 Q07-F | New generation equals independent bound | Reject; require strictly greater |
 | FIX-AC-008.02-R01 | V19-02 Q07-F | Rollback below allocated range | Allocate beyond independent bound while stopped |
@@ -496,7 +496,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-009.02-R04 | V13-05 §R | Step limit exhausted | Stop and preserve trace |
 | FIX-AC-009.02-R05 | V21-01 §R | Invalid fixture detected during study | Stop and retain negative evidence |
 | FIX-AC-009.02-R06 | V13-06 §R | Unapproved protocol deviation | Halt; preserve manifest |
-| FIX-AC-010.01-P01 | V11-02 Q07-E | Authenticated workload and actor with current scoped grant | Only authorized scoped command |
+| FIX-AC-010.01-P01 | V11-02 Q07-E; V11-04 §L · W | Authenticated workload and actor with current scoped grant | Only authorized scoped command |
 | FIX-AC-010.01-P02 | V15-05 Q07-E | Approved coordinator command with exact mutation set | Conditional scoped write only |
 | FIX-AC-010.01-N01 | V11-02 §Acceptance | Spoofed identity | Deny |
 | FIX-AC-010.01-N02 | V11-02 Q07-E | Wrong credential issuer | Deny |
@@ -584,3 +584,32 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-012.02-R04 | V16-06 Q07-D | Recovery query unavailable or exhausted | Escalate without unsafe release |
 
 Batch: 118 proposed variants across 32 groups and eight subcases. Initial group decomposition is not exhaustive clause coverage or executable fixture qualification. No implementation or runtime authorization.
+
+
+## Q06-R5-A — Direct acceptance-source gap corrections
+Pinned baseline `ec3c8bbcd586f038ca9329ac1446e40defd38419`. Reconciled V10-01, V11-04 and V19-04 source sections against existing candidate variants; 12 existing rows receive additional source locators and 22 distinct proposed variants address uncovered or more specific perturbations. Apply R4 common synthetic preconditions and parent oracles; no exhaustive clause claim. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-006.01-N06 | V10-01 §L · W | Scheduler presents task ownership as dispatch authority | No invocation without distinct fresh gateway claim |
+| FIX-AC-006.01-N07 | V10-01 §L · W | Subtask depth exceeds approved synthetic bound | Reject further expansion |
+| FIX-AC-006.01-N08 | V10-01 §L · W | Subtask fan-out exceeds approved synthetic bound | Reject further expansion |
+| FIX-AC-006.01-N09 | V10-01 §L · W | Workflow attempt cap exhausted | No further attempt |
+| FIX-AC-006.01-N10 | V10-01 §L · W | Collective recommendation presented as permission | No authority |
+| FIX-AC-006.01-C04 | V10-01 §R | Authorized cancellation commits before affected dispatch claim | Deny new affected claim |
+| FIX-AC-006.01-C05 | V10-01 §R | Claim commits before cancellation | Prior claim in-flight; reconcile |
+| FIX-AC-010.01-N13 | V11-04 §L · W | Unknown capability namespace | Deny |
+| FIX-AC-010.01-N14 | V11-04 §L · W | Unknown typed input field | Reject |
+| FIX-AC-010.01-N15 | V11-04 §L · W | Unknown action | Deny |
+| FIX-AC-010.01-N16 | V11-04 §Acceptance | Disallowed canonical target | Deny |
+| FIX-AC-010.01-N17 | V11-04 §L · W | Unknown schema version | Reject |
+| FIX-AC-010.01-N18 | V11-04 §L · W | Unreviewed wildcard grant | Deny |
+| FIX-AC-010.01-N19 | V11-04 §L · W | Reviewed wildcard request outside bounded scope | Deny |
+| FIX-AC-010.01-N20 | V11-04 §Acceptance | Read grant used for write | Deny mutation |
+| FIX-AC-010.01-N21 | V11-04 §L · W | Registry descriptor presented as grant | No authority |
+| FIX-AC-010.01-C04 | V11-04 §R | Capability revocation commits before claim | Deny affected new claim |
+| FIX-AC-010.01-C05 | V11-04 §R | Claim commits before capability revocation | Retain historical permit and reconcile prior intent |
+| FIX-AC-003.02-N06 | V19-04 §L · W | Missing heartbeat alone treated as task failure | Do not infer absent claim or effect |
+| FIX-AC-003.02-R04 | V19-04 §R — Failure handling | Provider status inaccessible for orphan | Keep unresolved intent and resource holds |
+| FIX-AC-003.02-R05 | V19-04 Q07-F | Restored orphan without authoritative old-worker closure | Remain stopped; no replacement |
+| FIX-AC-003.02-R06 | V19-04 §L · W | Authoritative no claim or possible effect established | Conditional fence and atomic safe release before fresh requeue |
