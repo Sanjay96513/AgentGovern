@@ -195,3 +195,32 @@ GOV suffix preserves declared source requirements; AC suffix includes proposed c
 | V17-08 | S | 001/011 | 001.01/.03;011.01/.02;010.02 | Explicit approval scope, no optimistic stop success and owner-only rearm |
 
 Batch disposition: 7 direct and 15 supporting. Candidate fixture gaps: canonical tuple collisions and shared membership migration, exact driver labels and authoritative clock/commit bounds, GF-01–12 mutation coverage, coordinator privilege and field restrictions, four disposition axes and immutable audit, unresolved-record retention, typed API revision/operation polling, reason-code compatibility, MCP nested/stdio/redirect bypass, skill provenance and revocation, provider terminality/late delivery and partial residual intent, session-generation response filtering, resource projection double-count prevention, accessibility and stale emergency stop. V15-01 data-model diagram uses logical owners pointing to ledger; clarify coordinator-only physical write path in a bounded later consistency correction rather than treating diagram as enforcement evidence. No production topology, exact driver/provider versions or runtime results qualified. Independent review pending; 35 canonical documents remain.
+
+
+### Batch R2-F — V18–V20 (20 additional; 147/162 cumulative)
+GOV suffix preserves declared source requirements; AC associations are proposed support, not demonstrated fixture coverage. All runtime NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V18-01 | S | 007/008 | 007.02;008.01 | Collector versus mandatory ledger outage; no replay |
+| V18-02 | D | 007/010 | 007;007.01/.02;010.01 | Transactional audit, scoped read and unknown outcomes |
+| V18-03 | S | 007/010 | 007.02;010.01 | Redaction, bounded diagnostics and sink failure |
+| V18-04 | S | 007 | 007.01/.02;008.01 | Untrusted trace context and durable correlation |
+| V18-05 | S | 002/007/009 | 002.02/.03;007.02;009.01 | Overrun, exposure and denominator integrity |
+| V18-06 | S | 007/008/011 | 007.02;008.01;011.02 | Alert dedupe, scoped containment and unknown acknowledgement |
+| V18-07 | D | 007/009/011 | 007;007.01/.02;009.01/.02;011.01 | Evidence digests, custody and independent disposition |
+| V19-01 | D | 003/007/008 | 008;008.01;003.02;007.01;011.02 | Bounded recovery with containment and settlement acknowledgement |
+| V19-02 | D | 007/008/010 | 008.02;003.02;007.01;010.01;011.02 | Independent generation bounds and old-worker closure |
+| V19-03 | S | 002/003/007/008 | 002.02;003.02;007.01/.02;008.02 | Versioned compensating repair and complete history |
+| V19-04 | D | 003/008 | 003.02;008.02 | Orphan fencing and no-effect proof |
+| V19-05 | D | 002/007/008 | 007;007.01;002.02;008.01;012.02 | Separate uncertainty axes and conservative no-replacement |
+| V19-06 | S | 002/008 | 002.01;008.01;011.02 | Bounded probes and guard-ordered breaker |
+| V20-01 | S | 008/010/011 | 008.02;010.01;011.01/.02 | Approved rollout and state-compatible rollback |
+| V20-02 | S | 007/008/011 | 007.01/.02;008.01;011.01/.02 | Role separation and unresolved exposure review |
+| V20-03 | S | 008/011 | 008.01;011.01; ADR-009 evidence | Exact artifact and runner isolation; no automatic gate |
+| V20-04 | S | 002/008/010 | 002.03;008.02;010.01;006.02 | Capacity, private persistence and split-brain containment |
+| V20-05 | S | 001/010/011 | 001.01/.03;010.01;011.01 | Config digest, scoped secrets and shared guard invalidation |
+| V20-06 | S | 007/008/011 | 007.01;008.01/.02;011.02 | Bounded runbook and verified stop/rearm |
+| V20-07 | D | 007/008/010 | 008.02;007.01/.02;010.01;011.02 | Restore manifest, independent high-water and explicit rearm |
+
+Batch disposition: 7 direct and 13 supporting. Candidate fixture gaps: mandatory audit atomicity versus collector outage, redaction and scope, trace spoofing and sampling, metric denominators and duplicate delivery, notification dedupe and lost acknowledgement, evidence custody and independent review; containment uncertainty, late original invocation, partial effect and unknown settlement, independent high-water completeness, stale credentials and allocator fencing, circuit breaker probe races; release digest drift, untrusted runner isolation, config invalidation races, topology failure domains, backup consistency and restore history completeness, authorized SOP stop/rearm. Exact variants and independent semantic acceptance pending. Proposed supporting module additions relative to initial planning matrix: GOV-001 V20; GOV-002 V18/V19/V20; GOV-003 V19; GOV-007 V20; GOV-008 V18; GOV-009 V18; GOV-010 V18/V19; GOV-011 V18/V19/V20. These are 13 candidate associations, not changes to parent-case scope. V15-01 diagram correction pending. 15 canonical documents remain. G00 pending; G01–G06 closed; ADR-009 research only.
