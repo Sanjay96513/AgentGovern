@@ -18,3 +18,5 @@ No runtime releases, deployments or evaluation results yet.
 - Prepared 24 V12–V14 reliability, evaluation/simulation and bounded agent harness drafts; retained canonical P03 merge and closed competing PR #7. Qualification pending.
 
 - Prepared 22 V15–V17 data/persistence, API/integration and optional governance dashboard drafts. Qualification pending.
+
+- Prepared 20 V18–V20 observability/audit, recovery/resilience and deployment/operations drafts. Qualification pending.
