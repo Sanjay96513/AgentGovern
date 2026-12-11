@@ -1,6 +1,6 @@
 # Milestones
 
-Status as of planning branch preparation: P00-01–03 merged; P00-04–08 and V00 drafts prepared for consolidated review. Remaining qualification pending.
+Current documentary status: P00–P08 drafts merged, including all 162 technical documents. Milestone acceptance remains evidence-based; M01–M06 pending and P09 unauthorized. Historical phase notes below record drafting progress.
 
 | Milestone | Acceptance condition | Status |
 |---|---|---|
