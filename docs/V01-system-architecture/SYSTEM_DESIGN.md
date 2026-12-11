@@ -32,8 +32,9 @@ flowchart TD
  A[Request] --> B{Eligible}
  B -->|No| C[Deny defer escalate]
  B -->|Yes| D[Reserve and permit]
- D --> E[Record intent]
- E --> F[Dispatch]
+ D --> E{Durable dispatch claim}
+ E -->|Denied or unknown| J[No invocation reconcile if unknown]
+ E -->|Fresh confirmed claim| F[Dispatch]
  F --> G{Known outcome}
  G -->|Yes| H[Settle]
  G -->|No| I[Reconcile]
@@ -50,13 +51,24 @@ sequenceDiagram
  participant P as Provider
  A->>G: Intent and identity
  G->>D: Atomic admission
- D-->>G: Reservation and fence
+ alt Admission denied or deferred
+ D-->>G: Denial or defer
+ G-->>A: Reason and disposition
+ else Admission committed
+ D-->>G: Reservation fence and permit
  G-->>A: Scoped permit
  A->>T: Invoke with permit
- T->>D: Revalidate and record intent
+ T->>D: Conditional claim and intent
+ alt Claim denied or unknown
+ D-->>T: Denial or uncertainty
+ T-->>A: No invocation; reconcile if unknown
+ else Fresh confirmed claim
+ D-->>T: Durable claim
  T->>P: Scoped operation
  P-->>T: Outcome or uncertainty
  T->>D: Settle or mark uncertain
+ end
+ end
 ```
 
 ## SM — State machine
@@ -68,7 +80,9 @@ stateDiagram-v2
  RECEIVED --> DEFERRED
  RECEIVED --> PERMITTED
  PERMITTED --> EXPIRED
- PERMITTED --> EXECUTING
+ PERMITTED --> DENIED: revoked or rejected
+ PERMITTED --> EXECUTING: confirmed claim
+ PERMITTED --> UNCERTAIN: unknown claim commit
  EXECUTING --> VERIFIED
  EXECUTING --> UNCERTAIN
  UNCERTAIN --> VERIFIED
@@ -76,18 +90,18 @@ stateDiagram-v2
  DEFERRED --> RECEIVED
 ```
 
-Expiry blocks new dispatch, not reconciliation of in-flight effects. Version/fence conditional transitions; uncertainty never means failure.
+Request states are a coarse view, not independent authorization. PERMITTED corresponds to permit ISSUED; EXECUTING begins only after confirmed DISPATCH_CLAIMED, which is not proof of remote invocation. UNCERTAIN may represent unknown local claim commit or unknown remote outcome; retain distinct operation and effect dispositions. VERIFIED requires authoritative outcome and applicable verification, not necessarily business success. Permit SETTLED means accounting complete, not necessarily VERIFIED task success. EXPIRED and DENIED cannot permit invocation. A rejected claim does not automatically revoke an otherwise valid permit; projection must reflect actual authoritative state. See [permit lifecycle](../V11-security-and-authority/EXECUTION_PERMITS.md). Expiry blocks new local claims, not reconciliation of in-flight effects. Version/fence conditional transitions; uncertainty never means failure.
 ## D — Data ownership
 
 ```mermaid
 flowchart LR
  A[Authority] --> B[(Policy versions)]
- C[Governance] --> D[(Lease budget permit ledger)]
+ C[Governance admission] --> D[(Lease budget permit ledger)]
  E[Gateway] --> F[(Intent outcome audit)]
  G[Domain owner] --> H[(Business state)]
 ```
 
-Tenant/project keys mandatory. Audit append-oriented and redacted; storage immutability guarantees require qualification.
+Permit authority service owns issuance and revocation; gateway owns claim transition and intent/outcome through restricted transactional commands. V15 coordinator owns atomic execution of cross-owner commands, not policy or permit authority. See [data ownership](../V15-data-and-persistence/DATA_OWNERSHIP.md). Tenant/project keys mandatory. Audit append-oriented and redacted; storage immutability guarantees require qualification.
 ## R — Recovery
 
 ```mermaid
