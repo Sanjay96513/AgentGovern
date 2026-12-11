@@ -18,6 +18,9 @@ Status: PROPOSED. All runtime tests NOT_RUN. No gate opened.
 | GOV-011 | AC-011 | Missing, stale or mismatched approval blocks admission; stop fences new claims | V11-07/08, V22-07 |
 | GOV-012 | AC-012 | Two distinct domain adapters use same core contracts without domain logic | V01-04, V16-06/07 |
 
+## Additional mandatory case decomposition
+AC-001/011: fresh versus recovered claim, shared identity/policy/approval/evidence invalidation, stop ordering and authoritative expiry. AC-002/005: shared-scope capacity and exclusion races, conditional release, overrun accounting and uncertain exposure retention. AC-003/008: unknown local commit, orphan recovery, post-snapshot high-water reconstruction and no replay. AC-004/009: late material evidence, denominator preservation, hard-invariant veto and isolated synthetic controls. AC-006/010/012: adapter bypass, server-derived exclusion keys, session-scoped projections and cross-domain contract equivalence. All remain NOT_RUN.
+
 ## Evidence procedure
 Each case requires versioned fixture, exact baseline, preconditions, procedure, oracle, expected and observed results, evidence digest and independent reviewer. Include positive, negative, race and crash cases as applicable. No runtime result inferred from prose. All cases NOT_RUN. Quantitative thresholds and actual test artifacts pending.
 
