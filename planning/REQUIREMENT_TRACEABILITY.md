@@ -248,3 +248,26 @@ V21 GOV suffixes reflect declared requirements; V22 suffixes are proposed scope 
 | V22-07 | D | 011 | 011;011.01 | Direct owner approval reference; decision pending |
 
 Batch disposition: 3 direct, 6 research and 6 documentary. Candidate gaps: matched trial controls and sample-size rationale, under/over-participation, common-source error, factorial interaction, upstream revision/license/model availability, protocol deviations and denominator retention; exact fixture variants, negative security and restoration evidence, full GFM/anchors/rendering, independent acceptance and explicit owner decision. No experiments performed. 162 candidate reverse rows recorded across R2-A–G; final canonical ID comparison and exact direct-citation classification reconciliation required. V15-01 diagram correction remains pending. Do not equate 100% row coverage with semantic or runtime acceptance. G00 pending; G01–G06 closed; ADR-009 research only.
+
+
+### Q06-R2 consolidation — candidate inventory and supporting scope index
+Programmatic comparison at candidate 734379b170a83d5b192b6ebd2782356d0c4d28da: 162 unique matrix IDs equal all 162 canonical map IDs; zero missing/extra/duplicate IDs; nontruncated tree has 193 Markdown paths, including 162 technical documents. Expanded parent and subcase citations resolve to 47 unique direct IDs, exactly matching RT-D classifications. Class counts: RT-D 47, RT-S 98, RT-E 11, RT-R 6. This is inventory/classification consistency, not independent semantic acceptance.
+
+The following supporting scope index is the union of candidate GOV suffixes in R2-A–G, including documentary and research associations. It supplements rather than silently replaces the narrower initial primary design-module map. Exact clause and fixture coverage still require review.
+
+| Requirement | Candidate associated modules (all classes) |
+|---|---|
+| GOV-001 | V00 V01 V02 V03 V10 V11 V12 V13 V14 V15 V16 V17 V20 V22 |
+| GOV-002 | V00 V01 V04 V10 V11 V12 V13 V14 V15 V16 V17 V18 V19 V20 V21 V22 |
+| GOV-003 | V00 V01 V02 V05 V06 V10 V11 V13 V14 V15 V16 V17 V19 V21 V22 |
+| GOV-004 | V00 V01 V07 V09 V12 V13 V14 V16 V21 V22 |
+| GOV-005 | V00 V01 V03 V07 V08 V13 V16 V17 V21 V22 |
+| GOV-006 | V00 V01 V05 V10 V14 V15 V16 V17 V22 |
+| GOV-007 | V00 V01 V06 V15 V16 V17 V18 V19 V20 V22 |
+| GOV-008 | V00 V01 V04 V05 V06 V08 V10 V11 V12 V13 V14 V15 V16 V18 V19 V20 V22 |
+| GOV-009 | V00 V01 V07 V09 V12 V13 V16 V18 V21 V22 |
+| GOV-010 | V00 V01 V07 V10 V11 V13 V14 V15 V16 V17 V18 V19 V20 V22 |
+| GOV-011 | V00 V01 V02 V03 V06 V08 V11 V12 V13 V14 V15 V16 V17 V18 V20 V21 V22 |
+| GOV-012 | V00 V01 V16 V22 |
+
+V15-01 corrective diagram/prose committed at e79e0144bef765a2bc6cf67ed573770685255dff: logical owners submit scoped commands through coordinator-only authoritative runtime write path; provider invocation gated by fresh confirmed claim/send eligibility. Source correction only; rendering and independent review NOT_RUN. Final candidate comparison pending. All runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation approval.
