@@ -6,3 +6,5 @@
 - Recorded proposed licensing and replaceable reference stack.
 
 No runtime releases, deployments or evaluation results yet.
+
+- Prepared planning baseline, canonical V00–V22 inventory, templates, candidate references and V00 foundation drafts; independent qualification pending.

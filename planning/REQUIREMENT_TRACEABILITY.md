@@ -1,20 +1,20 @@
-# Initial requirement traceability
+# Requirement traceability and acceptance map
 
-Status: initial planning mapping; exact document/test IDs to be reconciled in P00-07. All runtime verification NOT_RUN. Module identifiers refer to proposed architecture, not existing files.
+Planning baseline: 12 initial requirements, one initial acceptance case each. Normative scope is proposed pending owner review. Detailed test decomposition and exact contracts belong to V00–V22. All runtime evidence NOT_RUN. Module codes refer to the [canonical map](DOCUMENTATION_MAP.md), not implemented capabilities.
 
-| Requirement | Normative intent | Proposed modules | Acceptance evidence |
-|---|---|---|---|
-| GOV-001 | Deny unauthorized capability requests | V02,V03,V11,V14 | Negative authorization tests |
-| GOV-002 | Enforce resource limits atomically | V04,V15 | Concurrent reservation tests |
-| GOV-003 | Single accountable owner and fencing | V05,V06,V15 | Lease/race tests |
-| GOV-004 | Independent provenance before aggregation | V07,V09 | Cascade and contradiction evals |
-| GOV-005 | Resolve policy conflicts deterministically | V03,V08 | Precedence and ambiguity tests |
-| GOV-006 | Separate governance from orchestration | V01,V10,V16 | Adapter boundary tests |
-| GOV-007 | Audit decisions and external effects | V18,V19 | Trace and reconciliation tests |
-| GOV-008 | Bound and recover execution | V14,V19 | Failure injection |
-| GOV-009 | Evaluate collective reliability | V12,V13,V21 | Reproducible evaluation protocol |
-| GOV-010 | Isolate tenants and projects | V11,V15,V16 | Cross-tenant negative tests |
-| GOV-011 | Preserve explicit human admission | V02,V11,V22 | Approval and gate tests |
-| GOV-012 | Domain-independent integration contracts | V00,V01,V16 | Multiple representative adapter designs |
+| Requirement | Intent | Design modules | Acceptance ID | Observable criterion | Runtime |
+|---|---|---|---|---|---|
+| GOV-001 | Deny missing, invalid, expired or out-of-scope permits before any effect | V02 V03 V11 V14 | AC-001 | Submit unauthorized requests; gateway denies all and emits audit, zero effects | NOT_RUN |
+| GOV-002 | Atomically bound consumption within project and shared budgets | V04 V15 | AC-002 | Race reservations against limit; committed total never exceeds authorized capacity | NOT_RUN |
+| GOV-003 | Maintain single accountable task owner and reject stale fences | V05 V06 V15 | AC-003 | Concurrent claims and lease expiry; at most one current owner and stale actions denied | NOT_RUN |
+| GOV-004 | Require independent provenance and contradiction disposition before consensus | V07 V09 | AC-004 | Inject unsupported majority; no qualified decision without required evidence | NOT_RUN |
+| GOV-005 | Resolve applicable policy conflicts deterministically or deny | V03 V08 | AC-005 | Permute conflicting policies; same decision or explicit ambiguity denial | NOT_RUN |
+| GOV-006 | Separate orchestration from governance enforcement | V01 V10 V16 | AC-006 | Two representative adapter designs use same contract; direct bypass denied | NOT_RUN |
+| GOV-007 | Trace decisions and effects and reconcile unknown outcomes | V18 V19 | AC-007 | Interrupt after effect; correlate audit and reconcile before replay | NOT_RUN |
+| GOV-008 | Bound execution and recover without uncontrolled retry | V14 V19 | AC-008 | Inject timeout/crash; retry cap respected and ambiguous effect escalated | NOT_RUN |
+| GOV-009 | Measure collective reliability under defined protocols | V12 V13 V21 | AC-009 | Reproducible controlled trials with denominators and uncertainty; thresholds approved separately | NOT_RUN |
+| GOV-010 | Isolate project and tenant identity, resources and state | V11 V15 V16 | AC-010 | Cross-tenant requests cannot read or mutate unauthorized state | NOT_RUN |
+| GOV-011 | Require explicit owner authority for high-impact execution and admission | V02 V11 V22 | AC-011 | Missing, expired or mismatched approval denies admission | NOT_RUN |
+| GOV-012 | Expose domain-independent integration contracts | V00 V01 V16 | AC-012 | Design two distinct domain adapters with no domain logic in core | NOT_RUN |
 
-Maintain bidirectional links from requirement to design, contract, acceptance test and actual evidence; record gaps and rejected mappings. No acceptance without exact baseline and independently reviewed evidence.
+No coverage claim beyond initial mapping. Each module must map exact document/contract IDs, positive and negative cases, test artifact and evidence ref. Requirements may be added through controlled review; no silent deletion. See [risk register](RISK_REGISTER.md) and [gates](IMPLEMENTATION_GATES.md).
