@@ -14,3 +14,5 @@ No runtime releases, deployments or evaluation results yet.
 - Prepared 40 V03–V08 core governance design drafts covering policy, resources, task ownership, responsibility, evidence and arbitration. Qualification remains pending.
 
 - Prepared 22 V09–V11 drafts for collective intelligence, orchestration adapters, security, execution permits, human approval and emergency stop. Qualification pending.
+
+- Prepared 24 V12–V14 reliability, evaluation/simulation and bounded agent harness drafts; retained canonical P03 merge and closed competing PR #7. Qualification pending.
