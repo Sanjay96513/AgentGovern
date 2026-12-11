@@ -20,3 +20,6 @@ Status: proposed shared vocabulary; exact contract semantics require later modul
 | NOT_RUN | No verified execution of the stated check |
 
 Architecture views not applicable to glossary. No term confers authority independently of policies.
+
+## P01 reconciliation
+Permit expiry blocks new dispatch, not outcome reconciliation. Fence is effective only where enforced; external provider behavior requires qualification. Constitution snapshot is a versioned authority artifact. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md) and [constitution](../V02-agent-constitution/AGENT_CONSTITUTION.md). Status remains PROPOSED; independent review and runtime acceptance NOT_RUN.
