@@ -21,3 +21,8 @@ Compare nontruncated candidate tree against canonical IDs/paths and root/plannin
 No exhaustive audit claimed from filename checks. External source verification and runtime testing are separate.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Merged-baseline audit — 2026-12-11
+PR #12 merged at `8657f6d1208b44fe07ada4589e969f94c6e9a332`. Nontruncated tree `d173e3c05c208adcd5032a51e3473f9917830dfa` matches P08 candidate. All 193 Markdown blobs and 162 unique canonical technical IDs/paths present; no unexpected technical paths or non-Markdown files. PASS for inventory only.
+
+Two successful exact-ref source batches: seven V22 docs; planning DOCUMENTATION_MAP, IMPLEMENTATION_GATES, REQUIREMENT_TRACEABILITY; V01 SYSTEM_DESIGN, V02 AUTHORITY_HIERARCHY, V03 POLICY_PRECEDENCE, V04 RESOURCE_RESERVATION, V05 FENCING_TOKENS, V11 EXECUTION_PERMITS and KILL_SWITCH, V14 TOOL_EXECUTION, V15 TRANSACTION_SEMANTICS, V19 UNCERTAIN_EXECUTION. All 20 retrieved blob SHAs matched the tree. Limited inline relative-link scan excluding fenced/inline code: 90 links, zero missing targets or anchor-bearing links detected; 15 Mermaid fence openings identified, zero rendered. This is not a GFM parser, anchor audit or render test. Remaining 173 sources not retrieved in successful audit batches. A larger batch exceeded connector call limit; direct local Git access failed DNS; local Mermaid CLI not available on PATH. Full content, GFM references/anchors, diagram rendering and independent review remain NOT_RUN. Obtain an exact-baseline source archive for comprehensive verification. No runtime evidence.
