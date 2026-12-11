@@ -38,3 +38,6 @@ Reviewed V01 system design, V11 permits/kill switch, V14 tool execution and V15 
 
 ## AUD-01–04 corrective draft
 Baseline 5a75fa356da68f46c33be8118e6b2713442338f8. Corrective changes in V01-01, V11-06, V14-06, V15-04 and V15-05 distinguish local claim ordering from remote cancellation, coarse request projection from authoritative permit lifecycle, denial/unknown-commit from fresh confirmed claim, and logical permit authority from transaction coordinator. AUD-01–04 corrective drafts applied, independent acceptance pending. AUD-05–06 open; no full source audit or diagram rendering claimed. Exact guard coverage and runtime tests remain NOT_RUN.
+
+## Batch 03 corrective reconciliation
+Eight existing V00–V02 documents corrected to propagate AUD-01–04 semantics: glossary and TRD use local claim and distinct request/permit states; service boundaries distinguish resource, permit and transaction ownership; V01 sequence handles unknown admission commit and projection recovery requires authoritative no-claim/no-effect evidence before returning to eligible state; constitution, rights/duties, hierarchy and amendment use local claim fencing, safe fallback and shared guard invalidation. Proposed corrections, not independent acceptance. Exact time, guard coverage and runtime evidence remain open.
