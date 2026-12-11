@@ -55,18 +55,18 @@ These are logical guard-family identifiers, not deployed schemas. All applicable
 
 | Family | Invalidating mutation | Logical authority | Required common write boundary | Acceptance subcases |
 |---|---|---|---|---|
-| G01 | Scope membership, parent scope, stop/resume | Authority | SCOPE_EPOCH at every applicable scope | AC-001.03, AC-010.01, AC-011.02 |
-| G02 | Principal suspension, delegation or credential revocation | Identity/authority | PRINCIPAL at identity scope; SCOPE_EPOCH for bulk change | AC-001.03, AC-010.01 |
-| G03 | Constitution or policy activation/retirement | Policy authority | POLICY_ACTIVE at each applicable policy scope | AC-001.03, AC-005.01 |
-| G04 | Capability grant, descriptor, provider/config revision or retirement | Capability authority | CAPABILITY and applicable SCOPE_EPOCH | AC-001.03, AC-006.02 |
-| G05 | Approval decision, revocation or supersession | Approval authority | APPROVAL for required decision or obligation | AC-001.03, AC-011.01 |
-| G06 | Evidence qualification, contradiction, supersession | Evidence authority | EVIDENCE for required obligation/version family | AC-001.03, AC-004.02 |
-| G07 | Recommendation invalidation or material late evidence | Collective authority | RECOMMENDATION for required recommendation family; evidence mutation must fence dependent recommendations or shared scope atomically | AC-004.02 |
-| G08 | Task reassignment, cancellation, fence/lease mutation | Coordination | TASK_FENCE for task; applicable SCOPE_EPOCH for bulk cancellation | AC-003.01, AC-003.02 |
-| G09 | Budget limit/window/membership change, overrun or suspension | Resource authority | BUDGET_POLICY and actual budget counter at canonical pool scope | AC-002.01, AC-002.03 |
-| G10 | Reservation release, settlement or permit revocation | Resource/permit authority through scoped command | RESERVATION and PERMIT records with conditional state writes | AC-001.02, AC-002.02 |
-| G11 | Exclusion contract change, hold acquisition/release | Conflict authority and scoped coordinator | EXCLUSION_POLICY and canonical exclusion hold records | AC-005.02, AC-012.02 |
-| G12 | Required breaker/config/clock eligibility change | Authorized operations/authority | EXECUTION_ENV at affected provider/capability/scope; qualified time predicate separately | AC-008.01, AC-001.01 |
+| GF-01 | Scope membership, parent scope, stop/resume | Authority | SCOPE_EPOCH at every applicable scope | AC-001.03, AC-010.01, AC-011.02 |
+| GF-02 | Principal suspension, delegation or credential revocation | Identity/authority | PRINCIPAL at identity scope; SCOPE_EPOCH for bulk change | AC-001.03, AC-010.01 |
+| GF-03 | Constitution or policy activation/retirement | Policy authority | POLICY_ACTIVE at each applicable policy scope | AC-001.03, AC-005.01 |
+| GF-04 | Capability grant, descriptor, provider/config revision or retirement | Capability authority | CAPABILITY and applicable SCOPE_EPOCH | AC-001.03, AC-006.02 |
+| GF-05 | Approval decision, revocation or supersession | Approval authority | APPROVAL for required decision or obligation | AC-001.03, AC-011.01 |
+| GF-06 | Evidence qualification, contradiction, supersession | Evidence authority | EVIDENCE for required obligation/version family | AC-001.03, AC-004.02 |
+| GF-07 | Recommendation invalidation or material late evidence | Collective authority | RECOMMENDATION for required recommendation family; evidence mutation must fence dependent recommendations or shared scope atomically | AC-004.02 |
+| GF-08 | Task reassignment, cancellation, fence/lease mutation | Coordination | TASK_FENCE for task; applicable SCOPE_EPOCH for bulk cancellation | AC-003.01, AC-003.02 |
+| GF-09 | Budget limit/window/membership change, overrun or suspension | Resource authority | BUDGET_POLICY and actual budget counter at canonical pool scope | AC-002.01, AC-002.03 |
+| GF-10 | Reservation release, settlement or permit revocation | Resource/permit authority through scoped command | RESERVATION and PERMIT records with conditional state writes | AC-001.02, AC-002.02 |
+| GF-11 | Exclusion contract change, hold acquisition/release | Conflict authority and scoped coordinator | EXCLUSION_POLICY and canonical exclusion hold records | AC-005.02, AC-012.02 |
+| GF-12 | Required breaker/config/clock eligibility change | Authorized operations/authority | EXECUTION_ENV at affected provider/capability/scope; qualified time predicate separately | AC-008.01, AC-001.01 |
 
 Scope hierarchy and membership are themselves guarded; derive parent/shared scope set using authoritative membership, not caller input. Changes to dependency membership or key derivation serialize with the old and new affected keys or a common ancestor guard touched by every affected admission/claim. If complete coverage cannot be established, stop the affected scope before migration and keep it stopped until old claims, holds and revisions reconcile. Missing/unknown guard, clock, scope or predicate fails closed. Time passage alone is not a guard mutation; Q07-C must qualify expiry at claim boundary. No live implementation admitted.
 
