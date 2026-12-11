@@ -19,3 +19,6 @@ Candidate first implementation slice (not authorized): deterministic policy and 
 See [canonical gates](../../planning/IMPLEMENTATION_GATES.md), [risk register](../../planning/RISK_REGISTER.md), [architecture review](ARCHITECTURE_REVIEW.md).
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Merged-baseline audit disposition
+PR #12 merged. Inventory PASS: 193 Markdown documents, 162 canonical technical paths. Partial source audit: 20/193, 90 simple relative links with zero missing targets; 15 diagram fences identified, no rendering. G00 pending, G01–G06 closed. Full source retrieval, GFM/anchor verification, rendering, exact contract reconciliation and independent acceptance remain blockers. See [integrity](DOCUMENTATION_INTEGRITY.md). Do not proceed to P09.
