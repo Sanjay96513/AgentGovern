@@ -22,3 +22,5 @@ See [canonical gates](../../planning/IMPLEMENTATION_GATES.md), [risk register](.
 
 ## Merged-baseline audit disposition
 PR #12 merged. Inventory PASS: 193 Markdown documents, 162 canonical technical paths. Partial source audit: 20/193, 90 simple relative links with zero missing targets; 15 diagram fences identified, no rendering. G00 pending, G01–G06 closed. Full source retrieval, GFM/anchor verification, rendering, exact contract reconciliation and independent acceptance remain blockers. See [integrity](DOCUMENTATION_INTEGRITY.md). Do not proceed to P09.
+
+AUD-01–04 corrective drafts applied to five existing architecture contracts; independent acceptance, guard coverage, exhaustive source/anchor verification and Mermaid rendering remain pending. G00 pending; G01–G06 closed. No P09 admission.
