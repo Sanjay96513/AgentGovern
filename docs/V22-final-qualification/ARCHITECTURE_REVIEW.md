@@ -32,3 +32,6 @@ flowchart TD
 Canonical references: [system design](../V01-system-architecture/SYSTEM_DESIGN.md), [transactions](../V15-data-and-persistence/TRANSACTION_SEMANTICS.md), [permits](../V11-security-and-authority/EXECUTION_PERMITS.md), [recovery](../V19-recovery-and-resilience/RECOVERY_PROTOCOL.md).
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Selected merged-baseline review
+Reviewed V01 system design, V11 permits/kill switch, V14 tool execution and V15 transaction semantics at `8657f6d1208b44fe07ada4589e969f94c6e9a332`. V15 explicitly requires shared guard writes, not snapshot-only validation; provider invocation outside transaction; pre-stop committed claims remain in-flight. V14 phrase 'No new dispatch after stop boundary' needs explicit clarification as no new local dispatch claims, not guaranteed prevention of provider invocation for earlier claims. V01 generic EXECUTING state and V11 DISPATCH_CLAIMED lifecycle need explicit mapping and sequence denial branches. V11 permit owner versus V15 transactional coordinator must be specified. Findings remain open, not independent acceptance. No runtime verification.
