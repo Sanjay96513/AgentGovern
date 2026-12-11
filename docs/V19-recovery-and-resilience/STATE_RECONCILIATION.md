@@ -15,3 +15,5 @@ Freeze affected scope on contradictory sources; retain evidence and require inde
 Duplicate/out-of-order events, mismatched counters and uncertain transaction tests preserve exposure and audit. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+Q07-F: reconstruct post-snapshot operation history using separately qualified independent sources, including unknown commit and delayed effect records. Join by canonical scope, business effect, operation/attempt and provider namespace/key/digest; retain conflicting evidence and prove completeness, not merely matching known records. Rebuild measured usage, unresolved liabilities and exclusion ownership atomically under scoped commands; do not infer absence from a missing restored record. Verify independent high-water bounds and old-writer closure before advancing replay-sensitive generations. Any unbounded exposure, missing scope/history or unresolved material contradiction blocks affected rearm. See [disaster recovery](DISASTER_RECOVERY.md) and [uncertain execution](UNCERTAIN_EXECUTION.md). AC-007.01, AC-008.02 NOT_RUN.
