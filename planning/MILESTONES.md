@@ -17,3 +17,5 @@ Status as of planning branch preparation: P00-01–03 merged; P00-04–08 and V0
 Milestones are evidence-based, not time-based. PR creation is not acceptance. Mermaid rendering, exhaustive anchors and independent review remain NOT_RUN. See [gates](IMPLEMENTATION_GATES.md).
 
 P01 V00 reconciliation and V01–V02 drafts prepared; M01/M02 independent acceptance still pending.
+
+P02: 40 V03–V08 technical drafts prepared. M03 contract reconciliation and independent acceptance pending; no gate opened.
