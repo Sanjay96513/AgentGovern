@@ -1,0 +1,34 @@
+# Architecture review — V22-02
+
+Status: proposed reconciliation; independent acceptance NOT_RUN.
+
+## L · P · W · S · SM · D · R
+L: governance authority separate from orchestration and model reasoning. P: modular API, isolated gateway and candidate MongoDB replica-set; topology unqualified. W: scoped admission, conditional dispatch claim, external effect, verification and settlement. S: authoritative guard writes serialize invalidation against claim; external invocation outside transaction. SM: separate task, permit, reservation and incident lifecycles. D: explicit logical owners, shared transactional invariants, tenant scope. R: reconcile unknown local commit and remote effect separately; restore only after old workers fenced and post-snapshot effects reconciled.
+
+```mermaid
+flowchart TD
+ A[Domain adapter] --> B[Policy and admission]
+ B --> C[Atomic authority and resource ledger]
+ C --> D[Scoped permit]
+ D --> E[Conditional gateway claim]
+ E --> F[External provider]
+ F --> G[Verification and reconciliation]
+ G --> C
+```
+
+## Residual reconciliation
+| Issue | Required disposition |
+|---|---|
+| Guard coverage | Enumerate every invalidating mutation and shared scope; prove conflict ordering |
+| Lifecycle vocabulary | Reconcile V01 request states with V05 task, V11 permit and V15 operation states; no silent aliasing |
+| Time and fencing | Define authoritative time, lease expiry, generation persistence and provider limits |
+| External effects | Qualify provider idempotency and outcome query semantics; no exactly-once promise |
+| Evidence freshness | Specify invalidation and revalidation at claim boundary |
+| Restore | Prevent epoch rollback and split-brain; reconstruct post-snapshot effects |
+| PR #7 | Selected contracts compared; full semantic equivalence NOT_RUN |
+| Dependency contracts | Pin and qualify SDKs, database driver and topology |
+| Independent review | Required; author review cannot satisfy independence |
+
+Canonical references: [system design](../V01-system-architecture/SYSTEM_DESIGN.md), [transactions](../V15-data-and-persistence/TRANSACTION_SEMANTICS.md), [permits](../V11-security-and-authority/EXECUTION_PERMITS.md), [recovery](../V19-recovery-and-resilience/RECOVERY_PROTOCOL.md).
+
+[Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)

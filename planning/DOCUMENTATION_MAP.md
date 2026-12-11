@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00–V21 drafts prepared; V22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00–V22 drafts prepared; independent qualification pending. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -189,13 +189,13 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00�
 | V21-06 | `docs/V21-research-and-experiments/INFORMATION_CASCADES.md` | DRAFTED |
 | V21-07 | `docs/V21-research-and-experiments/EXPERIMENT_REPRODUCTION.md` | DRAFTED |
 | V21-08 | `docs/V21-research-and-experiments/GOVERNANCE_INTERVENTIONS.md` | DRAFTED |
-| V22-01 | `docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md` | PLANNED |
-| V22-02 | `docs/V22-final-qualification/ARCHITECTURE_REVIEW.md` | PLANNED |
-| V22-03 | `docs/V22-final-qualification/DOCUMENTATION_INTEGRITY.md` | PLANNED |
-| V22-04 | `docs/V22-final-qualification/SECURITY_QUALIFICATION.md` | PLANNED |
-| V22-05 | `docs/V22-final-qualification/RELIABILITY_QUALIFICATION.md` | PLANNED |
-| V22-06 | `docs/V22-final-qualification/IMPLEMENTATION_READINESS.md` | PLANNED |
-| V22-07 | `docs/V22-final-qualification/OWNER_APPROVAL_PACKET.md` | PLANNED |
+| V22-01 | `docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md` | DRAFTED |
+| V22-02 | `docs/V22-final-qualification/ARCHITECTURE_REVIEW.md` | DRAFTED |
+| V22-03 | `docs/V22-final-qualification/DOCUMENTATION_INTEGRITY.md` | DRAFTED |
+| V22-04 | `docs/V22-final-qualification/SECURITY_QUALIFICATION.md` | DRAFTED |
+| V22-05 | `docs/V22-final-qualification/RELIABILITY_QUALIFICATION.md` | DRAFTED |
+| V22-06 | `docs/V22-final-qualification/IMPLEMENTATION_READINESS.md` | DRAFTED |
+| V22-07 | `docs/V22-final-qualification/OWNER_APPROVAL_PACKET.md` | DRAFTED |
 
 ## Foundation navigation
 

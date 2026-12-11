@@ -18,3 +18,6 @@ Planning baseline: 12 initial requirements, one initial acceptance case each. No
 | GOV-012 | Expose domain-independent integration contracts | V00 V01 V16 | AC-012 | Design two distinct domain adapters with no domain logic in core | NOT_RUN |
 
 No coverage claim beyond initial mapping. Each module must map exact document/contract IDs, positive and negative cases, test artifact and evidence ref. Requirements may be added through controlled review; no silent deletion. See [risk register](RISK_REGISTER.md) and [gates](IMPLEMENTATION_GATES.md).
+
+## P08 mapping
+The [V22 acceptance matrix](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md) maps all 12 initial GOV/AC pairs to candidate canonical design IDs and observable results. Detailed test artifact decomposition, exhaustive requirement coverage and independent verification remain pending. All runtime cases NOT_RUN.
