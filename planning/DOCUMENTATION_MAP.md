@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; six V00 foundation drafts included in this PR. V01–V22 paths are planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00–V02 drafts prepared; V03–V22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -40,19 +40,19 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; six V
 | V00-04 | `docs/V00-project-foundation/PROJECT_CHARTER.md` | DRAFTED |
 | V00-05 | `docs/V00-project-foundation/GLOSSARY.md` | DRAFTED |
 | V00-06 | `docs/V00-project-foundation/FEASIBILITY_ASSESSMENT.md` | DRAFTED |
-| V01-01 | `docs/V01-system-architecture/SYSTEM_DESIGN.md` | PLANNED |
-| V01-02 | `docs/V01-system-architecture/LOGICAL_ARCHITECTURE.md` | PLANNED |
-| V01-03 | `docs/V01-system-architecture/PHYSICAL_ARCHITECTURE.md` | PLANNED |
-| V01-04 | `docs/V01-system-architecture/SERVICE_BOUNDARIES.md` | PLANNED |
-| V01-05 | `docs/V01-system-architecture/CODE_PATTERNS.md` | PLANNED |
-| V01-06 | `docs/V01-system-architecture/DESIGN_PATTERNS.md` | PLANNED |
-| V01-07 | `docs/V01-system-architecture/ARCHITECTURE_DECISIONS.md` | PLANNED |
-| V02-01 | `docs/V02-agent-constitution/AGENT_CONSTITUTION.md` | PLANNED |
-| V02-02 | `docs/V02-agent-constitution/GOVERNANCE_PRINCIPLES.md` | PLANNED |
-| V02-03 | `docs/V02-agent-constitution/AUTHORITY_HIERARCHY.md` | PLANNED |
-| V02-04 | `docs/V02-agent-constitution/AGENT_RIGHTS_AND_DUTIES.md` | PLANNED |
-| V02-05 | `docs/V02-agent-constitution/CONSTITUTION_AMENDMENT.md` | PLANNED |
-| V02-06 | `docs/V02-agent-constitution/CONSTITUTION_VALIDATION.md` | PLANNED |
+| V01-01 | `docs/V01-system-architecture/SYSTEM_DESIGN.md` | DRAFTED |
+| V01-02 | `docs/V01-system-architecture/LOGICAL_ARCHITECTURE.md` | DRAFTED |
+| V01-03 | `docs/V01-system-architecture/PHYSICAL_ARCHITECTURE.md` | DRAFTED |
+| V01-04 | `docs/V01-system-architecture/SERVICE_BOUNDARIES.md` | DRAFTED |
+| V01-05 | `docs/V01-system-architecture/CODE_PATTERNS.md` | DRAFTED |
+| V01-06 | `docs/V01-system-architecture/DESIGN_PATTERNS.md` | DRAFTED |
+| V01-07 | `docs/V01-system-architecture/ARCHITECTURE_DECISIONS.md` | DRAFTED |
+| V02-01 | `docs/V02-agent-constitution/AGENT_CONSTITUTION.md` | DRAFTED |
+| V02-02 | `docs/V02-agent-constitution/GOVERNANCE_PRINCIPLES.md` | DRAFTED |
+| V02-03 | `docs/V02-agent-constitution/AUTHORITY_HIERARCHY.md` | DRAFTED |
+| V02-04 | `docs/V02-agent-constitution/AGENT_RIGHTS_AND_DUTIES.md` | DRAFTED |
+| V02-05 | `docs/V02-agent-constitution/CONSTITUTION_AMENDMENT.md` | DRAFTED |
+| V02-06 | `docs/V02-agent-constitution/CONSTITUTION_VALIDATION.md` | DRAFTED |
 | V03-01 | `docs/V03-policy-governance/POLICY_ENGINE.md` | PLANNED |
 | V03-02 | `docs/V03-policy-governance/POLICY_SCHEMA.md` | PLANNED |
 | V03-03 | `docs/V03-policy-governance/POLICY_LIFECYCLE.md` | PLANNED |
