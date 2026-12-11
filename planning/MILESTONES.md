@@ -27,3 +27,5 @@ P04: 24 V12–V14 reliability, evaluation and harness drafts prepared. M04 indep
 P05: 22 V15–V17 persistence, API/integration and dashboard drafts prepared; platform qualification remains pending.
 
 P06: 20 V18–V20 observability, recovery and operations drafts prepared; independent operational qualification pending.
+
+P07: eight V21 research and experiment design drafts prepared. Upstream publication and repository located; exact source revision, reproduction and independent acceptance pending.
