@@ -11,7 +11,9 @@ flowchart TD
  B --> C[Atomic authority and resource ledger]
  C --> D[Scoped permit]
  D --> E[Conditional gateway claim]
- E --> F[External provider]
+ E --> Q{Fresh confirmed claim and send eligibility}
+ Q -->|No| X[Block invocation and reconcile uncertainty]
+ Q -->|Yes| F[External provider]
  F --> G[Verification and reconciliation]
  G --> C
 ```
@@ -65,3 +67,16 @@ All twelve residual findings have proposed corrective drafts: REV-01 reliability
 
 ## Q06 traceability reconciliation
 At pinned baseline 7a4e075b38b61be0fab030599543beb7d86953cd, 12 GOV/AC pairs, 38 primary design references and 162 canonical paths resolve. All 38 referenced source contracts inspected; no missing primary design ID. TRC-01–06 proposed corrections: V17 tenant/session mapping; fresh claim versus earlier in-flight effect; atomic admission versus actual overrun; approval/stop ordering; stable subcase IDs; proposed fixture/oracle/evidence contracts. Exact reverse mapping, independent acceptance, clock/guard/provider qualification and runtime evidence remain open. No gate opened.
+
+## Q07 consolidated proposed architecture reconciliation
+Baseline 96aff20dcc751848c57993e107ac61c31ba7d310. Q07-B–F corrective drafts cover SEC-01–08 and restore qualification. L: deterministic authority, dependency-set guard coverage GF-01–12 and separate eligibility revision/write sequence; P: authenticated API, scoped transaction coordinator, isolated execution/recovery gateway and proposed MongoDB replica set, with independent generation evidence outside the restore failure domain; W: admission reserves capacity and exclusion holds, fresh claim permits one bounded invocation, recovery reconciles original identity before any replacement; S: conditional common guard writes serialize invalidation, claim and stop, external I/O outside transaction, unknown acknowledgement never reconstructs invocation authority; SM: distinct request/task/permit/reservation/incident/operation states, escalation retains exposure and permits authorized reconciliation only; D: canonical scope and key resolution, scoped command owners, business-effect/operation/attempt/provider identities, coordinator-only authoritative runtime writes; R: conservative no-replacement profile during unresolved effect, independent generation upper bounds and complete post-snapshot history before rearm. These are proposed contracts, not accepted mechanisms.
+
+| Qualification | Corrective design reference | Remaining proof |
+|---|---|---|
+| SEC-01–03 | V15-03/04/05; V08-01; V11-08 | Guard coverage, common-write ordering, scoped key derivation and role enforcement |
+| SEC-04–06 | V15-02/04; V05-04; V11-06; V14-06 | Qualified UTC interval and hard commit bound or atomic expiry enforcement; driver and fresh-send semantics |
+| SEC-07 | V11-06; V16-06; V19-01/05; V04-06; V05-06 | Provider terminality, delayed delivery, accounting and permit transitions |
+| SEC-08 | V11-01/02/05; V15-02/05; V16-04; V22-04 | Exact roles, identity, credential/network controls and negative tests |
+| Restore | V19-02/03/04; V20-07; V22-04 | Independent issuance protocol, scope closure and history completeness |
+
+Cross-document propagation of the new conservative Q07-D retry restriction and coordinator-only writes must be verified before acceptance; abbreviated or older descriptions do not waive the stricter proposed conditions. No external store, provider, numerical clock bound, identity protocol or production dependency selected. Q03–Q05 and exhaustive reverse mapping remain pending. Independent acceptance and all runtime cases NOT_RUN; no gate opened.
