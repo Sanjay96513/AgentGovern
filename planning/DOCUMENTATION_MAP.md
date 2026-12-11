@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天08 drafts prepared; V09窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶天11 drafts prepared; V12窶天22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -93,28 +93,28 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00窶
 | V08-03 | `docs/V08-conflict-arbitration/DEADLOCK_DETECTION.md` | DRAFTED |
 | V08-04 | `docs/V08-conflict-arbitration/PRIORITY_PRECEDENCE.md` | DRAFTED |
 | V08-05 | `docs/V08-conflict-arbitration/DISPUTE_ESCALATION.md` | DRAFTED |
-| V09-01 | `docs/V09-collective-intelligence/COLLECTIVE_INTELLIGENCE.md` | PLANNED |
-| V09-02 | `docs/V09-collective-intelligence/CONSENSUS_PROTOCOL.md` | PLANNED |
-| V09-03 | `docs/V09-collective-intelligence/EVIDENCE_AGGREGATION.md` | PLANNED |
-| V09-04 | `docs/V09-collective-intelligence/COLLECTIVE_DECISION_MODEL.md` | PLANNED |
-| V09-05 | `docs/V09-collective-intelligence/CORRELATED_FAILURES.md` | PLANNED |
-| V09-06 | `docs/V09-collective-intelligence/DISSENT_PROTOCOL.md` | PLANNED |
-| V10-01 | `docs/V10-agent-orchestration/MULTI_AGENT_ORCHESTRATION.md` | PLANNED |
-| V10-02 | `docs/V10-agent-orchestration/AGENT_REGISTRY.md` | PLANNED |
-| V10-03 | `docs/V10-agent-orchestration/AGENT_ROUTER.md` | PLANNED |
-| V10-04 | `docs/V10-agent-orchestration/WORKFLOW_GRAPH.md` | PLANNED |
-| V10-05 | `docs/V10-agent-orchestration/AGENT_COMMUNICATION.md` | PLANNED |
-| V10-06 | `docs/V10-agent-orchestration/STRANDS_INTEGRATION.md` | PLANNED |
-| V10-07 | `docs/V10-agent-orchestration/LANGGRAPH_INTEGRATION.md` | PLANNED |
-| V10-08 | `docs/V10-agent-orchestration/OLLAMA_INTEGRATION.md` | PLANNED |
-| V11-01 | `docs/V11-security-and-authority/SECURITY_ARCHITECTURE.md` | PLANNED |
-| V11-02 | `docs/V11-security-and-authority/IDENTITY_AND_ACCESS.md` | PLANNED |
-| V11-03 | `docs/V11-security-and-authority/AGENT_AUTHORIZATION.md` | PLANNED |
-| V11-04 | `docs/V11-security-and-authority/CAPABILITY_PERMISSIONS.md` | PLANNED |
-| V11-05 | `docs/V11-security-and-authority/TOOL_ACCESS_CONTROL.md` | PLANNED |
-| V11-06 | `docs/V11-security-and-authority/EXECUTION_PERMITS.md` | PLANNED |
-| V11-07 | `docs/V11-security-and-authority/HUMAN_APPROVAL.md` | PLANNED |
-| V11-08 | `docs/V11-security-and-authority/KILL_SWITCH.md` | PLANNED |
+| V09-01 | `docs/V09-collective-intelligence/COLLECTIVE_INTELLIGENCE.md` | DRAFTED |
+| V09-02 | `docs/V09-collective-intelligence/CONSENSUS_PROTOCOL.md` | DRAFTED |
+| V09-03 | `docs/V09-collective-intelligence/EVIDENCE_AGGREGATION.md` | DRAFTED |
+| V09-04 | `docs/V09-collective-intelligence/COLLECTIVE_DECISION_MODEL.md` | DRAFTED |
+| V09-05 | `docs/V09-collective-intelligence/CORRELATED_FAILURES.md` | DRAFTED |
+| V09-06 | `docs/V09-collective-intelligence/DISSENT_PROTOCOL.md` | DRAFTED |
+| V10-01 | `docs/V10-agent-orchestration/MULTI_AGENT_ORCHESTRATION.md` | DRAFTED |
+| V10-02 | `docs/V10-agent-orchestration/AGENT_REGISTRY.md` | DRAFTED |
+| V10-03 | `docs/V10-agent-orchestration/AGENT_ROUTER.md` | DRAFTED |
+| V10-04 | `docs/V10-agent-orchestration/WORKFLOW_GRAPH.md` | DRAFTED |
+| V10-05 | `docs/V10-agent-orchestration/AGENT_COMMUNICATION.md` | DRAFTED |
+| V10-06 | `docs/V10-agent-orchestration/STRANDS_INTEGRATION.md` | DRAFTED |
+| V10-07 | `docs/V10-agent-orchestration/LANGGRAPH_INTEGRATION.md` | DRAFTED |
+| V10-08 | `docs/V10-agent-orchestration/OLLAMA_INTEGRATION.md` | DRAFTED |
+| V11-01 | `docs/V11-security-and-authority/SECURITY_ARCHITECTURE.md` | DRAFTED |
+| V11-02 | `docs/V11-security-and-authority/IDENTITY_AND_ACCESS.md` | DRAFTED |
+| V11-03 | `docs/V11-security-and-authority/AGENT_AUTHORIZATION.md` | DRAFTED |
+| V11-04 | `docs/V11-security-and-authority/CAPABILITY_PERMISSIONS.md` | DRAFTED |
+| V11-05 | `docs/V11-security-and-authority/TOOL_ACCESS_CONTROL.md` | DRAFTED |
+| V11-06 | `docs/V11-security-and-authority/EXECUTION_PERMITS.md` | DRAFTED |
+| V11-07 | `docs/V11-security-and-authority/HUMAN_APPROVAL.md` | DRAFTED |
+| V11-08 | `docs/V11-security-and-authority/KILL_SWITCH.md` | DRAFTED |
 | V12-01 | `docs/V12-agent-reliability/AI_AGENT_RELIABILITY.md` | PLANNED |
 | V12-02 | `docs/V12-agent-reliability/CONSISTENCY.md` | PLANNED |
 | V12-03 | `docs/V12-agent-reliability/ROBUSTNESS.md` | PLANNED |
