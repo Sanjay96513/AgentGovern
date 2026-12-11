@@ -23,7 +23,7 @@ flowchart TD
   G --> D[Durable governance state]
 ```
 
-Proposed reference stack: Python, FastAPI, MongoDB without Redis, optional Angular dashboard, Strands/LangGraph adapters, Ollama and external model adapters, MCP, DeepEval, Pytest, Playwright and Docker. These are replaceable implementation choices, not requirements imposed on integrating projects.
+Proposed reference stack: Python, FastAPI, MongoDB without Redis, optional Angular dashboard, Strands/LangGraph adapters, Ollama and external model adapters, MCP, custom AgentGovern evaluation engine, Pytest, Playwright and Docker. These are replaceable implementation choices, not requirements imposed on integrating projects.
 
 ## Architectural invariants
 - Explicit human authority, least privilege and fail-closed authorization.
@@ -45,7 +45,7 @@ Documentation foundation proposed. No runtime implementation, operational guaran
 
 ## Research
 - [Anthropic multi-agent political economy](https://github.com/anthropics/multi-agent-political-economy)
-- [DeepEval](https://github.com/confident-ai/deepeval)
+- [DeepEval — research inspiration only, not a dependency](https://github.com/confident-ai/deepeval)
 
 ## Foundation documentation
 
