@@ -23,7 +23,7 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00â€
 | V14 | agent-harness | 8 | V10 V11 V13 | GOV-001 GOV-008 |
 | V15 | data-and-persistence | 7 | V04 V05 V11 V14 | GOV-002 GOV-003 GOV-010 |
 | V16 | api-and-integration | 7 | V10 V11 V15 | GOV-006 GOV-010 GOV-012 |
-| V17 | governance-dashboard | 8 | V16 | GOV-011 |
+| V17 | governance-dashboard | 8 | V16 | GOV-007 GOV-010 GOV-011 |
 | V18 | observability-and-audit | 7 | V14 V15 V16 | GOV-007 |
 | V19 | recovery-and-resilience | 6 | V15 V18 | GOV-007 GOV-008 |
 | V20 | deployment-and-operations | 7 | V16 V18 V19 | GOV-008 GOV-010 |

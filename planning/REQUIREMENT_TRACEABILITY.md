@@ -4,8 +4,8 @@ Planning baseline: 12 initial requirements, one initial acceptance case each. No
 
 | Requirement | Intent | Design modules | Acceptance ID | Observable criterion | Runtime |
 |---|---|---|---|---|---|
-| GOV-001 | Deny missing, invalid, expired or out-of-scope permits before any effect | V02 V03 V11 V14 | AC-001 | Submit unauthorized requests; gateway denies all and emits audit, zero effects | NOT_RUN |
-| GOV-002 | Atomically bound consumption within project and shared budgets | V04 V15 | AC-002 | Race reservations against limit; committed total never exceeds authorized capacity | NOT_RUN |
+| GOV-001 | Deny new local dispatch claims for missing, invalid, expired or out-of-scope permits; only fresh confirmed claims authorize invocation | V02 V03 V11 V14 | AC-001 | Unauthorized attempts produce zero new claims or invocations and correlated denial evidence; earlier committed claims remain in-flight | NOT_RUN |
+| GOV-002 | Atomically bound admission and reservations within all applicable budgets; require qualified enforceable usage bounds and record actual overruns | V04 V15 | AC-002 | Race reservations against limit; used plus reserved plus requested fits each cap at admission; retain uncertainty and record full overruns, block further admission and escalate | NOT_RUN |
 | GOV-003 | Maintain single accountable task owner and reject stale fences | V05 V06 V15 | AC-003 | Concurrent claims and lease expiry; at most one current owner and stale actions denied | NOT_RUN |
 | GOV-004 | Require independent provenance and contradiction disposition before consensus | V07 V09 | AC-004 | Inject unsupported majority; no qualified decision without required evidence | NOT_RUN |
 | GOV-005 | Resolve applicable policy conflicts deterministically or deny | V03 V08 | AC-005 | Permute conflicting policies; same decision or explicit ambiguity denial | NOT_RUN |
@@ -13,11 +13,14 @@ Planning baseline: 12 initial requirements, one initial acceptance case each. No
 | GOV-007 | Trace decisions and effects and reconcile unknown outcomes | V18 V19 | AC-007 | Interrupt after effect; correlate audit and reconcile before replay | NOT_RUN |
 | GOV-008 | Bound execution and recover without uncontrolled retry | V14 V19 | AC-008 | Inject timeout/crash; retry cap respected and ambiguous effect escalated | NOT_RUN |
 | GOV-009 | Measure collective reliability under defined protocols | V12 V13 V21 | AC-009 | Reproducible controlled trials with denominators and uncertainty; thresholds approved separately | NOT_RUN |
-| GOV-010 | Isolate project and tenant identity, resources and state | V11 V15 V16 | AC-010 | Cross-tenant requests cannot read or mutate unauthorized state | NOT_RUN |
-| GOV-011 | Require explicit owner authority for high-impact execution and admission | V02 V11 V22 | AC-011 | Missing, expired or mismatched approval denies admission | NOT_RUN |
+| GOV-010 | Isolate project and tenant identity, resources and state | V11 V15 V16 V17 | AC-010 | Cross-tenant/project requests and obsolete session responses cannot disclose or mutate unauthorized state | NOT_RUN |
+| GOV-011 | Require explicit scoped owner authority where mandated; separate implementation approval, runtime approval, stop and rearm | V02 V11 V22 | AC-011 | Missing, expired or mismatched required approval denies admission and new claims; stop serializes with claims; prior claims reconcile; rearm requires explicit approval | NOT_RUN |
 | GOV-012 | Expose domain-independent integration contracts | V00 V01 V16 | AC-012 | Design two distinct domain adapters with no domain logic in core | NOT_RUN |
 
 No coverage claim beyond initial mapping. Each module must map exact document/contract IDs, positive and negative cases, test artifact and evidence ref. Requirements may be added through controlled review; no silent deletion. See [risk register](RISK_REGISTER.md) and [gates](IMPLEMENTATION_GATES.md).
 
 ## P08 mapping
 The [V22 acceptance matrix](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md) maps all 12 initial GOV/AC pairs to candidate canonical design IDs and observable results. Detailed test artifact decomposition, exhaustive requirement coverage and independent verification remain pending. All runtime cases NOT_RUN.
+
+## Q06 exact mapping reconciliation
+At baseline `7a4e075b38b61be0fab030599543beb7d86953cd`, all 12 GOV/AC pairs and 38 primary design references resolve to 162 unique canonical IDs/paths. All 38 primary design sources inspected across Q06-A/B. TRC-01–06 corrective proposals clarify admission boundaries, resource overruns, session isolation and owner authority; detailed subcases and artifact contracts are in V22-01. This is design traceability, not exhaustive reverse mapping of every technical document or independent acceptance. All runtime cases NOT_RUN.
