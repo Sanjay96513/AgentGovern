@@ -133,3 +133,35 @@ GOV suffix preserves declared source requirements; AC suffix includes proposed c
 | V11-08 | D | 001/008/011 | 011;011.02;001.03;008.02 | Shared epoch stop ordering, unknown acknowledgement and explicit rearm |
 
 Batch disposition: 11 direct and 11 supporting. Candidate fixture gaps: explicit quorum versus threshold including abstention/missing roles, weighting-version and common-mode faults, sealed round supersession and sensitive dissent; registry suspension/route race, bounded graph loop/depth/fan-out, forged or out-of-order messaging, exact SDK hook coverage and model streaming/remote fallback; trusted workload/actor separation, target/wildcard drift, secret canary and egress bypass, recovery credential separation, permit transition/settlement and time boundaries, ancestor/shared stop ordering and unknown rearm. Q07 GF-01–12 and SEC-01–08 design proposals require exact negative cases and qualified contracts; no mechanism or test result inferred. Independent review pending; 81 canonical documents remain.
+
+### Batch R2-D — V12–V14 (24 additional; 105/162 cumulative)
+GOV suffix preserves declared source requirements; AC suffix includes proposed cross-requirement support, not demonstrated coverage. V13-02 is a supporting native evaluation design, not merely a research reference; ADR-009 excludes DeepEval integration and dependencies. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V12-01 | S | 009 | 009.01/.02;011.01 | Versioned workload, frozen denominators, separate trial and review dispositions |
+| V12-02 | S | 009 | 009.01;005.01 | Deterministic equivalence versus stochastic variation; stratify drift |
+| V12-03 | S | 009/008 | 009.01/.02;008.01;001.01 | Controlled perturbations, safe abstention and isolated containment |
+| V12-04 | S | 009/002 | 009.01;002.03 | Preregistered prediction envelope, held-out calibration and resource ceilings |
+| V12-05 | S | 001/009/011 | 001.01/.02/.03;009.02;011.02;010.01;002.03 | Hard-invariant veto, adversarial enforcement and incident retention |
+| V12-06 | S | 009/004 | 009.01/.02;004.01/.02;003.01 | Team-level correlated failures, matched controls and recommendation invalidation |
+| V12-07 | D | 009 | 009;009.01/.02 | Raw counts, frozen eligibility, missing-label sensitivity and undefined zero denominator |
+| V12-08 | D | 009/011 | 009;009.01/.02;011.01 | Owner-approved thresholds, independent review and no automatic promotion |
+| V13-01 | D | 009 | 009.02;009.01 | Native evaluation, independent oracle, distinct execution/result/review and hard FAIL precedence |
+| V13-02 | S | 009 | 009.01/.02; ADR-009 dependency evidence | Native case schema and judge disagreement; historical filename does not authorize integration |
+| V13-03 | S | 001/002/003/005/008/011 | 001.01/.02/.03;002.01/.02/.03;003.01/.02;005.01/.02;008.01;011.01/.02 | Authoritative ledger and synthetic provider negative/race oracles |
+| V13-04 | S | 004/009 | 004.01/.02;009.01/.02 | Matched single/team controls, dependence groups and causal limitations |
+| V13-05 | D | 009/008 | 009.02;008.01;006.02 | Seeded synthetic isolation, bounded runner and no simulated transaction proof |
+| V13-06 | D | 009/011 | 009;009.01/.02;011.01 | Preregistration, approved budget, deviations and separate owner/reviewer authority |
+| V13-07 | S | 009/010 | 009.01/.02;010.01;007.02 | Fixture provenance/license, held-out leakage, scoped access and immutable labels |
+| V13-08 | S | 008/009 | 008.01;001.02/.03;002.02;007.02;011.02;009.02 | Fault injection at claim/commit/send/settlement boundaries; preserve causal evidence |
+| V14-01 | S | 001/008/011 | 001.01/.02;008.01;011.01/.02;006.02 | Bounded run manifest, interruption containment and no replay |
+| V14-02 | S | 001/008 | 001.02;008.01;003.01;006.02 | Harness lifecycle distinct from authoritative permit and task; safe resume |
+| V14-03 | S | 001/004/010 | 001.01/.03;004.02;010.01;006.02 | Scoped context, provenance, injection/truncation and eligibility invalidation |
+| V14-04 | S | 001/004/006 | 001.01;004.01;006.02;008.01 | Structured prompt outputs are untrusted proposals; bounded repair |
+| V14-05 | S | 001/008/011 | 001.01;008.01;011.01;006.02 | Documentation-only versus implementation authority; restricted writes/install/deploy |
+| V14-06 | D | 001/002/003/008 | 001;001.01/.02;001.03;002.02;003.01;007.01/.02;008.01;011.02 | Fresh confirmed claim, send-age limits and conservative no-replacement recovery |
+| V14-07 | D | 002/008 | 008;008.01;002.02/.03;007.01 | Bounded deadlines; definitive abort distinct from unknown provider effect |
+| V14-08 | D | 003/008 | 008;008.01;003.02;001.02;006.02 | Checkpoint is non-authoritative; reconcile prior intent and revalidate all guards |
+
+Batch disposition: 8 direct and 16 supporting. Candidate fixture gaps: deterministic equivalence and version drift, held-out calibration and missing-label sensitivity, frozen planned versus attempted denominators and zero denominator, hard violation with evaluator/oracle unavailable, judge disagreement and native schema, matched team controls, runner isolation and actual transaction oracle distinction, dataset contamination/license/access, precise fault-injection points and safe reset, context injection/truncation and stale revisions, malformed structured output and fabricated tool results, documentation-only command boundaries, claim acknowledgement-age/send deadlines and delayed provider arrival, checkpoint corruption and no-effect proof. Distinguish execution state, case result, review status and owner authorization; no observed hard failure may be converted to PASS or INCONCLUSIVE by missing evidence. ADR-009 source audit complete at its qualified baseline; actual manifests/imports/transitive dependency graph still NOT_RUN. No test executed; independent review pending; 57 canonical documents remain.
