@@ -21,7 +21,7 @@ Each approved capability version binds the provider account/namespace, endpoint/
 
 | Provider class | Required evidence | New invocation after uncertainty |
 |---|---|---|
-| Qualified durable idempotency | Same namespace/key/digest deduplicated across concurrent and delayed requests; retention covers all possible arrivals and retry horizon; authoritative final outcome available | Only through separately approved recovery admission with atomic continuity of exposure and exclusion ownership |
+| Qualified durable idempotency | Same namespace/key/digest deduplicated across concurrent and delayed requests; retention covers all possible arrivals and retry horizon; authoritative final outcome available | Blocked while unresolved under initial profile; future continuity extension requires separate approval and atomic exposure/exclusion continuity proof |
 | Qualified definitive no-effect oracle | Authoritative terminal no-effect result and proof that all original sends/workers are fenced or cannot arrive later | Fresh scoped admission and claim after safe original disposition |
 | Partial effect | Authoritative completed and outstanding components, final or conservatively bounded usage | No replay of original whole intent; separately approved residual intent only after reconciliation |
 | Unqualified or ambiguous | Missing retention, namespace, delivery or outcome guarantees | No retry; hold exposure and escalate |
