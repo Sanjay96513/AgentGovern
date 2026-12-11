@@ -9,7 +9,7 @@ Status PROPOSED; GOV-001/011. NOT_RUN.
 6. Separate execution and verification for high-impact actions.
 7. External effects require scoped permits, durable intent and reconciliation.
 8. Amendments require authorized review; agents cannot self-amend.
-9. Kill switch blocks new dispatch; reconcile already dispatched effects.
+9. Kill switch blocks new local dispatch claims; earlier committed claims may still reach providers and must be reconciled as in-flight. No guaranteed remote cancellation.
 10. Audit is traceable and privacy-aware; exclude secrets and unnecessary personal data.
 ## Architecture
 L: authority service owns constitution and policy evaluator applies it.
