@@ -9,7 +9,7 @@ Register skill ID, version, provenance, digest, owner, input/output contract, re
 FastAPI reference ingress and isolated gateway; adapter/client outside authority boundary. Authenticate → validate schema and scope → invoke authorized domain command → conditional transaction → typed result or operation reference. API owns transport mapping, authoritative modules own state; registry metadata never grants permission. Operation state is distinct from task, permit and remote effect lifecycle. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md), [transactions](../V15-data-and-persistence/TRANSACTION_SEMANTICS.md), [tool access](../V11-security-and-authority/TOOL_ACCESS_CONTROL.md), [harness](../V14-agent-harness/TOOL_EXECUTION.md).
 
 ## R — Recovery
-Quarantine revoked or changed skill; preserve manifest and checkpoint; resume only after requalification.
+Quarantine revoked or changed skill; eligibility-invalidating changes participate in applicable shared claim guards; preserve manifest and checkpoint; resume only after requalification.
 
 ## Acceptance
 Unapproved skill, changed digest, capability escalation and cross-project access rejected. NOT_RUN.
