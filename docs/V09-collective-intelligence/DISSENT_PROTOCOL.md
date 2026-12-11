@@ -12,6 +12,6 @@ Collective decision module runs in proposed governance API; independent agent ru
 Retain original dissent through round supersession; restrict sensitive payload access and retain reason/audit references.
 
 ## Acceptance
-Material unresolved dissent blocks applicable high-impact gate; malicious or unsupported dissent is labeled, not silently deleted. NOT_RUN.
+Material unresolved dissent blocks every gate requiring contradiction disposition, regardless of impact class; malicious or unsupported dissent is labeled, not silently deleted. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
