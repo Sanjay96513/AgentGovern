@@ -20,3 +20,5 @@ No runtime releases, deployments or evaluation results yet.
 - Prepared 22 V15–V17 data/persistence, API/integration and optional governance dashboard drafts. Qualification pending.
 
 - Prepared 20 V18–V20 observability/audit, recovery/resilience and deployment/operations drafts. Qualification pending.
+
+- Prepared eight V21 research and experiment design drafts; recorded upstream provenance and free-riding limitation. No experiments executed.

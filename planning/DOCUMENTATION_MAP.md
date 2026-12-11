@@ -1,6 +1,6 @@
 # Complete ordered documentation map
 
-Status: proposed canonical inventory. 23 modules; 162 technical documents; V00–V20 drafts prepared; V21–V22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
+Status: proposed canonical inventory. 23 modules; 162 technical documents; V00–V21 drafts prepared; V22 paths remain planned, not existing links. IDs remain stable on renames; changes require a decision record. Dependencies indicate design review order, not runtime coupling; cross-module contracts require later reconciliation. No empty placeholder files.
 
 ## Module order
 
@@ -181,14 +181,14 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00�
 | V20-05 | `docs/V20-deployment-and-operations/CONFIGURATION.md` | DRAFTED |
 | V20-06 | `docs/V20-deployment-and-operations/SOP.md` | DRAFTED |
 | V20-07 | `docs/V20-deployment-and-operations/BACKUP_AND_RESTORE.md` | DRAFTED |
-| V21-01 | `docs/V21-research-and-experiments/RESEARCH_METHOD.md` | PLANNED |
-| V21-02 | `docs/V21-research-and-experiments/TRAGEDY_OF_COMMONS.md` | PLANNED |
-| V21-03 | `docs/V21-research-and-experiments/RULE_PROLIFERATION.md` | PLANNED |
-| V21-04 | `docs/V21-research-and-experiments/COORDINATION_FAILURE.md` | PLANNED |
-| V21-05 | `docs/V21-research-and-experiments/FREE_RIDING.md` | PLANNED |
-| V21-06 | `docs/V21-research-and-experiments/INFORMATION_CASCADES.md` | PLANNED |
-| V21-07 | `docs/V21-research-and-experiments/EXPERIMENT_REPRODUCTION.md` | PLANNED |
-| V21-08 | `docs/V21-research-and-experiments/GOVERNANCE_INTERVENTIONS.md` | PLANNED |
+| V21-01 | `docs/V21-research-and-experiments/RESEARCH_METHOD.md` | DRAFTED |
+| V21-02 | `docs/V21-research-and-experiments/TRAGEDY_OF_COMMONS.md` | DRAFTED |
+| V21-03 | `docs/V21-research-and-experiments/RULE_PROLIFERATION.md` | DRAFTED |
+| V21-04 | `docs/V21-research-and-experiments/COORDINATION_FAILURE.md` | DRAFTED |
+| V21-05 | `docs/V21-research-and-experiments/FREE_RIDING.md` | DRAFTED |
+| V21-06 | `docs/V21-research-and-experiments/INFORMATION_CASCADES.md` | DRAFTED |
+| V21-07 | `docs/V21-research-and-experiments/EXPERIMENT_REPRODUCTION.md` | DRAFTED |
+| V21-08 | `docs/V21-research-and-experiments/GOVERNANCE_INTERVENTIONS.md` | DRAFTED |
 | V22-01 | `docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md` | PLANNED |
 | V22-02 | `docs/V22-final-qualification/ARCHITECTURE_REVIEW.md` | PLANNED |
 | V22-03 | `docs/V22-final-qualification/DOCUMENTATION_INTEGRITY.md` | PLANNED |
