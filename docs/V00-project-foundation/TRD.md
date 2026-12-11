@@ -14,3 +14,6 @@ flowchart LR
 ```
 
 Requirements: deterministic authorization, atomic reservation/ownership, durable correlation IDs, versioned contracts, scoped credentials and fail-closed behavior. MongoDB transaction topology, indexes, external-effect idempotency and provider capabilities require qualification. No runtime evidence. [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md).
+
+## P01 reconciliation
+Proposed modular monolith and isolated gateway worker. MongoDB transaction topology requires qualification; external effects cannot be atomic with local transactions. Durable intent and reconciliation mandatory; no blind replay. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md) and [constitution](../V02-agent-constitution/AGENT_CONSTITUTION.md). Status remains PROPOSED; independent review and runtime acceptance NOT_RUN.
