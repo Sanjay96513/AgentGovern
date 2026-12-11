@@ -15,3 +15,17 @@ Suspend compromised identity; revoke credentials and invalidate new local claims
 Spoofed identity, wrong audience, expired credential, cross-project scope and revoked principal rejected. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Q07-E — Service identity and delegation contract
+| Identity class | Allowed logical authority | Explicit denial |
+|---|---|---|
+| Human owner / authorized reviewer | Explicit scoped approval, stop or rearm according to grant and separation policy | Implicit approval, self-review where independence required, direct provider execution |
+| Agent / orchestrator | Submit scoped intent, read authorized task projection | Permit issuance, database writes, secret access, direct provider calls |
+| API / admission service | Authenticate, authorize, evaluate and request scoped commands | Raw provider credentials or arbitrary mutation |
+| Transaction coordinator | Execute approved authenticated command mutation sets | Business invocation, independent grants, arbitrary caller-specified collection operations |
+| Gateway execution | Claim for assigned attempt, consume qualified provider access, record outcome | Policy changes, raw database writes, recovered-claim send |
+| Gateway recovery | Approved read-only outcome query and scoped reconciliation submission | New business effect or replay |
+| Audit / projection | Authorized redacted read/export or projection updates | Authoritative history mutation or effect authorization |
+| Operator / maintenance | Explicit bounded maintenance or incident command | Routine runtime credentials, silent rearm, unrestricted production access |
+
+Authenticate workload identity independently of forwarded actor identity; verify issuer, audience, expiry, revocation, scope, delegation chain and command kind. Bind downstream request to authenticated workload, original actor, tenant/project, task/attempt where applicable, canonical digest and operation identity. Service identity alone cannot confer end-user authority; do not trust forwarded headers or self-asserted role/tenant. Require server-side scope resolution and guarded membership/revocation per GF-01/02. Shared scope access requires explicit membership and action grant. Distinct credentials per workload/environment; no shared administrator credential, model-context token forwarding or long-lived bearer reuse. Candidate short-lived workload identity and encrypted mutual authentication need exact protocol/version qualification. Rotation and revocation must fence future local claims and invalidate affected sessions; prior effects reconcile. AC-001.03, AC-010.01/.02 and AC-011.01 NOT_RUN.
