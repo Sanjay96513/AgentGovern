@@ -54,6 +54,9 @@ sequenceDiagram
  alt Admission denied or deferred
  D-->>G: Denial or defer
  G-->>A: Reason and disposition
+ else Admission commit unknown
+ D-->>G: Unknown commit
+ G-->>A: No permit delivery; reconcile operation
  else Admission committed
  D-->>G: Reservation fence and permit
  G-->>A: Scoped permit
@@ -79,18 +82,23 @@ stateDiagram-v2
  RECEIVED --> DENIED
  RECEIVED --> DEFERRED
  RECEIVED --> PERMITTED
+ RECEIVED --> UNCERTAIN: unknown admission commit
  PERMITTED --> EXPIRED
- PERMITTED --> DENIED: revoked or rejected
+ PERMITTED --> DENIED: authoritative revocation
  PERMITTED --> EXECUTING: confirmed claim
  PERMITTED --> UNCERTAIN: unknown claim commit
  EXECUTING --> VERIFIED
  EXECUTING --> UNCERTAIN
- UNCERTAIN --> VERIFIED
+ UNCERTAIN --> VERIFIED: authoritative verified outcome
+ UNCERTAIN --> PERMITTED: issuance confirmed and no claim
+ UNCERTAIN --> DENIED: authoritative denial or revocation
+ UNCERTAIN --> EXPIRED: authoritative expiry
+ UNCERTAIN --> DEFERRED: no committed admission and retry eligible
  UNCERTAIN --> ESCALATED
  DEFERRED --> RECEIVED
 ```
 
-Request states are a coarse view, not independent authorization. PERMITTED corresponds to permit ISSUED; EXECUTING begins only after confirmed DISPATCH_CLAIMED, which is not proof of remote invocation. UNCERTAIN may represent unknown local claim commit or unknown remote outcome; retain distinct operation and effect dispositions. VERIFIED requires authoritative outcome and applicable verification, not necessarily business success. Permit SETTLED means accounting complete, not necessarily VERIFIED task success. EXPIRED and DENIED cannot permit invocation. A rejected claim does not automatically revoke an otherwise valid permit; projection must reflect actual authoritative state. See [permit lifecycle](../V11-security-and-authority/EXECUTION_PERMITS.md). Expiry blocks new local claims, not reconciliation of in-flight effects. Version/fence conditional transitions; uncertainty never means failure.
+Request states are a coarse view, not independent authorization. PERMITTED corresponds to permit ISSUED; EXECUTING begins only after confirmed DISPATCH_CLAIMED, which is not proof of remote invocation. UNCERTAIN may represent unknown admission commit, unknown local claim commit or unknown remote outcome; retain distinct operation and effect dispositions. VERIFIED requires authoritative outcome and applicable verification, not necessarily business success. Permit SETTLED means accounting complete, not necessarily VERIFIED task success. EXPIRED and DENIED cannot permit invocation. A rejected claim does not automatically revoke an otherwise valid permit; projection must reflect actual authoritative state. Recovery transitions to PERMITTED or DEFERRED require proof no dispatch claim committed and no possible effect. If a prior claim exists, do not return to effectful execution merely because it was recovered; reconcile or escalate. See [permit lifecycle](../V11-security-and-authority/EXECUTION_PERMITS.md). Expiry blocks new local claims, not reconciliation of in-flight effects. Version/fence conditional transitions; uncertainty never means failure.
 ## D — Data ownership
 
 ```mermaid

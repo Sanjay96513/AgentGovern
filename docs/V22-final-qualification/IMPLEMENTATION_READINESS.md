@@ -26,3 +26,5 @@ PR #12 merged. Inventory PASS: 193 Markdown documents, 162 canonical technical p
 AUD-01–04 corrective drafts applied to five existing architecture contracts; independent acceptance, guard coverage, exhaustive source/anchor verification and Mermaid rendering remain pending. G00 pending; G01–G06 closed. No P09 admission.
 
 AUD-05 batches 01–02 scanned 31/193 documents at baseline f7cbdc511727337bc3810257512639583b40764d. No missing simple relative targets found; full GFM/anchor and Mermaid qualification remain NOT_RUN. Planning status drift corrected; no milestone acceptance or implementation authorization inferred.
+
+AUD-05 batch 03 retrieved 19/19 foundation sources; eight corrective drafts applied. Sequential batches 01–03 cover 50 distinct paths; changed sources require revalidation. No full GFM, Mermaid rendering or independent acceptance. G00 pending; G01–G06 closed.
