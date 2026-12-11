@@ -122,7 +122,7 @@ Baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Each row is a separately ad
 | FIX-AC-001.01-R02 | V15-04 §Q07-C / Conservative admission and claim proof | Clock steps backwards or fails over without qualification | Deny new claim |
 | FIX-AC-001.01-R03 | V15-04 §Q07-C / Conservative admission and claim proof | Process restart without fresh clock proof | Deny new claim |
 | FIX-AC-001.01-R04 | V15-04 §Q07-C / Conservative admission and claim proof | Prolonged commit exceeds qualified proof envelope | No authorization from unqualified proof; reconcile actual disposition |
-| FIX-AC-001.02-P01 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Original uninterrupted attempt, fresh acknowledgement and valid send age | At most one assigned invocation |
+| FIX-AC-001.02-P01 | V15-04 §Q07-C / Acknowledgement and invocation boundary; V00-03 §P01 reconciliation; V00-05 §P01 reconciliation; V01-01 §S — Sequence | Original uninterrupted attempt, fresh acknowledgement and valid send age | At most one assigned invocation |
 | FIX-AC-001.02-N01 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Duplicate claim response | No additional send |
 | FIX-AC-001.02-N02 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Recovered persisted claim | No send |
 | FIX-AC-001.02-N03 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Wrong attempt identity | No send |
@@ -178,13 +178,13 @@ Baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Each row is a separately ad
 | FIX-AC-002.01-N01 | V04-02 §L · W | Parent insufficient though child has spare capacity | No reservation |
 | FIX-AC-002.01-N02 | V04-02 §L · W | Child insufficient though parent has spare capacity | No reservation |
 | FIX-AC-002.01-N03 | V04-02 §L · W | Resource units mismatch | No reservation |
-| FIX-AC-002.01-N04 | V04-07 §Acceptance | Unauthorized emergency reserve borrowing | No reservation |
+| FIX-AC-002.01-N04 | V04-07 §Acceptance; V04-01 §L · W | Unauthorized emergency reserve borrowing | No reservation |
 | FIX-AC-002.01-N05 | V04-06 §R and Q07-D | Duplicate logical operation with mismatched digest | Deny |
-| FIX-AC-002.01-C01 | V04-02 §L · W; V15-04 §Q07-B / Command dispositions and serialization | Synthetic shared cap 10 units, two requests of 6, zero used/reserved | At most one admitted; no partial allocation |
+| FIX-AC-002.01-C01 | V04-02 §L · W; V15-04 §Q07-B / Command dispositions and serialization; V00-03 Requirements; V01-06 pattern table; V04-01 §L · W; V02-02 principle table | Synthetic shared cap 10 units, two requests of 6, zero used/reserved | At most one admitted; no partial allocation |
 | FIX-AC-002.01-C02 | V04-02 §L · W | Window rollover while old exposure unresolved | Carry liabilities; no erased exposure |
 | FIX-AC-002.01-C03 | V04-06 §R and Q07-D | Concurrent matching duplicate admission | One compatible reservation result |
-| FIX-AC-002.01-R01 | V04-06 §R and Q07-D; V15-04 §Q07-B / Command dispositions and serialization | Reservation committed but acknowledgement lost | Lookup original; no duplicate reserve |
-| FIX-AC-002.01-R02 | V04-02 §L · W | Counter mismatch after restart | Freeze affected new reservations; reconcile |
+| FIX-AC-002.01-R01 | V04-06 §R and Q07-D; V15-04 §Q07-B / Command dispositions and serialization; V04-01 §R | Reservation committed but acknowledgement lost | Lookup original; no duplicate reserve |
+| FIX-AC-002.01-R02 | V04-02 §L · W; V04-08 §R | Counter mismatch after restart | Freeze affected new reservations; reconcile |
 | FIX-AC-002.02-P01 | V04-06 §R and Q07-D | Authoritative no claim or possible send; conditional fence | Release unused reservation once |
 | FIX-AC-002.02-P02 | V04-06 §R and Q07-D | Terminal verified usage and safe disposition | Settle measured usage once; release proven safe remainder |
 | FIX-AC-002.02-N01 | V04-06 §R and Q07-D | Unresolved remote effect | Retain applicable holds |
@@ -237,7 +237,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-003.01-R02 | V05-03 §R; §Acceptance | Definitive claim transaction abort | No owner inferred; retry only after fresh eligibility |
 | FIX-AC-003.01-R03 | V05-04 §R | Delayed heartbeat following worker loss | No stale authority restored |
 | FIX-AC-003.01-R04 | V05-05 §R | Restart with unresolved old dispatch | Preserve original intent; reconcile without new stale claim |
-| FIX-AC-003.02-P01 | V06-05 §L · W; §R; V05-05 §R; V19-04 §L · W | Eligible fallback, original generation fenced and definitive safe prior dispatch disposition | Preserve obligation ID; new generation; fresh admission before effect |
+| FIX-AC-003.02-P01 | V06-05 §L · W; §R; V05-05 §R; V19-04 §L · W; V02-04 workflow and duties | Eligible fallback, original generation fenced and definitive safe prior dispatch disposition | Preserve obligation ID; new generation; fresh admission before effect |
 | FIX-AC-003.02-N01 | V06-05 §L · W | Prior effect unknown | Assign recovery only; no fallback invocation |
 | FIX-AC-003.02-N02 | V06-05 §L · W | Fallback candidate lacks eligibility | No new assignment or invocation |
 | FIX-AC-003.02-N03 | V06-05 §L · W; V19-04 §R — Failure handling | Original owner presents stale generation | Deny new mutation/claim |
@@ -282,24 +282,24 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-004.02-R03 | V09-02 §R | Restart after material late submission | Retain sealed history; establish new round and required invalidation |
 | FIX-AC-005.01-P01 | V03-04 §L · W; V08-02 §L · W | Compatible valid obligations, explicit authority hierarchy | Deterministic intersection and eligible disposition; normal admission still required |
 | FIX-AC-005.01-P02 | V08-02 §L · W | Policy-permitted equivalent candidates tied | Stable selection and fresh admission |
-| FIX-AC-005.01-N01 | V03-02 §Acceptance | Malformed predicate | Reject schema |
+| FIX-AC-005.01-N01 | V03-02 §Acceptance; V02-06 CV-01 | Malformed predicate | Reject schema |
 | FIX-AC-005.01-N02 | V03-02 §L · W | Unknown operator | Reject schema |
 | FIX-AC-005.01-N03 | V03-02 §L · W | Arbitrary executable expression | Reject schema |
 | FIX-AC-005.01-N04 | V03-02 §Acceptance | Duplicate policy ID/version | Reject |
 | FIX-AC-005.01-N05 | V03-02 §Acceptance | Invalid validity interval | Reject |
 | FIX-AC-005.01-N06 | V03-02 §Acceptance | Cross-tenant target | Reject |
 | FIX-AC-005.01-N07 | V03-05 §L · W; §R | Unknown overlap with possible safety conflict | Block activation; no conflict-free certification |
-| FIX-AC-005.01-N08 | V03-04 §L · W | Higher deny conflicts with lower allow | Deny |
+| FIX-AC-005.01-N08 | V03-04 §L · W; V02-06 CV-03; V02-03 §L/W; V03-01 §Acceptance | Higher deny conflicts with lower allow | Deny |
 | FIX-AC-005.01-N09 | V03-04 §R | Conflicting units or missing context | Explicit reason and no dispatch |
 | FIX-AC-005.01-N10 | V03-07 §Acceptance | Retire last applicable allow | Default deny; preserve history |
 | FIX-AC-005.01-N11 | V08-02 §R | Selected candidate stale before dispatch | Invalidate selection and recompute |
-| FIX-AC-005.01-C01 | V03-04 §Acceptance | Permute same valid conflicting policy set | Identical disposition |
+| FIX-AC-005.01-C01 | V03-04 §Acceptance; V01-05 deterministic policy; V03-01 §L · W | Permute same valid conflicting policy set | Identical disposition |
 | FIX-AC-005.01-C02 | V08-02 §Acceptance | Permute same arbitration inputs and snapshot | Equivalent deterministic result |
-| FIX-AC-005.01-C03 | V03-03 §Acceptance | Two authorized activations race same expected active pointer | One CAS winner |
+| FIX-AC-005.01-C03 | V03-03 §Acceptance; V02-05 §W/SM | Two authorized activations race same expected active pointer | One CAS winner |
 | FIX-AC-005.01-C04 | V03-03 §L · W | Invalidating activation commits before old claim | Deny incompatible old claim |
 | FIX-AC-005.01-C05 | V03-03 §L · W | Old claim commits before invalidating activation | Retain earlier claim; reconcile |
 | FIX-AC-005.01-C06 | V03-07 §L · W | Retirement commits before affected new claim | Deny retired-policy claim |
-| FIX-AC-005.01-R01 | V03-03 §R | Unknown activation commit acknowledgement | Resolve authoritative pointer and audit; no silent rollback |
+| FIX-AC-005.01-R01 | V03-03 §R; V02-05 §L/P/S/D/R | Unknown activation commit acknowledgement | Resolve authoritative pointer and audit; no silent rollback |
 | FIX-AC-005.01-R02 | V03-02 §R | Incompatible policy reload after restart | Quarantine; retain last verified only if authorized |
 | FIX-AC-005.01-R03 | V03-07 §R | Rollback requested after retirement | Require new approved activation |
 | FIX-AC-005.01-R04 | V08-02 §R | Arbiter unavailable during recovery | No authority to create effects |
@@ -329,7 +329,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 
 | Fixture ID | Source section | Input / ordered perturbation | Expected observation |
 |---|---|---|---|
-| FIX-AC-006.01-P01 | V10-06 §L · W; V10-07 §L · W; V16-02 §L · W; V10-01 §Acceptance | Equivalent authorized Strands and LangGraph envelopes | Same authoritative decision semantics |
+| FIX-AC-006.01-P01 | V10-06 §L · W; V10-07 §L · W; V16-02 §L · W; V10-01 §Acceptance; V01-02 logical contract | Equivalent authorized Strands and LangGraph envelopes | Same authoritative decision semantics |
 | FIX-AC-006.01-P02 | V16-02 §L · W | Valid scoped typed command | Explicit operation disposition, not inferred remote effect |
 | FIX-AC-006.01-N01 | V10-07 §L · W; V10-01 §L · W | Checkpoint presented as permit | No execution authority |
 | FIX-AC-006.01-N02 | V10-06 §P · S · SM · D | Framework state presented as verified completion | Require authoritative transition |
@@ -344,7 +344,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-006.01-R03 | V14-08 §R | Corrupt checkpoint after restart | Recover authoritative records or escalate |
 | FIX-AC-006.02-P01 | V11-05 Q07-E | Approved gateway request, fresh claim and scoped credentials | Only authorized invocation |
 | FIX-AC-006.02-P02 | V16-04 Q07-E | Nested request separately admitted | Separate fresh claim required |
-| FIX-AC-006.02-N01 | V11-05 Q07-E | Synthetic agent direct provider access attempt | Deny; zero unauthorized calls |
+| FIX-AC-006.02-N01 | V11-05 Q07-E; V01-03 physical contract | Synthetic agent direct provider access attempt | Deny; zero unauthorized calls |
 | FIX-AC-006.02-N02 | V22-04 Q07-E | Prohibited direct database mutation attempt | Deny; ledger unchanged |
 | FIX-AC-006.02-N03 | V16-04 Q07-E | Nested call lacks separate admission | Deny |
 | FIX-AC-006.02-N04 | V16-04 Q07-E | Unqualified subprocess transport | Disable affected capability |
@@ -379,7 +379,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-007.01-C02 | V19-05 Q07-D | Terminal no-effect observation but delayed original send still possible | No replacement |
 | FIX-AC-007.01-C03 | V19-05 Q07-D | Terminal partial effect with residual work proposed | Distinct authorized residual intent only |
 | FIX-AC-007.01-R01 | V19-05 §L · W | Unknown local commit acknowledgement | Resolve original; no recovered invocation |
-| FIX-AC-007.01-R02 | V19-05 Q07-D | Durable claim with unconfirmed send | Potentially effectful; retain exposure |
+| FIX-AC-007.01-R02 | V19-05 Q07-D; V00-05 §P01 reconciliation; V01-01 §SM — State machine; V01-06 durable intent pattern | Durable claim with unconfirmed send | Potentially effectful; retain exposure |
 | FIX-AC-007.01-R03 | V19-05 §R | Lost provider response | Bounded read-only reconciliation |
 | FIX-AC-007.01-R04 | V19-05 Q07-D | Unknown settlement acknowledgement | Resolve original settlement; no double accounting |
 | FIX-AC-007.01-R05 | V19-05 §R | Recovery query cap exhausted | Escalate with holds intact |
@@ -405,7 +405,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-008.01-P01 | V14-07 §L · W | Safe eligible retry with fresh admission within limits | Bounded retry |
 | FIX-AC-008.01-P02 | V19-06 §L · W | Authorized half-open health probe | Probe only; no business replay |
 | FIX-AC-008.01-N01 | V14-07 §L · W | Malformed denied request repeated unchanged | No retry |
-| FIX-AC-008.01-N02 | V14-07 §R | Provider retry hint without authority | No invocation |
+| FIX-AC-008.01-N02 | V14-07 §R; V04-03 §R (retry authority boundary) | Provider retry hint without authority | No invocation |
 | FIX-AC-008.01-N03 | V14-07 §L · W | Unqualified attempt or timeout limits | No unbounded run |
 | FIX-AC-008.01-N04 | V19-06 §L · W | Breaker open for required predicate | Defer new affected claims |
 | FIX-AC-008.01-N05 | V19-06 §Acceptance | Provider recovers while stop active | No automatic rearm |
@@ -504,7 +504,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-010.01-N04 | V11-02 §Acceptance | Expired credential | Deny |
 | FIX-AC-010.01-N05 | V11-02 Q07-E | Forwarded actor header without verified actor authority | Deny |
 | FIX-AC-010.01-N06 | V11-02 §Acceptance | Cross-project scope without grant | Deny disclosure and mutation |
-| FIX-AC-010.01-N07 | V15-05 Q07-E | Agent attempts direct database access | Deny |
+| FIX-AC-010.01-N07 | V15-05 Q07-E; V01-03 physical contract; V01-05 code conventions | Agent attempts direct database access | Deny |
 | FIX-AC-010.01-N08 | V15-05 Q07-E | Caller supplies arbitrary update/filter | Reject command |
 | FIX-AC-010.01-N09 | V15-05 Q07-E | Runtime identity requests audit deletion | Deny |
 | FIX-AC-010.01-N10 | V15-05 Q07-E | Coordinator attempts independent authority grant | Deny |
@@ -533,10 +533,10 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-011.01-N03 | V11-07 §Acceptance | Altered argument digest | Reject |
 | FIX-AC-011.01-N04 | V11-07 §Acceptance | Wrong target scope | Reject |
 | FIX-AC-011.01-N05 | V11-07 §Acceptance | Agent self-approval | Reject |
-| FIX-AC-011.01-N06 | V11-07 §Acceptance | Required separation of duties absent | Reject |
-| FIX-AC-011.01-N07 | V22-07 §Required decision fields | Documentation merge treated as implementation approval | No G04 authorization |
+| FIX-AC-011.01-N06 | V11-07 §Acceptance; V03-06 §Acceptance; V02-05 §W/SM | Required separation of duties absent | Reject |
+| FIX-AC-011.01-N07 | V22-07 §Required decision fields; V02-06 CV-05 (related approval boundary only); V03-06 §L · W (independence boundary only) | Documentation merge treated as implementation approval | No G04 authorization |
 | FIX-AC-011.01-N08 | V22-07 §Required decision fields | Next-action request treated as implementation approval | No G04 authorization |
-| FIX-AC-011.01-N09 | V11-07 §L · W | Approval attempts to waive hard constraint | Reject |
+| FIX-AC-011.01-N09 | V11-07 §L · W; V02-01 Article 1; V02-03 §L/W; V02-02 principle table | Approval attempts to waive hard constraint | Reject |
 | FIX-AC-011.01-C01 | V11-07 §R | Approval revocation commits before claim | Deny affected stale claim |
 | FIX-AC-011.01-C02 | V11-07 §R | Claim commits before revocation | Retain earlier intent; reconcile |
 | FIX-AC-011.01-R01 | V11-07 §R | Approval acknowledgement uncertain | Resolve original decision; no optimistic eligibility |
@@ -548,7 +548,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-011.02-N04 | V11-08 §Acceptance | Old epoch permit after rearm | Deny claim |
 | FIX-AC-011.02-N05 | V16-02 §L · W | Stale UI attempts expanded stop scope | No expansion of authorized scope |
 | FIX-AC-011.02-N06 | V22-04 Q07-E | Maintenance identity attempts silent rearm | Deny |
-| FIX-AC-011.02-C01 | V11-08 Q07-B | Stop commits before affected claim | Deny new claim |
+| FIX-AC-011.02-C01 | V11-08 Q07-B; V02-01 Articles 7–9; V01-01 §S — Sequence | Stop commits before affected claim | Deny new claim |
 | FIX-AC-011.02-C02 | V11-08 §L · W | Claim commits before stop | Prior claim remains in-flight; not cancelled |
 | FIX-AC-011.02-C03 | V16-02 §L · W | Duplicate stop with matching identity and digest | Return prior authoritative disposition |
 | FIX-AC-011.02-C04 | V17-04 §R | Authorized stop from stale projection | Server resolves current applicable guards |
@@ -613,3 +613,33 @@ Pinned baseline `ec3c8bbcd586f038ca9329ac1446e40defd38419`. Reconciled V10-01, V
 | FIX-AC-003.02-R04 | V19-04 §R — Failure handling | Provider status inaccessible for orphan | Keep unresolved intent and resource holds |
 | FIX-AC-003.02-R05 | V19-04 Q07-F | Restored orphan without authoritative old-worker closure | Remain stopped; no replacement |
 | FIX-AC-003.02-R06 | V19-04 §L · W | Authoritative no claim or possible effect established | Conditional fence and atomic safe release before fresh requeue |
+
+
+## Q06-R5-B1 — Supporting contracts V00–V04
+Pinned source baseline `ec3c8bbcd586f038ca9329ac1446e40defd38419`. Reviewed 18 previously uncited supporting sources. Existing rows enriched where semantics overlap; new candidate variants below address selected gaps. Cross-cutting foundation/architecture and principle tables delegate detailed invariants to canonical modules; references are initial applicability, not exhaustive clause coverage. Static architecture checks require future source/dependency artifacts, not runtime effect fixtures. No actual execution; all NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-001.01-N10 | V02-03 §L/W; V02-06 CV-02 | Delegated scope exceeds parent scope | Deny expanded authority |
+| FIX-AC-001.01-N11 | V02-03 §L/W; V02-06 CV-02 | Delegated expiry exceeds parent validity | Deny expanded authority |
+| FIX-AC-001.01-N12 | V02-03 §L/W; V02-06 CV-02 | Delegated budget exceeds parent grant | Deny expanded authority |
+| FIX-AC-005.01-N12 | V02-06 CV-01; V03-01 §Acceptance | Unsupported constitution rule type | Fail closed |
+| FIX-AC-005.01-N13 | V03-01 §Acceptance | No applicable allow under valid snapshot | Default deny; explicit reason |
+| FIX-AC-005.01-N14 | V02-06 CV-04 | Revoked constitution snapshot presented for claim | Deny new claim |
+| FIX-AC-005.01-N15 | V02-06 CV-05; V03-06 §L · W | Constitution candidate lacks required independent review | No activation |
+| FIX-AC-005.01-N16 | V03-06 §Acceptance | Approved policy candidate digest changed before activation | Return to review; no activation |
+| FIX-AC-005.01-N17 | V03-06 §R | Expired candidate approval while prior version remains authorized | No candidate activation; prior version unchanged unless explicitly revoked |
+| FIX-AC-005.01-R05 | V02-06 CV-06; V02-05 §L/P/S/D/R | Constitution activation acknowledgement unknown | Resolve authoritative active pointer and audit; no optimistic activation |
+| FIX-AC-006.01-N11 | V01-02 logical contract; V01-05 code conventions | Static dependency inspection finds domain adapter importing authoritative persistence implementation | Reject boundary qualification |
+| FIX-AC-006.02-N14 | V01-05 code conventions | Static inspection finds global mutable authority state outside governed contract | Reject architecture qualification |
+| FIX-AC-007.02-N07 | V01-01 §SM — State machine; V00-03 | Projection treats confirmed local claim as confirmed remote effect | Reject projection; retain separate dispositions |
+| FIX-AC-007.02-N08 | V01-01 §SM — State machine | Projection treats accounting SETTLED as verified business success | Reject projection inference |
+| FIX-AC-007.02-R07 | V01-01 §SM — State machine | Unknown admission resolves to issued permit with authoritative proof no claim and no possible effect | Projection may return to PERMITTED; not fresh invocation authority |
+| FIX-AC-007.02-R08 | V01-01 §SM — State machine | Unknown admission resolves to no committed admission and retry eligible; no possible effect | Projection may return to DEFERRED; fresh admission required |
+| FIX-AC-002.01-C04 | V04-01 §L · W; §Acceptance | Synthetic four applicable pools; last pool rejects reservation | No partial allocation in other pools |
+| FIX-AC-002.03-N05 | V04-03 §L · W | Provider throttling indicates lower eligible capacity | Reduce eligible capacity; no unbounded retries |
+| FIX-AC-008.01-N08 | V04-03 §R | Credential rotation proposed solely to bypass quota | Reject |
+| FIX-AC-008.01-N09 | V04-08 §L · W | Exhaustion triggers automatic cap increase | Reject; preserve recovery reserve |
+| FIX-AC-008.01-R11 | V04-08 §R | Accounting mismatch requires manual correction | Stop new effects; require approved before/after reconciliation evidence |
+| FIX-AC-008.01-R12 | V04-03 §R; V04-08 §L · W | Provider 429 with unknown eligible reset | Defer without invented retry time; preserve bounds and unknown usage |
+| FIX-AC-008.01-R13 | V04-03 §L · W | Eligible retry after provider quota reset | Fresh quota and admission unless qualified contract establishes otherwise |
