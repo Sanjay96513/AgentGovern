@@ -27,3 +27,6 @@ Corrective design drafts AUD-01–04 prepared for review. AUD-05–06 remain ope
 
 ## Sequential audit completion update
 All 193 Markdown paths including 162 canonical technical documents have been retrieved across nine exact-baseline batches; final candidate revalidation and independent acceptance remain pending. ADR-009 is confirmed: DeepEval research only, no dependency. This is not an approval of remaining ADRs or implementation. Owner decision remains PENDING; G00 pending; G01–G06 closed. Next action is bounded documentary qualification only.
+
+## Fixed-baseline and residual correction update
+Limited source evidence complete for all 193 paths at eb045cdfceda3d36478c9347e26dfc4c5904b8b0. REV-01–12 corrective drafts applied, candidate verification and independent acceptance pending. No owner decision inferred from documentation merges. ADR-009 remains confirmed; other proposed decisions, license and implementation scope remain subject to explicit authorization. G00 pending; G01–G06 closed.
