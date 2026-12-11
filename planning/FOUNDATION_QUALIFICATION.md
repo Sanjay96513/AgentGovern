@@ -26,3 +26,6 @@ No implementation gate opened. Planned technical paths are not missing-link defe
 
 ## P01 baseline review
 PR #3 merged at 626c2f5dd21f2b0bf497b82544bb8b1e1752daf9. Six V00 documents reviewed and reconciled. Full baseline retrieval exceeded connector call limits. Exhaustive GFM link/anchor checks, Mermaid rendering, research verification and independent review remain NOT_RUN. Owner acceptance pending; no implementation gate opened.
+
+## P02 status
+PR #4 merged at 225d2a7686f64b48ebf500fda79d8e4b0816c520. V03–V08 drafts prepared while foundation qualification remains open. Exact contracts, cross-module atomic admission, dispatch fencing, evidence freshness, provider semantics, exhaustive GFM link/anchor checks, Mermaid rendering and independent review require qualification. No runtime cases executed. G04–G06 closed.
