@@ -29,3 +29,5 @@ P05: 22 V15–V17 persistence, API/integration and dashboard drafts prepared; pl
 P06: 20 V18–V20 observability, recovery and operations drafts prepared; independent operational qualification pending.
 
 P07: eight V21 research and experiment design drafts prepared. Upstream publication and repository located; exact source revision, reproduction and independent acceptance pending.
+
+P08: seven V22 qualification drafts prepared. Draft inventory complete; M06 acceptance and owner decision pending. P09 not authorized.
