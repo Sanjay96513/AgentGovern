@@ -19,7 +19,9 @@ flowchart TD
  A[Admission request] --> B{Atomic capacity check}
  B -->|Insufficient| C[Defer or deny]
  B -->|Sufficient| D[Hold reservation]
- D --> E[Gateway dispatch]
+ D --> Q{Fresh confirmed gateway claim}
+ Q -->|Denied or unknown| J[No invocation reconcile or safely release]
+ Q -->|Yes| E[Gateway dispatch]
  E --> F{Usage known}
  F -->|Yes| G[Settle once]
  F -->|No| H[Hold and reconcile]
