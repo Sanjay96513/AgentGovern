@@ -18,4 +18,4 @@ Status: proposed. IDs are planning identifiers, not execution permits.
 
 Each work package requires accountable owner, scope, dependencies, acceptance criteria, evidence and unresolved risks. No parallel work that violates dependencies. No module directory count is final until P00-04. See [roadmap](PROJECT_ROADMAP.md).
 
-P00-04–08 consolidated into one foundation PR; see [canonical inventory](DOCUMENTATION_MAP.md) and [qualification record](FOUNDATION_QUALIFICATION.md). V00 drafts included; later technical documents remain planned. Independent acceptance is pending.
+P00-04–08 consolidated into one foundation PR; see [canonical inventory](DOCUMENTATION_MAP.md) and [qualification record](FOUNDATION_QUALIFICATION.md). V00–V22 drafts have since been merged; all 162 canonical technical paths are present. Independent acceptance is pending. P09 remains unauthorized.
