@@ -9,7 +9,7 @@ Candidate topology: authenticated ingress, API, isolated gateway, private MongoD
 Proposed deployment boundary separates agent runtime, API, gateway and persistence; operations control plane never grants business execution authority. Owner authorizes exact change → operator checks preconditions → isolated verification → approved bounded change → observe and reconcile → explicit acceptance or containment. Change lifecycle PROPOSED/REVIEWED/AUTHORIZED/EXECUTING/VERIFIED/FAILED/ESCALATED is separate from task and permit state. Operations owns release/configuration manifests and runbooks; authoritative governance modules retain data and effect ownership. See [physical architecture](../V01-system-architecture/PHYSICAL_ARCHITECTURE.md), [transaction semantics](../V15-data-and-persistence/TRANSACTION_SEMANTICS.md), [recovery](../V19-recovery-and-resilience/RECOVERY_PROTOCOL.md), [retention](../V15-data-and-persistence/RETENTION_POLICY.md).
 
 ## R — Recovery
-On host/network loss fence unavailable gateway, stop new dispatch and recover isolated state; assess split-brain risk before failover.
+On host/network loss fence unavailable gateway, block new local claims via authoritative guards and recover isolated state; prior committed claims remain uncertain until reconciled. If fencing cannot be confirmed, do not enable replacement effectful workers; assess split-brain risk before failover.
 
 ## Acceptance
 Network policy, resource ceilings, disk exhaustion, failover and recovery qualification. NOT_RUN.
