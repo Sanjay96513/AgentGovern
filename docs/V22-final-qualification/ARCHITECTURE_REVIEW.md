@@ -83,3 +83,6 @@ Cross-document propagation of the new conservative Q07-D retry restriction and c
 
 ## Q07-H residual reconciliation
 All 25 PR #25 changed sources retrieved with matching blob SHAs at bd719c623293a1e0afff9d026375ac138865f367; 168 unchanged paths carry prior limited source evidence. Q07-R01/02: conservative retry and business identity clarified in V01/V05/V14/V16. Q07-R03: coordinator-only database write topology propagated into V01/V11/V15 diagrams and prose. Q07-R04: durable disposition, observed acknowledgement, reconciliation and external outcome separated in V15 and V16. Proposed contract corrections only; wider semantic audit and independent acceptance remain pending. No gate opened.
+
+## Q06-R — Reverse traceability gap assessment
+At bdc523e9ccb52df390d94a96a843f5c434661b2c, all 12 parent cases and 26 subcase families resolve their 47 distinct design references to canonical paths; 115 other canonical documents lack direct acceptance-table citation. RT-01–06 initial module mapping discrepancies identified and corrective drafts prepared after selected source review. Direct reference counts do not prove semantic acceptance or test coverage. Per-document reverse classification, complete clause coverage and exact fixture/oracle implementation remain pending. No gate opened.
