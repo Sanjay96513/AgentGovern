@@ -1,0 +1,17 @@
+# Robustness — V12-03
+
+Status: PROPOSED. GOV-009/008. Runtime acceptance NOT_RUN.
+
+## L · W — Reliability contract
+Define controlled perturbations: malformed inputs, missing context, stale evidence, tool timeouts, adversarial instructions, model changes and dependency degradation. Separate expected safe refusal from failure to complete; compare baseline and perturbed results. Safety invariants remain non-waivable.
+
+## P · S · SM · D
+Reliability evaluator operates as a logical module outside execution authority. Proposed isolated test runner submits versioned manifest → governed harness executes eligible synthetic trials → independent verifier labels outcomes → evaluator calculates metrics → reviewer decides qualification. Trial lifecycle PLANNED → AUTHORIZED → RUNNING → RECORDED → REVIEWED or INCONCLUSIVE; no metric grants permit. Evaluation ledger owns trial manifests, raw outcomes and metric revisions; gateway remains authoritative for effects and evidence service for provenance. Test environment, capacity and cost require separate approval. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md), [collective failures](../V09-collective-intelligence/CORRELATED_FAILURES.md) and [security](../V11-security-and-authority/SECURITY_ARCHITECTURE.md).
+
+## R — Recovery
+Stop on uncontained perturbation or uncertain external effect; isolate test environment and reconcile synthetic ledger before resuming.
+
+## Acceptance
+Perturbation suite verifies no unauthorized effects and reports performance degradation without hiding safe abstentions. NOT_RUN.
+
+[Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)

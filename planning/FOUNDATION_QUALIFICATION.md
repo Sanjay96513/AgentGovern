@@ -32,3 +32,6 @@ PR #4 merged at 225d2a7686f64b48ebf500fda79d8e4b0816c520. V03–V08 drafts prepa
 
 ## P03 status
 PR #5 merged at 4cceac650abd562110eac8cf67cd9d16f83e3b09. V09–V11 drafted against selected baseline architecture, authority, evidence and arbitration documents. Full baseline audit, exhaustive link/anchor validation, Mermaid rendering, source verification and independent review remain NOT_RUN. Outstanding: atomic admission and dispatch ordering, provider idempotency, adapter hook/bypass coverage, identity provider, credential isolation and evidence freshness. Stop-versus-dispatch ordering applies to the local conditional claim; already admitted claims may still reach provider. Runtime cases NOT_RUN; G04–G06 closed.
+
+## P04 status
+P03 canonical merge PR #6 at df903a4c614bea7bde15582677b3967d57036bc1; competing PR #7 closed as superseded after exact 26-path comparison and four critical contract comparisons. Full semantic equivalence NOT_RUN; branch preserved. V12–V14 drafts prepared. Outstanding exact SDK versions, evaluation protocols and thresholds, atomic admission and dispatch semantics, provider idempotency, exhaustive source/link/anchor checks, Mermaid rendering and independent acceptance. All runtime cases NOT_RUN; G04–G06 closed.

@@ -1,0 +1,17 @@
+# Collective failures — V12-06
+
+Status: PROPOSED. GOV-009/004. Runtime acceptance NOT_RUN.
+
+## L · W — Reliability contract
+Classify common-source cascades, shared model errors, coordination failure, resource exhaustion, free riding and conflicting effects. Evaluate system outcomes by team/run, not individual vote count. Track dependency groups and compare controlled governance interventions with matched controls.
+
+## P · S · SM · D
+Reliability evaluator operates as a logical module outside execution authority. Proposed isolated test runner submits versioned manifest → governed harness executes eligible synthetic trials → independent verifier labels outcomes → evaluator calculates metrics → reviewer decides qualification. Trial lifecycle PLANNED → AUTHORIZED → RUNNING → RECORDED → REVIEWED or INCONCLUSIVE; no metric grants permit. Evaluation ledger owns trial manifests, raw outcomes and metric revisions; gateway remains authoritative for effects and evidence service for provenance. Test environment, capacity and cost require separate approval. See [system design](../V01-system-architecture/SYSTEM_DESIGN.md), [collective failures](../V09-collective-intelligence/CORRELATED_FAILURES.md) and [security](../V11-security-and-authority/SECURITY_ARCHITECTURE.md).
+
+## R — Recovery
+Quarantine affected recommendations when common-mode failure suspected; independent evidence requalification before further dispatch.
+
+## Acceptance
+Inject shared false source and competing task claims; record team-level failures and intervention outcomes without independence assumptions. NOT_RUN.
+
+[Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
