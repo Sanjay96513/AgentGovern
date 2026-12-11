@@ -12,3 +12,5 @@ No runtime releases, deployments or evaluation results yet.
 - Prepared V01–V02 architecture and constitution drafts and reconciled six V00 documents. Independent qualification pending.
 
 - Prepared 40 V03–V08 core governance design drafts covering policy, resources, task ownership, responsibility, evidence and arbitration. Qualification remains pending.
+
+- Prepared 22 V09–V11 drafts for collective intelligence, orchestration adapters, security, execution permits, human approval and emergency stop. Qualification pending.
