@@ -34,3 +34,5 @@ sequenceDiagram
  end
 ```
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+Q07-C: invocation requires the original uninterrupted gateway attempt's fresh confirmed claim acknowledgement, consumed at most once, with qualified acknowledgement-age and claim-to-send limits. Persisted claim, duplicate response, lost acknowledgement or recovered checkpoint never restores invocation authority. If the attempt misses its send deadline, is interrupted or clock health is uncertain, prohibit send and reconcile the committed intent; no inference of no effect from elapsed time. Driver transaction retry is not provider retry. See [time and transaction contract](../V15-data-and-persistence/TRANSACTION_SEMANTICS.md). AC-001.01/.02 and AC-008.01 NOT_RUN.

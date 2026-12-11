@@ -15,3 +15,5 @@ Release unused capacity only after an atomic conditional transition that prevent
 Duplicate, concurrent, partial settlement and lost commit acknowledgement preserve accounting. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+Q07-D: distinguish verified usage from unresolved liability. Record partial measured usage monotonically with stable component/settlement operation IDs and avoid double counting; retain sufficient unresolved exposure and exclusion holds, never treating partial observation as terminal settlement. Release unused only with conditional fencing and authoritative safe disposition. Terminal no-effect may still consume resources; account actual usage. Unknown settlement acknowledgement requires original operation reconciliation before replacement or release. Under initial conservative profile no replacement reservation/claim is permitted for unresolved business effect; any future atomic exposure-transfer continuity design requires separate approval and proof. See [uncertain execution](../V19-recovery-and-resilience/UNCERTAIN_EXECUTION.md). AC-002.02/.03 and AC-007.01 NOT_RUN.

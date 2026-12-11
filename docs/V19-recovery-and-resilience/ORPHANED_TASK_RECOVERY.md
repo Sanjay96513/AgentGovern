@@ -15,3 +15,5 @@ Stale worker cannot regain ownership; if provider status inaccessible keep unres
 Late worker, lease expiry and lost claim acknowledgement do not create duplicate ownership or execution. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+Q07-F: a restored orphan is not proof of a dead original worker or absent claim. Establish authoritative closure and qualified independent generation bounds, then fence old ownership without releasing unresolved holds. Reconstruct prior business effect and attempt identities, reconcile local/remote/settlement disposition and prove no delayed original send before any eligible fresh admission under Q07-D. Missing history or unavailable independent bounds keeps affected scope stopped; recovery role never authorizes business invocation. AC-003.02, AC-008.02 NOT_RUN.

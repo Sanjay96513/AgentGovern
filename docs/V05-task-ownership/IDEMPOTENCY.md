@@ -15,3 +15,8 @@ Unknown outcome retains key and blocks replay until reconciliation or proven saf
 Duplicate requests, mismatched digest and crash after dispatch do not cause unsafe repeated effects. NOT_RUN.
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Q07-D — Identity separation and retention
+Distinguish stable business_effect_id (one logical intended effect), scoped command operation_id (one logical local command), dispatch_attempt_id and gateway generation (one claim/send opportunity), and provider_idempotency_key (provider namespace-specific deduplication identity). A new local command or attempt does not imply a new business effect or provider key. Bind each identity to canonical digest, capability/version, target/account namespace and authoritative scope. Provider key derivation uses approved canonical encoding; never trust arbitrary agent keys or reuse a key across incompatible digests or namespaces. Store actual provider key and correlation reference with durable intent; reconcile by authoritative mapping rather than regenerated guesses.
+
+Retention covers unresolved exposure and delayed delivery, not just configured TTL. Preserve key/digest tombstone and required evidence under approved retention/privacy policy; where provider retention or delayed-delivery bound is unknown, no retry based on idempotency alone. Terminal result lookup returns prior compatible disposition without invocation. No new key, new fence or new attempt bypasses unresolved business intent. See [provider contract](../V16-api-and-integration/PROVIDER_ADAPTERS.md) and [uncertain execution](../V19-recovery-and-resilience/UNCERTAIN_EXECUTION.md). AC-001.02, AC-007.01, AC-012.02 NOT_RUN.
