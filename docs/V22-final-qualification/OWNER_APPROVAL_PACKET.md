@@ -19,3 +19,6 @@ Owner decision record: PENDING. G04–G06 remain closed. No implementation, inst
 See [readiness](IMPLEMENTATION_READINESS.md), [integrity](DOCUMENTATION_INTEGRITY.md), [canonical gates](../../planning/IMPLEMENTATION_GATES.md).
 
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Current documentary evidence update
+Merged baseline `8657f6d1208b44fe07ada4589e969f94c6e9a332` inventory verified. All drafts present; partial source scan only. Decision remains PENDING. Owner may approve further documentary correction and qualification; this is not implementation approval. No gate opened.
