@@ -25,3 +25,5 @@ P03: 22 V09–V11 technical drafts prepared. M04 remains pending reliability/har
 P04: 24 V12–V14 reliability, evaluation and harness drafts prepared. M04 independent acceptance pending; no execution authorized.
 
 P05: 22 V15–V17 persistence, API/integration and dashboard drafts prepared; platform qualification remains pending.
+
+P06: 20 V18–V20 observability, recovery and operations drafts prepared; independent operational qualification pending.
