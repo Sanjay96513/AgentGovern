@@ -38,3 +38,6 @@ P03 canonical merge PR #6 at df903a4c614bea7bde15582677b3967d57036bc1; competing
 
 ## P05 status
 PR #8 merged at 34f762c791f81f00f0eb1997c4e08530357a4925. V15–V17 drafts prepared. Transaction design proposes shared authority guards for stop/dispatch and invalidation ordering, conditional admission and settlement, and explicit unknown-commit reconciliation. Exact guard coverage, MongoDB topology/driver semantics, schemas/indexes, provider and MCP contracts, UI dependencies and end-to-end verification remain open. Full source audit, exhaustive GFM links/anchors, Mermaid rendering and independent acceptance remain NOT_RUN. All runtime cases NOT_RUN; G04–G06 closed.
+
+## P06 status
+PR #9 merged at f24404acc2240819ab3fa98636e7756defb88f66. V18–V20 drafts prepared against selected V11/V14/V15 contracts. Proposed mandatory transactional audit separated from optional telemetry; recovery retains unknown exposure, and restoration requires post-snapshot external-effect reconciliation and old-worker fencing. Exact backup consistency, recovery authority, provider outcome semantics, RPO/RTO, infrastructure sizing, telemetry dependencies and CI/CD qualification remain open. Full source audit, exhaustive GFM links/anchors, Mermaid rendering and independent acceptance remain NOT_RUN. All runtime cases NOT_RUN; G04–G06 closed.
