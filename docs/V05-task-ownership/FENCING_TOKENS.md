@@ -9,7 +9,7 @@ Monotonic generation per task; every mutation and dispatch checks tenant, owner 
 Coordination service owns durable task record, lease and generation; scheduler requests transitions; gateway validates current fence and permit before effect. Conditional writes and scoped indexes required. Canonical topology and request lifecycle: [system design](../V01-system-architecture/SYSTEM_DESIGN.md); budget coupling: [resource reservation](../V04-resource-governance/RESOURCE_RESERVATION.md). Task and execution-permit states are distinct.
 
 ## R
-Stale fence returns denial; already sent requests require outcome reconciliation independent of current ownership.
+Stale fence denies new local claims; previously committed claims, including those not yet sent, require outcome reconciliation independent of current ownership. Fence invalidation and claim use the same task guard per V15-04.
 
 ## Acceptance
 Late worker cannot update local state or start new dispatch; in-flight external effect tracked. NOT_RUN.
