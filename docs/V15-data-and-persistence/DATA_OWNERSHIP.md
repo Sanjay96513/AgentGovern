@@ -28,3 +28,15 @@ Unauthorized cross-module write, tenant crossover and stale projection tests. NO
 | Resume | Explicit owner authorization and reconciled current scope | Automatic rearm or prior permit reuse |
 | Reconcile | Separately scoped recovery principal, read-only provider query and authorized settlement | New business invocation from recovery |
 Every command binds authenticated caller, scope, command kind, operation identity, digest and relevant revisions; transaction coordinator only executes approved mutation sets. Actual MongoDB collection permissions and service isolation require Q07-E qualification; logical authorization is not a database enforcement proof. See [guard matrix](TRANSACTION_SEMANTICS.md). All tests NOT_RUN.
+
+## Q07-E — Proposed persistence privilege model
+| Runtime identity | Database permission profile |
+|---|---|
+| Agent, browser, orchestration, external adapter | No database access |
+| Governance API and logical owners | No direct authoritative mutation; approved scoped coordinator commands and authorized read interface |
+| Isolated gateway and recovery workload | No direct database writes or unrestricted reads; scoped claim, outcome and recovery commands |
+| Transaction coordinator | Explicit collection-level find/insert/update permissions needed by approved command matrix; no broad admin role, arbitrary delete, DDL, user/role administration or provider credential |
+| Audit/projection workload | Scoped redacted export through approved read interface; separate projection-store write role if adopted; no authoritative history update/delete |
+| Maintenance/backup/restore | Separate disabled-by-default or separately activated identities with approved task-specific privileges; never routine runtime execution |
+
+The coordinator validates command identity, scope, exact collection/field mutation set, expected versions, guard keys and stable digest before executing conditional writes. Deny arbitrary filter, aggregation, update operator, collection or script supplied by caller. MongoDB collection-level privileges alone do not enforce tenant/document/field predicates; application-level scoped command enforcement is mandatory, and coordinator compromise remains an explicit residual risk. Required audit events are inserted atomically; routine runtime credentials must not update/delete audit history. Separate administrative migration and retention operations, with bounded approval, audit, unresolved-record preservation and independent review. Exact role action/resource list, collection schema and driver behavior must be qualified against pinned versions; no roles created. AC-001.03, AC-002.02, AC-006.02, AC-010.01 NOT_RUN.
