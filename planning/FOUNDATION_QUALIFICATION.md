@@ -23,3 +23,6 @@ Status: documentary drafts prepared; independent qualification pending. Baseline
 | Runtime/security/reliability qualification | NOT_RUN |
 
 No implementation gate opened. Planned technical paths are not missing-link defects; they are not authored as hyperlinks. License remains proposed. Foundation completion means preparation, not independent acceptance. See [decision packet](FOUNDATION_OWNER_DECISION.md).
+
+## P01 baseline review
+PR #3 merged at 626c2f5dd21f2b0bf497b82544bb8b1e1752daf9. Six V00 documents reviewed and reconciled. Full baseline retrieval exceeded connector call limits. Exhaustive GFM link/anchor checks, Mermaid rendering, research verification and independent review remain NOT_RUN. Owner acceptance pending; no implementation gate opened.
