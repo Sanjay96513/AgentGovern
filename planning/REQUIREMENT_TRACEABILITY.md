@@ -103,3 +103,33 @@ GOV suffix column preserves declared source requirements; AC associations includ
 | V08-05 | S | 005/011 | 005.01;011.01;008.01 | Scoped escalation and expired response denial |
 
 Batch disposition: 10 direct and 30 supporting. Candidate coverage gaps requiring explicit fixture variants or subcase disposition: policy schema/activation/retirement; shared quota and rollover, compute containment and reserve fairness; DAG eligibility and responsibility rotation/closure; evidence confidentiality and confidence calibration; deadlock victim selection, exclusion-key migration and escalation transport failure. Existing subcases are candidate parents, not evidence these variants are covered. Independent review pending; 103 documents remain.
+
+### Batch R2-C — V09–V11 (22 additional; 81/162 cumulative)
+GOV suffix preserves declared source requirements; AC suffix includes proposed cross-requirement support, not demonstrated coverage. All NOT_RUN.
+
+| Canonical ID | Class (RT-) | GOV suffix | AC suffix / evidence relation | Rationale |
+|---|---|---|---|---|
+| V09-01 | S | 004/009 | 004.01/.02;009.01 | Qualified sealed round and recommendation not authority |
+| V09-02 | D | 004/009 | 004;004.01/.02;001.03;009.01 | Explicit quorum and threshold; material late evidence invalidates guards |
+| V09-03 | S | 004 | 004.01/.02;001.03 | Versioned weighting, normalization and correlated lineage; expiry guards |
+| V09-04 | S | 004/009 | 004.01/.02;001.03;005.01;009.01 | Recommendation eligibility is distinct from authorization; stale recommendation denied |
+| V09-05 | S | 009 | 009.01/.02;004.01 | Common-mode versus independent perturbations and joint failure denominators |
+| V09-06 | D | 004/009 | 004;004.01;009.01 | Material dissent disposition, preserved minority evidence and scoped access |
+| V10-01 | D | 006/003/008 | 006;006.01/.02;003.01/.02;008.01;011.02 | Neutral scheduling, bounded DAG and separate fresh dispatch claim; cancellation ordering |
+| V10-02 | S | 006/010 | 006.01/.02;010.01;001.03;003.02 | Registry lifecycle, suspension guard and no self-grant |
+| V10-03 | S | 006/003 | 006.01;003.01/.02;002.02;005.01 | Eligible routing, deterministic tie-break and reservation reconciliation |
+| V10-04 | S | 006/008 | 006.01/.02;008.01;003.01 | Bounded workflow loops, predecessor output and checkpoint recovery |
+| V10-05 | S | 006/010 | 006.01/.02;010.01;007.02 | Scoped messaging, spoofed assignment, dedupe and sequence integrity |
+| V10-06 | D | 006/001 | 006;006.01/.02;001.01/.02;011.02 | Strands pinned hook qualification, nested bypass and cancellation |
+| V10-07 | D | 006/001/008 | 006;006.01/.02;001.02;008.01 | LangGraph interrupt/resume, checkpoint not authority and no replay |
+| V10-08 | S | 006/002/010 | 006.01/.02;002.03;010.01;008.01 | Approved model routing, bounded token/compute and no unauthorized provider fallback |
+| V11-01 | S | 001/010/011 | 001.01/.02/.03;010.01;011.02;006.02 | Trust zones, coordinator-only writes, egress and compromised TCB residual risks |
+| V11-02 | D | 001/010 | 010;010.01/.02;001.03;011.01 | Actor/workload identity, delegation and membership guards; session invalidation |
+| V11-03 | S | 001/011 | 001.01/.03;011.01 | Default deny, intersected delegation and guard-ordered invalidation |
+| V11-04 | D | 001/010 | 010;010.01;001.01/.03 | Typed capability grants, bounded wildcard, target and version |
+| V11-05 | D | 001/010/008 | 001;001.01/.02;006.02;010.01;008.01 | Fresh gateway claim, credential isolation, hidden retry and recovery boundary |
+| V11-06 | D | 001/002/003/011 | 001;001.01/.02;001.03;002.02;003.01;007.01;011.02 | Permit binding, exclusive time bounds, fresh ack and canonical terminal settlement |
+| V11-07 | D | 011/001 | 011;011.01;001.03 | Exact approval scope, independent review and revocation ordering |
+| V11-08 | D | 001/008/011 | 011;011.02;001.03;008.02 | Shared epoch stop ordering, unknown acknowledgement and explicit rearm |
+
+Batch disposition: 11 direct and 11 supporting. Candidate fixture gaps: explicit quorum versus threshold including abstention/missing roles, weighting-version and common-mode faults, sealed round supersession and sensitive dissent; registry suspension/route race, bounded graph loop/depth/fan-out, forged or out-of-order messaging, exact SDK hook coverage and model streaming/remote fallback; trusted workload/actor separation, target/wildcard drift, secret canary and egress bypass, recovery credential separation, permit transition/settlement and time boundaries, ancestor/shared stop ordering and unknown rearm. Q07 GF-01–12 and SEC-01–08 design proposals require exact negative cases and qualified contracts; no mechanism or test result inferred. Independent review pending; 81 canonical documents remain.
