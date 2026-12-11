@@ -4,7 +4,7 @@ Candidate references, not dependency approvals. Source versions, publication met
 
 - [Political economy](ANTHROPIC_POLITICAL_ECONOMY.md)
 - [Agent reliability](AI_AGENT_RELIABILITY.md)
-- [Evaluation](DEEPEVAL.md)
+- [Evaluation ideas — DeepEval, research only](DEEPEVAL.md)
 - [Harness engineering](AGENT_HARNESS_ENGINEERING.md)
 - [Architectural references](ARCHITECTURAL_REFERENCES.md)
 

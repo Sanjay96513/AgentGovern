@@ -1,17 +1,17 @@
-# DeepEval integration — V13-02
+# Evaluation design inspiration — V13-02
 
-Status: PROPOSED. GOV-009. Runtime acceptance NOT_RUN.
+Status: PROPOSED design; ADR-009 CONFIRMED excludes DeepEval as a dependency. Canonical historical filename retained for stable paths and IDs; no integration implied. GOV-009 / AC-009. Runtime acceptance NOT_RUN.
 
-## L · W — Evaluation contract
-Candidate adapter for model and agent-output evaluation. Map framework case and metric results to neutral case ID, input/expected output, observed output, evidence, score, evaluator identity/version and rationale. Deterministic policy, concurrency and recovery invariants require separate tests. Exact SDK APIs, versions, judge calibration, privacy and license require qualification; no dependency installed.
+## L · W
+AgentGovern-owned evaluation contracts: case ID, versioned input/expected behavior, observed output, oracle evidence, evaluator identity/version, metric ID, score where applicable, reason and disposition. Use general research ideas, not SDK interfaces. Deterministic invariants and authoritative outcome verification are separate from optional model-assisted qualitative scoring.
 
 ## P · S · SM · D
-Evaluation service and isolated runner are proposed logical boundaries, not provisioned infrastructure. Reviewer approves versioned manifest → runner executes bounded fixture → oracle records authoritative observations → evaluator emits case result → independent review. Case states PLANNED, AUTHORIZED, RUNNING, PASS/FAIL/INCONCLUSIVE, REVIEWED; results do not authorize production. Dataset owner controls fixture versions; evaluation ledger owns immutable result revisions; gateway/ledger oracle owns effect observations. See [reliability metrics](../V12-agent-reliability/RELIABILITY_METRICS.md), [execution permits](../V11-security-and-authority/EXECUTION_PERMITS.md), [system design](../V01-system-architecture/SYSTEM_DESIGN.md).
+Custom evaluator and isolated runner are proposed logical components. No DeepEval package, SDK, adapter, service or API compatibility requirement. Use approved Pytest/Playwright candidates for deterministic and interface tests; native evaluation records remain framework-neutral. Follow [evaluation lifecycle](EVALS_AI_AGENTS.md); dataset and evaluation ledger own fixtures/results, gateway and provider oracle own effect evidence.
 
-## R — Recovery
-Timeout, malformed judge result or unavailable external judge marks case inconclusive; enforce separate approved evaluation token budget.
+## R
+Unavailable evaluator, invalid result or uncertain outcome cannot pass. Preserve raw observations, enforce bounded evaluator resources and require approved rerun.
 
 ## Acceptance
-Synthetic adapter contract, missing score, judge disagreement and hard-invariant veto tests. No actual DeepEval execution. NOT_RUN.
+Native case schema, deterministic hard-invariant veto, missing score and judge disagreement tests; dependency manifest and import review must confirm absence of DeepEval including transitive dependencies. NOT_RUN.
 
-[Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+[Research reference](../../references/DEEPEVAL.md) · [Decision log](../../planning/DECISION_LOG.md) · [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)

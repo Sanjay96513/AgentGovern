@@ -32,3 +32,5 @@ AUD-05 batch 03 retrieved 19/19 foundation sources; eight corrective drafts appl
 AUD-05 batch 04 retrieved all 40 V03–V08 sources; 12 corrective drafts applied. Sequential coverage 90/193 across exact baselines. Full GFM/anchor/render qualification, changed-source revalidation, guard/exclusion semantics and independent acceptance pending. G00 pending; G01–G06 closed.
 
 AUD-05 batch 05 retrieved all 22 V09–V11 sources; 15 corrective drafts applied. Sequential coverage 112/193 across exact baselines. Full GFM/anchor/render qualification, PR #7 full equivalence assessment, changed-source revalidation, exact guard and exclusion semantics, and independent acceptance remain pending. G00 pending; G01–G06 closed.
+
+AUD-05 batch 06 retrieved 24/24 V12–V14 sources; sequential coverage 136/193. ADR-009 excludes DeepEval from dependencies including transitive dependencies; verify all remaining source references and future dependency manifests before admission. Custom evaluation contracts proposed, not implemented. Changed-source revalidation, full GFM/anchor/render checks and independent acceptance pending. G00 pending; G01–G06 closed.
