@@ -279,3 +279,7 @@ Pinned merged baseline ca1e9dc35668234d32b0e37d88f54a6f7a7ee269 (PR #29). Candid
 
 ## Q06-R4-A — Authority and resource candidate variants
 Baseline 98a63c1a90fd64ebd8493a4726677de8d78ea924 (PR #30). V22-01 candidate fc77077479763c4d7302630963e8042d8e8b4f5f records 105 distinct proposed variants across 24 groups and six subcases (GOV-001/002). Source-section locators and expected observations documented; exact clause offsets, GF mutation subtype/scope permutations, individually approved fixture schemas and oracle qualification remain pending. 80 groups and 20 subcases remain for initial decomposition. All NOT_RUN; independent acceptance pending; G00 pending; G01–G06 closed. No implementation authorization.
+
+
+## Q06-R4-B — Ownership, evidence and conflict candidate variants
+Pinned source baseline 98a63c1a90fd64ebd8493a4726677de8d78ea924. V22-01 candidate 675f51813c5527d565956edb6f0349e435539263 adds 103 proposed variants across 24 groups and six subcases (GOV-003–005). Combined R4-A/B register verified: 208 unique fixture IDs, 48 distinct groups, 12 subcases, zero malformed fixture rows. Source-section locators and expected observations are proposed, not independently accepted clause coverage. Restore high-water and delayed provider delivery variants, exact GF mutation subtype/scope permutations, executable schemas and oracle/driver/time/provider qualification remain pending. 56 groups and 14 subcases remain for initial decomposition. All NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
