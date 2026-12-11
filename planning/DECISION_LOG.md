@@ -12,5 +12,6 @@ Decision status: CONFIRMED means explicit owner direction; PROPOSED requires rev
 | ADR-006 | L/P/W/S/SM/D/R design views | PROPOSED | Consistent review; justify omissions |
 | ADR-007 | Deterministic tool-boundary enforcement | PROPOSED | Prompt compliance alone insufficient |
 | ADR-008 | Exact version and deployment topology selection | DEFERRED | Qualification and feasibility needed |
+| ADR-009 | DeepEval research inspiration only; no dependency or SDK adapter | CONFIRMED | Explicit owner direction 2026-12-11; AgentGovern owns neutral evaluation contracts |
 
 Changes require rationale, alternatives, impact, affected requirements, owner and evidence. No proposed decision is an implementation permit. See [license](../LICENSE.md).
