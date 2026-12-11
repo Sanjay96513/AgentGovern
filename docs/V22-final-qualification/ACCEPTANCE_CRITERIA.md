@@ -96,3 +96,117 @@ Pinned documentary baseline `ca1e9dc35668234d32b0e37d88f54a6f7a7ee269`. These ar
 
 ### Variant identity and admission
 For each row reserve logical groups `FIX-AC-<suffix>-P`, `-N`, `-C`, `-R`; concrete variant IDs append a stable numeric suffix after individual perturbations are enumerated. Bind TEST/ORACLE/EVID IDs per existing artifact contract. 26 families × 4 groups = 104 candidate groups, not 104 individually qualified fixtures. Each concrete variant must bind canonical document ID, exact clause/section, GOV/AC, expected durable disposition, acknowledgement, reconciliation and external effect independently where relevant, exact source/configuration/fixture versions, controlled ordering/seed, scope, oracle, limits and reviewer. Record applicability and justification for any omitted case; no silent omissions. Hard failures remain FAIL. No runtime files, dependency installation, infrastructure or tests authorized. ADR-009 research only; G00 pending; G01–G06 closed.
+
+
+## Q06-R4-A — Concrete candidate variants: GOV-001 and GOV-002
+Baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Each row is a separately addressable proposed fixture, with a source-section locator and expected observable outcome. Unless overridden, preconditions are isolated synthetic scope, authorized fixture runner, matching current revisions, qualified contracts, stable operation identity, no live credentials, and no existing effect. Vary only the named input; for races enforce both stated linearization orders using barriers, not sleeps. All values are synthetic, not production limits. For GF cases instantiate only applicable eligibility mutations per the source guard family; individual mutation subtypes and scope permutations still require expansion. Use parent R3 oracle plus exact command/claim/invocation/usage evidence, and V15-04 Q07-H disposition axes. TEST/ORACLE/EVID IDs inherit the FIX suffix. All NOT_RUN; exact source-clause offsets, concrete fixture schemas, resource ceilings, driver/time/provider qualification and independent review remain pending.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-001.01-P01 | V11-06 §Q07-C; V15-04 §Q07-C / Conservative admission and claim proof | Valid permit, current dependencies; L≥start and U+B_commit<expiry | Commit one eligible claim |
+| FIX-AC-001.01-N01 | V11-06 §Q07-C | Permit absent | No new claim |
+| FIX-AC-001.01-N02 | V11-06 §Q07-C | Permit expired | No new claim |
+| FIX-AC-001.01-N03 | V11-06 §Q07-C | Permit revoked | No new claim |
+| FIX-AC-001.01-N04 | V11-06 §Q07-C | Digest altered | No new claim |
+| FIX-AC-001.01-N05 | V11-06 §Q07-C | Wrong scope | No new claim |
+| FIX-AC-001.01-N06 | V15-04 §Q07-C / Conservative admission and claim proof | Clock unqualified | No new claim |
+| FIX-AC-001.01-N07 | V15-04 §Q07-C / Conservative admission and claim proof | L below start | No new claim |
+| FIX-AC-001.01-N08 | V15-04 §Q07-C / Conservative admission and claim proof | No qualified commit bound or atomic expiry mechanism | No new claim |
+| FIX-AC-001.01-N09 | V15-04 §Q07-C / Conservative admission and claim proof | Stale time sample | No new claim |
+| FIX-AC-001.01-C01 | V15-04 §Q07-C / Conservative admission and claim proof | U+B_commit equals expiry | Deny exclusive upper boundary |
+| FIX-AC-001.01-C02 | V15-04 §Q07-C / Conservative admission and claim proof | U+B_commit greater than expiry | Deny |
+| FIX-AC-001.01-C03 | V15-04 §Q07-B / Command dispositions and serialization | Invalidation commits before claim | Deny new claim |
+| FIX-AC-001.01-C04 | V15-04 §Q07-B / Command dispositions and serialization | Claim commits before invalidation | Retain earlier claim; reconcile |
+| FIX-AC-001.01-C05 | V15-04 §Q07-C / Conservative admission and claim proof | Definitely aborted attempt retries with now-invalid time | Deny; renew proof |
+| FIX-AC-001.01-R01 | V15-04 §Q07-C / Conservative admission and claim proof | Time source unavailable | Deny new claim; retain earlier claims |
+| FIX-AC-001.01-R02 | V15-04 §Q07-C / Conservative admission and claim proof | Clock steps backwards or fails over without qualification | Deny new claim |
+| FIX-AC-001.01-R03 | V15-04 §Q07-C / Conservative admission and claim proof | Process restart without fresh clock proof | Deny new claim |
+| FIX-AC-001.01-R04 | V15-04 §Q07-C / Conservative admission and claim proof | Prolonged commit exceeds qualified proof envelope | No authorization from unqualified proof; reconcile actual disposition |
+| FIX-AC-001.02-P01 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Original uninterrupted attempt, fresh acknowledgement and valid send age | At most one assigned invocation |
+| FIX-AC-001.02-N01 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Duplicate claim response | No additional send |
+| FIX-AC-001.02-N02 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Recovered persisted claim | No send |
+| FIX-AC-001.02-N03 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Wrong attempt identity | No send |
+| FIX-AC-001.02-N04 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Acknowledgement age exceeds qualified limit | No send; reconcile |
+| FIX-AC-001.02-N05 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Claim-to-send deadline missed | No send; reconcile |
+| FIX-AC-001.02-N06 | V11-06 §Q07-D | Attempt to transition settled permit back to claimed | Reject transition |
+| FIX-AC-001.02-C01 | V15-04 §Q07-B / Command dispositions and serialization | Two concurrent consumers of same permit | At most one fresh claim; loser cannot invoke |
+| FIX-AC-001.02-C02 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Duplicate result delivered before original attempt consumes authority | Duplicate grants no authority; original at most once |
+| FIX-AC-001.02-R01 | V15-04 §Q07-H; V15-04 §Q07-C / Acknowledgement and invocation boundary | Commit acknowledgement lost; authoritative record later found | COMMITTED with historical UNKNOWN_ACK; no send from recovery |
+| FIX-AC-001.02-R02 | V15-04 §Q07-H; V15-04 §Q07-C / Acknowledgement and invocation boundary | Commit acknowledgement lost; definitive abort later proven | ABORTED; no send from old attempt |
+| FIX-AC-001.02-R03 | V15-04 §Q07-C / Acknowledgement and invocation boundary; V14-06 §Q07-C final paragraph | Crash after claim before send | Recovered process cannot send; reconcile |
+| FIX-AC-001.02-R04 | V15-04 §Q07-C / Acknowledgement and invocation boundary; V14-06 §Q07-C final paragraph | Crash after send before outcome | Hold unresolved effect; no replacement |
+| FIX-AC-001.02-R05 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Transport hidden retry requested | No unauthorized extra send |
+| FIX-AC-001.03-P01 | V15-04 §Q07-B guard matrix | Current complete guard set and matching revisions | Eligible subject to all other predicates |
+| FIX-AC-001.03-P02 | V15-04 §Q07-B guard matrix | Compatible admission changes write sequence only | No false eligibility invalidation |
+| FIX-AC-001.03-N01 | V15-04 §Q07-B guard matrix | Stale required identity revision | Deny claim |
+| FIX-AC-001.03-N02 | V15-04 §Q07-B guard matrix | Stale required policy revision | Deny claim |
+| FIX-AC-001.03-N03 | V15-04 §Q07-B guard matrix | Stale required capability revision | Deny claim |
+| FIX-AC-001.03-N04 | V15-04 §Q07-B guard matrix | Stale required evidence revision | Deny claim |
+| FIX-AC-001.03-N05 | V15-04 §Q07-B guard matrix | Stale required recommendation revision | Deny claim |
+| FIX-AC-001.03-N06 | V15-04 §Q07-B guard matrix | Stale required approval revision | Deny claim |
+| FIX-AC-001.03-N07 | V15-04 §Q07-B guard matrix | Stale required config revision | Deny claim |
+| FIX-AC-001.03-N08 | V15-04 §Q07-B guard matrix | Required guard absent | Deny |
+| FIX-AC-001.03-N09 | V15-04 §Q07-B guard matrix | New dependency absent from bound set | Deny until fresh admission |
+| FIX-AC-001.03-N10 | V15-04 §Q07-B guard matrix | Caller supplies incorrect scope membership | Deny or derive authoritative scope; no bypass |
+| FIX-AC-001.03-C01 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-01 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C02 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-01 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C03 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-02 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C04 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-02 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C05 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-03 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C06 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-03 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C07 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-04 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C08 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-04 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C09 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-05 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C10 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-05 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C11 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-06 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C12 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-06 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C13 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-07 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C14 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-07 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C15 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-08 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C16 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-08 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C17 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-09 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C18 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-09 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C19 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-10 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C20 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-10 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C21 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-11 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C22 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-11 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-C23 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-12 applicable invalidation commits first | Subsequent stale claim denied |
+| FIX-AC-001.03-C24 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-12 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims |
+| FIX-AC-001.03-R01 | V15-04 §Q07-B / Command dispositions and serialization; V15-04 §Q07-H | Invalidation commit acknowledgement unknown | Resolve original operation; no optimistic eligibility |
+| FIX-AC-001.03-R02 | V15-04 §Q07-B guard matrix | Membership/key migration cannot establish common write boundary | Affected scope stays stopped pending reconciliation |
+| FIX-AC-002.01-P01 | V04-02 §L · W; V15-04 §Q07-B / Command dispositions and serialization | Every pool has sufficient capacity, typed units match | Atomically reserve all pools |
+| FIX-AC-002.01-N01 | V04-02 §L · W | Parent insufficient though child has spare capacity | No reservation |
+| FIX-AC-002.01-N02 | V04-02 §L · W | Child insufficient though parent has spare capacity | No reservation |
+| FIX-AC-002.01-N03 | V04-02 §L · W | Resource units mismatch | No reservation |
+| FIX-AC-002.01-N04 | V04-07 §Acceptance | Unauthorized emergency reserve borrowing | No reservation |
+| FIX-AC-002.01-N05 | V04-06 §R and Q07-D | Duplicate logical operation with mismatched digest | Deny |
+| FIX-AC-002.01-C01 | V04-02 §L · W; V15-04 §Q07-B / Command dispositions and serialization | Synthetic shared cap 10 units, two requests of 6, zero used/reserved | At most one admitted; no partial allocation |
+| FIX-AC-002.01-C02 | V04-02 §L · W | Window rollover while old exposure unresolved | Carry liabilities; no erased exposure |
+| FIX-AC-002.01-C03 | V04-06 §R and Q07-D | Concurrent matching duplicate admission | One compatible reservation result |
+| FIX-AC-002.01-R01 | V04-06 §R and Q07-D; V15-04 §Q07-B / Command dispositions and serialization | Reservation committed but acknowledgement lost | Lookup original; no duplicate reserve |
+| FIX-AC-002.01-R02 | V04-02 §L · W | Counter mismatch after restart | Freeze affected new reservations; reconcile |
+| FIX-AC-002.02-P01 | V04-06 §R and Q07-D | Authoritative no claim or possible send; conditional fence | Release unused reservation once |
+| FIX-AC-002.02-P02 | V04-06 §R and Q07-D | Terminal verified usage and safe disposition | Settle measured usage once; release proven safe remainder |
+| FIX-AC-002.02-N01 | V04-06 §R and Q07-D | Unresolved remote effect | Retain applicable holds |
+| FIX-AC-002.02-N02 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Wrong operation identity | No unauthorized settlement |
+| FIX-AC-002.02-N03 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Stale expected revision | No mutation |
+| FIX-AC-002.02-N04 | V04-06 §R and Q07-D | TTL elapsed without no-effect proof | No release |
+| FIX-AC-002.02-C01 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Release commits before competing claim | Claim denied |
+| FIX-AC-002.02-C02 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Claim commits before competing release | No premature release |
+| FIX-AC-002.02-C03 | V04-06 §R and Q07-D | Duplicate matching settlement | No double accounting |
+| FIX-AC-002.02-C04 | V15-04 §Q07-B guard matrix | Conflicting exclusion hold while effect unresolved | No replacement hold owner |
+| FIX-AC-002.02-R01 | V04-06 §R and Q07-D | Partial verified usage with unknown remainder | Record known usage once; retain unresolved liability |
+| FIX-AC-002.02-R02 | V04-06 §R and Q07-D; V15-04 §Q07-H | Settlement acknowledgement unknown | Resolve original settlement before release |
+| FIX-AC-002.02-R03 | V04-06 §R and Q07-D | Restart with unresolved reservation | Preserve liability and exclusion |
+| FIX-AC-002.02-R04 | V04-06 §R and Q07-D | Terminal no effect but measured usage nonzero | Account actual usage; release only safe remainder |
+| FIX-AC-002.03-P01 | V04-04 §L · W and R | Qualified enforceable bound including input/output | Admit only within all applicable limits |
+| FIX-AC-002.03-N01 | V04-04 §L · W and R | Estimate only | Deny required hard-bound admission |
+| FIX-AC-002.03-N02 | V04-04 §L · W and R | Missing qualified bound | Deny |
+| FIX-AC-002.03-N03 | V04-02 §L · W; V04-04 §L · W and R | Tokens supplied as cost units | Deny |
+| FIX-AC-002.03-N04 | V04-06 §R and Q07-D; V04-04 §L · W and R | Observed usage exceeds reserved amount | Record full measured overrun; block affected admission and escalate |
+| FIX-AC-002.03-C01 | V15-04 §Q07-B guard matrix; V04-06 §R and Q07-D | Overrun guard mutation commits before subsequent admission | Block affected admission |
+| FIX-AC-002.03-C02 | V15-04 §Q07-B guard matrix; V04-06 §R and Q07-D | Admission commits before overrun mutation | Preserve committed obligations; block later affected admission |
+| FIX-AC-002.03-R01 | V04-04 §L · W and R | Provider usage unavailable after streaming interruption | Hold conservative exposure; reconcile |
+| FIX-AC-002.03-R02 | V04-05 §R | Orphaned compute worker cannot be proven fenced | Mark unknown; do not reuse affected capacity |
+
+Batch: 105 proposed variants across 24 groups and six subcases. Group decomposition is initial, not proof of exhaustive clause coverage. No runtime admission or gate change.
