@@ -49,3 +49,26 @@ sequenceDiagram
  end
 ```
 [Traceability](../../planning/REQUIREMENT_TRACEABILITY.md) · [Gates](../../planning/IMPLEMENTATION_GATES.md)
+
+## Q07-B — Proposed guard coverage and mutation contract
+These are logical guard-family identifiers, not deployed schemas. All applicable rows are mandatory; no finite list waives a newly discovered eligibility predicate. Admission and claim derive a server-side dependency set from authenticated scope, current policy, capability and task; bind canonical keys and eligibility revisions in the permit. Recompute the set at claim, compare it with the bound set, and reject missing, additional or changed dependencies until fresh admission. Every relevant guard must receive a real conditional write in the same transaction, not a no-op update or snapshot read. Separate monotonic eligibility revision (changed on invalidation) from contention/write sequence (changed on every successful serialization touch); ordinary compatible admissions do not invalidate each other's permits. Never use counter wraparound or TTL to reset identity.
+
+| Family | Invalidating mutation | Logical authority | Required common write boundary | Acceptance subcases |
+|---|---|---|---|---|
+| G01 | Scope membership, parent scope, stop/resume | Authority | SCOPE_EPOCH at every applicable scope | AC-001.03, AC-010.01, AC-011.02 |
+| G02 | Principal suspension, delegation or credential revocation | Identity/authority | PRINCIPAL at identity scope; SCOPE_EPOCH for bulk change | AC-001.03, AC-010.01 |
+| G03 | Constitution or policy activation/retirement | Policy authority | POLICY_ACTIVE at each applicable policy scope | AC-001.03, AC-005.01 |
+| G04 | Capability grant, descriptor, provider/config revision or retirement | Capability authority | CAPABILITY and applicable SCOPE_EPOCH | AC-001.03, AC-006.02 |
+| G05 | Approval decision, revocation or supersession | Approval authority | APPROVAL for required decision or obligation | AC-001.03, AC-011.01 |
+| G06 | Evidence qualification, contradiction, supersession | Evidence authority | EVIDENCE for required obligation/version family | AC-001.03, AC-004.02 |
+| G07 | Recommendation invalidation or material late evidence | Collective authority | RECOMMENDATION for required recommendation family; evidence mutation must fence dependent recommendations or shared scope atomically | AC-004.02 |
+| G08 | Task reassignment, cancellation, fence/lease mutation | Coordination | TASK_FENCE for task; applicable SCOPE_EPOCH for bulk cancellation | AC-003.01, AC-003.02 |
+| G09 | Budget limit/window/membership change, overrun or suspension | Resource authority | BUDGET_POLICY and actual budget counter at canonical pool scope | AC-002.01, AC-002.03 |
+| G10 | Reservation release, settlement or permit revocation | Resource/permit authority through scoped command | RESERVATION and PERMIT records with conditional state writes | AC-001.02, AC-002.02 |
+| G11 | Exclusion contract change, hold acquisition/release | Conflict authority and scoped coordinator | EXCLUSION_POLICY and canonical exclusion hold records | AC-005.02, AC-012.02 |
+| G12 | Required breaker/config/clock eligibility change | Authorized operations/authority | EXECUTION_ENV at affected provider/capability/scope; qualified time predicate separately | AC-008.01, AC-001.01 |
+
+Scope hierarchy and membership are themselves guarded; derive parent/shared scope set using authoritative membership, not caller input. Changes to dependency membership or key derivation serialize with the old and new affected keys or a common ancestor guard touched by every affected admission/claim. If complete coverage cannot be established, stop the affected scope before migration and keep it stopped until old claims, holds and revisions reconcile. Missing/unknown guard, clock, scope or predicate fails closed. Time passage alone is not a guard mutation; Q07-C must qualify expiry at claim boundary. No live implementation admitted.
+
+### Command dispositions and serialization
+Admission: validate authority and all capacity pools, acquire exclusion holds, issue permit and reservation in one conditional transaction. Claim: recheck all applicable predicates, ownership and freshness, transition permit once and insert unique intent plus operation/audit. Invalidation: authorized owner writes authoritative revision plus common guard(s), operation/audit atomically. Release unused: conditional fence against claim plus authoritative proof no committed claim or possible effect. Settlement: verified outcome, stable operation identity, measured usage and safe hold release; unknown exposure stays held. Stop/resume: use scope guard and monotonic epoch, stop does not cancel prior claims; resume requires explicit owner authority and reconciled scope. Every command uses a deterministic canonical key order and scoped idempotency digest. Conflict/changed revision denies or defers and requires fresh evaluation; ambiguous commit prohibits invocation and release until authoritative lookup; duplicate matching operation returns prior disposition, never fresh invocation authority. No provider invocation inside transaction or driver retry callback. Required audit failure prevents new claim. Exact MongoDB role, clock and driver qualification remain open.
