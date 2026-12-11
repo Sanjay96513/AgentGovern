@@ -200,3 +200,6 @@ Status: proposed canonical inventory. 23 modules; 162 technical documents; V00�
 ## Foundation navigation
 
 [Standards](DOCUMENTATION_STANDARDS.md) · [Traceability](REQUIREMENT_TRACEABILITY.md) · [Gates](IMPLEMENTATION_GATES.md) · [Qualification](FOUNDATION_QUALIFICATION.md)
+
+## Q06-R reverse mapping rule
+Initial requirements in the module order are navigation aids, not an exhaustive union of per-document obligations. Canonical IDs and paths remain stable. Every document requires reviewed reverse classification and applicable GOV/AC references or a justified documentary/research/evidence disposition. Direct acceptance-table reference and semantic support are distinct. See [reverse assessment](REQUIREMENT_TRACEABILITY.md). At baseline bdc523e9ccb52df390d94a96a843f5c434661b2c, 47/162 canonical documents directly referenced by V22-01 parent/subcase tables; 115 require reverse disposition. No runtime coverage inferred.
