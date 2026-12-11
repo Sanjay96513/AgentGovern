@@ -47,3 +47,21 @@ Exact baseline `ad36d43edfc17f8aec11f32770b0266bde6bdb5b`, nontruncated tree `0f
 
 ## AUD-05 batch 08 — operational engineering
 Exact baseline `3f1861b0acee4291ef66370a0713a65919a7be49`, nontruncated tree `dbbba44df3d0287cba7b221e5fb3334053f4eee9`, 193 blobs. V18 7 sources/42 simple relative links/1 Mermaid fence; V19 6/36/2; V20 7/42/2. All 20 blob SHAs match; 120 simple relative links, zero missing targets, zero anchor-bearing links detected; five Mermaid fences identified, zero rendered. Sequential batches 01–08 cover 178 distinct paths across exact baselines; 15 remaining. Nineteen corrective source drafts require candidate revalidation. Full GFM parsing, inbound graph, anchors, rendering and independent acceptance remain NOT_RUN.
+
+## AUD-05 batch 09 — research and qualification
+Exact baseline `2d6f202aed009eee64a8fd6efbc7f5ce18055f4e`, nontruncated tree `e5fe6b67aa5c93ffd32988e070eac1d501c450e8`, 193 blobs. V21 8 sources/48 simple relative links/2 Mermaid fences; V22 7/31/1. All 15 blob SHAs match; 79 simple relative links, zero missing targets, zero anchor-bearing links detected; three Mermaid fences identified, zero rendered.
+
+## Sequential audit consolidation (historical observations, not one final baseline)
+| Batch | Sources | Simple relative links | Mermaid fences |
+|---|---:|---:|---:|
+| 01–02 | 31 | 52 | 2 |
+| 03 | 19 | 62 | 16 |
+| 04 | 40 | 176 | 6 |
+| 05 | 22 | 134 | 7 |
+| 06 | 24 | 128 | 4 |
+| 07 | 22 | 132 | 4 |
+| 08 | 20 | 120 | 5 |
+| 09 | 15 | 79 | 3 |
+| Total | 193 | 883 | 47 |
+
+Zero missing simple relative targets across these observations; no anchor-bearing links detected by limited scanner; zero Mermaid blocks rendered. Prior overlapping 20-source audit excluded from totals. Sequential source retrieval COMPLETE, not exhaustive final-baseline qualification. Compare each batch tree against final merged tree, carry forward only identical blobs, re-read changed sources; use full CommonMark/GFM parser and exact anchor/inbound graph on final baseline, render all current Mermaid blocks, audit ADR-009 occurrences and exact GOV/AC traceability. External source verification and PR #7 equivalence remain separate. Independent acceptance NOT_RUN. No G00–G06 gate change.
