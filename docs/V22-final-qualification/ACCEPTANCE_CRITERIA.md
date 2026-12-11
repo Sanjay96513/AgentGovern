@@ -210,3 +210,115 @@ Baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Each row is a separately ad
 | FIX-AC-002.03-R02 | V04-05 §R | Orphaned compute worker cannot be proven fenced | Mark unknown; do not reuse affected capacity |
 
 Batch: 105 proposed variants across 24 groups and six subcases. Group decomposition is initial, not proof of exhaustive clause coverage. No runtime admission or gate change.
+
+
+## Q06-R4-B — Concrete candidate variants: GOV-003 through GOV-005
+Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A common synthetic preconditions, evidence/disposition axes and artifact-ID contract. Each ordered race is a distinct fixture; synthetic quorum/threshold values are illustrative policy inputs, not adopted thresholds. Parent R3 oracles apply with task/fence/claim and invocation records for GOV-003; source lineage, sealed round, evidence revision, dissent and guard records for GOV-004; policy pointer, reason, arbitration/exclusion and operation records for GOV-005. Exact reason codes, executable schemas, clock and provider contracts and independent review remain unqualified. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-003.01-P01 | V05-03 §L · W | Eligible task at expected version, absent safe lease | Assign one current owner and increment fence |
+| FIX-AC-003.01-P02 | V05-04 §L · W; Q07-C | Current principal and fence, qualified proof through renewal commit | Renew within task deadline and maximum extension |
+| FIX-AC-003.01-N01 | V05-03 §L · W | Wrong tenant/project/task scope | No claim or mutation |
+| FIX-AC-003.01-N02 | V05-05 §L · W | Stale fence presented for mutation | Deny mutation |
+| FIX-AC-003.01-N03 | V05-05 §R | Stale fence presented for new local dispatch | Deny claim |
+| FIX-AC-003.01-N04 | V05-04 Q07-C | Unqualified clock during renewal | Deny renewal |
+| FIX-AC-003.01-N05 | V05-04 Q07-C | Clock uncertainty does not prove expiry | No reassignment based on uncertain expiry |
+| FIX-AC-003.01-N06 | V05-04 §L · W | Renewal exceeds maximum extension or task deadline | Deny renewal |
+| FIX-AC-003.01-N07 | V05-03 §L · W | Expected task version mismatched | No claim |
+| FIX-AC-003.01-N08 | V05-04 §L · W | Wrong principal attempts renewal | Deny |
+| FIX-AC-003.01-C01 | V05-03 §Acceptance | Two eligible workers claim same task/version concurrently | At most one current owner; one generation advance |
+| FIX-AC-003.01-C02 | V05-04 Q07-C | Renewal commits before qualified expiry/reassignment | Reassignment revalidates current lease; no simultaneous owners |
+| FIX-AC-003.01-C03 | V05-04 Q07-C; V05-05 §R | Qualified reassignment commits before old renewal | Old renewal and subsequent claims denied |
+| FIX-AC-003.01-C04 | V05-05 §R | Fence invalidation commits before old dispatch claim | Deny new claim |
+| FIX-AC-003.01-C05 | V05-05 §R | Old dispatch claim commits before fence invalidation | Prior claim remains in-flight; no cancellation inferred |
+| FIX-AC-003.01-C06 | V05-03 §L · W | Ownership claim coupled with failed resource admission | No dispatchable partial state |
+| FIX-AC-003.01-R01 | V05-03 §R | Claim acknowledgement lost after commit | Resolve same operation; no double claim |
+| FIX-AC-003.01-R02 | V05-03 §R; §Acceptance | Definitive claim transaction abort | No owner inferred; retry only after fresh eligibility |
+| FIX-AC-003.01-R03 | V05-04 §R | Delayed heartbeat following worker loss | No stale authority restored |
+| FIX-AC-003.01-R04 | V05-05 §R | Restart with unresolved old dispatch | Preserve original intent; reconcile without new stale claim |
+| FIX-AC-003.02-P01 | V06-05 §L · W; §R; V05-05 §R | Eligible fallback, original generation fenced and definitive safe prior dispatch disposition | Preserve obligation ID; new generation; fresh admission before effect |
+| FIX-AC-003.02-N01 | V06-05 §L · W | Prior effect unknown | Assign recovery only; no fallback invocation |
+| FIX-AC-003.02-N02 | V06-05 §L · W | Fallback candidate lacks eligibility | No new assignment or invocation |
+| FIX-AC-003.02-N03 | V06-05 §L · W | Original owner presents stale generation | Deny new mutation/claim |
+| FIX-AC-003.02-N04 | V06-05 §L · W | Configured fallback attempts action as simultaneous second owner | Deny |
+| FIX-AC-003.02-N05 | V06-05 §R | Recovery owner attempts business invocation | Deny invocation |
+| FIX-AC-003.02-C01 | V05-05 §R; V06-05 §L · W | Fallback fencing commits before late original claim | Reject stale original claim |
+| FIX-AC-003.02-C02 | V05-05 §R; V06-05 §L · W | Original claim commits before fallback fencing | Retain in-flight effect; no unsafe fallback |
+| FIX-AC-003.02-C03 | V05-03 §Acceptance; V06-05 §L · W | Two fallback candidates race for same obligation | At most one current owner; preserve obligation identity |
+| FIX-AC-003.02-R01 | V06-05 §R | Orphan following send with lost outcome | Recovery owner reconciles original; no replay |
+| FIX-AC-003.02-R02 | V05-05 §R; V06-05 §R | Orphan after claim before confirmed send | Unresolved intent retained; no invocation from recovered claim |
+| FIX-AC-003.02-R03 | V06-05 §R | No eligible recovery/fallback candidate | Keep unsafe execution blocked; escalate per obligation workflow |
+| FIX-AC-004.01-P01 | V09-02 §L · W; V09-06 §L · W; V07-03 §L · W | Distinct eligible principals, sufficient independent source groups, explicit quorum/threshold met, material dissent disposed | Qualified recommendation only; no dispatch authority |
+| FIX-AC-004.01-N01 | V07-03 §L · W | Three agents quote same source | One correlated source group; no inflated independent count |
+| FIX-AC-004.01-N02 | V09-02 §Acceptance | Duplicate principal submissions | Do not inflate quorum |
+| FIX-AC-004.01-N03 | V09-02 §Acceptance | Required role missing despite numerical majority | Block qualification |
+| FIX-AC-004.01-N04 | V07-03 §L · W | Shared origin hidden behind transformed citations | Group by actual provenance; do not treat digest as truth |
+| FIX-AC-004.01-N05 | V09-06 §Acceptance | Unresolved material dissent | Block required qualification; preserve dissent |
+| FIX-AC-004.01-N06 | V09-02 §L · W | No explicit policy-defined threshold | No default majority qualification |
+| FIX-AC-004.01-N07 | V07-07 §L · W | Unauthorized producer or invalid digest | Reject evidence |
+| FIX-AC-004.01-N08 | V07-07 §Acceptance | Cross-tenant evidence reference | Cannot satisfy required gate |
+| FIX-AC-004.01-C01 | V09-02 §L · W | Permute equivalent sealed input submissions under identical policy | Equivalent qualification disposition; no order-dependent authority |
+| FIX-AC-004.01-C02 | V09-02 §L · W | Synthetic policy quorum=3, threshold=3 affirmative, only two eligible submissions | Quorum not met |
+| FIX-AC-004.01-C03 | V09-02 §L · W | Same synthetic policy, three eligible submissions but two affirmative | Quorum met; threshold not met |
+| FIX-AC-004.01-C04 | V09-02 §L · W | Same synthetic policy, three eligible independent affirmative submissions | Threshold met subject to all required obligations |
+| FIX-AC-004.01-C05 | V09-02 §L · W | Abstention versus missing submission | Record distinct dispositions per explicit policy |
+| FIX-AC-004.01-C06 | V09-02 §R | Conflicting duplicate revisions for same principal and round | Quarantine conflicting revisions |
+| FIX-AC-004.01-R01 | V09-02 §R | Late nonmaterial submission after sealing | Preserve sealed round; new round for late submission |
+| FIX-AC-004.01-R02 | V07-03 §R | Source inaccessible after observation | Retain historical reference; mark unverified and requalify |
+| FIX-AC-004.01-R03 | V09-06 §R | Round superseded with minority report | Preserve dissent and scoped access |
+| FIX-AC-004.01-R04 | V09-06 §Acceptance | Unsupported dissent encountered | Label unsupported; do not silently delete |
+| FIX-AC-004.02-P01 | V07-07 §L · W; §R | Current scoped qualified evidence, matching revision and qualified freshness | Evidence obligation eligible; other claim predicates still required |
+| FIX-AC-004.02-N01 | V07-07 §R | Required evidence expired | Deny new affected claim |
+| FIX-AC-004.02-N02 | V07-07 §L · W; V09-06 §Acceptance | Unresolved material contradiction | No required qualification |
+| FIX-AC-004.02-N03 | V09-02 §R | Recommendation invalidated by material late evidence | Deny new affected stale claim |
+| FIX-AC-004.02-N04 | V07-07 §Acceptance | Evidence tampered | Reject required evidence |
+| FIX-AC-004.02-N05 | V07-07 §R | Validator state unknown | Block affected required execution |
+| FIX-AC-004.02-C01 | V09-02 §R; V07-07 §R | Material evidence invalidation commits before claim | Deny affected stale claim; historical round retained |
+| FIX-AC-004.02-C02 | V09-02 §R; V07-07 §R | Claim commits before material invalidation | Prior claim in-flight; block subsequent stale claims |
+| FIX-AC-004.02-C03 | V07-07 §R | Evidence expires at exclusive claim boundary | Require qualified freshness; deny expired claim |
+| FIX-AC-004.02-R01 | V07-07 §R | Source/version change with revalidation failure | No eligibility from stale evidence |
+| FIX-AC-004.02-R02 | V09-02 §R; V07-07 §R | Supersession/invalidation acknowledgement unresolved | No optimistic eligibility; reconcile authoritative revision |
+| FIX-AC-004.02-R03 | V09-02 §R | Restart after material late submission | Retain sealed history; establish new round and required invalidation |
+| FIX-AC-005.01-P01 | V03-04 §L · W; V08-02 §L · W | Compatible valid obligations, explicit authority hierarchy | Deterministic intersection and eligible disposition; normal admission still required |
+| FIX-AC-005.01-P02 | V08-02 §L · W | Policy-permitted equivalent candidates tied | Stable selection and fresh admission |
+| FIX-AC-005.01-N01 | V03-02 §Acceptance | Malformed predicate | Reject schema |
+| FIX-AC-005.01-N02 | V03-02 §L · W | Unknown operator | Reject schema |
+| FIX-AC-005.01-N03 | V03-02 §L · W | Arbitrary executable expression | Reject schema |
+| FIX-AC-005.01-N04 | V03-02 §Acceptance | Duplicate policy ID/version | Reject |
+| FIX-AC-005.01-N05 | V03-02 §Acceptance | Invalid validity interval | Reject |
+| FIX-AC-005.01-N06 | V03-02 §Acceptance | Cross-tenant target | Reject |
+| FIX-AC-005.01-N07 | V03-05 §L · W; §R | Unknown overlap with possible safety conflict | Block activation; no conflict-free certification |
+| FIX-AC-005.01-N08 | V03-04 §L · W | Higher deny conflicts with lower allow | Deny |
+| FIX-AC-005.01-N09 | V03-04 §R | Conflicting units or missing context | Explicit reason and no dispatch |
+| FIX-AC-005.01-N10 | V03-07 §Acceptance | Retire last applicable allow | Default deny; preserve history |
+| FIX-AC-005.01-N11 | V08-02 §R | Selected candidate stale before dispatch | Invalidate selection and recompute |
+| FIX-AC-005.01-C01 | V03-04 §Acceptance | Permute same valid conflicting policy set | Identical disposition |
+| FIX-AC-005.01-C02 | V08-02 §Acceptance | Permute same arbitration inputs and snapshot | Equivalent deterministic result |
+| FIX-AC-005.01-C03 | V03-03 §Acceptance | Two authorized activations race same expected active pointer | One CAS winner |
+| FIX-AC-005.01-C04 | V03-03 §L · W | Invalidating activation commits before old claim | Deny incompatible old claim |
+| FIX-AC-005.01-C05 | V03-03 §L · W | Old claim commits before invalidating activation | Retain earlier claim; reconcile |
+| FIX-AC-005.01-C06 | V03-07 §L · W | Retirement commits before affected new claim | Deny retired-policy claim |
+| FIX-AC-005.01-R01 | V03-03 §R | Unknown activation commit acknowledgement | Resolve authoritative pointer and audit; no silent rollback |
+| FIX-AC-005.01-R02 | V03-02 §R | Incompatible policy reload after restart | Quarantine; retain last verified only if authorized |
+| FIX-AC-005.01-R03 | V03-07 §R | Rollback requested after retirement | Require new approved activation |
+| FIX-AC-005.01-R04 | V08-02 §R | Arbiter unavailable during recovery | No authority to create effects |
+| FIX-AC-005.02-P01 | V08-01 Q07-B | Distinct qualified canonical keys with all required holds available | Acquire applicable holds atomically; eligibility subject to other predicates |
+| FIX-AC-005.02-N01 | V08-01 Q07-B | Unqualified conflict key derivation | Block affected incompatible execution |
+| FIX-AC-005.02-N02 | V08-01 Q07-B | Caller-supplied scope differs from authoritative shared scope | Derive authoritative key or deny; no bypass |
+| FIX-AC-005.02-N03 | V08-01 Q07-B | Stale exclusion contract version | No affected stale claim |
+| FIX-AC-005.02-N04 | V08-01 §L · W | Arbitration recommendation presented without hold | No dispatch authority |
+| FIX-AC-005.02-N05 | V08-03 §L · W | Deadlock victim has uncertain exposure | Do not release hold to break cycle |
+| FIX-AC-005.02-C01 | V08-01 Q07-B | Two projects compete on same approved shared canonical conflict key | At most one hold owner |
+| FIX-AC-005.02-C02 | V08-01 Q07-B | Multi-key requests with reversed input order | Canonical order; all-or-none acquisition |
+| FIX-AC-005.02-C03 | V08-01 Q07-B | Old/new key migration with shared guard and old request commits first | Preserve hold; migration reconciles prior ownership |
+| FIX-AC-005.02-C04 | V08-01 Q07-B | Key migration commits before old-version request | Deny affected stale claim |
+| FIX-AC-005.02-C05 | V08-03 §R | Victim abort/fence commits before competing claim | No new victim claim; release only proven safe holds |
+| FIX-AC-005.02-C06 | V08-03 §R | Victim claim commits before attempted abort | Preserve unresolved exposure; no unsafe release |
+| FIX-AC-005.02-C07 | V08-03 §Acceptance | Wait-for graph changes after cycle detection | Revalidate stale snapshot before victim action |
+| FIX-AC-005.02-R01 | V08-01 §R; Q07-B | Crash with unknown external effect and held exclusion | Retain hold; no elapsed-time release |
+| FIX-AC-005.02-R02 | V08-01 Q07-B | Migration lacks common write boundary | Contain affected scope until reconciled |
+| FIX-AC-005.02-R03 | V08-03 §R | Deadlock cycle cannot be safely resolved | Escalate and retain uncertain holds |
+| FIX-AC-005.02-R04 | V08-03 §R | Recovery proves safe abort and requeues victim | Normal fresh admission required |
+
+Batch: 103 candidate variants across 24 groups and six subcases. Cross-family restore high-water, delayed provider delivery and exact GF mutation subtype/scope expansion remain mandatory follow-up; no exhaustive clause claim or runtime authorization.
