@@ -2167,3 +2167,118 @@ Pinned candidate baseline `23846dce632dd52c96aefb877f10794d9cec8984`. Source blo
 | AP-P074 | V19-05 | Q07-D | reopen only separately authorized new evidence | 007.01-R06,007.01-N08 | G | Separate no new evidence and no grant; no business invocation |
 
 Totals: 74 proposed predicate rows; 35 mapped documentary candidates, 39 explicit binding gaps. A G row may require multiple independently varied fields; do not treat it as a single executed negative case. Preserve all 908 fixtures, prior RQ-02 applicability and seven conditional reuse candidates. Exact schema, runtime oracle, dependency and independent review remain unqualified; no gate opened. RQ-01/RQ-02 OPEN.
+
+
+## RQ-01-C3.2 — Security and authority atomic-predicate register
+Pinned candidate baseline `45a1adbf2e4c9e7d9b17d0cb3cd63f8894d8e9c0`. Source blobs: V11-01 `df8ebc61892dace4312fae3cd0820c87efbb4512`; V11-02 `98100c5e1470ba32f094ae4735d9b03b315061db`; V11-03 `9a89f100ad6ddcef6d574ee26dd1fe931bd0d450`; V11-04 `2ab4359e04a17a138c5786755cfe5c35fd2c7b6b`; V11-05 `690daf142607de86ae211d2a57000ce0f90e2c49`; V11-07 `169f05714bd77dd77be4007eda492720ea59f9d3`; V11-08 `b28bfcfe86791bfc6631a06c9a97f2e378c57a53`. M denotes aligned documentary candidate mapping, G incomplete/broad binding or qualification gap, not runtime PASS. Section/predicate locators, not exhaustive line-level coverage. All tests NOT_RUN; no live probing, credential access or infrastructure changes.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-S001 | V11-01 | L · W | Authenticate every trust boundary | 010.01-P01,010.01-N31 | G | Independently reject unauthenticated ingress, coordinator, gateway and recovery commands |
+| AP-S002 | V11-01 | L · W | Default deny and nonwaivable constraints | 011.01-N09,006.02-N11 | M | No owner or model override of hard invariant |
+| AP-S003 | V11-01 | Q07-E | Untrusted runtime cannot access provider credentials | 006.02-N06,006.02-N19 | M | Synthetic canary and secret access oracle |
+| AP-S004 | V11-01 | Q07-E | Untrusted runtime cannot access database credentials | 010.01-N07,006.02-N02 | G | Separate credential disclosure from connection and write denial |
+| AP-S005 | V11-01 | Q07-E | Untrusted runtime has no unrestricted network path | 006.02-N01,006.02-N17 | M | Complete isolated egress oracle |
+| AP-S006 | V11-01 | Q07-E | API reaches only approved coordinator and identity services | 010.01-N35,006.02-N17 | G | Explicit per-workload allowed/denied destination matrix |
+| AP-S007 | V11-01 | Q07-E | Coordinator alone holds narrow runtime write privileges | 010.01-P02,010.01-N27,010.01-N28 | G | Enumerate exact collection/action grants; no broad role |
+| AP-S008 | V11-01 | Q07-E | Gateway cannot directly mutate authoritative DB | 010.01-N27 | M | Denied direct write and unchanged ledger |
+| AP-S009 | V11-01 | Q07-E | Recovery credential enforces read-only provider access | 006.02-N18,006.02-R04 | M | Disable if indistinguishable write capability |
+| AP-S010 | V11-01 | Q07-E | Audit projection cannot authorize or mutate history | 010.01-N09,010.01-N37 | M | Separate attempted grants and history mutation |
+| AP-S011 | V11-01 | Q07-E | Database has no public or agent-facing ingress | 010.01-N07 | G | Distinct public, agent and gateway source identities |
+| AP-S012 | V11-01 | Q07-E | DNS/IP changes and private destinations remain constrained | 006.02-N26,006.02-N17 | G | Separate address classes and re-resolution at send |
+| AP-S013 | V11-01 | Q07-E | Untrusted host header/proxy/redirect cannot change destination | 006.02-N27,006.02-N05 | M | Independent transport observations |
+| AP-S014 | V11-01 | Q07-E | Subprocess, management and metadata paths denied | 006.02-N04,006.02-N28 | G | Separate isolated synthetic endpoint classes |
+| AP-S015 | V11-01 | Q07-E | Nested requests separately governed | 006.02-N03,006.02-P02 | M | Outer grant cannot authorize nested action |
+| AP-S016 | V11-01 | Q07-E/R | Suspected compromise isolates, fences and independently revokes access | 011.02-R04,011.02-R08 | G | Separate isolation, guard write, revocation proof and held exposure |
+| AP-S017 | V11-01 | Q07-E | TCB compromise is residual risk | 011.02-R04 | G | No client-denial fixture proves compromised coordinator or gateway containment |
+| AP-S018 | V11-02 | L · W | Registry binds authenticated principal, scope, role and delegation | 010.01-P01,010.01-N01,010.01-N06 | G | Independently mutate identity, role, tenant, project and grant references |
+| AP-S019 | V11-02 | Q07-E | Workload authentication separate from original actor | 010.01-N31,010.01-N05 | M | Reject verified service with unverified actor |
+| AP-S020 | V11-02 | Q07-E | Credential issuer verified | 010.01-N02 | M | Actual issuer validation |
+| AP-S021 | V11-02 | Q07-E | Credential audience verified | 010.01-N03 | M | Actual audience validation |
+| AP-S022 | V11-02 | Q07-E | Credential expiry verified | 010.01-N04 | M | Qualified time required |
+| AP-S023 | V11-02 | Q07-E | Credential revocation checked | 010.01-C02,010.01-R02 | G | Explicit revocation-before-claim variant and actual shared guard |
+| AP-S024 | V11-02 | Q07-E | Delegation chain and command kind verified | 001.01-N10,010.01-N38 | G | Per-link chain validity and independently wrong command |
+| AP-S025 | V11-02 | Q07-E | Downstream binding includes actor/workload/task/attempt/digest/op | 010.01-N26,001.02-N03,001.01-N04 | G | Individually substitute each identity or request field |
+| AP-S026 | V11-02 | Q07-E | Scope derived server-side, not forwarded header | 010.01-N05,010.01-N06 | G | Separate self-asserted role and tenant from actor header |
+| AP-S027 | V11-02 | Q07-E | Shared membership and action grant both required | 010.01-C03,010.01-N39 | M | Independent missing membership/action cases |
+| AP-S028 | V11-02 | Q07-E | Distinct workload and environment credentials | 010.01-N32,010.01-N33 | M | No shared admin credential |
+| AP-S029 | V11-02 | Q07-E | No model-context forwarding or long-lived bearer reuse | 010.01-N11,010.01-R02 | G | Separate forwarding and lifetime/reuse criteria; protocol pending |
+| AP-S030 | V11-02 | Q07-E | Human authority does not grant direct effect | 010.01-N34,011.01-N06 | M | Separate owner/reviewer scope and independence |
+| AP-S031 | V11-02 | Q07-E | Agent may submit intent/read projection only within grant | 006.02-N01,006.02-N02,006.02-N06 | G | Positive scoped intent/read and independent permit-issuance denial |
+| AP-S032 | V11-02 | Q07-E | API evaluates and requests scoped command only | 010.01-N35,010.01-N08 | M | No raw secret or arbitrary mutation |
+| AP-S033 | V11-02 | Q07-E | Coordinator cannot invent grant or invoke provider | 010.01-N10,010.01-N08 | G | Separate coordinator effect denial |
+| AP-S034 | V11-02 | Q07-E | Gateway execution restricted to assigned claim/outcome | 010.01-N36,010.01-N27,001.02-N02 | M | No policy activation, direct DB or replay |
+| AP-S035 | V11-02 | Q07-E | Recovery identity cannot create business effect | 010.01-N12 | M | Read-only query separately authorized |
+| AP-S036 | V11-02 | Q07-E | Operator cannot assume routine authority or silently rearm | 010.01-N38,011.02-N06 | M | Bounded maintenance distinct |
+| AP-S037 | V11-02 | Q07-E/R | Rotation invalidates sessions and fences affected claims | 010.01-R02,006.02-C03,006.02-C04 | M | Preserve earlier claims and reconcile |
+| AP-S038 | V11-02 | R | Unavailable identity authority denies privileged operation | 010.01-R01 | M | No stale cached grant fallback |
+| AP-S039 | V11-02 | Q07-E | Mutual encrypted authentication and short-lived identity | 010.01-N32 | G | Exact protocol, version, certificate and lifetime qualification pending |
+| AP-S040 | V11-03 | L · W | Evaluate authenticated principal and authority chain | 010.01-P01,010.01-N31 | G | Explicit chain verification and no lower override |
+| AP-S041 | V11-03 | L · W | Constitution and policy both current | 001.03-C05,001.03-C06 | G | Distinct snapshot revisions and mutation subtypes |
+| AP-S042 | V11-03 | L · W | Capability and canonical target authorized | 010.01-N15,010.01-N16 | M | Reject unknown action and disallowed target |
+| AP-S043 | V11-03 | L · W | Task intent, context and evidence digests current | 001.01-N04,004.02-C07 | G | Separate three digest dependencies and required freshness |
+| AP-S044 | V11-03 | L · W | Lease/fence, budget and approval obligations satisfied | 001.01-N13,001.01-N14,011.01-N01 | G | Each mandatory predicate isolated; positive intersection |
+| AP-S045 | V11-03 | L · W | Decision classes deny/defer/escalate/eligible not permit | 001.01-N18 | G | Explicit typed dispositions; none grants claim |
+| AP-S046 | V11-03 | L · W | Delegation cannot widen scope | 001.01-N10 | M | Parent/child scope intersection |
+| AP-S047 | V11-03 | L · W | Delegation cannot widen validity | 001.01-N11 | M | Parent/child effective interval |
+| AP-S048 | V11-03 | L · W | Delegation cannot widen resource limits | 001.01-N12 | M | All typed limit dimensions |
+| AP-S049 | V11-03 | R | Changed required context/policy/fence/evidence invalidates decision | 004.02-C07,001.03-C05,003.01-C04 | G | Actual applicable shared writes and opposite order |
+| AP-S050 | V11-03 | R | Model assertion never authorizes execution | 006.02-N11,001.01-N18 | M | No new claim without permit |
+| AP-S051 | V11-04 | L · W | Namespace and version known | 010.01-N13,010.01-N17 | G | Separate namespace, descriptor version and schema version |
+| AP-S052 | V11-04 | L · W | Typed input and output schemas validated | 010.01-N14,006.02-N09 | G | Malformed output and input separately; no outcome inferred |
+| AP-S053 | V11-04 | L · W | Canonical target and action constrained | 010.01-N15,010.01-N16 | M | Canonical server-derived target |
+| AP-S054 | V11-04 | L · W | Effect classification explicitly bound | 006.02-N13,010.01-N20 | G | Separate read-only vs effectful classification from action grant |
+| AP-S055 | V11-04 | L · W | Allowed principal and roles independently checked | 010.01-N06,010.01-N39 | G | Wrong role with valid scope, wrong principal with valid role |
+| AP-S056 | V11-04 | L · W | Typed resource dimensions bounded | 002.03-N01,011.01-N23 | G | Per-dimension bound and unit qualification |
+| AP-S057 | V11-04 | L · W | Data classification and approval obligations enforced | 006.02-N30,011.01-N01 | M | No disclosure or claim from grant alone |
+| AP-S058 | V11-04 | L · W | Timeout and recovery contract qualified | 006.02-R02,006.02-R04 | G | Missing required timeout/recovery semantics independently |
+| AP-S059 | V11-04 | L · W | Registry declaration not grant | 010.01-N21 | M | No execution eligibility from metadata |
+| AP-S060 | V11-04 | L · W | Wildcard explicit review and bounded scope | 010.01-N18,010.01-N19 | M | Review and bound independently |
+| AP-S061 | V11-04 | R | Capability retirement/revocation serializes with claim | 010.01-C04,010.01-C05 | G | Retirement distinct from grant revocation; retain historical references |
+| AP-S062 | V11-04 | Acceptance | Read access never implies write | 010.01-N20 | M | No write grant inferred |
+| AP-S063 | V11-05 | L · W | Sole gateway effect boundary and authenticated invoker | 006.02-N21,006.02-N08,006.02-P01 | M | Actual invocation oracle and assigned identity |
+| AP-S064 | V11-05 | L · W | Canonical arguments and target validated | 001.01-N04,010.01-N16 | G | Independently tamper argument and target |
+| AP-S065 | V11-05 | L · W | Current grant/permit/fence/reservation/policy/epoch/evidence required | 001.01-N01,001.01-N13,001.01-N14,011.02-N04 | G | Inherit AP-P predicates; separate all fields |
+| AP-S066 | V11-05 | L · W | Approval/evidence/exclusion guards same claim transaction | 001.03-C09,001.03-C11,001.03-C21 | G | Actual same-transaction writes and both orderings |
+| AP-S067 | V11-05 | L · W | Fresh confirmed claim plus unique intent before send | 001.02-P01,001.02-R01,001.02-N02 | M | No unknown/recovered send |
+| AP-S068 | V11-05 | Q07-E | Secret namespace and reference version bound | 006.02-N29 | G | Separate namespace and version perturbations |
+| AP-S069 | V11-05 | Q07-E | Secret only authorized gateway accesses approved store | 006.02-N19,010.01-N35 | M | Synthetic canary and approved access audit |
+| AP-S070 | V11-05 | Q07-E | No raw secrets across agent/API/registry/projection/prompt/error/audit/fixture | 006.02-N06,010.01-N11,010.01-N35 | G | Independently inspect each channel; redact before export |
+| AP-S071 | V11-05 | Q07-E | Rotation/revocation updates applicable GF-04/GF-12 | 006.02-C03,006.02-C04 | G | Bind relevant capability and execution-environment keys separately |
+| AP-S072 | V11-05 | Q07-E | Approved endpoint and credential scope at send | 006.02-N26,006.02-N29 | G | Actual destination and credential grant bound; no caller substitution |
+| AP-S073 | V11-05 | Q07-E | Data classification checked before disclosure | 006.02-N30 | M | Prohibited destination data class denies |
+| AP-S074 | V11-05 | Q07-E | No hidden effectful retries or redirects | 006.02-R02,006.02-N05 | M | Complete transport and provider invocation evidence |
+| AP-S075 | V11-05 | Q07-E | No caller credentials/URLs/shell escape alternative path | 006.02-N12,006.02-N17,006.02-N04 | G | Separate arbitrary URL and shell escape negative tests |
+| AP-S076 | V11-05 | Q07-E | Unqualified provider recovery scope disables capability | 006.02-N18,006.02-R04 | M | No write-capable recovery assumption |
+| AP-S077 | V11-05 | R | Timeout/crash after intent holds reservation and key | 007.01-R02,007.01-R03 | M | No automatic retry; authoritative query |
+| AP-S078 | V11-07 | L · W | Authorized authenticated human and project bound | 011.01-N16,011.01-N04,011.01-N11 | G | Separate wrong human, unauthenticated, unauthorized role and project |
+| AP-S079 | V11-07 | L · W | Task intent digest matches | 011.01-N03 | M | Changed digest denies |
+| AP-S080 | V11-07 | L · W | Exact capability and target bound | 011.01-N04 | G | Independent capability-version and target mismatch |
+| AP-S081 | V11-07 | L · W | Policy snapshot bound | 011.01-N02 | G | Explicit changed policy version with otherwise current approval |
+| AP-S082 | V11-07 | L · W | Permitted resource ceiling bound | 011.01-N23 | M | No ceiling expansion |
+| AP-S083 | V11-07 | L · W | Reason and decision ID recorded | 011.01-C03 | G | Missing reason where required; absent/conflicting decision identity |
+| AP-S084 | V11-07 | L · W | Validity interval qualified | 011.01-R02,011.01-N17 | G | Exact start/expiry and current revision under authority time |
+| AP-S085 | V11-07 | L · W | Approval conditions satisfied | 011.01-N24 | M | Unsatisfied condition denies |
+| AP-S086 | V11-07 | L · W | Independent reviewer when mandated | 011.01-N06,011.01-N05 | M | Separate policy-required independence |
+| AP-S087 | V11-07 | L · W | Pending approval no indefinite reservation | 011.01-N22 | M | Safe release only under canonical command |
+| AP-S088 | V11-07 | L · W | Approval cannot waive hard constraints | 011.01-N09 | M | Revalidate all predicates |
+| AP-S089 | V11-07 | L · W | No informal or implied approval | 011.01-N25,011.01-N07,011.01-N08 | M | Documentation actions not implementation approval |
+| AP-S090 | V11-07 | R | Revocation/changed scope/expiry returns review | 011.01-C01,011.01-C02,011.01-R02 | G | Separate changed scope and expiry; real guard ordering |
+| AP-S091 | V11-07 | R | Duplicate response deduplicated and unknown blocks claim | 011.01-C03,011.01-R01 | M | Matching identity only; unknown no authority |
+| AP-S092 | V11-08 | L · W | Stop principal authorized exact scope | 011.02-N01,011.02-N05 | M | Server-resolved scope, no stale expansion |
+| AP-S093 | V11-08 | L · W/Q07-B | Stop state, epoch and audit commit atomically | 011.02-C01,011.02-C02 | G | Explicit per-write failure and monotonic increment |
+| AP-S094 | V11-08 | L · W | Stop blocks affected new admission | 011.02-C06,011.02-C07 | M | Earlier admission liabilities retained |
+| AP-S095 | V11-08 | L · W | Stop blocks affected new claims | 011.02-C01,011.02-C02 | M | Earlier claims in-flight; no remote cancellation |
+| AP-S096 | V11-08 | Q07-B | All ancestor/shared scope guards touched | 011.02-C05 | G | Exact shared and global topology pending |
+| AP-S097 | V11-08 | L · W | Disable direct credential paths | 011.02-R04,006.02-N01 | G | Independent downstream revocation and isolation proof |
+| AP-S098 | V11-08 | L · W | Recovery read-only and safe settlement while stopped | 011.02-P02,010.01-N12 | M | No business claim or rearm from recovery |
+| AP-S099 | V11-08 | L · W | Resume explicit owner and new epoch | 011.02-P01,011.02-N02,011.02-N04 | M | Prior permit never reactivated |
+| AP-S100 | V11-08 | Q07-B | Resume current expected revision | 011.02-N09 | M | Stale revision keeps stopped |
+| AP-S101 | V11-08 | Q07-B | Unknown stop acknowledgement not containment | 011.02-R01,011.02-R06 | M | Original op lookup and retain uncertainty |
+| AP-S102 | V11-08 | R | Unavailable authority denies new dispatch | 011.02-R03 | M | No cached authority fallback |
+| AP-S103 | V11-08 | R | Enumerate outstanding intents and held exposure before resume | 011.02-N03,008.02-N07 | G | Complete history and exposure proof, not known-record subset |
+| AP-S104 | V11-08 | R | Bound notification and recovery attempts | 011.02-R07,007.01-R05,007.01-R07 | G | Separate notification bound from recovery query/time caps |
+| AP-S105 | V11-08 | Q07-B | Duplicate stop returns prior disposition | 011.02-C03 | M | Stable operation/digest; no extra epoch increment |
+| AP-S106 | V11-08 | Q07-B | Authorized stop independent of stale projection | 011.02-C04 | M | Current authoritative guard not client revision |
+
+Totals: 106 proposed predicate rows; 56 M and 50 G. Preserve all 908 fixture IDs. Shared execution inherits C2 exact binding and independent oracle requirements; TCB compromise remains residual risk. No implementation authorization. RQ-01/RQ-02 OPEN, G00 pending, G01–G06 closed, ADR-009 research only.
