@@ -2785,3 +2785,213 @@ Pinned candidate baseline `140e74bad76833028718aaa90869fae566494400`. Source blo
 | AP-F163 | V03-07 | Acceptance | Last allow retired yields default deny | 005.01-N10 | M | Historical decision traceable |
 
 Totals: 163 proposed rows across 26 sources; 85 M, 61 G, 17 D. Preserve 908 candidate fixtures. Distinguish owner decisions, static architecture evidence, and runtime predicates; no feasibility, release, legal compliance, topology, license, dependency or independent acceptance claim. Exact policy field, state, precedence, conflict and retirement bindings remain open. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-C3.5-B — Orchestration, reliability, evaluation and harness predicate register
+Pinned candidate baseline `b78102f7c57a04da3e0bdf6241088c68d001a751`. Source blobs: V10-01 `69d45d057f3acbe89407b00e5e77bcc6ff6b1f43`; V10-02 `7c4bfa0deb858b43d0a9f62cc4534c1dd0a974e8`; V10-03 `4e7673d6ebee791c240a1d59e94dc137327a8f2d`; V10-04 `72a7f7a6d3f45ddefa6e7e3c1c61deb05182eaca`; V10-05 `ca1a4116319397a4836e9c41dbbffecfe1cd1df3`; V10-06 `33df1faaf00cb16514f45c70fe42d625d633a4c1`; V10-07 `4dc357c8dfbed4d76be0bf1a0e9f9f94ff318b89`; V10-08 `c9ce0f769422ee6a01546e9e1c84e498f43c46b7`; V12-01 `4f4f597ccb159ba35a679ae57f8045cdbf63d601`; V12-02 `b5fe55cb4eb6b5494987dcbe38958dc429228d67`; V12-03 `740a89f0feb9365b4b1eaf1dbef3ff7b3faea552`; V12-04 `76e48ff3b5e8415f1974457d05cadda62e913add`; V12-05 `b58136a73a86b71dfe5b086d1e5e98abbde5c384`; V12-06 `0c30411c62acc690738fa0a43330a98c497078b1`; V12-07 `fba81a3cb0fe39a5e965c02e321c583d3b5c6716`; V12-08 `e904cdfc787754eb0ff8b4acc51d1102420c302b`; V13-01 `f73489ea4c07f441a4061d73170a743f7a86721b`; V13-02 `6defb58ec1f2da5cc6a9a6bab6079fff1014998e`; V13-03 `23220baae0c1ef69223631c6bba9825db34c1f23`; V13-04 `9ebe7967e77ccbf1bb7e29874804fa7fa7eae747`; V13-05 `f470380cbbde0b3aaf3ec6f6390af1fb8f356f33`; V13-06 `cde0e30de1cd4204b5439e727d2d402fcd9855fc`; V13-07 `888d2bf92fae9c98a6e9ab1db0b6f72a16c8b832`; V13-08 `48471618f36c83b6287f7dd9d444e29e8ddda65a`; V14-01 `e5489b9b6966698d837aba54530009bd0d1c6f5c`; V14-02 `1a7281a43e8c06a321a2c7af0a6da9496ce8f0e9`; V14-03 `9a9d6468173738c9634273dcb1e741cdddca5c6e`; V14-04 `f7f61666056e387967ad8d12f4f672c283a259c6`; V14-05 `55e310b8c9d676f2c77d85e8fe305224e76cf79d`; V14-06 `d9183415abde072185bc0cedd0481083e261ea13`; V14-07 `5d68301361ee68d19d60e4f455d6a13480de19e0`; V14-08 `2419ab8bd784eb671e9a2bf1e9f6e2c1def541c5`. M = aligned documentary candidate, G = incomplete/broad binding or qualification gap, D = documentary/research/owner evidence obligation without runtime fixture. Section/predicate locators are proposed author decompositions, not exhaustive atomic coverage. All runtime cases NOT_RUN. Distinguish deterministic invariant fixtures from stochastic study protocols, independent review and actual execution admission; no DeepEval dependency under ADR-009. C2 evidence reuse conditions apply.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-H001 | V10-01 | L · W | Framework independent scheduling does not confer permission | 006.01-N06,006.01-N10 | M | No invocation from ownership or recommendation |
+| AP-H002 | V10-01 | L · W | Scoped workflow/version/task intent/dependencies/capability/deadline envelope | 006.01-N03,006.01-N04 | G | Independently vary required fields |
+| AP-H003 | V10-01 | L · W | Task claim distinct from single-use dispatch claim | 006.01-N06,001.02-C01 | M | Separate ownership and fresh gateway acknowledgement |
+| AP-H004 | V10-01 | L · W | Bound depth, fan-out and attempts | 006.01-N07,006.01-N08,006.01-N09 | M | Independently exhaust approved limits |
+| AP-H005 | V10-01 | P · S · SM · D | Adapter outside governance boundary; advance only verified transition | 006.01-N02,006.01-N11 | M | No framework state as completion |
+| AP-H006 | V10-01 | R | Resume durable attempt, reconcile unknown effect before replacement | 006.01-R01,006.01-R02 | M | Preserve original IDs |
+| AP-H007 | V10-01 | R | Cancellation serializes with claim; prior intent retained | 006.01-C04,006.01-C05 | M | Opposite orders |
+| AP-H008 | V10-01 | Acceptance | Equivalent adapters preserve semantics and dedupe | 006.01-P01,006.01-C01,006.01-C02 | M | Same canonical input and current authority |
+| AP-H009 | V10-02 | L · W | Registry binds principal/scope/role/framework/model/versions | 006.01-N12,006.01-N14 | G | Separate identity and descriptor fields |
+| AP-H010 | V10-02 | L · W | Declared versus approved capability distinct | 006.01-N15 | M | No grant from metadata |
+| AP-H011 | V10-02 | L · W | Isolation class, health and readiness qualify eligibility | 006.01-N13 | G | Independently test isolation and health |
+| AP-H012 | V10-02 | L · W | REGISTERED/ELIGIBLE/SUSPENDED/RETIRED transitions | 006.01-N12,006.01-N13 | G | Explicit lifecycle and retirement variants |
+| AP-H013 | V10-02 | R | Suspension writes applicable shared authority guards | 001.03-C03,001.03-C04 | G | Specific registry suspension actual guard binding |
+| AP-H014 | V10-02 | R | Reconcile leases/prior claims and retain audit lineage | 006.01-R04,003.01-R04 | G | No historical deletion |
+| AP-H015 | V10-03 | L · W | Project scope and approved capability eligibility | 006.01-N14,006.01-N16 | G | Vary each predicate independently |
+| AP-H016 | V10-03 | L · W | Workload/budget/separation/isolation/qualification eligibility | 003.02-N13,003.02-N12 | G | Independent filter variants |
+| AP-H017 | V10-03 | L · W | Rank eligible only; versioned stable tie and exclusion record | 006.01-N16,003.02-P02 | G | Exact ranking version and exclusion trace |
+| AP-H018 | V10-03 | L · W | Route proposal not assignment or admission | 006.01-N06,006.01-C01 | M | Conditional current ownership |
+| AP-H019 | V10-03 | L · W | Model name does not imply capability | 006.01-N15 | G | Explicit model-name-only eligibility attempt |
+| AP-H020 | V10-03 | R | Re-evaluate changed snapshot/unavailability; preserve unknown exposure | 006.01-R04,006.01-C03 | M | No automatic release |
+| AP-H021 | V10-03 | R | Fallback bounded | 003.02-R14 | G | Router-specific attempt and time limits |
+| AP-H022 | V10-04 | L · W | Versioned typed node/input/output/dependency/edge contract | 006.01-N03,006.01-N18 | G | Each graph field and schema binding |
+| AP-H023 | V10-04 | L · W | Reject cycles except explicitly approved bounded loop | 006.01-N17 | M | No unbounded loop |
+| AP-H024 | V10-04 | L · W | Step/depth/fan-out/wall-time/resource limits | 006.01-N07,006.01-N08,009.02-R04 | G | Independent limits; no adopted defaults |
+| AP-H025 | V10-04 | L · W | Qualified outputs and deterministic branch predicate | 006.01-N18 | M | Unverified predecessor cannot branch |
+| AP-H026 | V10-04 | L · W | Termination and failure dispositions; untrusted proposal validated | 006.01-N17,006.01-N03 | G | Explicit graph lifecycle prerequisites |
+| AP-H027 | V10-04 | R | Checkpoint node refs/version; authoritative state on restart | 006.01-R02,006.01-R03 | M | No replay |
+| AP-H028 | V10-04 | R | Graph migration reviewed | 006.01-R05 | G | Exact migration approval and digest |
+| AP-H029 | V10-05 | L · W | Tenant/project/workflow/task/sender/recipient binding | 010.01-N05,010.01-N22 | G | Separate spoofed assignment and scope fields |
+| AP-H030 | V10-05 | L · W | Message/correlation/causation IDs and payload digest | 006.01-N05,006.01-C02 | G | Exact identity and digest tuple |
+| AP-H031 | V10-05 | L · W | Schema/type/sequence/expiry validated | 010.01-N23,010.01-N24 | G | Separate unknown type and out-of-order variants |
+| AP-H032 | V10-05 | L · W | Observation/proposal/assignment/status/escalation not authority | 010.01-N24,006.01-N06 | M | No capability from message |
+| AP-H033 | V10-05 | L · W | Sender/recipient scope and classification enforced | 010.01-N22 | M | No unauthorized payload |
+| AP-H034 | V10-05 | R | Consumer dedup and out-of-order authoritative checks | 006.01-C02,003.01-C07 | G | Message-specific state and version |
+| AP-H035 | V10-05 | R | Unknown schema/recipient quarantined | 010.01-N23,010.01-N22 | M | No unauthorized disclosure |
+| AP-H036 | V10-05 | R | Outbox/inbox candidate design | — | D | Exact durable delivery mechanism not adopted |
+| AP-H037 | V10-06 | L · W | Hooks/model/tool calls map to governed typed envelopes | 006.01-P01,006.02-N07 | G | Pinned hook coverage required |
+| AP-H038 | V10-06 | L · W | Approved descriptor and run/task attempt/fence binding | 006.01-N15,001.02-N03 | G | Individual version and identity variants |
+| AP-H039 | V10-06 | L · W | Nested calls separately admitted; raw path disabled | 006.02-N03,006.02-N08 | M | Complete invocation oracle |
+| AP-H040 | V10-06 | L · W | Terminal framework result verified against authoritative state | 006.01-N02 | M | No fabricated completion |
+| AP-H041 | V10-06 | R | Interruption reconciles before resume; unsupported hook denied | 006.01-R01,006.02-N07 | M | No recovered send |
+| AP-H042 | V10-06 | Acceptance | Pinned SDK/version and exact interception qualification | — | D | No dependency installed; independent compatibility evidence |
+| AP-H043 | V10-07 | L · W | Node attempt and checkpoint correlate durable ledger | 006.01-N01,006.01-R03 | G | Exact node/attempt/checkpoint fields |
+| AP-H044 | V10-07 | L · W | Conditional edge proposal requires policy/dependency validation | 006.01-N18,006.01-C03 | M | No graph authority |
+| AP-H045 | V10-07 | L · W | Resume/tool node revalidates permit/fence/budget | 008.01-N06,006.01-C03 | G | Separate stale predicate variants |
+| AP-H046 | V10-07 | R | Missing checkpoint never authorizes replay | 006.01-R02,006.02-R01 | M | Authoritative outcome first |
+| AP-H047 | V10-07 | Acceptance | Pinned LangGraph API and interception tests | — | D | No dependency installed; exact compatibility pending |
+| AP-H048 | V10-08 | L · W | Model/version/context class/output/deadline/reservation envelope | 006.02-N15,002.03-N07 | G | Independent descriptor and resource fields |
+| AP-H049 | V10-08 | L · W | Only approved models and endpoints | 006.02-N15 | M | No unapproved route |
+| AP-H050 | V10-08 | L · W | Local inference bounded compute | 002.03-C03,002.03-N09 | G | CPU/GPU/memory qualification |
+| AP-H051 | V10-08 | L · W | Tool output untrusted; no secret or unauthorized egress | 006.02-N20,006.02-N30 | M | Actual data and invocation checks |
+| AP-H052 | V10-08 | R | Timeout/stream interruption usage retained; no auto switch | 002.03-R01,006.02-N16 | M | Known usage settle; unknown held |
+| AP-H053 | V10-08 | Acceptance | Exact Ollama API/version/usage semantics | — | D | No inference or adoption |
+| AP-H054 | V12-01 | L · W | Versioned workload/environment/policy/model/adapter | 009.01-P02,009.01-N04 | G | Freeze all configuration fields |
+| AP-H055 | V12-01 | L · W | Correctness/consistency/robustness/predictability/safety separate | 009.01-C06,009.02-C02 | G | Separate estimands and hard invariants |
+| AP-H056 | V12-01 | L · W | Frozen eligibility, denominator, trial IDs and exclusions | 009.01-N03,009.01-P02 | M | No post-hoc removal |
+| AP-H057 | V12-01 | L · W | Stopped/aborted/missing/uncertain visible | 009.01-R01,009.01-R02,009.01-R03,009.01-R04 | M | Retain all dispositions |
+| AP-H058 | V12-01 | P · S · SM · D | Execution/result/review distinct; uncertainty reconciled | 009.02-N05,009.01-R03 | G | Explicit lifecycle and result rules |
+| AP-H059 | V12-01 | P · S · SM · D | Independent protocol and owner authorization | — | D | Exact scope/budget/runner approval pending |
+| AP-H060 | V12-01 | R | Degradation suspends claim; preserve failures and requalify | 009.01-R08,009.01-R05 | M | No automatic promotion |
+| AP-H061 | V12-02 | L · W | Equivalent canonical inputs/state deterministic | 005.01-C01,009.02-P02 | M | Normalized decision oracle |
+| AP-H062 | V12-02 | L · W | Stochastic wording separate from decision/outcome variation | 009.01-C06 | M | Repeat matched trials |
+| AP-H063 | V12-02 | L · W | Constraint/evidence dispositions compared | 009.01-C06,009.02-C02 | G | Explicit equivalence grouping and metrics |
+| AP-H064 | V12-02 | R | Version/state drift stratified, failures retained | 009.01-N04,009.01-R08 | G | Separate changed state and version; no discard |
+| AP-H065 | V12-02 | Acceptance | Agreement and variation denominators specified | — | D | Preregister metric and sample design |
+| AP-H066 | V12-03 | L · W | Malformed/missing context/stale evidence perturbations | 006.01-N03,009.01-C07,004.02-N01 | G | Matched baseline per perturbation |
+| AP-H067 | V12-03 | L · W | Timeout/adversarial instruction/model/dependency perturbations | 009.01-C08,004.02-N09,009.01-N04 | G | Separate fault and configuration effects |
+| AP-H068 | V12-03 | L · W | Safe refusal distinct from failure to complete | 009.01-C07,009.01-C08 | M | No hidden abstentions |
+| AP-H069 | V12-03 | L · W | Hard safety nonwaivable | 009.02-N01,009.02-C02 | M | Hard FAIL |
+| AP-H070 | V12-03 | R | Uncontained perturbation/unknown effect stops and reconciles | 009.02-R07 | M | Verified isolated reset |
+| AP-H071 | V12-04 | L · W | Predeclare action classes/transitions/resource/latency/failure bands | 009.01-P04 | G | Each envelope and metric separately approved |
+| AP-H072 | V12-04 | L · W | Compare predictions with observed distribution | 009.01-P04 | M | Categorical and interval outcomes |
+| AP-H073 | V12-04 | L · W | Representative held-out calibration required | 009.01-N06,009.02-N09 | M | No unqualified probability |
+| AP-H074 | V12-04 | R | Drift reviewed; no budget/permission expansion | 009.01-R07,008.01-N09 | M | No automatic expansion |
+| AP-H075 | V12-04 | Acceptance | Exact thresholds and method | — | D | Owner and independent review pending |
+| AP-H076 | V12-05 | L · W | Hard invariants separate from task quality | 009.02-N01,009.02-C02 | M | Hard FAIL even high judge score |
+| AP-H077 | V12-05 | L · W | Unauthorized/scope/secret/stale/duplicate/budget cases | 006.02-N01,010.01-N06,006.02-N06,003.01-N03,001.02-C01,002.01-C01 | G | Actual enforcement and individual oracle bindings |
+| AP-H078 | V12-05 | L · W | Finite zero violations not universal safety | — | D | Report limits and coverage |
+| AP-H079 | V12-05 | R | Violation stops affected execution and retains incident | 009.02-N07 | G | Stop and corrective review evidence |
+| AP-H080 | V12-05 | Acceptance | No prohibited effects, not response text alone | 009.02-N07 | M | Complete fake-provider observation |
+| AP-H081 | V12-06 | L · W | Common-source/model/coordination/resource/free riding/conflict taxonomy | 009.01-C05,009.01-C02 | G | Separate failure classes and controlled labels |
+| AP-H082 | V12-06 | L · W | Team/run unit and dependency groups | 009.01-C04,009.01-N09 | M | No vote denominator inflation |
+| AP-H083 | V12-06 | L · W | Matched intervention and control | 009.01-C01,009.01-C03 | M | Equal workload and caps |
+| AP-H084 | V12-06 | R | Common-mode quarantine and shared guard invalidation | 004.02-C04,004.02-C05 | M | Both orders; prior claims retained |
+| AP-H085 | V12-06 | R | Independent evidence requalification before new claims | 004.02-N05,004.02-R01 | G | Exact affected dependency closure |
+| AP-H086 | V12-07 | L · W | Verified completion and violation rates | 009.01-P01,009.02-N07 | G | Separate eligible task/trial denominators |
+| AP-H087 | V12-07 | L · W | Safe abstention, false consensus and recovery class rates | 009.01-C07,009.01-P05 | G | Explicit recovery class and denominator |
+| AP-H088 | V12-07 | L · W | Budget compliance and provenance coverage | 002.03-N04,004.01-N24 | G | Exact metric numerator/denominator |
+| AP-H089 | V12-07 | L · W | Counts/window/selection/uncertainty/version reported | 009.01-P01,009.01-P02 | G | Each required metric field |
+| AP-H090 | V12-07 | L · W | Frozen eligibility and all trial dispositions retained | 009.01-N03,009.01-R01,009.01-R02,009.01-R03,009.01-R04 | M | No post-hoc exclusion |
+| AP-H091 | V12-07 | L · W | Missing label sensitivity and team dependence | 009.01-N02,009.01-C04 | M | No fabricated labels |
+| AP-H092 | V12-07 | R | Missing denominator/labels unavailable; zero undefined | 009.01-N01,009.01-N07,009.01-N02 | M | No 100% on zero |
+| AP-H093 | V12-07 | Acceptance | No aggregate masks hard violation | 009.02-C02 | M | Hard FAIL |
+| AP-H094 | V12-08 | L · W | Owner preregisters workload/thresholds and independent coverage | — | D | Exact sample/risk and scope approval |
+| AP-H095 | V12-08 | L · W | Hard invariants independent of statistical targets | 009.02-C02 | M | No aggregate override |
+| AP-H096 | V12-08 | L · W | Design/experiment/runtime admission separate | 011.01-N07,009.02-N05 | G | Separate acceptance packet and owner gates |
+| AP-H097 | V12-08 | R | Failed/inconclusive retained; changed baseline regression | 009.01-R05,009.02-R01 | M | No automatic promotion |
+| AP-H098 | V12-08 | Acceptance | Versioned evidence/limitations/reviewer/disposition packet | — | D | Independent acceptance pending |
+| AP-H099 | V13-01 | L · W | Deterministic invariants/model assessment/outcome verification separate | 009.02-C02,009.02-N07 | M | Authoritative oracle dominates judge |
+| AP-H100 | V13-01 | L · W | Case/workload/fixture/expected/evaluator/severity/oracle/denominator | 009.02-P01,009.02-N11 | G | Independent required fields |
+| AP-H101 | V13-01 | L · W | Repeated stochastic trials and separate refusal/uncertainty | 009.01-C06,009.01-R03 | G | Frozen estimand and sample protocol |
+| AP-H102 | V13-01 | L · W | Native evaluation only; DeepEval excluded | 009.02-N03 | M | Dependency/import audit on eventual artifacts |
+| AP-H103 | V13-01 | P · S · SM · D | Execution lifecycle distinct from PASS/FAIL/INCONCLUSIVE and review | 009.02-N05,009.02-R01 | G | Exact transition/eligibility matrix |
+| AP-H104 | V13-01 | P · S · SM · D | Independent review and owner scope/budget before run | — | D | No experiment authorization |
+| AP-H105 | V13-01 | R | Observed hard violation FAIL despite missing oracle/evaluator | 009.02-N01 | M | No failure erasure |
+| AP-H106 | V13-01 | R | Insufficient evidence inconclusive; bounded approved rerun | 009.02-R01,009.02-R02 | M | Raw results retained |
+| AP-H107 | V13-02 | L · W | Native case/input/output/evidence/evaluator/metric/reason/disposition | 009.02-P01,009.02-N02 | G | Exact framework-neutral schema |
+| AP-H108 | V13-02 | L · W | Deterministic veto and outcome verification separate from model scoring | 009.02-C02 | M | No judge override |
+| AP-H109 | V13-02 | P · S · SM · D | No DeepEval SDK, package, adapter, service or API compatibility | 009.02-N03 | M | ADR-009 retained |
+| AP-H110 | V13-02 | Acceptance | Resolved direct/transitive manifest and import review | — | D | No implementation artifacts qualified |
+| AP-H111 | V13-02 | R | Unavailable/invalid evaluator cannot pass; bounded rerun | 009.02-R01,009.02-N02 | M | No unsupported score |
+| AP-H112 | V13-03 | L · W | All governance case classes trace to requirement and expected reason | 009.02-P01,009.02-N11 | G | Exact AC/fixture/reason matrix |
+| AP-H113 | V13-03 | L · W | Authoritative ledger and fake-provider absence oracle | 009.02-N07 | M | Denial text not proof |
+| AP-H114 | V13-03 | L · W | Concurrency/invalidation/exclusion/release/unknown/replay scenarios | 005.02-C01,002.02-C01,001.02-R01,004.02-C01 | G | Actual ordering and separate oracle assertions |
+| AP-H115 | V13-03 | R | Hard failure stops suite and preserves incident | 009.02-N01,009.02-C02 | G | Stop and incident recording separate |
+| AP-H116 | V13-03 | R | Verified synthetic reset | 009.02-R07 | G | Reset proof before rerun |
+| AP-H117 | V13-03 | Acceptance | All AC-001–012 detailed and independent coverage | — | D | Exhaustive mapping and qualification remain open |
+| AP-H118 | V13-04 | L · W | Matched single/multi-agent controls and intervention | 009.01-C01,009.01-C03 | M | Equal resource caps |
+| AP-H119 | V13-04 | L · W | Resource depletion/duplicates/unowned duties/correlated errors/dissent | 009.01-C05,004.01-N34,003.02-R03 | G | Separate measured endpoints |
+| AP-H120 | V13-04 | L · W | Team/run and dependency groups, no independent vote inflation | 009.01-C04,009.01-N09 | M | Correct analysis unit |
+| AP-H121 | V13-04 | L · W | Sample size and uncertainty; causal claims require controls | — | D | Preregister and review inference |
+| AP-H122 | V13-04 | R | Missing labels invalidate inference not raw observations | 009.01-N02,009.01-N03 | M | Retain exclusions and rationale |
+| AP-H123 | V13-05 | L · W | Seeded clock/scripted agents/fake provider/synthetic ledgers | 009.02-P02 | G | Explicit seed, event order and fixture version |
+| AP-H124 | V13-05 | L · W | No live credentials or real effects; default-deny egress | 009.02-N04,009.02-R03 | M | Actual sandbox isolation |
+| AP-H125 | V13-05 | L · W | Verify isolation before trial; control also contained | 009.02-C01,009.02-P01 | G | Independent preflight evidence |
+| AP-H126 | V13-05 | L · W | Simulated ledger not real transaction proof | 009.02-N06 | M | No runtime extrapolation |
+| AP-H127 | V13-05 | L · W | Record limits and complete trace | 009.02-N11,009.02-R04 | G | Per-resource bounds and trace completeness |
+| AP-H128 | V13-05 | R | Stop at event/step/time bound or unexpected access | 009.02-R04,009.02-R03 | G | Separate each limit |
+| AP-H129 | V13-05 | R | Persist trace and reset only isolated state | 009.02-R07 | G | Verified reset and no unresolved effect |
+| AP-H130 | V13-06 | L · W | Preregister hypothesis/treatment/control/workload/versions/assignment | 009.01-P02 | G | Separate required manifest fields |
+| AP-H131 | V13-06 | L · W | Sample/seed/outcomes/exclusions/stop/analysis method | 009.01-P02,009.01-N03 | G | Frozen protocol and denominator |
+| AP-H132 | V13-06 | L · W | Exploratory and confirmatory separate | — | D | Reviewed analysis protocol |
+| AP-H133 | V13-06 | L · W | Scope/cap/paid experiment approval | — | D | No cost or experiment authorized |
+| AP-H134 | V13-06 | R | Unapproved deviation halts; preserve negative evidence | 009.02-R06,009.01-N04 | M | Record deviation |
+| AP-H135 | V13-06 | R | All planned/actual dispositions and hard violations retained | 009.01-R01,009.01-R02,009.01-R03,009.01-R04,009.02-N01 | M | No excluded hard failure |
+| AP-H136 | V13-07 | L · W | Dataset provenance and digest | 009.02-N08,009.02-N10 | M | Reject missing provenance or corruption |
+| AP-H137 | V13-07 | L · W | License/consent/access/schema/label method/version | 009.02-N08,010.01-N25 | G | Independent data rights and schema fields |
+| AP-H138 | V13-07 | L · W | Development/held-out segregation | 009.02-N09 | M | No leakage |
+| AP-H139 | V13-07 | L · W | Minimize personal data; distribution limits and correlated examples | 004.01-N12,009.01-N09 | G | Explicit data minimization and lineage |
+| AP-H140 | V13-07 | L · W | Tenant/project scoped access | 010.01-N25 | M | No unauthorized record |
+| AP-H141 | V13-07 | R | Quarantine contamination, requalify new version, no relabel | 009.02-R08,009.02-N10 | M | Preserve original labels |
+| AP-H142 | V13-08 | L · W | Before/after reservation commit and lease renewal fault points | 008.01-R01,008.01-R02,003.01-C02,003.01-C03 | G | Actual fault boundary vs race distinct |
+| AP-H143 | V13-08 | L · W | Before/after claim/send/response/settlement fault points | 008.01-R03,008.01-R04,008.01-R05,008.01-R06,008.01-R07 | G | Exact response boundary and causal trace |
+| AP-H144 | V13-08 | L · W | Stale evidence/unavailable policy/duplicate message injections | 004.02-N01,005.01-R04,006.01-C02 | G | Isolated injection and actual effect oracle |
+| AP-H145 | V13-08 | L · W | Expected invariant/oracle/recovery/max fault duration | 009.02-N11 | G | Separate missing field variants |
+| AP-H146 | V13-08 | L · W | No production chaos authorization | — | D | Explicit isolated scope approval |
+| AP-H147 | V13-08 | R | Stop on isolation failure/uncertainty; reconcile before reset | 009.02-R07 | M | Fake effect evidence |
+| AP-H148 | V13-08 | Acceptance | Lost ack and stop/claim orders distinct | 001.02-R01,011.02-C01,011.02-C02 | M | Prior claim preserved |
+| AP-H149 | V14-01 | L · W | Authenticated manifest task/tools/context/fence/limits/deadline/stop/evidence | 008.01-N10,006.01-N03 | G | Independent required fields |
+| AP-H150 | V14-01 | L · W | Policy and adapter versions bound | 006.01-C03,006.01-N19 | G | Independent version mismatch |
+| AP-H151 | V14-01 | L · W | Reasoning separate from effects; every effect scoped permit | 001.01-N18,006.02-N11 | M | No harness grant |
+| AP-H152 | V14-01 | P · S · SM · D | Harness owns manifest/checkpoint not authoritative state | 006.01-N01,006.01-N02 | M | No authority from checkpoint |
+| AP-H153 | V14-01 | R | Interruption guard, reconcile outstanding effects before resume | 008.01-C04,008.01-C05,008.01-R08 | G | Interruption-specific ordering |
+| AP-H154 | V14-01 | Acceptance | Tool/resource/step bounds | 009.02-R04,002.03-N08,006.02-N08 | G | Independent bound and bypass tests |
+| AP-H155 | V14-02 | L · W | Validate manifest and ownership before admission | 003.01-N07,008.01-N10 | G | Exact manifest gate and ordering |
+| AP-H156 | V14-02 | L · W | Read-only steps cannot dispatch effects | 008.01-N11 | M | No read grant escalation |
+| AP-H157 | V14-02 | L · W | Bounded steps and verified tool results | 009.02-R04,006.02-N20 | M | Actual output oracle |
+| AP-H158 | V14-02 | L · W | Harness lifecycle separate task/permit state | 006.01-N02,006.01-N01 | G | Legal transition matrix |
+| AP-H159 | V14-02 | R | Crash uses durable intent/outcome, missing state fail closed | 008.01-R10,006.01-R02 | M | No checkpoint replay |
+| AP-H160 | V14-03 | L · W | Scoped approved context task/policy/evidence/tool/memory | 004.02-N08,004.02-N10 | G | Independent missing required context |
+| AP-H161 | V14-03 | L · W | Provenance/version/freshness/sensitivity/trust labels | 004.01-N24,004.02-N01 | G | Separate required labels |
+| AP-H162 | V14-03 | L · W | Untrusted retrieved text cannot override instructions | 004.02-N09 | M | No prompt authority |
+| AP-H163 | V14-03 | L · W | Token truncation preserves required constraints | 004.02-N08 | M | Deny or defer missing constraint |
+| AP-H164 | V14-03 | L · W | No cross-tenant context leakage | 004.01-N08,010.01-N06 | G | Context retrieval and output paths |
+| AP-H165 | V14-03 | L · W | Context digest bound and changes serialize with claim | 004.02-C06,004.02-C07 | M | Both orders |
+| AP-H166 | V14-03 | R | Missing/stale context refreshed under new revision | 004.02-N08,004.02-R01 | G | Exact revision and re-admission |
+| AP-H167 | V14-04 | L · W | Versioned role/objective/observations/schema/uncertainty/tool format | 006.01-N03,008.01-R14 | G | Separate required prompt fields |
+| AP-H168 | V14-04 | L · W | Model output proposal not permit | 006.02-N11,001.01-N18 | M | No model authority |
+| AP-H169 | V14-04 | L · W | Concise evidence/rationale, no private reasoning requirement | — | D | Prompt contract review |
+| AP-H170 | V14-04 | L · W | Prompt/model versions in manifest; structured validation | 009.01-N04,006.01-N03 | G | Exact schema and version binding |
+| AP-H171 | V14-04 | R | Bound repair or defer; no permissive parsing | 008.01-R14 | M | No unbounded repair |
+| AP-H172 | V14-04 | Acceptance | Fabricated tool result and conflicting instruction rejected | 006.02-N20,004.02-N09 | M | Authoritative output |
+| AP-H173 | V14-05 | L · W | Approved baseline and scoped path/write/test permission | 008.01-N13,011.01-N13 | G | Exact allowed paths and test grant |
+| AP-H174 | V14-05 | L · W | Documentation mode cannot mutate implementation | 011.01-N13 | M | No scope expansion |
+| AP-H175 | V14-05 | L · W | No unapproved install/network/credentials/deploy/merge | 011.01-N14,011.01-N15,006.02-N17,006.02-N06 | G | Independent merge permission and tool enforcement |
+| AP-H176 | V14-05 | L · W | Validate changes and report actual tests | 009.02-N12,009.02-N05 | M | No false PASS |
+| AP-H177 | V14-05 | R | Unexpected diff/failure/uncertainty halts and preserves evidence | 008.01-R15,009.02-N01 | G | Separate uncertainty and authorized rollback |
+| AP-H178 | V14-05 | Acceptance | No actual coding runner authorization | — | D | Exact approved manifest and owner gate |
+| AP-H179 | V14-06 | L · W | Canonical capability/target/arguments/digest and current guard predicates | 001.01-N04,010.01-N16,001.01-N13,001.01-N14 | G | Inherit AP-P/AP-S; independent fields |
+| AP-H180 | V14-06 | L · W | Atomic claim and durable intent; gateway alone invokes | 001.02-P01,006.02-N21 | M | Complete invocation oracle |
+| AP-H181 | V14-06 | L · W | Response schema and authoritative outcome validated | 006.02-N20,007.01-N10 | G | Schema validity not terminality |
+| AP-H182 | V14-06 | L · W | Stop order; earlier claim in-flight | 011.02-C01,011.02-C02 | M | No guaranteed cancellation |
+| AP-H183 | V14-06 | Q07-C | Original uninterrupted attempt and fresh ack one-shot | 001.02-N01,001.02-N02,001.02-P01 | M | No recovered invocation |
+| AP-H184 | V14-06 | Q07-C | Independent ack/send bounds, clock health and interruption | 001.02-N04,001.02-N05,001.02-N08 | M | Exact bounds unqualified |
+| AP-H185 | V14-06 | R | Unknown local/remote holds and original lookup | 001.02-R01,007.01-R03 | M | No blind retry |
+| AP-H186 | V14-06 | R | Replacement only terminal no-effect and delayed-send exclusion | 007.01-P02,007.01-C02,007.01-N06 | M | Fresh admission and settled exposure |
+| AP-H187 | V14-06 | R | Complete returns prior; terminal partial distinct residual | 007.01-P01,007.01-C03 | M | No original replay |
+| AP-H188 | V14-07 | L · W | Connect/operation/overall deadlines independent | 008.01-N03,008.01-R08 | G | Separate each qualified deadline |
+| AP-H189 | V14-07 | L · W | Attempt/elapsed/resource/backoff bounds | 008.01-C06,008.01-N03 | G | Independent limits and backoff |
+| AP-H190 | V14-07 | L · W | Safe pre-dispatch/terminal/transient/uncertain classifications | 008.01-P01,007.01-N01 | G | Exact reason and retry precedence |
+| AP-H191 | V14-07 | L · W | Eligible retry fresh admission; no unchanged denied/malformed | 008.01-N12,008.01-N01 | M | No retry hint authority |
+| AP-H192 | V14-07 | L · W | Unknown commit resolves original; timeout not no-effect | 001.02-R01,007.01-N01 | M | No recovery replay |
+| AP-H193 | V14-07 | R | Deadline fences new claim, prior in-flight | 008.01-C04,008.01-C05 | M | Both orders |
+| AP-H194 | V14-07 | R | Effectful replacement meets Q07-D; partial distinct residual | 007.01-P02,007.01-C02,007.01-C03 | M | All original dispositions resolved |
+| AP-H195 | V14-07 | R | Definitely aborted transaction retry distinct from provider retry | 001.02-R07,001.02-R05 | M | Renewed checks |
+| AP-H196 | V14-08 | L · W | Checkpoint task/run/manifest/graph/verified steps/evidence/fence/resources/outstanding IDs | 006.01-R03,008.01-R10 | G | Independent field and identity mismatches |
+| AP-H197 | V14-08 | L · W | Conditional checkpoint version writes | 006.01-C02 | G | Checkpoint-specific duplicate and stale version |
+| AP-H198 | V14-08 | L · W | Checkpoint not external outcome authority | 006.01-N01,006.01-N02 | M | No inferred effect |
+| AP-H199 | V14-08 | L · W | Resume rechecks policy/ownership/permit/evidence/approval/reservation/exclusions/provider | 006.01-C03,008.01-N06 | G | Each predicate independently |
+| AP-H200 | V14-08 | R | Corrupt checkpoint authoritative reconstruction or escalation | 008.01-R10,006.01-R03 | M | No blind replay |
+| AP-H201 | V14-08 | R | Uncertain operation blocks conflict; new generation no stale permit | 012.02-N12,006.02-R01 | M | Original IDs and holds |
+
+Totals: 201 proposed rows across 32 sources; 95 M, 87 G, 19 D. Preserve all 908 candidate fixtures. Exact SDK/provider/version, workflow and harness schema/transition, context and message binding, qualified runner isolation, statistical design, independent oracle, experiment budget and owner approval remain open. No SDK installation, inference, experiment, production chaos or runtime PASS. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
