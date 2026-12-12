@@ -196,7 +196,7 @@ Baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Each row is a separately ad
 | FIX-AC-002.02-C03 | V04-06 §R and Q07-D | Duplicate matching settlement | No double accounting |
 | FIX-AC-002.02-C04 | V15-04 §Q07-B guard matrix | Conflicting exclusion hold while effect unresolved | No replacement hold owner |
 | FIX-AC-002.02-R01 | V04-06 §R and Q07-D | Partial verified usage with unknown remainder | Record known usage once; retain unresolved liability |
-| FIX-AC-002.02-R02 | V04-06 §R and Q07-D; V15-04 §Q07-H | Settlement acknowledgement unknown | Resolve original settlement before release |
+| FIX-AC-002.02-R02 | V04-06 §R and Q07-D; V15-04 §Q07-H | Settlement acknowledgement unknown; examine reservation/exclusion disposition | Resolve original settlement before release; retain uncertainty until authoritative disposition |
 | FIX-AC-002.02-R03 | V04-06 §R and Q07-D | Restart with unresolved reservation | Preserve liability and exclusion |
 | FIX-AC-002.02-R04 | V04-06 §R and Q07-D | Terminal no effect but measured usage nonzero | Account actual usage; release only safe remainder |
 | FIX-AC-002.03-P01 | V04-04 §L · W and R | Qualified enforceable bound including input/output | Admit only within all applicable limits |
@@ -381,7 +381,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-007.01-R01 | V19-05 §L · W | Unknown local commit acknowledgement | Resolve original; no recovered invocation |
 | FIX-AC-007.01-R02 | V19-05 Q07-D; V00-05 §P01 reconciliation; V01-01 §SM — State machine; V01-06 durable intent pattern | Durable claim with unconfirmed send | Potentially effectful; retain exposure |
 | FIX-AC-007.01-R03 | V19-05 §R | Lost provider response | Bounded read-only reconciliation |
-| FIX-AC-007.01-R04 | V19-05 Q07-D | Unknown settlement acknowledgement | Resolve original settlement; no double accounting |
+| FIX-AC-007.01-R04 | V19-05 Q07-D | Unknown settlement acknowledgement; examine correlated accounting/outcome evidence | Resolve original settlement; no double accounting; preserve outcome/ack distinction |
 | FIX-AC-007.01-R05 | V19-05 §R | Recovery query cap exhausted | Escalate with holds intact |
 | FIX-AC-007.01-R06 | V19-05 Q07-D | New evidence after escalation | Separately authorized recovery; stable original IDs |
 | FIX-AC-007.02-P01 | V15-06 §L · W; V18-02 §L · W | Invariant-changing transaction with required audit | Atomic commit and audit linkage |
@@ -511,7 +511,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-010.01-N11 | V11-02 Q07-E | Raw synthetic secret requested in model context | No disclosure |
 | FIX-AC-010.01-N12 | V11-02 Q07-E | Recovery workload requests business invocation | Deny |
 | FIX-AC-010.01-C01 | V11-02 Q07-E | Membership revocation commits before claim | Reject stale claim |
-| FIX-AC-010.01-C02 | V11-02 §R | Claim commits before revocation | Earlier intent reconciles |
+| FIX-AC-010.01-C02 | V11-02 §R | Claim commits before credential/principal revocation | Earlier intent reconciles; subsequent affected claims blocked |
 | FIX-AC-010.01-C03 | V11-02 Q07-E | Shared-scope access without explicit membership | Deny despite requester project membership |
 | FIX-AC-010.01-R01 | V11-02 §R | Identity authority unavailable | Deny privileged operation |
 | FIX-AC-010.01-R02 | V11-02 Q07-E | Credential rotation invalidates session | Reject stale authority; prior effects reconcile |
@@ -538,7 +538,7 @@ Pinned source baseline `98a63c1a90fd64ebd8493a4726677de8d78ea924`. Apply R4-A co
 | FIX-AC-011.01-N08 | V22-07 §Required decision fields | Next-action request treated as implementation approval | No G04 authorization |
 | FIX-AC-011.01-N09 | V11-07 §L · W; V02-01 Article 1; V02-03 §L/W; V02-02 principle table | Approval attempts to waive hard constraint | Reject |
 | FIX-AC-011.01-C01 | V11-07 §R | Approval revocation commits before claim | Deny affected stale claim |
-| FIX-AC-011.01-C02 | V11-07 §R | Claim commits before revocation | Retain earlier intent; reconcile |
+| FIX-AC-011.01-C02 | V11-07 §R | Claim commits before required approval revocation | Retain earlier intent; reconcile; block subsequent affected claims |
 | FIX-AC-011.01-R01 | V11-07 §R | Approval acknowledgement uncertain | Resolve original decision; no optimistic eligibility |
 | FIX-AC-011.01-R02 | V11-07 §R | Approval expires during interruption | Return to review; no new claim |
 | FIX-AC-011.02-P01 | V11-08 §L · W; Q07-B | Authorized scoped stop followed by reconciled current state and explicit owner rearm | New epoch; fresh admission required |
@@ -914,7 +914,7 @@ Use common R4 synthetic preconditions. Oracle requires exact authenticated scope
 | FIX-AC-001.03-C33 | V15-04 Q07-B GF-01-M04 | stop activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
 | FIX-AC-001.03-C34 | V15-04 Q07-B GF-01-M04 | Affected claim ordered before stop activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
 | FIX-AC-001.03-C35 | V15-04 Q07-B GF-01-M05 | resume with new epoch ordered before affected claim at applicable shared boundary | Old permit/epoch rejected; fresh scoped admission required |
-| FIX-AC-001.03-C36 | V15-04 Q07-B GF-01-M05 | Affected claim ordered before resume with new epoch; enforce mutation prerequisites | Prior claim remains historical/in-flight as applicable; rearm only after reconciliation and explicit owner approval; if prerequisites absent resume blocked |
+| FIX-AC-001.03-C36 | V15-04 Q07-B GF-01-M05 | While scope remains stopped, old permit attempts claim before authorized resume with new epoch | Deny old claim while stopped; no claim-first successful linearization in stopped scope; resume only after reconciliation and explicit owner approval; old epoch remains invalid |
 | FIX-AC-001.03-C37 | V15-04 Q07-B GF-02-M01 | principal suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
 | FIX-AC-001.03-C38 | V15-04 Q07-B GF-02-M01 | Affected claim ordered before principal suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
 | FIX-AC-001.03-C39 | V15-04 Q07-B GF-02-M02 | delegation scope reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
@@ -979,14 +979,14 @@ Use common R4 synthetic preconditions. Oracle requires exact authenticated scope
 | FIX-AC-001.03-C98 | V15-04 Q07-B GF-09-M05 | Affected claim ordered before pool suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
 | FIX-AC-001.03-C99 | V15-04 Q07-B GF-10-M01 | release unused reservation ordered before affected claim at applicable shared boundary | Conditional safe release commits only with no claim/effect proof; subsequent old claim denied |
 | FIX-AC-001.03-C100 | V15-04 Q07-B GF-10-M01 | Affected claim ordered before release unused reservation; enforce mutation prerequisites | Release-unused precondition fails after claim; retain exposure and reconcile |
-| FIX-AC-001.03-C101 | V15-04 Q07-B GF-10-M02 | settlement of prior verified outcome ordered before affected claim at applicable shared boundary | Verified settlement completes once; later old permit cannot claim |
-| FIX-AC-001.03-C102 | V15-04 Q07-B GF-10-M02 | Affected claim ordered before settlement of prior verified outcome; enforce mutation prerequisites | Settlement of that same permit requires authoritative outcome; if absent defer/hold; no double accounting or new send |
+| FIX-AC-001.03-C101 | V15-04 Q07-B GF-10-M02 | Previously claimed permit has verified terminal outcome; settlement commits before attempted reuse of that permit | Settle once; reject reuse; no fresh claim or invocation |
+| FIX-AC-001.03-C102 | V15-04 Q07-B GF-10-M02 | Attempted reuse of already claimed permit precedes settlement of its verified terminal outcome | Reject reuse; settle only from authoritative outcome, once; if outcome absent retain exposure |
 | FIX-AC-001.03-C103 | V15-04 Q07-B GF-10-M03 | permit revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
 | FIX-AC-001.03-C104 | V15-04 Q07-B GF-10-M03 | Affected claim ordered before permit revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
 | FIX-AC-001.03-C105 | V15-04 Q07-B GF-11-M01 | exclusion contract revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
 | FIX-AC-001.03-C106 | V15-04 Q07-B GF-11-M01 | Affected claim ordered before exclusion contract revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
-| FIX-AC-001.03-C107 | V15-04 Q07-B GF-11-M02 | incompatible hold acquisition ordered before affected claim at applicable shared boundary | Competing acquisition allowed only if canonical hold free; stale affected claim cannot bypass hold |
-| FIX-AC-001.03-C108 | V15-04 Q07-B GF-11-M02 | Affected claim ordered before incompatible hold acquisition; enforce mutation prerequisites | Previously owned hold remains while exposure unresolved; competing incompatible acquisition defers |
+| FIX-AC-001.03-C107 | V15-04 Q07-B GF-11-M02 | Competing operation acquires free canonical hold before affected operation attempts claim without owned hold | Deny affected claim; no bypass; earlier acquisition must itself meet admission predicates |
+| FIX-AC-001.03-C108 | V15-04 Q07-B GF-11-M02 | Affected operation holds canonical exclusion and commits fresh claim before incompatible acquisition attempt | Competing acquisition defers while hold retained; no unsafe release |
 | FIX-AC-001.03-C109 | V15-04 Q07-B GF-11-M03 | conditional safe hold release ordered before affected claim at applicable shared boundary | Safe conditional release only with authoritative disposition; old claim cannot use released hold |
 | FIX-AC-001.03-C110 | V15-04 Q07-B GF-11-M03 | Affected claim ordered before conditional safe hold release; enforce mutation prerequisites | Release blocked while prior claim unresolved; preserve hold |
 | FIX-AC-001.03-C111 | V15-04 Q07-B GF-12-M01 | required breaker opens ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
@@ -1131,3 +1131,35 @@ Proposed precedence: authenticate and resolve scope first, redact unauthorized d
 STOPPED/ABORTED/UNCERTAIN are execution states, not PASS; they preserve denominators and require result disposition under the above rules. Review is separate from execution/result: pending, independently accepted, rejected or correction required (proposed labels). Author review cannot substitute for independent acceptance. Parent AC requires every applicable mandatory variant and subcase accepted, justified non-applicability, and approved coverage; no averaging or automatic gate opening.
 
 R5-E shared schema/profile/taxonomy design applies to all 800 candidate IDs; 26 subcase profiles and 23 existing reason symbols. Exact machine-readable schema implementation, per-fixture complete bindings, reason mapping/precedence, executable barriers, qualified oracle mechanisms and independent acceptance remain pending. All NOT_RUN; no implementation authorization.
+
+
+## Q06-R5-F — Residual semantic assessment and candidate correction
+
+Pinned candidate baseline `dac920fa92233fbb3fe2a23ab0c88b3c33480eda`. Bounded source-register audit of 800 fixture rows: normalized perturbation text (case and punctuation normalization) found one repeated-text pair; token-set Jaccard similarity >=0.80 across all unordered row pairs flagged 79 candidates, including the repeated-text pair. Similarity is a screening heuristic, not semantic equivalence. Selected high-risk rows reviewed against V15-04 Q07-B/C/H and existing V11/V19 contracts. Opposite ordering, distinct predicates and different oracle obligations remain separate even with identical token sets. No automatic fixture deletion.
+
+| Finding | Correction/disposition |
+|---|---|
+| F01 — Same wording for distinct revocation cases | FIX-AC-010.01-C02 and FIX-AC-011.01-C02 specify credential/principal versus approval revocation; retain both IDs. |
+| F02 — Settlement acknowledgement overlap | FIX-AC-002.02-R02 and FIX-AC-007.01-R04 distinguish held-resource disposition versus correlated accounting/outcome evidence; future manifest may share one execution only with both independently required oracle predicates and explicit many-to-one mapping. |
+| F03 — Resume ordering precondition | FIX-AC-001.03-C36 explicitly denies old claim in stopped scope rather than requiring impossible successful claim before rearm; no synthetic bypass to force ordering. |
+| F04 — Settlement/claim ordering precondition | FIX-AC-001.03-C101/C102 now use attempted reuse of already claimed permit, not a second fresh claim; verified terminal outcome required before settlement. |
+| F05 — Exclusion acquisition ordering | FIX-AC-001.03-C107/C108 distinguish free hold acquisition from competing acquisition against an already owned hold; claim cannot proceed without owned required hold. |
+| F06 — Generic guard pair overlap | Preserve original GF family-level IDs and subtype IDs as logical requirements. Future approved manifest must explicitly map generic groups to concrete applicable scenarios; do not count reused evidence as independent trials. |
+| F07 — Residual near-match candidates | 79 baseline pairs are heuristic candidates, not 79 duplicates. Opposite commit orders and distinct mutation targets may be necessary. Full pair-by-pair semantic review and exact clause-to-fixture mapping remain pending. |
+
+### Residual qualification register
+
+| ID | Remaining obligation | Required evidence / closure condition | Disposition |
+|---|---|---|---|
+| RQ-01 | Exhaustive clause coverage and semantic overlap | Exact source-clause locators, applicability rationale, explicit shared execution/independent evidence mapping; review all near matches and missed paraphrases | OPEN |
+| RQ-02 | GF subtype × scope × command applicability | Enumerate applicable cells with authorized mutation prerequisites, both feasible orders, explicit impossible/nonapplicable cells, admission and claim, old/new canonical keys | OPEN |
+| RQ-03 | Fully bound fixture contracts | Versioned typed concrete inputs, initial state, precise expected transitions, per-variant preconditions, actual schema validation | OPEN |
+| RQ-04 | Reason contract | Exact per-command/per-variant reason applicability, deterministic simultaneous-failure precedence, redaction, severity and unknown code handling | OPEN |
+| RQ-05 | Independent oracle and fault harness | Qualified complete observation channels, exact transaction ordering, bounded barriers/faults, isolated fake provider, reset proof and independent reviewer | OPEN |
+| RQ-06 | Driver, time and transport | Exact qualified versions, authoritative commit/time/ack/send bounds, failure and retry semantics | OPEN |
+| RQ-07 | Provider and recovery | Qualified namespace/digest/terminality, delayed-send exclusion, usage and safe hold settlement; independent restore generation issuance/closure/history | OPEN |
+| RQ-08 | Security and persistence | Exact database role/action matrix, isolation and credential/egress qualification, TCB residual risks and approved environment | OPEN |
+| RQ-09 | Documentary integrity | Q03 exhaustive GFM links/anchors/inbound graph and Q04 pinned Mermaid rendering; independent acceptance | OPEN |
+| RQ-10 | Owner admission | Reviewed exact baseline, ADR/license, scope, dependencies, limits, reviewer, stop/rollback and explicit owner approval before implementation | OPEN |
+
+This closes the bounded R5-F screening/correction activity, not exhaustive semantic qualification. All 800 logical IDs retained, nine rows clarified; no test execution or independent acceptance. G00 pending; G01–G06 closed. ADR-009 research only. No implementation authorization.
