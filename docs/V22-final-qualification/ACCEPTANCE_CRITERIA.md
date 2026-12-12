@@ -775,3 +775,75 @@ Pinned source baseline `ec3c8bbcd586f038ca9329ac1446e40defd38419`. Reviewed 25 p
 | FIX-AC-008.02-N15 | V15-07 §L · W | Retention removes required independent generation evidence | Block deletion under applicable policy; missing proof blocks rearm |
 | FIX-AC-007.02-N11 | V15-07 §L · W | Deletion requested for investigation or legal hold | Preserve protected record |
 | FIX-AC-007.02-R11 | V15-07 §R | Retention disposition uncertain | Suspend deletion and reconcile |
+
+
+## Q06-R5-B4 — Supporting contracts V16–V20
+Pinned source baseline `ec3c8bbcd586f038ca9329ac1446e40defd38419`. Reviewed 19 previously uncited supporting documents (V16:3, V17:6, V18:3, V19:1, V20:6). Additional candidate variants below specify source applicability, not exhaustive clause or executable acceptance. UI, pipeline, configuration, retention and operations checks require future approved artifacts and isolated qualification; no actual deployment or runtime operation. Apply R4 common preconditions and oracles. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-006.01-N19 | V16-01 §Acceptance | Unsupported API version | Reject before effect |
+| FIX-AC-006.02-N21 | V16-01 §L · W | Non-gateway identity calls dispatch route | Deny claim and invocation |
+| FIX-AC-006.01-R06 | V16-01 §R | Lost POST response without qualified retry contract | Lookup original operation; no generic replay |
+| FIX-AC-007.02-N12 | V16-03 §L · W | Unknown reason code returned | Default nonretryable; preserve original cause |
+| FIX-AC-007.02-N13 | V16-03 §R | Unknown local commit represented as remote failure | Reject conflation; distinct reconciliation |
+| FIX-AC-008.01-N12 | V16-03 §L · W | Retry reason present without fresh admission | No invocation authority |
+| FIX-AC-006.02-N22 | V16-05 §Acceptance | Unapproved skill requested | Reject execution |
+| FIX-AC-006.02-N23 | V16-05 §Acceptance | Approved skill digest changed | Quarantine; requalify |
+| FIX-AC-006.02-N24 | V16-05 §L · W | Skill discovery requests automatic installation | Deny |
+| FIX-AC-006.02-N25 | V16-05 §Acceptance | Skill instructions request expanded capability | No authority |
+| FIX-AC-010.01-N30 | V16-05 §Acceptance | Cross-project skill access without grant | Deny |
+| FIX-AC-006.02-C05 | V16-05 §R | Skill eligibility revocation commits before claim | Deny stale claim |
+| FIX-AC-006.02-C06 | V16-05 §R | Claim commits before skill invalidation | Retain earlier intent; reconcile |
+| FIX-AC-010.02-N05 | V17-01 §L · W | Cached role alone enables privileged control | Reject projection-based authority |
+| FIX-AC-010.02-P02 | V17-01 §Acceptance | Synthetic keyboard-only navigation of approval and stop controls | Reach controls and textual status with explicit scope confirmation |
+| FIX-AC-011.02-R05 | V17-01 §R; V17-02 §R | API unavailable while stop requested | Show unavailable or unconfirmed state; escalation path; no false success |
+| FIX-AC-010.02-N06 | V17-02 §L · W | Provider credential or restricted raw evidence placed in browser storage | Reject exposure |
+| FIX-AC-010.02-N07 | V17-02 §L · W | Untrusted content rendered without safe sanitization | Reject unsafe rendering |
+| FIX-AC-002.02-P03 | V17-05 §L · W; V18-05 §L · W | Synthetic reserved 30 includes uncertain 10; used 20; cap 100 | Remaining 50 before other constraints; do not subtract uncertainty twice |
+| FIX-AC-002.02-N06 | V17-05 §L · W | Resource view combines incompatible units | Reject aggregate |
+| FIX-AC-002.02-N07 | V17-05 §L · W | Expired exclusion hold presented as available capacity | No inferred availability |
+| FIX-AC-002.03-N06 | V17-05 §L · W | Actual overrun hidden by capped display | Display measured overrun and blocked admission |
+| FIX-AC-002.02-R05 | V17-05 §R | Ledger unavailable during budget adjustment | Show unknown; block stale adjustment |
+| FIX-AC-005.01-N22 | V17-06 §L · W | Agent-generated rule auto-activated from dashboard | Deny; separate authorized lifecycle |
+| FIX-AC-005.01-R07 | V17-06 §R | Candidate base revision changed before approval | Refresh and review; preserve authorized prior version |
+| FIX-AC-003.01-N14 | V17-07 §Acceptance | Late heartbeat from old fence shown as current owner | Reject stale ownership display |
+| FIX-AC-007.02-N14 | V17-07 §L · W | Reported completion shown as independently verified | Reject projection |
+| FIX-AC-003.02-R12 | V17-07 §R | Heartbeat stale | Show unknown; no inferred failure or automatic reassignment |
+| FIX-AC-011.01-N16 | V17-08 §Acceptance | Wrong role submits approval | Deny |
+| FIX-AC-011.01-N17 | V17-08 §R | Approval request expired or digest changed while displayed | Disable decision pending refresh |
+| FIX-AC-011.01-C03 | V17-08 §Acceptance | Duplicate approval submission with same operation identity | Return compatible disposition; no automatic dispatch |
+| FIX-AC-011.02-R06 | V17-08 §L · W; §R | Stop response lost with outstanding claims | Display containment unconfirmed; lookup operation and reconcile |
+| FIX-AC-007.02-N15 | V18-03 §Acceptance | Synthetic secret canary appears in diagnostic export | Quarantine export; fail redaction qualification |
+| FIX-AC-007.02-N16 | V18-03 §Acceptance | Oversized or malformed diagnostic payload | Reject or safely bound under approved contract |
+| FIX-AC-007.02-R12 | V18-03 §R | Diagnostic sink fails and bounded buffer fills | Count dropped optional diagnostics; never drop required ledger events |
+| FIX-AC-009.01-N07 | V18-05 §R | Metric denominator missing | Unavailable, not zero |
+| FIX-AC-007.02-R13 | V18-05 §R | Counter reset before resource total calculation | Reconcile authoritative ledger before reporting |
+| FIX-AC-009.01-N08 | V18-05 §L · W | Telemetry uptime used as reliability score | Reject unsupported metric |
+| FIX-AC-007.02-C06 | V18-06 §L · W | Repeated alert for same incident | Deduplicate notifications, preserve incident records |
+| FIX-AC-011.02-N07 | V18-06 §L · W | Alert alone treated as authority to rearm | Deny |
+| FIX-AC-008.01-R16 | V18-06 §R | Notification transport unavailable | Durable pending notification; scoped operator routing |
+| FIX-AC-011.02-R07 | V18-06 §L · W | Alert-triggered stop acknowledgement unknown | Do not claim containment |
+| FIX-AC-007.02-N17 | V19-03 §L · W | Projection offered to overwrite authoritative history | Reject repair |
+| FIX-AC-007.02-P03 | V19-03 §L · W | Authorized version-checked compensating correction with before/after evidence | Preserve history and monotonic generations |
+| FIX-AC-008.02-N16 | V19-03 Q07-F | Matching known restored records but no proof history complete | Remain stopped |
+| FIX-AC-008.02-R08 | V19-03 §R; Q07-F | Contradictory independent recovery sources | Freeze affected scope; retain discrepancy and exposure |
+| FIX-AC-008.02-N17 | V20-01 §L · W | Release manifest has incompatible schema | Block affected new claims; reconcile prior intents |
+| FIX-AC-011.01-N18 | V20-01 §L · W | Deployment proposed without explicit authorization | No rollout |
+| FIX-AC-008.02-R09 | V20-01 §R | Rollback would restore stale authority or incompatible state | Block rollback; preserve evidence and containment |
+| FIX-AC-011.01-N19 | V20-02 §Acceptance | Operational review lacks required independent verifier | No qualification acceptance |
+| FIX-AC-011.02-N08 | V20-02 §R | Maintenance completed but no explicit rearm | Remain stopped |
+| FIX-AC-011.01-N20 | V20-03 §Acceptance | CI success presented as deployment approval | No gate opening |
+| FIX-AC-011.01-N21 | V20-03 §L · W | Untrusted PR requests production credentials | Deny |
+| FIX-AC-008.01-N13 | V20-03 §Acceptance | Artifact digest differs from reviewed candidate | Block promotion |
+| FIX-AC-009.02-N12 | V20-03 §L · W | Unrun pipeline check marked PASS | Reject evidence |
+| FIX-AC-008.02-R10 | V20-04 §R | Host failure with old gateway fencing unconfirmed | No replacement effectful worker |
+| FIX-AC-008.01-R17 | V20-04 §Acceptance | Synthetic disk exhaustion prevents durable intent persistence | No new affected claims; preserve prior exposure |
+| FIX-AC-008.02-N18 | V20-04 §L · W | Single-host topology presented as verified multi-node high availability | Reject infrastructure qualification claim |
+| FIX-AC-001.01-N15 | V20-05 §L · W | Unknown or unsafe missing config field | Fail closed |
+| FIX-AC-001.03-C25 | V20-05 §L · W | Security config invalidation commits before claim | Deny stale claim |
+| FIX-AC-001.03-C26 | V20-05 §L · W | Claim commits before config invalidation | Retain earlier intent and reconcile |
+| FIX-AC-008.01-R18 | V20-05 §R | Invalid reload; previous config no longer authorized | Stop affected operations |
+| FIX-AC-008.01-R19 | V20-06 §R | Runbook observation differs from expected state | Halt procedure; preserve evidence; escalate |
+| FIX-AC-002.02-N08 | V20-06 §L · W | Operator clears uncertain reservation based solely on elapsed time | Deny release |
+| FIX-AC-011.02-R08 | V20-06 §Acceptance | Credential rotation fails during stopped recovery | Remain stopped until qualified reconciliation |
