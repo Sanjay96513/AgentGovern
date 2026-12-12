@@ -1950,3 +1950,137 @@ Source inspection baseline `5ea80127fd6524ab90e619bd25caf15bd100f69c`; candidate
 | V22-07 | Decision options; required fields | Exact commit/ADRs/license/paths/effects/environment/cost/expiry/reviewer/rollback | 011.01-N07, 011.01-N08 | Explicit owner decision PENDING; no approval from merge or next-action |
 
 Cumulative A1–A4 and B1–B2: 162 canonical sources with at least one clause-group disposition; 266 consolidated clause groups (154 + 26 + 86); 908 existing fixture IDs preserved. This does not establish exhaustive atomic-clause coverage, semantic correctness of all cited fixtures, independent acceptance or exact executable bindings. RQ-01-C must adjudicate overlaps and missing predicates, including B1/B2 broad source-field references; RQ-02 retains unresolved topology. All NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-C2 — Lexical overlap adjudication and guard fixture reuse
+Pinned merged baseline `0035b56526210af220a0f67ea0c6b8a48d0238d2`; acceptance blob `b0e0324def659e81eb17851fc2ec98f85b591b66`. All 908 normalized perturbations screened across 411,778 unordered pairs using Unicode lowercase alphanumeric token-set Jaccard >= 0.80; zero exact normalized string duplicates and 71 flagged pairs. Order is intentionally lost by token sets, so lexical similarity cannot establish equivalence. Author disposition O = distinct ordering, D = distinct mutation or resource predicate, H = generic/specific overlap candidate pending exact binding. No fixture deletion, equivalence acceptance or independent trial multiplication. All NOT_RUN.
+
+| Fixture A (FIX-AC suffix) | Fixture B (FIX-AC suffix) | Jaccard | Disposition | Required distinction / reuse condition |
+|---|---|---:|---|---|
+| 001.01-C03 | 001.01-C04 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C03 | 004.02-C02 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C03 | 006.02-C01 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 001.01-C03 | 006.02-C02 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C03 | 006.02-C04 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C03 | 004.02-C07 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C03 | 006.02-C06 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C03 | 001.03-C26 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C04 | 004.02-C02 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 001.01-C04 | 006.02-C01 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.01-C04 | 006.02-C02 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 001.01-C04 | 006.02-C04 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 001.01-C04 | 004.02-C07 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 001.01-C04 | 006.02-C06 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 001.01-C04 | 001.03-C26 | 0.800 | H | Generic invalidation order overlaps concrete mutation candidate only after exact guard, scope, command, prerequisites and oracle match; retain both IDs. |
+| 002.01-N01 | 002.01-N02 | 1.000 | D | Different insufficient pool (parent versus child); both constraints mandatory; vary separately. |
+| 002.02-C01 | 002.02-C02 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 003.01-C04 | 003.01-C05 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 003.02-C01 | 003.02-C02 | 0.857 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 004.02-C01 | 004.02-C02 | 0.833 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 005.01-C04 | 005.01-C05 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 006.02-C01 | 006.02-C02 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 008.01-C02 | 008.01-C03 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 008.01-C04 | 008.01-C05 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 011.01-C01 | 011.01-C02 | 0.833 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 011.02-C01 | 011.02-C02 | 0.800 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 010.01-C04 | 010.01-C05 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.03-C25 | 001.03-C26 | 0.833 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+| 001.03-C31 | 001.03-C81 | 0.818 | D | Distinct mutation predicates GF-01-M03 (parent reassignment) and GF-08-M01 (task reassignment); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C32 | 001.03-C82 | 0.800 | D | Distinct mutation predicates GF-01-M03 (parent reassignment) and GF-08-M01 (task reassignment); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C33 | 001.03-C47 | 0.818 | D | Distinct mutation predicates GF-01-M04 (stop activation) and GF-03-M01 (constitution activation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C33 | 001.03-C51 | 0.818 | D | Distinct mutation predicates GF-01-M04 (stop activation) and GF-03-M03 (policy activation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C34 | 001.03-C48 | 0.800 | D | Distinct mutation predicates GF-01-M04 (stop activation) and GF-03-M01 (constitution activation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C34 | 001.03-C52 | 0.800 | D | Distinct mutation predicates GF-01-M04 (stop activation) and GF-03-M03 (policy activation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C37 | 001.03-C97 | 0.818 | D | Distinct mutation predicates GF-02-M01 (principal suspension) and GF-09-M05 (pool suspension); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C38 | 001.03-C98 | 0.800 | D | Distinct mutation predicates GF-02-M01 (principal suspension) and GF-09-M05 (pool suspension); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C39 | 001.03-C41 | 0.833 | D | Distinct mutation predicates GF-02-M02 (delegation scope reduction) and GF-02-M03 (delegation validity reduction); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C39 | 001.03-C43 | 0.833 | D | Distinct mutation predicates GF-02-M02 (delegation scope reduction) and GF-02-M04 (delegation limit reduction); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C40 | 001.03-C42 | 0.818 | D | Distinct mutation predicates GF-02-M02 (delegation scope reduction) and GF-02-M03 (delegation validity reduction); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C40 | 001.03-C44 | 0.818 | D | Distinct mutation predicates GF-02-M02 (delegation scope reduction) and GF-02-M04 (delegation limit reduction); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C41 | 001.03-C43 | 0.833 | D | Distinct mutation predicates GF-02-M03 (delegation validity reduction) and GF-02-M04 (delegation limit reduction); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C42 | 001.03-C44 | 0.818 | D | Distinct mutation predicates GF-02-M03 (delegation validity reduction) and GF-02-M04 (delegation limit reduction); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C45 | 001.03-C67 | 0.818 | D | Distinct mutation predicates GF-02-M05 (credential revocation) and GF-05-M02 (approval revocation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C45 | 001.03-C103 | 0.818 | D | Distinct mutation predicates GF-02-M05 (credential revocation) and GF-10-M03 (permit revocation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C46 | 001.03-C68 | 0.800 | D | Distinct mutation predicates GF-02-M05 (credential revocation) and GF-05-M02 (approval revocation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C46 | 001.03-C104 | 0.800 | D | Distinct mutation predicates GF-02-M05 (credential revocation) and GF-10-M03 (permit revocation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C47 | 001.03-C49 | 0.818 | D | Distinct mutation predicates GF-03-M01 (constitution activation) and GF-03-M02 (constitution retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C47 | 001.03-C51 | 0.818 | D | Distinct mutation predicates GF-03-M01 (constitution activation) and GF-03-M03 (policy activation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C48 | 001.03-C50 | 0.800 | D | Distinct mutation predicates GF-03-M01 (constitution activation) and GF-03-M02 (constitution retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C48 | 001.03-C52 | 0.800 | D | Distinct mutation predicates GF-03-M01 (constitution activation) and GF-03-M03 (policy activation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C49 | 001.03-C53 | 0.818 | D | Distinct mutation predicates GF-03-M02 (constitution retirement) and GF-03-M04 (policy retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C49 | 001.03-C63 | 0.818 | D | Distinct mutation predicates GF-03-M02 (constitution retirement) and GF-04-M05 (capability retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C50 | 001.03-C54 | 0.800 | D | Distinct mutation predicates GF-03-M02 (constitution retirement) and GF-03-M04 (policy retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C50 | 001.03-C64 | 0.800 | D | Distinct mutation predicates GF-03-M02 (constitution retirement) and GF-04-M05 (capability retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C51 | 001.03-C53 | 0.818 | D | Distinct mutation predicates GF-03-M03 (policy activation) and GF-03-M04 (policy retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C52 | 001.03-C54 | 0.800 | D | Distinct mutation predicates GF-03-M03 (policy activation) and GF-03-M04 (policy retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C53 | 001.03-C63 | 0.818 | D | Distinct mutation predicates GF-03-M04 (policy retirement) and GF-04-M05 (capability retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C54 | 001.03-C64 | 0.800 | D | Distinct mutation predicates GF-03-M04 (policy retirement) and GF-04-M05 (capability retirement); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C57 | 001.03-C61 | 0.818 | D | Distinct mutation predicates GF-04-M02 (descriptor revision) and GF-04-M04 (configuration revision); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C58 | 001.03-C62 | 0.800 | D | Distinct mutation predicates GF-04-M02 (descriptor revision) and GF-04-M04 (configuration revision); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C67 | 001.03-C69 | 0.818 | D | Distinct mutation predicates GF-05-M02 (approval revocation) and GF-05-M03 (approval supersession); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C67 | 001.03-C103 | 0.818 | D | Distinct mutation predicates GF-05-M02 (approval revocation) and GF-10-M03 (permit revocation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C68 | 001.03-C70 | 0.800 | D | Distinct mutation predicates GF-05-M02 (approval revocation) and GF-05-M03 (approval supersession); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C68 | 001.03-C104 | 0.800 | D | Distinct mutation predicates GF-05-M02 (approval revocation) and GF-10-M03 (permit revocation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C69 | 001.03-C75 | 0.818 | D | Distinct mutation predicates GF-05-M03 (approval supersession) and GF-06-M03 (evidence supersession); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C70 | 001.03-C76 | 0.800 | D | Distinct mutation predicates GF-05-M03 (approval supersession) and GF-06-M03 (evidence supersession); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C81 | 001.03-C83 | 0.818 | D | Distinct mutation predicates GF-08-M01 (task reassignment) and GF-08-M02 (task cancellation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C82 | 001.03-C84 | 0.800 | D | Distinct mutation predicates GF-08-M01 (task reassignment) and GF-08-M02 (task cancellation); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C89 | 001.03-C91 | 0.857 | D | Distinct mutation predicates GF-09-M01 (limit change invalidates bound admission) and GF-09-M02 (window change invalidates bound admission); bind each authoritative record, key and prerequisite independently. |
+| 001.03-C90 | 001.03-C92 | 0.846 | D | Distinct mutation predicates GF-09-M01 (limit change invalidates bound admission) and GF-09-M02 (window change invalidates bound admission); bind each authoritative record, key and prerequisite independently. |
+| 011.02-C06 | 011.02-C07 | 1.000 | O | Opposite linearization order; preserve distinct preconditions and outcome obligations. No shared execution across opposite orders. |
+
+### Generic family to mutation-specific fixture crosswalk
+The generic family order references are templates, not additional independent trials. The specific pair references preserve all 45 mutation types; special cases must use RQ-02-A/B/C prerequisites rather than force impossible successful orderings. For each approved binding, the generic family obligation is covered only when every applicable mandatory subtype/scope/command has its required evidence or independently approved inapplicability; one subtype cannot close the entire family.
+
+| Mutation subtype | Mutation | Generic invalidation-first | Generic claim-first | Specific pair (FIX-AC suffix) | Reuse condition |
+|---|---|---|---|---|---|
+| GF-01-M01 | membership removal | 001.03-C01 | 001.03-C02 | 001.03-C27, 001.03-C28 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-01-M02 | membership addition changing dependency set | 001.03-C01 | 001.03-C02 | 001.03-C29, 001.03-C30 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-01-M03 | parent reassignment | 001.03-C01 | 001.03-C02 | 001.03-C31, 001.03-C32 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-01-M04 | stop activation | 001.03-C01 | 001.03-C02 | 001.03-C33, 001.03-C34 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-01-M05 | resume with new epoch | 001.03-C01 | 001.03-C02 | 001.03-C35, 001.03-C36 | Old epoch denied both orders; no forced successful claim |
+| GF-02-M01 | principal suspension | 001.03-C03 | 001.03-C04 | 001.03-C37, 001.03-C38 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-02-M02 | delegation scope reduction | 001.03-C03 | 001.03-C04 | 001.03-C39, 001.03-C40 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-02-M03 | delegation validity reduction | 001.03-C03 | 001.03-C04 | 001.03-C41, 001.03-C42 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-02-M04 | delegation limit reduction | 001.03-C03 | 001.03-C04 | 001.03-C43, 001.03-C44 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-02-M05 | credential revocation | 001.03-C03 | 001.03-C04 | 001.03-C45, 001.03-C46 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-03-M01 | constitution activation | 001.03-C05 | 001.03-C06 | 001.03-C47, 001.03-C48 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-03-M02 | constitution retirement | 001.03-C05 | 001.03-C06 | 001.03-C49, 001.03-C50 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-03-M03 | policy activation | 001.03-C05 | 001.03-C06 | 001.03-C51, 001.03-C52 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-03-M04 | policy retirement | 001.03-C05 | 001.03-C06 | 001.03-C53, 001.03-C54 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-04-M01 | grant reduction/revocation | 001.03-C07 | 001.03-C08 | 001.03-C55, 001.03-C56 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-04-M02 | descriptor revision | 001.03-C07 | 001.03-C08 | 001.03-C57, 001.03-C58 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-04-M03 | provider binding revision | 001.03-C07 | 001.03-C08 | 001.03-C59, 001.03-C60 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-04-M04 | configuration revision | 001.03-C07 | 001.03-C08 | 001.03-C61, 001.03-C62 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-04-M05 | capability retirement | 001.03-C07 | 001.03-C08 | 001.03-C63, 001.03-C64 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-05-M01 | decision changes eligibility | 001.03-C09 | 001.03-C10 | 001.03-C65, 001.03-C66 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-05-M02 | approval revocation | 001.03-C09 | 001.03-C10 | 001.03-C67, 001.03-C68 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-05-M03 | approval supersession | 001.03-C09 | 001.03-C10 | 001.03-C69, 001.03-C70 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-06-M01 | qualification withdrawal | 001.03-C11 | 001.03-C12 | 001.03-C71, 001.03-C72 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-06-M02 | material contradiction recorded | 001.03-C11 | 001.03-C12 | 001.03-C73, 001.03-C74 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-06-M03 | evidence supersession | 001.03-C11 | 001.03-C12 | 001.03-C75, 001.03-C76 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-07-M01 | recommendation invalidation | 001.03-C13 | 001.03-C14 | 001.03-C77, 001.03-C78 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-07-M02 | material late evidence invalidates recommendation | 001.03-C13 | 001.03-C14 | 001.03-C79, 001.03-C80 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-08-M01 | task reassignment | 001.03-C15 | 001.03-C16 | 001.03-C81, 001.03-C82 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-08-M02 | task cancellation | 001.03-C15 | 001.03-C16 | 001.03-C83, 001.03-C84 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-08-M03 | fence advancement | 001.03-C15 | 001.03-C16 | 001.03-C85, 001.03-C86 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-08-M04 | lease mutation that invalidates eligibility | 001.03-C15 | 001.03-C16 | 001.03-C87, 001.03-C88 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-09-M01 | limit change invalidates bound admission | 001.03-C17 | 001.03-C18 | 001.03-C89, 001.03-C90 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-09-M02 | window change invalidates bound admission | 001.03-C17 | 001.03-C18 | 001.03-C91, 001.03-C92 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-09-M03 | pool membership change | 001.03-C17 | 001.03-C18 | 001.03-C93, 001.03-C94 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-09-M04 | measured overrun suspension | 001.03-C17 | 001.03-C18 | 001.03-C95, 001.03-C96 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-09-M05 | pool suspension | 001.03-C17 | 001.03-C18 | 001.03-C97, 001.03-C98 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-10-M01 | release unused reservation | 001.03-C19 | 001.03-C20 | 001.03-C99, 001.03-C100 | Conditional safe release only; claim-first unresolved blocks release |
+| GF-10-M02 | settlement of prior verified outcome | 001.03-C19 | 001.03-C20 | 001.03-C101, 001.03-C102 | Already claimed permit; reuse denied; verified settlement |
+| GF-10-M03 | permit revocation | 001.03-C19 | 001.03-C20 | 001.03-C103, 001.03-C104 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-11-M01 | exclusion contract revision | 001.03-C21 | 001.03-C22 | 001.03-C105, 001.03-C106 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-11-M02 | incompatible hold acquisition | 001.03-C21 | 001.03-C22 | 001.03-C107, 001.03-C108 | Competing free hold versus already-owned hold; no incompatible simultaneous ownership |
+| GF-11-M03 | conditional safe hold release | 001.03-C21 | 001.03-C22 | 001.03-C109, 001.03-C110 | Conditional safe release only; claim-first unresolved blocks release |
+| GF-12-M01 | required breaker opens | 001.03-C23 | 001.03-C24 | 001.03-C111, 001.03-C112 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-12-M02 | required configuration changes | 001.03-C23 | 001.03-C24 | 001.03-C113, 001.03-C114 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+| GF-12-M03 | clock health/generation invalidated | 001.03-C23 | 001.03-C24 | 001.03-C115, 001.03-C116 | Match actual mutation authority, scope/key, order, and full oracle before sharing |
+
+### Shared execution evidence policy
+Reuse only an identical canonical fixture binding: same baseline, schema, principal/workload grant, scope, required guard set and revisions, command, immutable intent/digest, operation identity semantics, initial ledger, fault boundary, forced ordering, qualified clock/driver/provider, resource limits and full oracle observations. A run ID may satisfy multiple logical obligations if each separately asserted predicate has sufficient authoritative evidence. Record many-to-one obligation-to-run mapping, explicit oracle IDs and reviewer disposition. Count each run once per frozen statistical denominator, never count multiple linked obligations as independent trials; paired orderings require separate executions. Missing evidence cannot PASS; observed hard violation remains FAIL. Different mutations, scopes or initial liabilities require distinct binding even when expected response wording matches. No new runtime tests or adopted execution reuse. Exact semantic equivalence, non-lexical paraphrases, missing atomic predicates, B1/B2 source mapping and independent acceptance remain open.
+
+Adjudication totals: 21 ordering distinctions, 43 distinct mutation/resource predicates, 7 conditional generic/specific overlap candidates. All 71 retained; all 908 fixture IDs unchanged. RQ-01 remains OPEN; RQ-02 retains 31 unresolved direct topology cells. No implementation authorization.
