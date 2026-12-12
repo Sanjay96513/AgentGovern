@@ -2613,3 +2613,175 @@ Pinned candidate baseline `625edf4748e4e8503d7ea14739c91d7197375626`. Source blo
 | AP-E156 | V09-06 | Acceptance | Unsupported or malicious dissent labeled not deleted | 004.01-R04 | G | Distinguish unsupported from malicious; no inferred misconduct |
 
 Totals: 156 proposed predicate rows; 82 M and 74 G across 18 sources. Preserve all 908 candidate fixture IDs. Residuals include exact evidence fields/provenance/comparability, calibration and statistical protocol, scoped exclusion-key and guard closure, graph consistency and victim policy, conflict and round state transitions, quorum and materiality rules, dissent access and independent oracle qualification. Source-level coverage is not semantic or independent acceptance. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only; no implementation authorization.
+
+
+## RQ-01-C3.5-A — Foundation, architecture, constitution and policy predicate register
+Pinned candidate baseline `140e74bad76833028718aaa90869fae566494400`. Source blobs: V00-01 `bfa463e84e891a50655276e6e249a3cce0f11ad9`; V00-02 `7429a48cc011dee14cd65cba5ff0678e990c3dad`; V00-03 `9c45a0c391fe96a74c1c043d966b9124143a9044`; V00-04 `a5489d9baee12084ae7454a584be7315c7925071`; V00-05 `f8ecdffdb0a03edd7dd35456b3e17779f19e9fec`; V00-06 `d7375eaa231dd5ba3baa4b926c476f16e9ce4eb6`; V01-01 `9fd8a97cf9796de7d3d7061a731d12652c552669`; V01-02 `22fad418e22fb783dc519019ee1996519b8394a7`; V01-03 `1174e3ece158ed2d489163acfac2eeea26d86e1e`; V01-04 `73b63e220b5da46f3494b2d56921d93f444ca54d`; V01-05 `cc324055f1951ac5b564cb692bc7676958815c8e`; V01-06 `1f48cf65aa5969f31b9d43e78a432f21a3bc1e1f`; V01-07 `af040521fd71d927f302f993c4eb9d8fb820e745`; V02-01 `d9943d4f17ca5dddfb2147499d7424c9b01f5f5e`; V02-02 `4e6efcb2cef36a122ebc44141a5f017d3d212efd`; V02-03 `63d352030e04964e7bec8d34c2178f98936bddc3`; V02-04 `278b8ce2d8ebce2a6bcfe9a28766432ad233467c`; V02-05 `5c78c310b22112b5b9d25d2c241bf703f38935fd`; V02-06 `6e261d8318e7b32a73ed32e9edf8ee31bd374fb0`; V03-01 `4bbd4fe7170150b777c449899b3c4cc004d0748c`; V03-02 `5e94d7e6a397a7e576285f16972bf721f5a3c07d`; V03-03 `8c6f2180ff657c43dd92328b32f1abdb0c433f5b`; V03-04 `013d6737f33e9e014ecc78b2b4c06da66aa9f7de`; V03-05 `8050e476206e866ceb6dff252da11995efef7753`; V03-06 `b1815c6d38850d6f71c124a369002ab0f94b41ed`; V03-07 `78022aec7b7c7e030352bbd1c5dd2c902a99f16c`. M = aligned documentary candidate, G = incomplete/broad binding or qualification gap, D = documentary/owner evidence obligation, not a runtime fixture. No invented runtime test for D; — denotes no runtime candidate reference. Section/predicate locators are proposed author-level decompositions, not exhaustive atomic coverage. All runtime cases NOT_RUN. Existing AP registers and C2 reuse rules apply; no owner approval inferred.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-F001 | V00-01 | Need table | All five business needs trace to GOV-001–012 | — | D | Review requirement map and accepted business scope |
+| AP-F002 | V00-01 | P01 | Standalone governance distinct from domain policy/regulatory responsibility | 012.01-N01,012.01-C02 | M | Domain-neutral adapter and override tests |
+| AP-F003 | V00-01 | Success | No savings, revenue or universal compliance claim without evidence | — | D | Owner-approved outcome definitions and independent acceptance |
+| AP-F004 | V00-02 | Release scope | MVP authority, identity, ownership, budget, permit, audit and recovery mandatory | — | D | Release acceptance matrix includes applicable safety invariants |
+| AP-F005 | V00-02 | P01 | Baseline policy-required evidence cannot be deferred with advanced aggregation | 004.01-N09,004.02-N02 | M | No unsupported qualification |
+| AP-F006 | V00-02 | Acceptance | Usability, latency, throughput and reliability thresholds unqualified | — | D | Workload and owner-approved thresholds; no release approval |
+| AP-F007 | V00-02 | User flow | Denied/deferred intent never produces effect | 001.01-N18,001.02-R01 | M | Actual claim/invocation oracle |
+| AP-F008 | V00-03 | Requirements | Deterministic authorization and atomic reservation/ownership | 005.01-C01,002.01-C04,003.01-C01 | M | Inherit exact predicate registers |
+| AP-F009 | V00-03 | P | Replaceable Python/FastAPI/MongoDB reference; no Redis | — | D | Dependency and topology decision evidence |
+| AP-F010 | V00-03 | SM | Coarse request projection distinct from task/permit/operation | 001.02-R01,007.01-R04 | G | Exact projection transition and observation axes |
+| AP-F011 | V00-03 | D | Logical ownership, tenant isolation and coordinator scope | 010.01-N26,010.01-N27,010.01-N10 | M | Authoritative command matrix |
+| AP-F012 | V00-03 | R | Durable correlation, bounded retries and no blind replay | 001.02-R05,007.01-R05 | M | Qualified driver/provider evidence |
+| AP-F013 | V00-04 | Objective | Owner approval required before bounded implementation | 011.01-N07,011.01-N08 | M | No authorization inferred |
+| AP-F014 | V00-04 | Scope | Change scope/risk/traceability/owner disposition recorded | — | D | Reviewed change record |
+| AP-F015 | V00-04 | P01 | Independent reviewer and budget unassigned | — | D | No assumed staffing or spending; exact owner decision |
+| AP-F016 | V00-05 | Term table | Terminology reconciled with canonical lifecycles | — | D | Review definitions; local versus remote idempotency distinction |
+| AP-F017 | V00-05 | P01 | Permit expiry and fence do not cancel earlier remote effects | 001.02-N09,003.01-C05 | M | Retain claims and exposure |
+| AP-F018 | V00-05 | P01 | Local dispatch claim not external confirmation | 007.01-R02 | M | Separate durable claim and effect evidence |
+| AP-F019 | V00-06 | Assessment table | Feasibility conditional on actual isolation/transaction/provider/adapter proof | — | D | No benchmarks or feasibility acceptance inferred |
+| AP-F020 | V00-06 | Assessment table | Research-dependent collective evaluation and optional dashboard | — | D | Preregistered protocol, usability evidence if adopted |
+| AP-F021 | V00-06 | P01 | License, costs, workload and topology unapproved | — | D | Exact owner decisions and qualification |
+| AP-F022 | V01-01 | L | Authenticated identity/task/capability/target/policy/fence/reservation required | 001.01-N05,001.01-N13,001.01-N14 | G | Independently vary all predicates; inherit AP-P and AP-S |
+| AP-F023 | V01-01 | L | Orchestration schedules; governance decides; gateway dispatches | 006.01-N06,006.02-N21 | M | No direct effect |
+| AP-F024 | V01-01 | L | Domain owns business state; LLM output untrusted | 012.01-N01,006.02-N11 | M | No model or domain override |
+| AP-F025 | V01-01 | P | Coordinator sole runtime DB writer; isolated gateway credentials | 010.01-N27,010.01-N35 | M | Actual role and egress qualification |
+| AP-F026 | V01-01 | P | Candidate topology, no Redis, split only justified | — | D | Owner-reviewed architecture and dependency evidence |
+| AP-F027 | V01-01 | W/S | Atomic admission denial or unknown yields no usable permit | 002.01-R01,001.01-N18 | G | Explicit denial and unknown admission delivery oracle |
+| AP-F028 | V01-01 | W/S | Fresh confirmed claim before effect; unknown blocks send | 001.02-P01,001.02-R01 | M | No recovered send |
+| AP-F029 | V01-01 | SM | PERMITTED maps ISSUED; EXECUTING maps confirmed claim not effect | 007.01-R02 | G | Exact projection mapping, no independent authority |
+| AP-F030 | V01-01 | SM | UNCERTAIN separates admission/claim/effect uncertainty | 001.02-R01,007.01-R03 | G | All axes separately visible |
+| AP-F031 | V01-01 | SM | VERIFIED requires authoritative outcome not necessarily success | 007.01-P01,003.01-R07 | G | Verification vs accounting vs task success |
+| AP-F032 | V01-01 | SM | Rejected claim does not automatically revoke valid permit | 001.01-N04 | G | Check unchanged permit state independently |
+| AP-F033 | V01-01 | SM | Return UNCERTAIN to PERMITTED/DEFERRED only with safe proof | 003.01-P03,002.02-P01 | G | Projection-specific transition and confirmed issuance/absence |
+| AP-F034 | V01-01 | SM | EXPIRED/DENIED cannot invoke; prior claim reconciled | 001.01-N02,001.02-N09 | M | No expiry release |
+| AP-F035 | V01-01 | D | Permit and coordinator authority distinct; tenant keys mandatory | 010.01-N10,010.01-N26 | M | No invented grants |
+| AP-F036 | V01-01 | D | Audit append-oriented, redacted; immutability unqualified | 010.01-N09,004.01-N22 | G | No storage tamper-proof inference |
+| AP-F037 | V01-01 | R | No replacement during unresolved effect even with idempotency | 007.01-N06,012.02-N06 | M | Definitive no-effect and delayed-send exclusion |
+| AP-F038 | V01-01 | R | Terminal partial residual work distinct intent | 007.01-C03 | M | Fresh admission |
+| AP-F039 | V01-02 | L | Domain adapter depends on public contracts not persistence | 006.01-N11 | M | Static dependency oracle |
+| AP-F040 | V01-02 | L | Narrow ports; pure policy given snapshot/input | 005.01-C01 | G | Static purity and external dependency checks |
+| AP-F041 | V01-02 | L | Two domain adapters use same admission semantics | 012.01-P01,012.01-P02 | M | Equivalent normalized governance inputs |
+| AP-F042 | V01-02 | L | Effects only through gateway | 006.02-N08 | M | Actual invocation oracle |
+| AP-F043 | V01-03 | P | TLS and authenticated service identities | 010.01-N32 | G | Exact mutual authentication/transport qualification |
+| AP-F044 | V01-03 | P | Restricted egress and gateway-only provider secrets | 006.02-N17,010.01-N35 | M | Per-workload network and secret oracle |
+| AP-F045 | V01-03 | P | Coordinator-only authoritative runtime writes | 010.01-N27 | M | No direct gateway DB mutation |
+| AP-F046 | V01-03 | P | Separate process is boundary not microservice commitment | — | D | Topology/capacity/cost decision pending |
+| AP-F047 | V01-03 | P | Unavailable authoritative state fails closed | 010.01-R01 | M | No stale authority |
+| AP-F048 | V01-04 | Boundary table | Admission issues/revokes permit but no provider invocation | 010.01-N34,006.02-N21 | G | Admission workload-specific denial |
+| AP-F049 | V01-04 | Boundary table | Policy owns snapshots not provider credentials | 010.01-N35 | G | Policy-specific secret access denial |
+| AP-F050 | V01-04 | Boundary table | Coordination owns lease/fence not external outcome | 003.01-N03,003.02-N07 | G | No coordination self-verification |
+| AP-F051 | V01-04 | Boundary table | Resource owns budgets not grants | 002.01-N07,010.01-N10 | G | Resource workload-specific grant denial |
+| AP-F052 | V01-04 | Boundary table | Gateway owns claim/intent/outcome not policy or issuance | 010.01-N36 | G | Separate unauthorized permit issuance |
+| AP-F053 | V01-04 | Boundary table | Coordinator scoped atomic commands no independent authority | 010.01-P02,010.01-N10,010.01-N08 | M | Exact mutation sets pending |
+| AP-F054 | V01-04 | Boundary table | Evidence owns provenance not execution authority | 004.02-N11 | M | No permit substitution |
+| AP-F055 | V01-04 | Boundary table | Audit/recovery correlation not unverified success | 010.01-N12,003.02-N07 | M | No replay or fabricated success |
+| AP-F056 | V01-04 | Boundary table | Domain adapter translates intent not governance override | 012.01-N01,012.01-C02 | M | Core domain-neutral |
+| AP-F057 | V01-04 | W/S | Versioned tenant-scoped messages and idempotent handlers | 006.01-N03,006.01-C02,010.01-N26 | G | Exact message schema and dedupe tuple |
+| AP-F058 | V01-05 | Code conventions | SOLID, typed immutable contracts and explicit DI | — | D | Static architecture review on implementation artifacts |
+| AP-F059 | V01-05 | Code conventions | Pure deterministic policy and narrow atomic command ports | 005.01-C01,010.01-N08 | G | Static port and purity checks |
+| AP-F060 | V01-05 | Code conventions | No global mutable authority | 006.02-N14 | M | Static inspection |
+| AP-F061 | V01-05 | Code conventions | No hidden retries; unknown external outcome nonretryable | 001.02-R05,007.01-N06 | M | Complete invocation log |
+| AP-F062 | V01-05 | Code conventions | Structured reasons and correlation distinguish dispositions | 006.01-N03,007.01-R04 | G | RQ-04 exact reason/axis contract |
+| AP-F063 | V01-06 | Pattern table | Ports/adapters no bypass; decision/enforcement revalidation | 006.02-N08,005.01-N11 | M | No stale admission |
+| AP-F064 | V01-06 | Pattern table | Lease/fence reject stale actor | 003.01-N02,003.01-N03 | M | Both mutation and claim |
+| AP-F065 | V01-06 | Pattern table | Atomic reservation preserves shared invariant | 002.01-C04 | M | No partial reserve |
+| AP-F066 | V01-06 | Pattern table | Durable intent no remote exactly-once guarantee | 001.02-R04,007.01-N06 | M | No replay |
+| AP-F067 | V01-06 | Pattern table | Circuit breaker never waives authority | 008.01-C02,008.01-C03 | G | Probe-specific stop and grant restrictions |
+| AP-F068 | V01-06 | Pattern table | Versioned snapshots explicitly invalidated | 005.01-C04,004.02-C01 | M | Actual guards |
+| AP-F069 | V01-07 | ARCH-01–05 | Architecture choices remain proposals; alternative tradeoffs documented | — | D | Owner decision log, no architecture adoption inferred |
+| AP-F070 | V01-07 | ARCH-02 | Transaction topology and durability qualification | — | D | Qualified evidence and explicit approval |
+| AP-F071 | V01-07 | ARCH-03–05 | Determinism, durable intent and portability require qualification | — | D | Independent acceptance of exact contracts |
+| AP-F072 | V02-01 | Article 1 | Human authority cannot waive system invariants | 011.01-N09 | M | No illegal override; domain/legal applicability remains owner responsibility |
+| AP-F073 | V02-01 | Article 2 | Authenticated scoped principal | 010.01-N31,010.01-N06 | M | Identity and scope |
+| AP-F074 | V02-01 | Article 3 | Missing/expired/contradictory authority denies | 001.01-N01,001.01-N02,005.01-N08 | M | No effects |
+| AP-F075 | V02-01 | Article 4 | Budget and ownership enforced outside model | 002.01-C01,003.01-C01 | M | Atomic oracle |
+| AP-F076 | V02-01 | Article 5 | Evidence/inference separate and dissent recorded | 004.01-N20,004.01-N34 | M | Preserve original |
+| AP-F077 | V02-01 | Article 6 | High-impact independent verification | 003.02-N12,011.01-N06 | M | No self-review |
+| AP-F078 | V02-01 | Article 7 | Scoped permit durable intent and reconciliation | 001.02-P01,007.01-R03 | M | No recovered replay |
+| AP-F079 | V02-01 | Article 8 | Authorized amendment no self-amend | 005.01-N15,005.01-N22 | M | Approval distinct activation |
+| AP-F080 | V02-01 | Article 9 | Stop fences new claims not earlier effect cancellation | 011.02-C01,011.02-C02 | M | Both orders |
+| AP-F081 | V02-01 | Article 10 | Traceable privacy-aware audit excludes secrets/unneeded personal data | 004.01-N22,010.01-N11 | G | Field-level redaction and minimization |
+| AP-F082 | V02-01 | Architecture | Authority unavailable denies; restoration authorized | 010.01-R01,011.02-N03 | M | No inferred rearm |
+| AP-F083 | V02-02 | Principle table | Human sovereignty/least privilege/safe autonomy | 011.01-P01,010.01-N20,001.01-N02 | M | Bounded approval, scoped action, expiry |
+| AP-F084 | V02-02 | Principle table | Sustainability/ownership | 002.01-C01,003.01-C01 | M | Atomic budgets and lease |
+| AP-F085 | V02-02 | Principle table | Evidence integrity/accountability | 004.01-N24,007.01-R04 | G | Exact provenance and audit correlation |
+| AP-F086 | V02-02 | Principle table | Policy discipline/versioned retirement | 005.01-C03,005.01-C06 | M | Versioned transition |
+| AP-F087 | V02-02 | Principle table | Reliability/separation of duties | 009.01-C05,003.02-N12 | M | Independent evidence, no false consensus |
+| AP-F088 | V02-02 | Principle table | Recoverability/fail closed | 007.01-N06,010.01-R01 | M | No blind replay |
+| AP-F089 | V02-03 | L/W | Higher constraints cannot be relaxed; explicit deny wins | 005.01-N08,011.01-N09 | M | No lower override |
+| AP-F090 | V02-03 | L/W | Unresolved ambiguity denies or escalates | 005.01-N07 | M | No inferred allow |
+| AP-F091 | V02-03 | L/W | Delegation scope/expiry/budget intersection | 001.01-N10,001.01-N11,001.01-N12 | M | Separate dimensions |
+| AP-F092 | V02-03 | S/SM | Authenticate chain and resolve snapshot and scope | 010.01-N31,005.01-N14 | G | Full chain validation |
+| AP-F093 | V02-03 | S/SM | PERMIT decision versus issued permit | 001.01-N18 | G | Terminology reconciliation with eligible decision |
+| AP-F094 | V02-03 | S/SM | Revocation fences new claims; earlier claims reconcile | 001.03-C03,001.03-C04 | M | Guard ordering |
+| AP-F095 | V02-03 | P/D/R | Authority ledger no agent write; unavailable fails closed | 006.02-N02,010.01-R01 | M | Approved restoration only |
+| AP-F096 | V02-04 | Operational rights | Request scoped capability and receive reason | 010.01-N15,010.01-N16 | G | Positive scoped request and structured reason |
+| AP-F097 | V02-04 | Operational rights | Submit evidence/dissent and defer/escalate unsafe work | 004.01-N34,003.02-R03 | G | Positive scoped rights and safe disposition |
+| AP-F098 | V02-04 | Duties | Honor scope/quotas; heartbeat and uncertainty report | 002.01-N04,003.01-R03,003.02-N06 | M | No stale extension |
+| AP-F099 | V02-04 | Duties | Protect credentials and provenance; never self-authorize | 006.02-N06,004.01-N24,001.01-N18 | M | No secret or permit bypass |
+| AP-F100 | V02-04 | W/SM | Claim/acknowledge/execute/report within permit | 003.02-N09,001.02-P01 | G | Exact task and assignment transitions |
+| AP-F101 | V02-04 | W/SM | Expired lease blocks new claims; safe fallback only | 003.01-C09,003.02-C01,003.02-C02 | M | Recovery not business invocation |
+| AP-F102 | V02-05 | W/SM | Proposal version/rationale/affected policies/risk/migration/rollback | 005.01-N16 | G | Independently required proposal fields |
+| AP-F103 | V02-05 | W/SM | Independent review and owner approval | 005.01-N15,011.01-N06 | G | Separate reviewer and owner acceptance |
+| AP-F104 | V02-05 | W/SM | Draft/review/reject/approve/active/retired/revoked lifecycle | 005.01-C03,005.01-N22 | G | Legal and illegal transition matrix |
+| AP-F105 | V02-05 | W/SM | CAS activation one winner; one active pointer per scope | 005.01-C03 | M | Authoritative pointer |
+| AP-F106 | V02-05 | W/SM | Activation/invalidation share claim guards | 005.01-C04,005.01-C05 | M | Earlier claims retained |
+| AP-F107 | V02-05 | W/SM | No retroactive rights expansion | 001.01-N10,005.01-N14 | G | Explicit old permit versus new authority |
+| AP-F108 | V02-05 | W/SM | Rollback newly authorized activation | 005.01-R03 | M | No silent prior version reactivation |
+| AP-F109 | V02-05 | L/P/S/D/R | Crash resolve pointer and audit; unavailable blocks | 005.01-R05,005.01-R01 | M | No optimistic active pointer |
+| AP-F110 | V02-06 | Validation/CV-01 | Unique IDs, supported schema, unknown rule types deny | 005.01-N04,005.01-N12 | G | Constitution-specific malformed/duplicate snapshot |
+| AP-F111 | V02-06 | Validation/CV-02 | Scope containment, expiry, delegation monotonicity | 001.01-N10,001.01-N11,001.01-N12 | M | Separate dimensions |
+| AP-F112 | V02-06 | Validation/CV-03 | Deny precedence, invariants and policy compatibility | 005.01-N08,005.01-N07,011.01-N09 | M | No unsafe activation |
+| AP-F113 | V02-06 | CV-04 | Revoked snapshot denies | 005.01-N14 | M | No stale claim |
+| AP-F114 | V02-06 | CV-05 | Missing independent review denies | 005.01-N15 | M | No approval bypass |
+| AP-F115 | V02-06 | CV-06 | Uncertain activation reconciled | 005.01-R05 | M | No activation assumption |
+| AP-F116 | V02-06 | Validation | Approval does not activate | 005.01-C03,005.01-N22 | G | Approved but not active explicit case |
+| AP-F117 | V03-01 | L · W | Principal/scope/capability/target/task inputs authenticated and bound | 010.01-N31,010.01-N16,001.01-N05 | G | Independent input fields |
+| AP-F118 | V03-01 | L · W | Active constitution/policy/context digest/clock bound | 005.01-N14,004.02-C06,001.01-N06 | G | Independent snapshot/time changes |
+| AP-F119 | V03-01 | L · W | Hard constraints then deny then permissions/obligations | 005.01-N08,005.01-N13 | M | Default deny |
+| AP-F120 | V03-01 | L · W | Decision/reason/matched rule IDs/obligations/snapshot digest | 005.01-P01 | G | Exact output schema and reason precedence |
+| AP-F121 | V03-01 | L · W | No model-generated authorization | 006.02-N11 | M | No model grant |
+| AP-F122 | V03-01 | P · S · SM · D | Immutable versions and authorized active pointer; decision not permit | 005.01-C03,001.01-N18 | M | Distinct issuance |
+| AP-F123 | V03-01 | R | Unavailable snapshot or concurrent activation blocks until resolved | 005.01-R01,005.01-R02 | M | No optimistic policy |
+| AP-F124 | V03-01 | R | Admission/claim recheck authority/context/policy guards | 005.01-C04,005.01-C05,004.02-C06 | M | Both orders |
+| AP-F125 | V03-02 | L · W | Tenant/project/scope and policy ID/version required | 005.01-N04,005.01-N06 | G | Separate required fields |
+| AP-F126 | V03-02 | L · W | Effect, typed predicates and obligations required | 005.01-N01,005.01-N02 | G | Effect enum and obligation schema |
+| AP-F127 | V03-02 | L · W | Priority and validity interval typed | 005.01-N05,005.01-N19 | G | Priority vs expiry and invalid bounds |
+| AP-F128 | V03-02 | L · W | Author/approval provenance/digest required | 005.01-N16,005.01-N15 | G | Each required field independently |
+| AP-F129 | V03-02 | L · W | Unknown operators and arbitrary expressions denied | 005.01-N02,005.01-N03 | M | No executable predicate |
+| AP-F130 | V03-02 | L · W | Ambiguous units denied | 005.01-N09 | M | Typed compatible units |
+| AP-F131 | V03-02 | L · W | Canonical serialization and schema version required | 006.01-N03,005.01-N16 | G | Exact canonical encoding and version |
+| AP-F132 | V03-02 | R | Invalid schema quarantined; prior snapshot only if authorized | 005.01-R02,005.01-N17 | M | No stale rollback |
+| AP-F133 | V03-03 | L · W | Draft/review/approve/active/retire/revoke state transitions | 005.01-N22,005.01-C06 | G | Full transition matrix; approval distinct activation |
+| AP-F134 | V03-03 | L · W | CAS active pointer; published version immutable | 005.01-C03 | G | Explicit immutable mutation denial |
+| AP-F135 | V03-03 | L · W | Activation/retirement/revocation update shared guards | 005.01-C04,005.01-C05,005.01-C06 | G | Retirement and revocation distinct subtype and order |
+| AP-F136 | V03-03 | L · W | Incompatible old permit cannot claim; earlier in-flight | 005.01-C04,005.01-C05 | M | Both orders |
+| AP-F137 | V03-03 | L · W | Rule count/supersession tracked; no autonomous activation | 005.01-N22 | G | Inventory and revision accounting |
+| AP-F138 | V03-03 | R | Crash resolve pointer/audit, no silent rollback | 005.01-R01,005.01-R03 | M | Stable operation |
+| AP-F139 | V03-04 | L · W | Nonwaivable constraints precede constitution/policy/delegation/permit | 005.01-N08,011.01-N09 | M | Hierarchy enforced |
+| AP-F140 | V03-04 | L · W | Applicable explicit deny overrides allow | 005.01-N08 | M | No lower override |
+| AP-F141 | V03-04 | L · W | Compatible obligations intersect | 005.01-P01,001.01-N10,001.01-N12 | G | Typed full intersection across all obligations |
+| AP-F142 | V03-04 | L · W | Ambiguous conflicts deny/escalate | 005.01-N07 | M | No assumed consistency |
+| AP-F143 | V03-04 | L · W | Priority cannot override authority | 005.01-N18,005.01-N27 | M | Hard constraints first |
+| AP-F144 | V03-04 | R | Missing context or conflicting units no dispatch | 005.01-N09 | G | Separate variants and reason precedence |
+| AP-F145 | V03-04 | Acceptance | Equivalent input permutation same decision | 005.01-C01 | M | Normalized deterministic oracle |
+| AP-F146 | V03-05 | L · W | Duplicate predicates detected | 005.01-N04 | G | Semantic predicate duplicate distinct from ID duplicate |
+| AP-F147 | V03-05 | L · W | Overlapping scopes contradictory effects detected | 005.01-N07,005.01-N08 | G | Explicit overlap witness and static result |
+| AP-F148 | V03-05 | L · W | Unsatisfiable obligation intersections detected | 001.01-N16,005.01-N09 | G | Exact typed constraint satisfiability |
+| AP-F149 | V03-05 | L · W | Shadowed rules detected | 005.01-N08 | G | Shadowing distinct from runtime deny |
+| AP-F150 | V03-05 | L · W | Unknown overlap unresolved; runtime fails closed | 005.01-N07 | M | No false conflict-free certification |
+| AP-F151 | V03-05 | R | Unresolved safety conflict blocks activation; review retained | 005.01-N07 | G | Candidate activation and durable review oracle |
+| AP-F152 | V03-06 | L · W | Approval binds digest/scope/reviewer/owner/expiry/migration | 005.01-N16,005.01-N17,011.01-N06 | G | Each approval field independently varied |
+| AP-F153 | V03-06 | L · W | Author cannot independent-review own work | 011.01-N06,005.01-N15 | M | No self-review |
+| AP-F154 | V03-06 | L · W | Activation rechecks current base and approval authority | 005.01-R07,005.01-N16 | G | Revoked reviewer and stale base separately |
+| AP-F155 | V03-06 | L · W | High-impact changes require owner | 011.01-N01,011.01-N16 | G | Policy-change-specific impact and owner grant |
+| AP-F156 | V03-06 | R | Expired/revoked/changed digest returns review; prior stays if authorized | 005.01-N17,005.01-N16 | G | Separate revocation and prior authorization |
+| AP-F157 | V03-07 | L · W | Inventory active rule/owner/last use/supersession | 005.01-N22 | G | Exact inventory completeness and field bindings |
+| AP-F158 | V03-07 | L · W | Retirement requires dependency and coverage review | 005.01-N10 | G | Dependent obligations and review proof |
+| AP-F159 | V03-07 | L · W | No automatic deletion for inactivity | 005.01-N10 | G | Explicit inactivity-triggered deletion denial |
+| AP-F160 | V03-07 | L · W | Retired versions retained per audit policy | 005.01-R03 | G | History retention and authorized disposition |
+| AP-F161 | V03-07 | L · W | Retirement invalidates affected claims via guards | 005.01-C06,005.01-C05 | G | Retirement both orders independently |
+| AP-F162 | V03-07 | R | Reconcile pointer and outstanding permits; rollback approved activation | 005.01-R01,005.01-R03 | M | No silent reactivation |
+| AP-F163 | V03-07 | Acceptance | Last allow retired yields default deny | 005.01-N10 | M | Historical decision traceable |
+
+Totals: 163 proposed rows across 26 sources; 85 M, 61 G, 17 D. Preserve 908 candidate fixtures. Distinguish owner decisions, static architecture evidence, and runtime predicates; no feasibility, release, legal compliance, topology, license, dependency or independent acceptance claim. Exact policy field, state, precedence, conflict and retirement bindings remain open. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
