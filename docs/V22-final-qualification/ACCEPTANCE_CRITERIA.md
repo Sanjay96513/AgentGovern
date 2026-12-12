@@ -3409,3 +3409,31 @@ Pinned candidate baseline `f541e47dd01cba8faa5db5b7565ceb47ec1ec180`. Source blo
 | AP-Q164 | V22-07 | Current evidence | Owner decision PENDING and license/architecture proposals unapproved | — | D | Explicit owner and independent acceptance |
 
 Totals: 164 proposed rows across 26 sources; 71 M, 45 G, 48 D. Preserve 908 candidate fixtures. All canonical sources now have at least one proposed predicate or documentary obligation; exact atomic completeness, semantic alignment, oracle binding and independent acceptance remain open. Recovery mechanisms, actual operations, research results, upstream license/revision, thresholds, documentation rendering and owner gates remain unqualified. No execution, installation, deployment, spending or P09 authorization. RQ-01/RQ-02 OPEN; 31 topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only.
+
+
+## RQ-01-C3.6-A1 — Permit binding-gap adjudication (bounded)
+
+Reviewed the existing fixture perturbations and expected outcomes for AP-P001–AP-P018 in the preceding register (acceptance blob `c0563c45c150add9e0ba51f79a813970f467b978`). The table separates actual fixture wording from proposed missing test dimensions. Every row remains G: these are logical binding refinements, not exact typed fixtures, qualified oracles or independent acceptance. Use a valid scoped baseline and vary only the stated dimension; concurrency variants require both legal linearization orders. Negative cases require authoritative claim/intent ledger evidence and independent invocation observations, not response text alone. Preserve prior valid claims and holds; no implicit replay, release or cancellation. Exact reason precedence remains RQ-04, and topology-dependent keys remain RQ-02.
+
+| Predicate | Existing fixture coverage | Missing discriminating variants | Proposed observation obligation |
+|---|---|---|---|
+| AP-P001 | Absent permit only | Unknown ID; wrong scoped lookup; absent ID | No usable claim or send; distinguish lookup evidence internally |
+| AP-P002 | Spoofed identity only | Authenticated caller A with permit bound to B | No claim; preserve authenticated caller and permit identity evidence |
+| AP-P003 | Generic wrong scope | Tenant-only mismatch; project-only mismatch | No claim or cross-scope disclosure |
+| AP-P004 | Wrong attempt / no send | Task-only mismatch; task-attempt mismatch; gateway-attempt mismatch | No new claim or send; distinguish admission from dispatch |
+| AP-P005 | GF-04 ordering pair | Descriptor version mismatch; applicable subtype revision change in both orders | Stale claim denied; earlier valid claim retained, not replayed |
+| AP-P006 | Generic altered digest | Change canonical arguments alone, target fixed | No claim; independent canonical argument comparison |
+| AP-P007 | Generic altered digest | Change canonical target alone, arguments fixed | No claim; independent canonical target comparison |
+| AP-P008 | GF-03 ordering pair | Constitution-only revision change in both orders | Stale claim denied; retain earlier claim |
+| AP-P009 | GF-03 ordering pair | Policy-only revision change in both orders | Stale claim denied; retain earlier claim |
+| AP-P010 | GF-06 ordering pair | Required evidence ref missing; revision stale; freshness invalid independently | No new claim when required evidence invalid; preserve earlier claim |
+| AP-P011 | GF-05 ordering pair | Required approval scope mismatch; revision mismatch independently | No new claim; preserve earlier claim |
+| AP-P012 | GF-07 ordering pair | Required recommendation missing; stale revision; not-required control | Deny invalid required ref; not-required alone does not deny |
+| AP-P013 | Missing fence and invalidation order | Missing fence; stale fence; both invalidation orders | No stale claim; earlier claim not cancelled |
+| AP-P014 | Missing reservation and release order | Wrong scoped reservation; incompatible terminal state; both release orders | No invalid claim or premature release |
+| AP-P015 | GF-11 ordering pair | Applicable key omitted; extra/incompatible key; wrong hold owner | Reject mismatched authoritative set or ownership; retain prior claim |
+| AP-P016 | Stop ordering only | Old authority epoch after authorized rearm; current epoch control | Old epoch denied; current epoch still requires every guard |
+| AP-P017 | Expired permit and L below start | Invalid issued_at representation; expired validity; L below start separately | Invalid input or validity denies; no invented not_before semantics |
+| AP-P018 | Concurrent consumers and duplicate result | Single-use race; resource/usage limit breach separately | At most one fresh claim; duplicate no authority; no limit bypass |
+
+18 of 526 G rows received bounded fixture-text adjudication; 508 have not received this additional pass. Zero G rows closed, zero new fixture IDs, no M/D reclassification. All 908 existing fixtures retained; 99 D obligations and 31 topology cells remain open. Runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 binding; no implementation authorization.
