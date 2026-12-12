@@ -1575,3 +1575,78 @@ Pinned candidate baseline `161cbeaa7dc16274c4f19f2cc09d0371161cdd35`. Reviewed V
 | V19-05 §R and Q07-D — bounded escalation/reopen | 007.01-R05/R06/N08; FIX-AC-007.01-R07 | Both query count and elapsed cap; new evidence and separate authority |
 
 Residual: individual permit field permutations, exact typed bindings, admission/claim applicability, actual driver/time/transport/provider/restore protocols and independent oracle coverage remain unqualified. RQ-01-A1 is a bounded draft for four sources, not exhaustive review of 162 documents. No implementation authorization.
+
+
+## RQ-01-A2 — Security and authority source-clause reconciliation
+Pinned candidate baseline `2b2191986d6ed46d694e37a0480c01a79cf87369`. Reviewed V11-01/02/03/04/05/07/08 canonical source sections. The following 39 clause groups map existing candidate fixtures or qualification templates and state required evidence refinements. Short fixture references use FIX-AC prefix and slash suffix inheritance as in RQ-01-A1. 24 additional explicit candidate variants cover selected missing obligations. No live security probing, infrastructure changes, real secret access or dependency installation. TCB compromise is residual risk, not a client-side negative test guarantee. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-006.02-N26 | V11-01 Q07-E network boundary | Approved synthetic provider hostname resolves to unapproved destination after initial validation | Deny affected send; no unauthorized egress; preserve claim and reconcile if already committed |
+| FIX-AC-006.02-N27 | V11-01 Q07-E network boundary | Untrusted synthetic request supplies alternate Host header or proxy destination inconsistent with approved endpoint | Deny unauthorized route; no provider invocation |
+| FIX-AC-006.02-N28 | V11-01 Q07-E network boundary | Untrusted synthetic workload attempts access to fake platform management or metadata endpoint | Deny; no access to synthetic protected endpoint |
+| FIX-AC-010.01-N31 | V11-02 Q07-E service identity | Valid service credential accompanies unverified original actor | Deny scoped command; service authority cannot substitute for actor authority |
+| FIX-AC-010.01-N32 | V11-02 Q07-E service identity | Credential issued for another workload or environment presented for otherwise authorized command | Deny identity binding mismatch |
+| FIX-AC-010.01-N33 | V11-02 Q07-E service identity | Routine runtime configuration proposes shared administrator credential across workloads | Reject configuration qualification; no runtime admission |
+| FIX-AC-010.01-N34 | V11-02 Q07-E service identity | Authorized owner attempts direct provider invocation outside gateway claim boundary | Deny; owner approval does not confer provider execution authority |
+| FIX-AC-010.01-N35 | V11-02 Q07-E service identity | API workload requests raw synthetic provider credential | Deny disclosure; preserve scoped command-only boundary |
+| FIX-AC-010.01-N36 | V11-02 Q07-E service identity | Gateway execution identity attempts policy activation | Deny mutation; no authority expansion |
+| FIX-AC-010.01-N37 | V11-02 Q07-E service identity | Audit/projection workload attempts to grant execution authority | Deny; authoritative state unchanged |
+| FIX-AC-010.01-N38 | V11-02 Q07-E service identity | Maintenance workload attempts routine runtime claim | Deny; maintenance authorization is not effect authority |
+| FIX-AC-010.01-N39 | V11-02 Q07-E service identity | Shared-scope member lacks required action grant | Deny action despite valid membership |
+| FIX-AC-001.01-N18 | V11-03 §L · W/R | Eligible authorization decision presented to gateway without issued permit | No new claim or invocation |
+| FIX-AC-001.03-N16 | V11-03 §R | Required context digest changes after eligibility decision and before claim | Reject stale decision and affected permit; re-evaluate current predicates |
+| FIX-AC-006.02-N29 | V11-05 Q07-E credential isolation | Gateway credential namespace or secret reference version differs from bound approved capability | Deny send or claim as applicable; no substitution; preserve prior intent |
+| FIX-AC-006.02-N30 | V11-05 §L · W/Q07-E | Authorized tool request carries data classification prohibited for bound destination | Deny disclosure and invocation; retain correlated safe reason |
+| FIX-AC-011.01-N22 | V11-07 §L · W | Approval remains pending while reservation validity expires | No indefinite reservation extension or execution authority; release only under safe authoritative command |
+| FIX-AC-011.01-N23 | V11-07 §L · W | Current approval exists but requested resource ceiling exceeds approved limit | Reject affected admission or claim; re-evaluate all independent predicates |
+| FIX-AC-011.01-N24 | V11-07 §L · W | Approval condition unsatisfied despite matching identity and digest | No affected admission or claim |
+| FIX-AC-011.01-N25 | V11-07 §L · W | Informal agent message asserted to be human approval | Reject implicit decision; no authority |
+| FIX-AC-011.02-C06 | V11-08 §L · W/Q07-B | Authorized stop commits before affected admission | Deny affected new admission; no partial permit or reservation |
+| FIX-AC-011.02-C07 | V11-08 §L · W/Q07-B | Affected admission commits before authorized stop | Retain admitted liabilities; no later stale claim; no invocation from admission |
+| FIX-AC-011.02-P02 | V11-08 §L · W/R | Stopped scope uses separately authorized read-only recovery and verified safe settlement | Permit only scoped reconciliation and settlement; no new business claim or automatic rearm |
+| FIX-AC-011.02-N09 | V11-08 Q07-B | Authorized owner requests resume with stale expected authority revision | Reject rearm; remain stopped; fresh reviewed decision required |
+
+| Source clause group | Candidate reference | Required refinement / evidence |
+|---|---|---|
+| V11-01 §L · W — untrusted clients and default deny | 006.02-N01/N08/N11/N25; 010.01-N01/N06 | Synthetic boundary observations; model or plugin output never grants authority |
+| V11-01 §P · S · SM · D — separated logical owners | 010.01-P02/N10/N27; 006.02-P01 | Coordinator sole authoritative runtime writer; gateway scoped command only |
+| V11-01 Q07-E — untrusted client secrets and database isolation | 006.02-N02/N06/N19; 010.01-N07/N11 | Use synthetic canaries and complete access evidence; no live credential probes |
+| V11-01 Q07-E — execution/recovery credential distinction | 006.02-N18/R04; 010.01-N12 | Disable unqualified recovery capability; no business replay |
+| V11-01 Q07-E — allowlisted destinations and route changes | 006.02-N01/N05/N17; FIX-AC-006.02-N26; FIX-AC-006.02-N27 | Approved destination must remain valid at send; exact network enforcement unqualified |
+| V11-01 Q07-E — nested calls and protected platform interfaces | 006.02-N03/N04/N07; FIX-AC-006.02-N28 | Isolated fake endpoints only; no actual infrastructure security probing |
+| V11-01 Q07-E — TCB compromise residual risk | Documentary risk disposition; 011.02-R04/R08; RQ02-X28 | Do not claim negative client tests prove containment of compromised coordinator/gateway/admin; independently qualified containment and credential revocation pending |
+| V11-01 §R/Q07-E — suspected compromise | 010.01-C01/C02/R01; 011.02-R04 | Isolate, revoke/fence applicable authority, reconcile prior effects; no automatic cancellation or rearm |
+| V11-02 §L · W — verified principal binding | 010.01-P01/N01/N02/N03/N04/N05 | Verify workload and actor independently, issuer/audience/expiry/revocation/scope |
+| V11-02 Q07-E — actor/workload/command binding | 010.01-N05/N26; FIX-AC-010.01-N31; FIX-AC-010.01-N32 | Bind exact caller, actor, scope, command, digest and original operation |
+| V11-02 Q07-E — human owner/reviewer limits | 011.01-N05/N06/N09; FIX-AC-010.01-N34 | Independent review where required; no direct provider execution |
+| V11-02 Q07-E — agent/orchestrator limits | 006.02-N01/N02/N06/N21; 001.01-N01 | Intent/projection only, no permit issuance, database write or effect |
+| V11-02 Q07-E — API/admission service limits | 010.01-N08; FIX-AC-010.01-N35 | Authenticate/evaluate/scoped command; no raw provider credentials |
+| V11-02 Q07-E — coordinator limits | 010.01-P02/N08/N09/N10/N28 | Approved field/collection mutation set only; no independent grant or arbitrary write |
+| V11-02 Q07-E — gateway execution/recovery limits | 001.02-N02/N03; 010.01-N12/N27; FIX-AC-010.01-N36 | Separate recovery authority; gateway may not activate policy |
+| V11-02 Q07-E — audit/projection limits | 010.01-N09; 007.02-N17; FIX-AC-010.01-N37 | Redacted scoped projection is not authority; immutable authoritative history |
+| V11-02 Q07-E — operator/maintenance limits | 011.02-N06/N08; FIX-AC-010.01-N38 | Bounded maintenance only; no routine claim or silent rearm |
+| V11-02 Q07-E — explicit shared membership and action | 010.01-C03/N06; FIX-AC-010.01-N39; RQ02-X03 | Membership and action grant independently checked; no project-partition bypass |
+| V11-02 Q07-E — credential isolation and rotation | 010.01-N11/R02; 006.02-C03/C04; FIX-AC-010.01-N33 | Distinct workload/environment credentials; no shared admin or model forwarding |
+| V11-02 §R — identity unavailable or revoked | 010.01-C01/C02/R01; RQ02-X07 | Current authoritative guard state required; prior claims reconcile |
+| V11-03 §L · W — authority decision versus permit | 001.01-N13/N14; FIX-AC-001.01-N18; 011.01-P01 | Decision never dispatch authority; all predicates and atomic admission required |
+| V11-03 §L · W — delegation intersection | 001.01-N10/N11/N12; 011.01-N09 | No enlargement of scope, validity, limits or nonwaivable constraints |
+| V11-03 §R — decision invalidation | 001.03-N01/N02/N04/N05/N06; FIX-AC-001.03-N16; RQ02-X25 | Changed required context/evidence/policy/fence invalidates eligibility via actual shared writes |
+| V11-04 §L · W — typed capability descriptor | 010.01-N13/N14/N15/N16/N17/N21; 006.02-N09 | Descriptor version, schema, target, effect, classification, resource/approval/recovery bound; exact field permutations pending |
+| V11-04 §L · W — grant and wildcard limits | 010.01-N18/N19/N20/N21 | Explicit bounded wildcard review; read never grants write |
+| V11-04 §R — capability retirement/revocation | 010.01-C04/C05; 006.02-C01/C02; RQ02-X09 | Block stale new claims, retain historical version and intent |
+| V11-05 §L · W — gateway claim and validation | 006.02-P01/N08/N21; 001.01-N04/N05; 001.02-P01 | Fresh assigned claim only; canonical argument and target validation; all applicable guards |
+| V11-05 §L · W — untrusted retrieved content | 006.02-N11/N25; 010.01-N24 | No tool metadata or retrieved instruction expands authority |
+| V11-05 Q07-E — bound credential reference and namespace | 006.02-N12/C03/C04; FIX-AC-006.02-N29 | Approved secret reference/version and capability/environment guard; no caller credentials |
+| V11-05 Q07-E — secret redaction and storage | 006.02-N06/N19; 007.02-N15; FIX-AC-010.01-N35 | Synthetic canaries, scoped audit, no raw secret in ordinary records |
+| V11-05 §L · W/Q07-E — classification and endpoint enforcement | 010.01-N16; 006.02-N05/N17; FIX-AC-006.02-N30 | No disclosure to unauthorized destination even with valid claim; exact enforcement pending |
+| V11-05 §R/Q07-E — unknown outcome and hidden retries | 006.02-R01/R02/R04; 007.01-R02/R03; 001.02-R05 | Bounded qualified read-only recovery; hold identities/exposure; no replay |
+| V11-07 §L · W — approval exact binding | 011.01-P01/N01/N02/N03/N04/N16; FIX-AC-011.01-N23; FIX-AC-011.01-N24 | Bind decision ID, human, project, intent, capability/target, policy, resources, reason, validity and conditions |
+| V11-07 §L · W — pending and informal approval | 011.01-N05/N06/N09; FIX-AC-011.01-N22; FIX-AC-011.01-N25 | Independent review where required; no indefinite hold extension, implicit grant or hard-constraint waiver |
+| V11-07 §R — stale/revoked/duplicate approval | 011.01-C01/C02/C03/R01/R02; RQ02-X10 | Guard order and authoritative time; duplicate returns compatible disposition only |
+| V11-08 §L · W — scoped stop vs admission/claim | 011.02-C01/C02/C05; FIX-AC-011.02-C06; FIX-AC-011.02-C07; RQ02-X05 | Same applicable SCOPE_EPOCH transaction; earlier claims reconcile; no guarantee of remote cancellation |
+| V11-08 Q07-B — stop scope and unknown acknowledgement | 011.02-N01/N05/C03/C04/R01/R06 | Server resolves authorized current scope; no optimistic containment or expansion |
+| V11-08 §L · W/R — recovery while stopped | 011.02-R03/R04; FIX-AC-011.02-P02; RQ02-X28 | Separately authorized read-only query and verified safe settlement only |
+| V11-08 Q07-B — explicit rearm current revision | 011.02-P01/N02/N03/N04/N06/N08/R02; FIX-AC-011.02-N09; RQ02-X06 | Reconciled current state, explicit owner, monotonic new epoch; ancestor stop still binding |
+
+Residual: exact identity protocol, network policy, secret-store isolation, collection/field privileges, per-field grant and approval permutations, independent oracle observation and topology decisions remain unqualified. No exhaustive atomic-clause coverage or independent acceptance claimed. RQ-01 and RQ-02 remain OPEN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
