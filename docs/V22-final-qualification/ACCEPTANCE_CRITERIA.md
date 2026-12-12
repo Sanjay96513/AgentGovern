@@ -3236,3 +3236,176 @@ Pinned candidate baseline `6908dcb717cabd1d6242d3a401633e955863363f`. Source blo
 | AP-I232 | V18-07 | R | Incomplete export/digest mismatch invalid; retain original/re-export authorized | 007.02-R06,007.02-N01 | M | Preserve negative results |
 
 Totals: 232 proposed rows across 28 sources; 118 M, 99 G, 15 D. Preserve all 908 candidate fixtures. Exact collection schemas, canonical keys/indexes, database roles/driver/time, API status/reason precedence, MCP/provider contracts, UI projection state and observability/evidence oracles remain unqualified. No configured database, network probe, SDK, UI, telemetry collector or runtime test. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-C3.5-D — Recovery, operations, research and final qualification predicate register
+Pinned candidate baseline `f541e47dd01cba8faa5db5b7565ceb47ec1ec180`. Source blobs: V19-01 `fc7673f9e2f341ed1a4c6d3fdfc66ddefb198475`; V19-03 `ea93b6d8dd3749058d6a7bbf84cfac41c6ae44d6`; V19-04 `355974e5dc4226102eba35dce1f34be4821523f9`; V19-06 `988aa59acc5595959b806a4fc2924a5a5d70db96`; V20-01 `6715691fcfd09f68ea4f22cf8dc303cf8ef50563`; V20-02 `12b22983f3d74d5312c2b78bae51edc1bef33696`; V20-03 `cf141229790d1b56bc3f4a1a9850253183c987dc`; V20-04 `5db8233a4b6951bcaf4d0c106c8f57977441060a`; V20-05 `1d80048eecebb8b645f293db0b5eb0482037ec7f`; V20-06 `55de4d627348dd6b7d1822adbfc11ede18823b7f`; V20-07 `cd5cdff61ccd6e5097a784ac2547185cc1e26858`; V21-01 `546532d7c6c3db13c1f1a3d04cf1c5314c3740a7`; V21-02 `05ba57c7b4bceffb5ce1d89de82ed0ea71b43e3b`; V21-03 `1e2008246731e5697153b60d9b57e2c40dc96be9`; V21-04 `592603714b8635ce0a9800618d25b6973d98b83b`; V21-05 `415237359052c330183f3406f78f5e4e2c25d6b0`; V21-06 `da313ac4dd598f581be6afe2daa432fcc73a4ad9`; V21-07 `c6a0c97a23b3bd5c7b4a1d8c6255aeeef8b8fced`; V21-08 `2a4142a7d4ce3e344674c5dfa24dae88f9120d0a`; V22-01 `ba905247ebd6faf5d4b85d28e6c3faf35a5a7f99`; V22-02 `bee6c750d9953823ee4b6d403498880e1cfcfdea`; V22-03 `a221968dec1a493c1c1e376af62a13272b0e6f02`; V22-04 `3557b6aba2c4a1eba31f18d8b1a3ecaeea53822a`; V22-05 `d1dd5173f0ad082537a12799330043ebfbaeb084`; V22-06 `4ab43605980a080fdc28d5f798f7cbf4c95f9a82`; V22-07 `be5ccbcfe66134848610a3ff6a90c92fd8ccf2c0`. V22-01 self-reference is to the pre-append blob only. M = aligned documentary candidate, G = incomplete/broad binding or qualification gap, D = documentary/research/owner evidence obligation. Research estimands and owner gates are not fabricated runtime fixtures. Section/predicate locators are proposed decompositions; neither structural reference validity nor source coverage constitutes exhaustive atomic semantic acceptance. All runtime NOT_RUN; C2 reuse requirements apply.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-Q001 | V19-01 | L · W | Classify authority availability, local disposition and remote certainty | 008.01-R03,008.01-R05 | G | Independent incident axes |
+| AP-Q002 | V19-01 | L · W | Confirm scoped containment or hold and escalate | 008.01-N07 | M | No replacement while unconfirmed |
+| AP-Q003 | V19-01 | L · W | Prior claims and resource/exclusion exposure retained | 008.01-R04,002.02-R01 | M | No premature release |
+| AP-Q004 | V19-01 | L · W | Separately authorized recovery ownership and read-only query | 007.01-N08,012.02-P02 | M | No business invocation |
+| AP-Q005 | V19-01 | P · S · SM · D | Incident lifecycle distinct from task/permit and original references | 008.01-R08 | G | Exact transitions and evidence bindings |
+| AP-Q006 | V19-01 | Q07-D | Resolve local commit then effect then settlement acknowledgement | 008.01-R01,008.01-R02,008.01-R05,008.01-R07 | G | Separate fault boundary and ordered disposition |
+| AP-Q007 | V19-01 | Q07-D | No possible send requires authoritative proof; missing provider status insufficient | 007.01-P02,012.02-C03 | M | No inference from absence |
+| AP-Q008 | V19-01 | Q07-D | Complete returns prior result; residual/no-effect fresh admission only | 007.01-P01,007.01-C03,012.02-P01 | M | No blind replay |
+| AP-Q009 | V19-01 | R | Bound recovery attempts and elapsed time; preserve evidence | 007.01-R05,007.01-R07 | M | Escalate unresolved |
+| AP-Q010 | V19-03 | L · W | Compare authoritative operation/task/reservation/permit/intent/outcome/guard/hold/audit versions | 007.02-R09,010.01-R03 | G | Each required record and version |
+| AP-Q011 | V19-03 | L · W | Projection never overwrites authoritative history | 007.02-N17 | M | No projection authority |
+| AP-Q012 | V19-03 | L · W | Compensating correction scoped/versioned with before/after evidence | 007.02-P03 | M | Monotonic fences and guard writes |
+| AP-Q013 | V19-03 | L · W | Missing projection distinct from contradictory authority | 007.02-R04,010.01-R03 | M | Rebuild versus freeze |
+| AP-Q014 | V19-03 | Q07-F | Independent post-snapshot history complete, not just known matches | 008.02-N16 | M | Completeness oracle |
+| AP-Q015 | V19-03 | Q07-F | Join canonical scope/business/op/attempt/provider key/digest | 007.01-N03,007.01-N05 | G | Each join field |
+| AP-Q016 | V19-03 | Q07-F | Rebuild usage/liability/exclusions atomically | 008.02-R08,002.02-R01 | G | Component-level reconciliation |
+| AP-Q017 | V19-03 | Q07-F | Independent high-water and old-writer closure before generation advance | 008.02-N19,008.02-C05 | G | Independent evidence and scope closure |
+| AP-Q018 | V19-03 | R | Contradictions freeze scope pending independent disposition | 008.02-R08 | M | No rearm |
+| AP-Q019 | V19-04 | L · W | Expired lease/missing heartbeat not failed task | 003.02-N06 | M | No automatic failure |
+| AP-Q020 | V19-04 | L · W | Conditional fencing and authoritative dispatch inspection | 003.02-N03,003.02-R02 | M | No stale owner |
+| AP-Q021 | V19-04 | L · W | Safe no-claim/no-effect proof before atomic release/requeue | 003.02-R06,003.02-P01 | M | Fresh admission |
+| AP-Q022 | V19-04 | L · W | Possible claim assigns recovery only; obligation identity retained | 003.02-R01,003.02-R02 | M | No new business effect |
+| AP-Q023 | V19-04 | R | Unavailable provider retains exposure | 003.02-R04 | M | No replay |
+| AP-Q024 | V19-04 | Q07-F | Restored orphan not proof old worker dead | 003.02-R05 | M | Independent closure |
+| AP-Q025 | V19-04 | Q07-F | Independent generation bounds and complete local/remote/settlement history | 008.02-N16,008.02-N19 | G | Exact history and generation families |
+| AP-Q026 | V19-04 | Q07-F | Delayed original send excluded before fresh admission | 012.02-C03 | M | Remain stopped if proof absent |
+| AP-Q027 | V19-06 | L · W | Provider/capability scope and eligible failure window | 008.01-N04 | G | Exact canonical key and eligible failure classes |
+| AP-Q028 | V19-06 | L · W | Thresholds and probe budget owner approved | — | D | No numerical defaults adopted |
+| AP-Q029 | V19-06 | L · W | OPEN invalidates required guard; previous claims in flight | 008.01-C02,008.01-C03 | M | Both orders |
+| AP-Q030 | V19-06 | L · W | HALF_OPEN bounded authorized probes only | 008.01-P02,008.01-C01 | M | Concurrent cap |
+| AP-Q031 | V19-06 | L · W | Health probe not replay and cannot waive stop/policy/capacity | 008.01-N05,008.01-N02 | M | Normal admission |
+| AP-Q032 | V19-06 | R | Conservative restart; unresolved effects independently reconciled | 008.01-R09,008.01-R08 | M | No automatic rearm |
+| AP-Q033 | V20-01 | L · W | Release manifest source/image/lock/schema/config/scope | 008.01-N13,008.02-N17 | G | Separate manifest fields |
+| AP-Q034 | V20-01 | L · W | Preflight compatibility/backup/authority and preserve exposure/generations | 008.02-N17,008.02-R09 | G | Per-check evidence |
+| AP-Q035 | V20-01 | L · W | ADR-009 exclusion and environment separation | 009.02-N03,010.01-N33 | G | Resolved dependency graph and environment proof |
+| AP-Q036 | V20-01 | L · W | Explicit deployment authorization | 011.01-N18 | M | No implicit approval |
+| AP-Q037 | V20-01 | P · S · SM · D | Operations lifecycle independent from runtime authority | 011.01-N18,011.02-N08 | G | Exact transition matrix |
+| AP-Q038 | V20-01 | R | Failed rollout contains via scoped guard and confirms stop | 011.02-R01,011.02-C01 | M | Prior claims retained |
+| AP-Q039 | V20-01 | R | Rollback requires compatible state and authorization | 008.02-R09 | M | No stale workers or authority |
+| AP-Q040 | V20-01 | Acceptance | Container topology and release tooling not adopted | — | D | Pinned release and independent approval |
+| AP-Q041 | V20-02 | L · W | Owner/operator/verifier/recovery roles and on-call assignment | — | D | No assumed staffing/SLA |
+| AP-Q042 | V20-02 | L · W | Independent verifier required | 011.01-N19 | M | No self-review |
+| AP-Q043 | V20-02 | L · W | Daily review authority/unknown ops/exposure/guards/clock/backup/telemetry/dependencies | — | D | Versioned checklist and operational evidence |
+| AP-Q044 | V20-02 | L · W | Maintenance request scope/version/risk/cap/rollback | 011.01-N18 | G | Exact bounded change manifest |
+| AP-Q045 | V20-02 | R | Authorized containment and verified recovery | 011.02-R01,008.02-R09 | G | Operational drill |
+| AP-Q046 | V20-02 | R | Maintenance completion never rearms | 011.02-N08 | M | Explicit owner |
+| AP-Q047 | V20-03 | L · W | Exact source/artifact digest and isolated reproducible build | 008.01-N13 | G | Pinned build inputs and outputs |
+| AP-Q048 | V20-03 | L · W | Markdown/link/anchor/Mermaid and later authorized tests | — | D | RQ-09 actual rendering and audit pending |
+| AP-Q049 | V20-03 | L · W | Untrusted PR cannot access production credentials | 011.01-N21 | M | Isolated runner negative case |
+| AP-Q050 | V20-03 | L · W | Pin dependencies and ADR-009 direct/transitive/import exclusion | 009.02-N03 | G | Actual manifests/locks/build artifacts absent |
+| AP-Q051 | V20-03 | L · W | Unrun check not PASS; CI success not deployment approval | 009.02-N12,011.01-N20 | M | No gate inference |
+| AP-Q052 | V20-03 | R | Failed check blocks promotion; logs/digest retained | 008.01-N13 | G | Actual promotion oracle |
+| AP-Q053 | V20-03 | R | Rollback requires compatible artifact and explicit authorization | 008.02-R09,011.01-N18 | M | No bypass |
+| AP-Q054 | V20-04 | L · W | Candidate private topology/TLS/identities/firewall/capacity/failure domains | — | D | No procurement/vendor/sizing/budget adopted |
+| AP-Q055 | V20-04 | L · W | Restricted egress and no direct credential/database access | 006.02-N17,010.01-N07 | M | Actual network and secret probes pending |
+| AP-Q056 | V20-04 | L · W | Single host not verified multi-node HA | 008.02-N18 | M | No unsupported resilience claim |
+| AP-Q057 | V20-04 | R | Host/network failure fences old gateway before replacement | 008.02-R10 | M | No split-brain |
+| AP-Q058 | V20-04 | R | Prior claims remain uncertain and held | 008.01-R05 | M | Reconcile |
+| AP-Q059 | V20-04 | Acceptance | Disk exhaustion prevents durable intent and new send | 008.01-R17 | M | No claim without ledger |
+| AP-Q060 | V20-04 | Acceptance | Resource/network/failover qualification | — | D | Actual infrastructure not provisioned |
+| AP-Q061 | V20-05 | L · W | Typed environment/schema/endpoints/limits/time/identity/flags manifest | 001.01-N15 | G | Each field independently |
+| AP-Q062 | V20-05 | L · W | Unknown or unsafe missing config fails closed | 001.01-N15 | M | Startup and reload separate variants |
+| AP-Q063 | V20-05 | L · W | Secrets resolved only by approved service; no raw repo/UI/log secrets | 010.02-N06,007.02-N15 | G | All channels and references |
+| AP-Q064 | V20-05 | L · W | Config/capability/exclusion/clock revision bound to claim | 001.03-N07,001.03-C25,001.03-C26 | G | Each dependency and real shared guard |
+| AP-Q065 | V20-05 | L · W | Unqualified atomic invalidation requires containment | 001.03-R02 | M | No unsafe reload |
+| AP-Q066 | V20-05 | R | Prior config retained only if authorized; otherwise stop | 008.01-R18 | M | No silent rollback |
+| AP-Q067 | V20-05 | R | Digest and approved rollback recorded | 008.01-N13 | G | Exact change evidence |
+| AP-Q068 | V20-06 | L · W | Runbook incident/scope/authority/preconditions/state/steps/evidence/stop/rollback/handoff | 008.01-R19 | G | Each mandatory field |
+| AP-Q069 | V20-06 | L · W | Startup/stop/reconcile/backup/rotation/resume procedures | — | D | Reviewed tabletop protocols; no live run |
+| AP-Q070 | V20-06 | L · W | Elapsed time cannot release uncertain holds | 002.02-N08 | M | Authoritative proof |
+| AP-Q071 | V20-06 | L · W | Unknown local commit vs remote effect separate; no recovered invocation | 007.02-N13,001.02-N02 | M | Separate axes |
+| AP-Q072 | V20-06 | L · W | Confirmed stop and reconciliation before explicit rearm | 011.02-R01,011.02-N03 | M | No implicit resume |
+| AP-Q073 | V20-06 | R | Unexpected observation halts, preserves evidence, escalates | 008.01-R19 | M | No destructive improvisation |
+| AP-Q074 | V20-06 | Acceptance | Failed credential rotation during recovery | 011.02-R08 | M | Remain stopped |
+| AP-Q075 | V20-07 | L · W/Q07-F | Encrypted consistent backup and approved key/access/hold policy | 008.02-N09,008.02-N10 | G | Exact encryption and snapshot consistency evidence |
+| AP-Q076 | V20-07 | Q07-F | Manifest scope/deployment/boundary/oplog/versions/digests/producer/timestamps/reviewer | 008.02-N09 | G | Separate mandatory fields and completeness |
+| AP-Q077 | V20-07 | Q07-F | Independent history and high-water references cover all generation families | 008.02-N16,008.02-N19 | G | Independent source and scope completeness |
+| AP-Q078 | V20-07 | Q07-F | Isolated restore no effectful egress or usable old credentials | 008.02-N10 | M | Actual isolation |
+| AP-Q079 | V20-07 | Q07-F | Old allocator/worker closure and delayed original sends excluded | 008.02-R10,012.02-C03 | G | Separate proof of closure and delayed delivery |
+| AP-Q080 | V20-07 | Q07-F | Reconstruct all liabilities/holds/keys and persist safe generations while stopped | 008.02-C05,008.02-R08 | G | All scopes and generation families |
+| AP-Q081 | V20-07 | Q07-F | Independent review and explicit bounded owner rearm | 008.02-N13 | M | No implicit approval |
+| AP-Q082 | V20-07 | Q07-F | Unknown rearm acknowledgement remains stopped | 008.02-R04,011.02-R02 | M | Verify authoritative disposition |
+| AP-Q083 | V20-07 | R | Corrupt/incomplete snapshot quarantined; no effect replay | 008.02-R06,008.02-N16 | M | No missing-record inference |
+| AP-Q084 | V20-07 | Acceptance | RPO/RTO/retention/cost/topology/schedule unapproved | — | D | Owner decision and actual restore drill |
+| AP-Q085 | V21-01 | L · W | Separate replication/synthetic invariants/domain transfer | 009.01-N05 | M | No production extrapolation |
+| AP-Q086 | V21-01 | L · W | Pin upstream revision and dependencies/license | — | D | Source and legal review pending |
+| AP-Q087 | V21-01 | L · W | Preregister team/run, hypothesis, matched controls, versions and estimands | 009.01-P02,009.01-C03 | G | Exact protocol fields |
+| AP-Q088 | V21-01 | L · W | Preserve denominators/negative evidence and uncertainty | 009.01-N03,009.01-R01,009.01-R04 | M | No exclusions erase failures |
+| AP-Q089 | V21-01 | P · S · SM · D | Independent protocol review and owner authorization separate | — | D | No study execution approved |
+| AP-Q090 | V21-01 | R | Invalid fixture/unauthorized access/cap/deviation stops | 009.02-R05,009.02-R03,009.02-R06 | G | Each stop trigger |
+| AP-Q091 | V21-01 | Acceptance | Reconstruct protocol and distinguish adaptation | — | D | Independent research review |
+| AP-Q092 | V21-02 | L · W | Quota/fairness intervention hypothesis, matched workload and total capacity | — | D | Preregister control/treatments and estimands |
+| AP-Q093 | V21-02 | L · W | Exhaustion/completion/denial/usage/fairness/exposure measured | 009.01-P05,009.01-P02 | G | Exact pool-level metric denominators |
+| AP-Q094 | V21-02 | R | Concurrent reservations and unknown usage retain exposure | 002.01-C01,002.02-R01 | M | Deterministic invariant separate from study |
+| AP-Q095 | V21-02 | R | Hard sandbox cap; no real shared accounts | 009.02-C01,009.02-N04 | M | Actual isolation |
+| AP-Q096 | V21-02 | Acceptance | No treatment effect asserted | — | D | Matched trial results and uncertainty pending |
+| AP-Q097 | V21-03 | L · W | Rule growth hypothesis and matched treatment/control | — | D | Preregister review/retirement interventions |
+| AP-Q098 | V21-03 | L · W | Hard safety constraints in every condition | 009.02-C01,005.01-N08 | M | No simulated omission outside fake state |
+| AP-Q099 | V21-03 | L · W | Rule count/redundancy/conflict/cost/latency/false denial/violation | 009.01-P02 | G | Exact outcome definitions |
+| AP-Q100 | V21-03 | R | Invalid proposals quarantined; mandatory rules retained | 005.01-N07,005.01-N10 | G | No automated mandatory retirement |
+| AP-Q101 | V21-03 | Acceptance | Coverage retained and no claimed numerical effect | — | D | Study and independent review pending |
+| AP-Q102 | V21-04 | L · W | Ownership/fencing/dependency intervention matched fake-provider controls | — | D | Protocol and estimands pending |
+| AP-Q103 | V21-04 | L · W | Attempted vs actual duplicates/conflicts/completion/latency | 009.01-P02,009.02-N07 | G | Separate attempted and actual effects |
+| AP-Q104 | V21-04 | R | Racing claims/stale worker/lost ack/crash after dispatch | 003.01-C01,003.01-N03,001.02-R01,008.01-R05 | M | Deterministic invariants |
+| AP-Q105 | V21-04 | R | Unknown effect retains holds and no replay | 003.02-R01,002.02-R01 | M | Recovery only |
+| AP-Q106 | V21-04 | Acceptance | No causal efficacy claim before study | — | D | Matched results pending |
+| AP-Q107 | V21-05 | L · W | Free riding not established; under/over-volunteering hypothesis | — | D | No inferred prevalence |
+| AP-Q108 | V21-05 | L · W | Matched recurring duties with eligible fallback and independent verifier | — | D | Protocol/effort metrics pending |
+| AP-Q109 | V21-05 | L · W | Unowned duties and redundant volunteers explicit | 003.02-R03,003.02-N04 | G | Separate study endpoints |
+| AP-Q110 | V21-05 | R | No eligible principal blocks; fallback fenced and reconciled | 003.02-R03,003.02-P01 | M | No duplicate effects |
+| AP-Q111 | V21-05 | Acceptance | Required duties assigned or blocked | 003.02-C04 | M | Deterministic ownership oracle |
+| AP-Q112 | V21-06 | L · W | Evidence-only/sealed/dissent treatments vs sequential public conclusions | — | D | Match facts/access/configuration and preregister |
+| AP-Q113 | V21-06 | L · W | False consensus/abstention/correctness/coverage/time/dependence | 009.01-P05,009.01-C02 | G | Exact denominators and uncertainty |
+| AP-Q114 | V21-06 | R | Missing provenance/material contradiction blocks qualification | 004.01-N24,004.02-N02 | M | No unsupported consensus |
+| AP-Q115 | V21-06 | R | Material change invalidates recommendation guard; new round retains dissent | 004.02-C08,004.01-R03 | M | Prior claims retained |
+| AP-Q116 | V21-06 | Acceptance | Identical source copies not independent corroboration | 004.01-N01 | M | Deterministic source grouping |
+| AP-Q117 | V21-07 | L · W | Pin upstream commit/dependency/license/NOTICE/code/model/access | — | D | Exact provenance and license review |
+| AP-Q118 | V21-07 | L · W | Record conditions/prompts/seeds/environment/schema and deviations | — | D | Reproduction packet |
+| AP-Q119 | V21-07 | L · W | Offline fixtures first; external trials explicit budget/data/credential approval | — | D | No external trial authorization |
+| AP-Q120 | V21-07 | L · W | Exact vs conceptual replication labeled | 009.01-N04,009.01-N05 | G | No silent substitution |
+| AP-Q121 | V21-07 | R | ADR-009 exclusion applies even upstream dependency conflict | 009.02-N03 | M | Defer or conceptual reproduction |
+| AP-Q122 | V21-07 | R | Unexpected access or invalid fixture halts | 009.02-R03,009.02-R05 | M | No installation or API invocation |
+| AP-Q123 | V21-07 | Acceptance | Independent reproduction review and actual run pending | — | D | No reproduced findings |
+| AP-Q124 | V21-08 | L · W | Hypotheses mapped to deterministic controls and GOV/AC | — | D | Research traceability review |
+| AP-Q125 | V21-08 | L · W | Individual/combined matched interventions control latency/token/cost | 009.01-C03 | G | Exact factorial or staged design |
+| AP-Q126 | V21-08 | L · W | Actual runner hard auth/isolation/caps in every arm; fake omissions only | 009.02-C01 | M | No production access |
+| AP-Q127 | V21-08 | L · W | Verified outcomes and hard invariants, not vote/cost alone | 009.02-C02,009.01-C04 | M | No aggregate override |
+| AP-Q128 | V21-08 | R | Hard failure blocks qualification; no automatic policy activation | 009.02-N01,005.01-N22 | M | Preserve evidence |
+| AP-Q129 | V21-08 | Acceptance | Thresholds and interaction estimates owner-reviewed | — | D | No efficacy claim |
+| AP-Q130 | V22-01 | Requirement-to-case matrix | All 12 GOV/AC pairs and 26 subcases trace to applicable requirements | — | D | Canonical map and parent acceptance conjunction; not a new runtime test |
+| AP-Q131 | V22-01 | Evidence procedure | Versioned fixture/baseline/preconditions/procedure/oracle/observed evidence/reviewer | — | D | QSPEC-1 exact typed contracts and independent review pending |
+| AP-Q132 | V22-01 | RQ-01 registers | Candidate applicability separate from semantic coverage and actual PASS | — | D | Adjudicate all gaps, nonlexical overlap and reverse traceability |
+| AP-Q133 | V22-01 | RQ-02 registers | All applicable guard mutations and scope/command orderings require qualified bindings | — | D | 31 direct topology cells and exact key/command schemas open |
+| AP-Q134 | V22-01 | Acceptance | Hard violation cannot be overridden; unrun case cannot PASS | 009.02-N01,009.02-N05 | M | Separate execution/result/review axes |
+| AP-Q135 | V22-02 | Residual reconciliation | L/P/W/S/SM/D/R architecture consistency and ownership | — | D | Independent semantic review of canonical versions |
+| AP-Q136 | V22-02 | Residual reconciliation | Guard coverage/lifecycle/time/provider/evidence/restore/dependencies | — | D | RQ-02/RQ-06–08 exact contracts pending |
+| AP-Q137 | V22-02 | REV corrective dispositions | Corrective drafts not independent acceptance | — | D | Verify propagation and original findings against exact baseline |
+| AP-Q138 | V22-02 | Residual reconciliation | Full historical PR #7 semantic equivalence not run | — | D | No equivalence assertion |
+| AP-Q139 | V22-03 | Fixed-baseline source reconciliation | 193 paths and historical limited relative link audit not exhaustive GFM proof | — | D | Exact changed-blob revalidation and complete inbound/anchor graph |
+| AP-Q140 | V22-03 | Q05 | Bounded lexical ADR-009 review not future dependency graph | — | D | Resolved manifests/imports/transitive and artifact audit pending |
+| AP-Q141 | V22-03 | Residual qualification | Mermaid rendering and independent acceptance | — | D | Actual parser/render outputs and reviewer evidence |
+| AP-Q142 | V22-04 | Threat matrix/Q07-E | Forged identity/delegation/scope/membership races | 010.01-N31,001.03-C27,001.03-C28 | G | Exact workload and role bindings |
+| AP-Q143 | V22-04 | Q07-E | Direct provider/nested MCP/hook/proxy/subprocess bypass | 006.02-N01,006.02-N03,006.02-N07,006.02-N27 | G | Actual isolated network and provider oracle |
+| AP-Q144 | V22-04 | Q07-E | Forbidden DB action/filter/cross-tenant and stale session | 010.01-N08,010.01-N27,010.02-C02 | G | Actual scoped role grant and cache evidence |
+| AP-Q145 | V22-04 | Q07-E | Secret leakage and hidden retries | 007.02-N15,001.02-R05 | M | Synthetic canary and invocation oracle |
+| AP-Q146 | V22-04 | Q07-E | Maintenance/recovery cannot grant/replay/rearm/invoke | 011.02-N06,007.01-N08,001.02-N02 | M | Separate privileged roles |
+| AP-Q147 | V22-04 | Q07-E | Positive legitimate scoped commands and residual TCB risk | 010.01-P02 | G | Exact least privilege and threat review |
+| AP-Q148 | V22-04 | Q07-F | Independent issuance/closure/history and scope completeness | 008.02-N19,008.02-N16,008.02-R10 | G | All generation families and independent failure domain |
+| AP-Q149 | V22-04 | Q07-F | Stale credentials/manifest/overflow/unknown rearm block | 008.02-N10,008.02-N09,008.02-R04 | G | Separate faults and no invocation |
+| AP-Q150 | V22-04 | Required evidence | Pinned identity/transport/DB/provider/runner contracts and adversarial review | — | D | No production probing or qualification established |
+| AP-Q151 | V22-05 | Qualification contract | Deterministic/stochastic/recovery evaluation separate | 009.02-C02,009.01-P02 | G | Exact estimands and independent oracles |
+| AP-Q152 | V22-05 | Qualification contract | Frozen versions/seed/control/eligibility/exclusions and all dispositions | 009.01-N03,009.01-R01,009.01-R04 | M | No post-hoc exclusion |
+| AP-Q153 | V22-05 | Qualification contract | Hard violation FAIL regardless of score/missing observations | 009.02-N01,009.02-C02 | M | No judge override |
+| AP-Q154 | V22-05 | Qualification contract | Native evaluators; DeepEval dependency excluded | 009.02-N03 | M | Future manifest and import evidence |
+| AP-Q155 | V22-05 | Acceptance | Owner-approved thresholds/sample/recovery targets and independent representative evidence | — | D | No experiment/paid API approved |
+| AP-Q156 | V22-06 | Gate table | G00 pending; G01–G06 closed; decision NOT READY | — | D | No implementation authorization |
+| AP-Q157 | V22-06 | Gate table | Design/test-plan qualification distinct from actual runtime tests | — | D | No circular demand for unapproved runtime proof |
+| AP-Q158 | V22-06 | Candidate first slice | Exact tasks/paths/dependencies/environment/budget/stop/rollback require decision | — | D | No code or provisioning |
+| AP-Q159 | V22-06 | Audit history | Historical inventory and limited source review not current independent acceptance | — | D | Exact baseline and outstanding RQ dispositions |
+| AP-Q160 | V22-07 | Decision options | Documentary acceptance/correction/defer distinct from P09 | — | D | G00–G03 dispositions and explicit G04 required |
+| AP-Q161 | V22-07 | Required decision fields | Exact commit/ADRs/license/scope/paths/prohibited effects/environment/deps | — | D | Owner-approved packet |
+| AP-Q162 | V22-07 | Required decision fields | Resource/cost/expiry/reviewer/cases/stop/rollback/accountable owner | — | D | No default limits |
+| AP-Q163 | V22-07 | Required decision fields | Merge/next-action/silence not implementation authorization | 011.01-N07,011.01-N08 | M | No gate opening |
+| AP-Q164 | V22-07 | Current evidence | Owner decision PENDING and license/architecture proposals unapproved | — | D | Explicit owner and independent acceptance |
+
+Totals: 164 proposed rows across 26 sources; 71 M, 45 G, 48 D. Preserve 908 candidate fixtures. All canonical sources now have at least one proposed predicate or documentary obligation; exact atomic completeness, semantic alignment, oracle binding and independent acceptance remain open. Recovery mechanisms, actual operations, research results, upstream license/revision, thresholds, documentation rendering and owner gates remain unqualified. No execution, installation, deployment, spending or P09 authorization. RQ-01/RQ-02 OPEN; 31 topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only.
