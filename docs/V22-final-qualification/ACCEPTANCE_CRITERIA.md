@@ -1650,3 +1650,93 @@ Pinned candidate baseline `2b2191986d6ed46d694e37a0480c01a79cf87369`. Reviewed V
 | V11-08 Q07-B — explicit rearm current revision | 011.02-P01/N02/N03/N04/N06/N08/R02; FIX-AC-011.02-N09; RQ02-X06 | Reconciled current state, explicit owner, monotonic new epoch; ancestor stop still binding |
 
 Residual: exact identity protocol, network policy, secret-store isolation, collection/field privileges, per-field grant and approval permutations, independent oracle observation and topology decisions remain unqualified. No exhaustive atomic-clause coverage or independent acceptance claimed. RQ-01 and RQ-02 remain OPEN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-A3 — Resource, task ownership and responsibility clause reconciliation
+Pinned candidate baseline `5b19b6bfeccf536432852cf1e42d7786cd3b9860`. Reviewed all 21 V04/V05/V06 canonical documents. 42 clause groups map existing candidate fixtures, combined-scope templates and required oracle refinements; 36 additional explicit variants address selected gaps. Short fixture references use FIX-AC prefix and slash suffix inheritance as in RQ-01-A1. Synthetic numbers are illustrative fixture parameters only, not adopted limits. No runtime tests, infrastructure changes, live provider access or dependency installation. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-002.01-N07 | V04-01 §P · S · SM · D | Agent attempts direct budget counter mutation | Deny; authoritative counters unchanged |
+| FIX-AC-002.01-N08 | V04-02 §L · W | Money limit comparison uses binary floating-point arithmetic rather than approved exact units | Reject accounting qualification; no admission from imprecise comparison |
+| FIX-AC-002.01-C05 | V04-02 §L · W | Synthetic decimal used 0.10 reserved 0.20 requested 0.70 against limit 1.00 in same currency/window | Exact sum fits; atomic admission subject to all other constraints; no rounding bypass |
+| FIX-AC-002.01-C06 | V04-03 §L · W | Two eligible projects share provider account and endpoint quota while each local headroom is sufficient | Serialize shared request units; no project partition or provider limit breach |
+| FIX-AC-002.03-N07 | V04-04 §L · W | Provider output ceiling configured but actual accounting/enforcement semantics unqualified | Deny where hard bound required |
+| FIX-AC-002.03-N08 | V04-04 §L · W | Tool loop or retry attempts additional generation under consumed invocation reservation | Require separately bounded admission; no unreserved generation |
+| FIX-AC-002.03-C03 | V04-05 §L · W | Concurrent synthetic workers contend for final available compute slot | At most one eligible allocation; typed CPU/GPU/memory limits also enforced |
+| FIX-AC-002.03-N09 | V04-05 §L · W | Hard memory ceiling required but OS/container enforcement unavailable | Deny dependent admission; configuration claim alone insufficient |
+| FIX-AC-002.03-R03 | V04-05 §R | Synthetic worker reaches memory ceiling or crashes with slot ownership uncertain | Enforce qualified ceiling; fence or terminate before reuse where required; retain unknown capacity |
+| FIX-AC-002.03-N10 | V04-05 §L · W | Expired compute slot lease presented to authorize new task | Reject new task; no inference of safe reuse from expiry alone |
+| FIX-AC-002.02-C05 | V04-06 Q07-D | Duplicate partial usage component arrives before terminal settlement | Record component once using stable ID; retain unresolved remainder and hold |
+| FIX-AC-002.02-N09 | V04-06 Q07-D | Partial usage observation attempts terminal CONSUMED or RELEASED disposition without terminal evidence | Reject terminalization; retain sufficient unresolved liability |
+| FIX-AC-005.01-P03 | V04-07 §L · W | Eligible queued tasks share authorized priority class and age | Stable ID tie-break; deterministic scheduling; admission still mandatory |
+| FIX-AC-005.01-C07 | V04-07 §L · W | Sustained high-priority synthetic queue and older eligible lower-priority work | Apply approved bounded aging and per-scope fairness without bypassing caps or emergency reserve |
+| FIX-AC-005.01-N23 | V04-07 §L · W | Agent prompt requests priority escalation into emergency pool | Deny unauthorized priority change or borrowing |
+| FIX-AC-005.01-N24 | V04-07 §R | Queued request expires before allocation | Remove with correlated reason; no invocation |
+| FIX-AC-008.01-R20 | V04-08 §L · W | Exhausted pool has noncritical demand and separately authorized recovery demand | Defer noncritical work; protect recovery reserve; resume only through normal admission |
+| FIX-AC-003.01-N15 | V05-01 §L · W | Claim request alters immutable task intent digest | Reject incompatible claim; preserve original task |
+| FIX-AC-003.01-P03 | V05-02 §L · W/R | Fenced CLAIMED task has authoritative proof no dispatch claim committed and no possible effect | Conditional transition to READY; fresh admission before effect |
+| FIX-AC-003.01-R06 | V05-02 §L · W/R | CLAIMED task has unknown dispatch claim commit disposition | Transition to UNCERTAIN under authorized command; no READY or replay |
+| FIX-AC-003.01-R07 | V05-02 §R | UNCERTAIN task has authoritative evidence of verified completion or known failure | Record supported terminal disposition with evidence; no automatic replay |
+| FIX-AC-003.01-C08 | V05-03 §L · W/R | Concurrent matching duplicate task claim operation ID and digest | Return compatible prior ownership result; no extra fence increment or invocation authority |
+| FIX-AC-003.01-N16 | V05-03 §L · W | Ownership and resource admission are separate transactions and intermediate state requests dispatch | Deny until complete eligible admission and fresh claim |
+| FIX-AC-003.01-C09 | V05-04 Q07-C | Conservative lower authority-time bound equals old exclusive lease expiry | Time-expiry predicate satisfied only; reassignment still needs atomic fencing and safe prior-dispatch classification |
+| FIX-AC-003.01-N17 | V05-04 Q07-C | Renewal sampled before expiry but qualified commit bound reaches exclusive expiry | Reject renewal; no stale authority extension |
+| FIX-AC-012.02-N11 | V05-06 Q07-D | Recovery regenerates provider key rather than using durable actual key/correlation mapping | Reject unqualified attribution; retain unresolved identity/exposure |
+| FIX-AC-012.02-N12 | V05-06 Q07-D | New fence or attempt proposed to bypass unresolved business effect | Reject replacement; preserve original business-effect identity |
+| FIX-AC-003.01-N18 | V05-07 §L · W | Required predecessor terminal state exists but output type or scope incompatible | Keep dependent task blocked; no READY |
+| FIX-AC-003.02-N12 | V06-01 §L · W | Accountable owner also assigned verifier where independent verification mandatory | Reject conflicting assignment or closure |
+| FIX-AC-003.02-N13 | V06-03 §L · W | Preferred candidate lacks required capability, capacity or authorization | Exclude ineligible candidate; choose authorized alternative or escalate |
+| FIX-AC-003.02-R13 | V06-03 §L · W/R | Assignment acknowledgement deadline passes without verified acceptance | Review current assignment version; authorized reassignment or escalation; no assumed completion |
+| FIX-AC-003.02-N14 | V06-04 §L · W | Rotation advances without completed or explicitly skipped prior slot | Reject schedule advancement; preserve duty record |
+| FIX-AC-003.02-R14 | V06-04 §R | All eligible rotation attempts exhausted within approved bound | Persist skip/attempt reasons and escalate; no endless rotation or orphaned mandatory duty |
+| FIX-AC-003.02-N15 | V06-05 §L · W | Low-impact label asserted to allow replacement despite unresolved potentially effectful prior outcome | Deny replacement regardless of impact class |
+| FIX-AC-003.02-N16 | V06-06 §L · W | Escalation envelope omits required current exposure or requested decision | Reject incomplete envelope as authority; preserve durable pending escalation and containment |
+| FIX-AC-003.02-R15 | V06-06 §L · W/R | Missed obligation deadline or escalation acknowledgement bound exhausted | Persist scoped escalation and evidence; keep unsafe work blocked; no automatic authority |
+
+| Source clause group | Candidate reference | Required refinement / evidence |
+|---|---|---|
+| V04-01 §L · W — all applicable typed limits | 002.01-P01/N01/N02/N03/N04/C04; RQ02-X15 | Assert every tenant/project/agent/shared pool and separately authorized critical reserve |
+| V04-01 §P · S · SM · D — resource ownership | 002.01-P01; FIX-AC-002.01-N07 | Coordinator scoped atomic writes; agent cannot mutate counters |
+| V04-01 §R — unknown reservation/usage | 002.01-R01; 002.02-N01/R03 | Lookup original reservation; retain unknown consumption |
+| V04-02 §L · W — hierarchy, exact units and window | 002.01-N01/N02/N03/C02; FIX-AC-002.01-N08; FIX-AC-002.01-C05 | Exact typed money and unit arithmetic; old liabilities retained across rollover |
+| V04-02 §R — inconsistent counters | 002.01-R02; 008.01-R11 | Freeze and authorized event-based reconciliation |
+| V04-03 §L · W — account/endpoint quota and local headroom | 002.01-C01/N06; 002.03-N05; FIX-AC-002.01-C06 | Canonical provider/account/endpoint/window, all local and upstream limits |
+| V04-03 §R — throttling and retries | 008.01-N08/R12/R13 | Known eligible reset only; fresh quota unless qualified exception; count unknown conservatively |
+| V04-04 §L · W — enforceable input/output bound | 002.03-P01/N01/N02/N03; FIX-AC-002.03-N07; FIX-AC-002.03-N08 | Provider ceiling and accounting qualification; separately bounded loops and retries |
+| V04-04 §L · W/R — actual usage and interruption | 002.03-N04/R01; 002.02-C03/R04 | Correlated request IDs, measured usage once, full overrun and unresolved streaming liability |
+| V04-05 §L · W — typed worker constraints | 002.03-R02; FIX-AC-002.03-C03; FIX-AC-002.03-N09; FIX-AC-002.03-N10 | Independent OS/container hard enforcement and deadline; lease not effect authority |
+| V04-05 §R/Acceptance — orphan and memory pressure | 002.03-R02; FIX-AC-002.03-R03 | Fence or terminate before reuse; unknown remains held |
+| V04-06 §L · W — reservation identity and atomic ledger | 002.01-P01/N05/C03/R01; 002.02-N02/N03 | Stable scoped key/digest; all pools and audit atomically |
+| V04-06 §R — conditional release | 002.02-P01/N01/N04/C01/C02/N08 | Fence reservation/permit; authoritative no-claim/no-effect or verified final usage; no TTL release |
+| V04-06 Q07-D — partial and terminal accounting | 002.02-P02/C03/R01/R02/R04; FIX-AC-002.02-C05; FIX-AC-002.02-N09 | Stable component IDs; monotonic known usage; unresolved remainder held; unknown settlement lookup |
+| V04-06 §R/Q07-D — overrun and replacement | 002.03-N04/C01/C02; 012.02-N06; 007.01-C02 | Full measured usage, block further admission, no exposure transfer adopted |
+| V04-07 §L · W — priority and fair ordering | 005.01-N18/N19; FIX-AC-005.01-P03; FIX-AC-005.01-C07; FIX-AC-005.01-N23 | Approved class, age, stable ID, bounded aging, fairness; no scheduler bypass |
+| V04-07 §R — queue expiry and recovery reserve | 002.01-N04; FIX-AC-005.01-N24; FIX-AC-008.01-R20 | Expired request correlated removal, protect authorized recovery capacity |
+| V04-08 §L · W/R — exhaustion recovery | 008.01-N09/R11/R12/R13; FIX-AC-008.01-R20 | No automatic cap increase or invented retry time; correction before/after evidence |
+| V05-01 §L · W — task identity and exclusive owner | 003.01-P01/N01/C01; FIX-AC-003.01-N15 | Tenant/project/task, immutable intent, version, attempt, owner and monotonic fence |
+| V05-01 §R — lost owner | 003.01-R03/R04; 003.02-N01/P01 | Fence and reconcile before effectful reassignment |
+| V05-02 §L · W — state eligibility and safe requeue | 003.01-N09/N12/N13; FIX-AC-003.01-P03; FIX-AC-003.01-R06 | Distinct task and permit states; no READY from uncertain claim |
+| V05-02 §L · W/R — terminal or uncertain evidence | 003.02-N11/R11; FIX-AC-003.01-R07 | Terminal immutable except authorized correction; authoritative evidence for VERIFIED/FAILED |
+| V05-03 §L · W — conditional task claim | 003.01-P01/N07/C01/C06; FIX-AC-003.01-C08; FIX-AC-003.01-N16 | Expected version, safe lease, audit and generation; non-dispatchable intermediate if separate admission |
+| V05-03 §R — lost acknowledgement and abort | 003.01-R01/R02; FIX-AC-003.01-C08 | Original operation lookup; bounded retry only with fresh eligibility |
+| V05-04 §L · W/Q07-C — renewal and expiry | 003.01-P02/N04/N05/N06/N08/C02/C03; FIX-AC-003.01-C09; FIX-AC-003.01-N17 | Qualified exclusive old lease through commit; conservative lower bound for definite expiry |
+| V05-04 §R — delayed heartbeat and outstanding claims | 003.01-R03/R04; 003.02-N06 | No authority extension or exposure release from heartbeat/TTL |
+| V05-05 §L · W/R — fence and claim ordering | 003.01-N02/N03/C04/C05; RQ02-X13/X14 | Same task guard; stale worker denied; provider may not honor local fence |
+| V05-06 §L · W/Q07-D — identity separation and key mapping | 012.02-N03/N08/N10/C01; FIX-AC-012.02-N11 | Stable business effect, local operation, attempt/gateway generation and actual provider key; approved canonical mapping |
+| V05-06 §R/Q07-D — retention and replacement | 012.02-N05/N06/N07/N09/R03; 007.01-C02; FIX-AC-012.02-N12 | Keep tombstone and original identities through unresolved exposure/delayed delivery |
+| V05-07 §L · W — versioned dependency graph | 003.01-N10/N11/N12/N13; FIX-AC-003.01-N18 | Typed verified predecessor output and authorized scope; no cycles |
+| V05-07 §R — durable predecessor recomputation | 003.01-C07/R05 | Late events not authority; ambiguous predecessor blocks |
+| V06-01 §L · W — obligation owner and verifier | 003.02-N07/N08/C04; FIX-AC-003.02-N12 | Mandatory obligation, version, due condition and separate verifier when required |
+| V06-01 §P · S · SM · D/R — lifecycle and no eligible owner | 003.02-N09/R03/R08; 003.02-P02 | Recorded assignment/acknowledgement/completion/escalation; duty not grant |
+| V06-02 §L · W — attribution and verified outcome | 007.02-N09/N10/C05; 003.02-N07 | Authenticated principal, attempt, lease/fence, deadline, progress and verifier evidence |
+| V06-02 §R — missing heartbeat | 003.02-N06/R12; 003.01-R03 | Review ownership/effect; no inferred success, failure or misconduct |
+| V06-03 §L · W — eligible deterministic assignment | 003.02-P02/C04/R08; FIX-AC-003.02-N13 | Capability, authorization, capacity, separation of duties and stable tie-break |
+| V06-03 §R — stale acknowledgement and deadline | 003.02-N09/R03; FIX-AC-003.02-R13 | Conditional version checks; recorded decline/expiry and eligible fallback or escalation |
+| V06-04 §L · W — versioned rotation | 003.02-P03/N10; FIX-AC-003.02-N14 | Stable eligible order, epoch, completed or explicit skipped slot; no unsafe timed rotation |
+| V06-04 §R — unavailable member and bounded attempts | 003.02-R07/R03; FIX-AC-003.02-R14 | Persist skip reason; eligibility/capacity override preference; no endless attempts |
+| V06-05 §L · W/R — safe fallback and recovery | 003.02-P01/N01/N02/N03/N04/N05/C01/C02/C03/R01/R02; FIX-AC-003.02-N15 | One current generation, preserved obligation, recovery only while uncertain, no impact-class exception |
+| V06-06 §L · W — escalation envelope and routing | 003.02-R03/R11; 011.01-N10/N11; FIX-AC-003.02-N16; FIX-AC-003.02-R15 | Correlation, obligation, scope, reason, actions, evidence, exposure, requested decision, bounded acknowledgement |
+| V06-06 §R — delivery failure and duplicate | 003.02-R09/R10; 011.01-N10/N11 | Durable pending record, deduplicate, authenticated scoped response, no authority from missing ack |
+
+Residual: exact per-pool arithmetic and window schemas, provider accounting/headroom, OS/container ceilings, priority/aging/fairness parameters, lease bounds, full task transition matrix, canonical identity retention, assignment/escalation deadlines, combined-scope applicability and independent oracle acceptance remain unqualified. No claim of exhaustive atomic-clause coverage. RQ-01/RQ-02 OPEN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
