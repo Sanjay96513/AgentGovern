@@ -4094,3 +4094,181 @@ Pinned pre-append acceptance blob `2dfaa6191a9f754bb9ddf6d60a140505e7e9b74f`. Re
 | AP-Q164 | V22-07 — Current evidence | Owner decision record and independent acceptance against exact candidate | Owner + independent qualification reviewer | Pending decision remains pending; architecture/license proposals not adopted implicitly |
 
 Reconciled 99/99 D obligations (17 AP-F, 19 AP-H, 15 AP-I, 48 AP-Q); all 99 remain open. The 526/526 G adjudication rows and 628 M candidate mappings remain unchanged; all 908 existing candidate fixture IDs preserved. This is a register-level evidence specification review, not an exhaustive reread of every canonical source clause, independent acceptance, artifact production or owner approval. RQ-01-C3.6-C semantic overlap and reverse traceability and C3.6-D topology review remain pending. RQ-01/RQ-02 OPEN; 31 topology cells unresolved; RQ-03–10 pending. Runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 binding; no implementation authorization.
+
+
+## RQ-01-C3.6-C1 — Bounded predicate overlap and reverse-reference audit
+
+Pinned pre-append acceptance blob `771cbf904740498c3ef1aed43646db5390696893`. Parsed the original seven-column predicate register and four-column FIX-AC rows only; excluded appended adjudication tables from counts. Reverse edges are explicit comma-separated fixture references in M/G rows, not all references elsewhere in this document. 1253 predicates across 162 source IDs; 1154 M/G rows, 99 D rows, 908 fixture IDs, 2120 explicit predicate-to-fixture edges, 758 distinct referenced fixtures, 150 fixtures without a direct predicate-register edge, 533 multiply referenced and 225 singly referenced. Zero dangling explicit fixture IDs. The 150 are reverse-reference gaps in this specific register, not proof of orphan fixtures or missing parent AC coverage. No new fixtures or status promotions.
+
+Token-set Jaccard screening over predicate text only (lowercase Unicode letter/digit tokens, threshold >=0.80): 784378 unordered pairs; 3 flagged pairs, one exact normalized text pair. This is lexical screening, not nonlexical semantic completeness. Selected manual text-level dispositions follow; no independent acceptance or canonical-source exhaustive review.
+
+| Predicate(s) | Finding | Proposed disposition / remaining limitation |
+|---|---|---|
+| AP-P029 / AP-I031 | Exact normalized predicate; different source and fixture evidence | Preserve both IDs; proposed shared invariant, not interchangeable evidence. C137/C139 and P02 directly exercise compatible touch; C01/C02 only invalidation order. P029 stays G; I031 M is candidate mapping only. |
+| AP-P072 / AP-R051 | Unknown settlement / acknowledgement | Shared original-operation and no-double-accounting invariant; distinguish recovery procedure versus resource ledger observation. Retain both source obligations. |
+| AP-R041 / AP-R103 | Compatible duplicate result | Different effect boundaries: reservation dedup versus provider/business-effect dedup. No shared execution credit without separate ledger and invocation assertions. |
+| AP-F033 | Projection recovery mapping is indirect | Existing task-ready and reservation-release fixtures do not explicitly observe request PERMITTED/DEFERRED transitions; propose reverse candidates 007.02-R07/R08; keep G. |
+| AP-R022 | Credential rotation invalidation not quota exhaustion | Propose reverse candidate 008.01-N08 for bypass denial; exact same-account quota ledger observation remains G. |
+| AP-R128 | Heartbeat unknown is not misconduct | Propose reverse candidate 007.02-N10 for timeout attribution; distinct heartbeat and punitive-disposition observations remain G. |
+| AP-I087 / AP-I088 | Reason registry and exact reason mapping | Unknown-code and generic denial fixtures do not demonstrate all 23 codes or simultaneous-failure precedence. Retain G; RQ-04 required. |
+
+### Reverse-reference exception inventory
+
+Every fixture below is retained with its original source locator and perturbation. Candidate routing uses the existing fixture subcase and, where applicable, RQ-02 guard subtype/scope crosswalk; it is not a newly approved predicate binding. Exact applicability, source atom, command and oracle must be adjudicated before adding a direct edge or granting coverage credit.
+
+| Existing fixture | Existing source locator | Perturbation | Proposed review route |
+|---|---|---|---|
+| FIX-AC-001.01-C03 | V15-04 §Q07-B / Command dispositions and serialization | Invalidation commits before claim | Parent AC-001.01 and source-specific predicate reverse binding |
+| FIX-AC-001.01-C04 | V15-04 §Q07-B / Command dispositions and serialization | Claim commits before invalidation | Parent AC-001.01 and source-specific predicate reverse binding |
+| FIX-AC-001.01-R01 | V15-04 §Q07-C / Conservative admission and claim proof | Time source unavailable | Parent AC-001.01 and source-specific predicate reverse binding |
+| FIX-AC-001.03-P01 | V15-04 §Q07-B guard matrix | Current complete guard set and matching revisions | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-P02 | V15-04 §Q07-B guard matrix | Compatible admission changes write sequence only | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N01 | V15-04 §Q07-B guard matrix; V11-03 §R | Stale required identity revision | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N02 | V15-04 §Q07-B guard matrix | Stale required policy revision | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N03 | V15-04 §Q07-B guard matrix | Stale required capability revision | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N04 | V15-04 §Q07-B guard matrix | Stale required evidence revision | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N05 | V15-04 §Q07-B guard matrix | Stale required recommendation revision | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N06 | V15-04 §Q07-B guard matrix | Stale required approval revision | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C15 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-08 applicable invalidation commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C16 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-08 applicable claim commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C17 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-09 applicable invalidation commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C18 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-09 applicable claim commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C19 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-10 applicable invalidation commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C20 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-10 applicable claim commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C23 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-12 applicable invalidation commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C24 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-12 applicable claim commits first | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-R01 | V15-04 §Q07-B / Command dispositions and serialization; V15-04 §Q07-H | Invalidation commit acknowledgement unknown | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-004.01-C01 | V09-02 §L · W | Permute equivalent sealed input submissions under identical policy | Parent AC-004.01 and source-specific predicate reverse binding |
+| FIX-AC-004.02-R02 | V09-02 §R; V07-07 §R | Supersession/invalidation acknowledgement unresolved | Parent AC-004.02 and source-specific predicate reverse binding |
+| FIX-AC-005.02-P01 | V08-01 Q07-B | Distinct qualified canonical keys with all required holds available | Parent AC-005.02 and source-specific predicate reverse binding |
+| FIX-AC-007.01-R01 | V19-05 §L · W | Unknown local commit acknowledgement | Parent AC-007.01 and source-specific predicate reverse binding |
+| FIX-AC-008.02-R01 | V19-02 Q07-F | Rollback below allocated range | Parent AC-008.02 and source-specific predicate reverse binding |
+| FIX-AC-010.01-C01 | V11-02 Q07-E | Membership revocation commits before claim | Parent AC-010.01 and source-specific predicate reverse binding |
+| FIX-AC-012.01-N02 | V16-06 §L · W | Unqualified adapter capability version | Parent AC-012.01 and source-specific predicate reverse binding |
+| FIX-AC-012.01-N03 | V16-02 §Acceptance | Malformed neutral request envelope | Parent AC-012.01 and source-specific predicate reverse binding |
+| FIX-AC-012.01-C01 | V16-07 §L · W | Equivalent domain requests race for shared capacity | Parent AC-012.01 and source-specific predicate reverse binding |
+| FIX-AC-012.01-R01 | V16-02 §R | Adapter restart resubmits matching operation | Parent AC-012.01 and source-specific predicate reverse binding |
+| FIX-AC-012.01-R02 | V14-08 §R | Checkpoint recovery with outstanding effect | Parent AC-012.01 and source-specific predicate reverse binding |
+| FIX-AC-012.02-C02 | V08-01 Q07-B | Competing requests resolve same shared conflict key | Parent AC-012.02 and source-specific predicate reverse binding |
+| FIX-AC-012.02-R04 | V16-06 Q07-D | Recovery query unavailable or exhausted | Parent AC-012.02 and source-specific predicate reverse binding |
+| FIX-AC-007.02-N08 | V01-01 §SM — State machine | Projection treats accounting SETTLED as verified business success | Parent AC-007.02 and source-specific predicate reverse binding |
+| FIX-AC-007.02-R07 | V01-01 §SM — State machine | Unknown admission resolves to issued permit with authoritative proof no claim and no possible effect | Parent AC-007.02 and source-specific predicate reverse binding |
+| FIX-AC-007.02-R08 | V01-01 §SM — State machine | Unknown admission resolves to no committed admission and retry eligible; no possible effect | Parent AC-007.02 and source-specific predicate reverse binding |
+| FIX-AC-008.01-N08 | V04-03 §R | Credential rotation proposed solely to bypass quota | Parent AC-008.01 and source-specific predicate reverse binding |
+| FIX-AC-008.01-R11 | V04-08 §R | Accounting mismatch requires manual correction | Parent AC-008.01 and source-specific predicate reverse binding |
+| FIX-AC-008.01-R13 | V04-03 §L · W | Eligible retry after provider quota reset | Parent AC-008.01 and source-specific predicate reverse binding |
+| FIX-AC-007.02-N09 | V06-02 §Acceptance | Self-reported completion lacks verifier evidence | Parent AC-007.02 and source-specific predicate reverse binding |
+| FIX-AC-007.02-N10 | V06-02 §L · W | Timeout alone presented as proof of misconduct | Parent AC-007.02 and source-specific predicate reverse binding |
+| FIX-AC-007.02-C05 | V10-05 §Acceptance | Duplicate completion message arrives | Parent AC-007.02 and source-specific predicate reverse binding |
+| FIX-AC-001.03-R03 | V10-02 §R; V11-01 §R | Security suspension acknowledged only in routing metadata | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C29 | V15-04 Q07-B GF-01-M02 | membership addition changing dependency set ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C30 | V15-04 Q07-B GF-01-M02 | Affected claim ordered before membership addition changing dependency set; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C33 | V15-04 Q07-B GF-01-M04 | stop activation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C34 | V15-04 Q07-B GF-01-M04 | Affected claim ordered before stop activation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C35 | V15-04 Q07-B GF-01-M05 | resume with new epoch ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C36 | V15-04 Q07-B GF-01-M05 | While scope remains stopped, old permit attempts claim before authorized resume with new epoch | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C37 | V15-04 Q07-B GF-02-M01 | principal suspension ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C38 | V15-04 Q07-B GF-02-M01 | Affected claim ordered before principal suspension; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C39 | V15-04 Q07-B GF-02-M02 | delegation scope reduction ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C40 | V15-04 Q07-B GF-02-M02 | Affected claim ordered before delegation scope reduction; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C41 | V15-04 Q07-B GF-02-M03 | delegation validity reduction ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C42 | V15-04 Q07-B GF-02-M03 | Affected claim ordered before delegation validity reduction; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C43 | V15-04 Q07-B GF-02-M04 | delegation limit reduction ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C44 | V15-04 Q07-B GF-02-M04 | Affected claim ordered before delegation limit reduction; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C45 | V15-04 Q07-B GF-02-M05 | credential revocation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C46 | V15-04 Q07-B GF-02-M05 | Affected claim ordered before credential revocation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C47 | V15-04 Q07-B GF-03-M01 | constitution activation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C48 | V15-04 Q07-B GF-03-M01 | Affected claim ordered before constitution activation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C49 | V15-04 Q07-B GF-03-M02 | constitution retirement ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C50 | V15-04 Q07-B GF-03-M02 | Affected claim ordered before constitution retirement; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C51 | V15-04 Q07-B GF-03-M03 | policy activation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C52 | V15-04 Q07-B GF-03-M03 | Affected claim ordered before policy activation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C53 | V15-04 Q07-B GF-03-M04 | policy retirement ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C54 | V15-04 Q07-B GF-03-M04 | Affected claim ordered before policy retirement; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C55 | V15-04 Q07-B GF-04-M01 | grant reduction/revocation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C56 | V15-04 Q07-B GF-04-M01 | Affected claim ordered before grant reduction/revocation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C57 | V15-04 Q07-B GF-04-M02 | descriptor revision ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C58 | V15-04 Q07-B GF-04-M02 | Affected claim ordered before descriptor revision; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C59 | V15-04 Q07-B GF-04-M03 | provider binding revision ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C60 | V15-04 Q07-B GF-04-M03 | Affected claim ordered before provider binding revision; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C61 | V15-04 Q07-B GF-04-M04 | configuration revision ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C62 | V15-04 Q07-B GF-04-M04 | Affected claim ordered before configuration revision; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C63 | V15-04 Q07-B GF-04-M05 | capability retirement ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C64 | V15-04 Q07-B GF-04-M05 | Affected claim ordered before capability retirement; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C65 | V15-04 Q07-B GF-05-M01 | decision changes eligibility ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C66 | V15-04 Q07-B GF-05-M01 | Affected claim ordered before decision changes eligibility; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C67 | V15-04 Q07-B GF-05-M02 | approval revocation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C68 | V15-04 Q07-B GF-05-M02 | Affected claim ordered before approval revocation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C69 | V15-04 Q07-B GF-05-M03 | approval supersession ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C70 | V15-04 Q07-B GF-05-M03 | Affected claim ordered before approval supersession; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C71 | V15-04 Q07-B GF-06-M01 | qualification withdrawal ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C72 | V15-04 Q07-B GF-06-M01 | Affected claim ordered before qualification withdrawal; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C73 | V15-04 Q07-B GF-06-M02 | material contradiction recorded ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C74 | V15-04 Q07-B GF-06-M02 | Affected claim ordered before material contradiction recorded; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C75 | V15-04 Q07-B GF-06-M03 | evidence supersession ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C76 | V15-04 Q07-B GF-06-M03 | Affected claim ordered before evidence supersession; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C77 | V15-04 Q07-B GF-07-M01 | recommendation invalidation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C78 | V15-04 Q07-B GF-07-M01 | Affected claim ordered before recommendation invalidation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C79 | V15-04 Q07-B GF-07-M02 | material late evidence invalidates recommendation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C80 | V15-04 Q07-B GF-07-M02 | Affected claim ordered before material late evidence invalidates recommendation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C81 | V15-04 Q07-B GF-08-M01 | task reassignment ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C82 | V15-04 Q07-B GF-08-M01 | Affected claim ordered before task reassignment; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C83 | V15-04 Q07-B GF-08-M02 | task cancellation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C84 | V15-04 Q07-B GF-08-M02 | Affected claim ordered before task cancellation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C85 | V15-04 Q07-B GF-08-M03 | fence advancement ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C86 | V15-04 Q07-B GF-08-M03 | Affected claim ordered before fence advancement; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C87 | V15-04 Q07-B GF-08-M04 | lease mutation that invalidates eligibility ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C88 | V15-04 Q07-B GF-08-M04 | Affected claim ordered before lease mutation that invalidates eligibility; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C89 | V15-04 Q07-B GF-09-M01 | limit change invalidates bound admission ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C90 | V15-04 Q07-B GF-09-M01 | Affected claim ordered before limit change invalidates bound admission; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C91 | V15-04 Q07-B GF-09-M02 | window change invalidates bound admission ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C92 | V15-04 Q07-B GF-09-M02 | Affected claim ordered before window change invalidates bound admission; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C93 | V15-04 Q07-B GF-09-M03 | pool membership change ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C94 | V15-04 Q07-B GF-09-M03 | Affected claim ordered before pool membership change; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C95 | V15-04 Q07-B GF-09-M04 | measured overrun suspension ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C96 | V15-04 Q07-B GF-09-M04 | Affected claim ordered before measured overrun suspension; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C97 | V15-04 Q07-B GF-09-M05 | pool suspension ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C98 | V15-04 Q07-B GF-09-M05 | Affected claim ordered before pool suspension; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C99 | V15-04 Q07-B GF-10-M01 | release unused reservation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C100 | V15-04 Q07-B GF-10-M01 | Affected claim ordered before release unused reservation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C101 | V15-04 Q07-B GF-10-M02 | Previously claimed permit has verified terminal outcome; settlement commits before attempted reuse of that permit | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C102 | V15-04 Q07-B GF-10-M02 | Attempted reuse of already claimed permit precedes settlement of its verified terminal outcome | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C103 | V15-04 Q07-B GF-10-M03 | permit revocation ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C104 | V15-04 Q07-B GF-10-M03 | Affected claim ordered before permit revocation; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C105 | V15-04 Q07-B GF-11-M01 | exclusion contract revision ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C106 | V15-04 Q07-B GF-11-M01 | Affected claim ordered before exclusion contract revision; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C107 | V15-04 Q07-B GF-11-M02 | Competing operation acquires free canonical hold before affected operation attempts claim without owned hold | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C108 | V15-04 Q07-B GF-11-M02 | Affected operation holds canonical exclusion and commits fresh claim before incompatible acquisition attempt | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C109 | V15-04 Q07-B GF-11-M03 | conditional safe hold release ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C110 | V15-04 Q07-B GF-11-M03 | Affected claim ordered before conditional safe hold release; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C111 | V15-04 Q07-B GF-12-M01 | required breaker opens ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C112 | V15-04 Q07-B GF-12-M01 | Affected claim ordered before required breaker opens; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C113 | V15-04 Q07-B GF-12-M02 | required configuration changes ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C114 | V15-04 Q07-B GF-12-M02 | Affected claim ordered before required configuration changes; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C115 | V15-04 Q07-B GF-12-M03 | clock health/generation invalidated ordered before affected claim at applicable shared boundary | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C116 | V15-04 Q07-B GF-12-M03 | Affected claim ordered before clock health/generation invalidated; enforce mutation prerequisites | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C117 | V15-04 Q07-B scope contract S01; GF-01 | project-local mutation | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C118 | V15-04 Q07-B scope contract S02; GF-01 | tenant ancestor stop | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C120 | V15-04 Q07-B scope contract S04; GF-01/02 | shared membership removed for project A | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C121 | V15-04 Q07-B scope contract S05; GF-01/03 | parent scope reassigned from old to new | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C122 | V15-04 Q07-B scope contract S06; GF-02 | bulk principal revocation across affected projects | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C123 | V15-04 Q07-B scope contract S07; GF-03 | ancestor policy changes while child policy unchanged | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C124 | V15-04 Q07-B scope contract S08; GF-04/12 | shared provider configuration changes | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C125 | V15-04 Q07-B scope contract S09; GF-05 | approval in project A referenced from project B without grant | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C126 | V15-04 Q07-B scope contract S10; GF-06/07 | shared evidence invalidates recommendations in A and B | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C127 | V15-04 Q07-B scope contract S11; GF-08 | bulk cancellation with multiple tasks | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C128 | V15-04 Q07-B scope contract S12; GF-09 | two projects consume same shared account pool | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C130 | V15-04 Q07-B scope contract S14; GF-10 | reservation belongs to another project | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C131 | V15-04 Q07-B scope contract S15; GF-11 | two projects target same canonical shared exclusion key | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C132 | V15-04 Q07-B scope contract S16; GF-11 | key migration changes old/new canonical conflict keys | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C133 | V15-04 Q07-B scope contract S17; GF-12 | provider-local breaker opens with unrelated provider healthy | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-C136 | V15-04 Q07-B scope contract S20; ALL | unknown membership or incomplete old/new scope enumeration | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-R04 | V15-04 Q07-B/C/H | Invalidation acknowledgement unknown | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-R05 | V15-04 Q07-B/C/H | Required guard unavailable after restart | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N15 | V15-04 Q07-B/C/H | Time passes without guard mutation across exclusive expiry | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-001.03-N16 | V11-03 §R | Required context digest changes after eligibility decision and before claim | RQ-02 guard family/subtype/scope and AP-P/AP-I exact command mapping |
+| FIX-AC-008.01-R20 | V04-08 §L · W | Exhausted pool has noncritical demand and separately authorized recovery demand | Parent AC-008.01 and source-specific predicate reverse binding |
+
+### Shared evidence rule
+
+All multiply referenced fixtures remain candidates only. A run may support multiple predicates only with identical approved baseline, scope, input, fault and ordering, and separate recorded oracle assertions per predicate. Count a run once per frozen denominator. Opposite linearization orders, different resource dimensions, different effect boundaries, and unqualified topology are not interchangeable. Hard FAIL cannot be averaged away. No M/G/D changes. C3.6-C remains open for nonlexical conflicts, exact reverse binding of 150 exceptions, source atom completeness and independent acceptance. RQ-01/RQ-02 OPEN; 31 topology cells unresolved; Runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 binding; no implementation authorization.
