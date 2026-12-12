@@ -2448,3 +2448,168 @@ Pinned candidate baseline `07f3591b30bb0074044346857ca5d6d56b1972a1`. Source blo
 | AP-R157 | V06-06 | Acceptance | Duplicate escalation deduplicated | 003.02-R10 | M | Original correlation and no duplicated authority |
 
 Totals: 157 predicate rows, 86 M and 71 G across 21 sources. All 908 candidate fixture IDs retained. Explicitly unresolved: exact resource schemas and arithmetic, topology and provider bounds, CPU/GPU/memory enforcement, lease and scheduler timing, task and responsibility transitions, evidence/identity linkage and independent oracle acceptance. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only; no implementation authorization.
+
+
+## RQ-01-C3.4 — Evidence, arbitration and collective intelligence atomic predicates
+Pinned candidate baseline `625edf4748e4e8503d7ea14739c91d7197375626`. Source blobs: V07-01 `ccadb526f2c2f986a654f4ae33214e5725d84199`; V07-02 `e8e09265b371bcc33e674bf47c8a5196abb18644`; V07-03 `a2db3c070caec201e92ca76d6a053783dcd3865e`; V07-04 `047ca7d6ba90a099215bab4da917c253d7733b82`; V07-05 `d718c69fabc4ad3273ca5173ce8d639f45f87f5c`; V07-06 `5fc5d370f101988efdd8e31a9b256782b3178579`; V07-07 `c34820bb975a209b40b92f12f99efcb64051497e`; V08-01 `c4e4ad667afefec866f8ad0e35244d4d0554e57e`; V08-02 `a35c8fbd45e657d231a6bac7f846e0c3a4bd00e4`; V08-03 `e49f886f5d90fae61d917383280d74d24c8dd1ec`; V08-04 `4bd4e93cfca6809962e1a6d0e9ce72eaeca2e616`; V08-05 `1176b143808ce1372cd1ef5e05d943e2887fd66e`; V09-01 `ae9e0cedeb86d9da69aab171e25aa6b2af00e9fa`; V09-02 `f5b9a95a8c616c3c409264c8f265e5b24d6beec2`; V09-03 `bfc6fa9398c0a884a4a82f0ef1a571b827b0f3d1`; V09-04 `60032ec5f75d3a33040dc43206a40b554fac1007`; V09-05 `a33fd6845b57e9a0a628d5d516369e4a1f7cacb7`; V09-06 `e3b00afc361fcf6d27e25c61c221be780dad29e2`. M = aligned documentary candidate mapping; G = incomplete/broad binding or qualification gap. Section/predicate locators are proposed decomposition, not exhaustive atomic coverage. Each candidate requires exact fixture binding and independently observable oracle per C2; no runtime PASS, new fixtures, adopted numerical thresholds or study outcomes. All NOT_RUN.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-E001 | V07-01 | L · W | Independent observation before peer conclusion exposure | 004.01-N13,004.01-C07 | M | Observe all authorized channels before cutoff |
+| AP-E002 | V07-01 | L · W | Observation distinguished from inference | 004.01-N20 | M | Inference cannot qualify as independent observation |
+| AP-E003 | V07-01 | L · W | Confidence, contradiction and decision remain separate | 004.01-N16,004.01-N26 | G | Separate type fields and no implicit authorization |
+| AP-E004 | V07-01 | L · W | Evidence binds task, source, acquisition time and digest | 004.01-N10,004.01-N11,004.01-N21,004.02-N10 | G | Independently perturb each binding |
+| AP-E005 | V07-01 | L · W | High-impact policy specifies minimum evidence and contradiction handling | 004.01-N09,004.02-N02 | G | Missing rule versus insufficient evidence; no impact-based waiver |
+| AP-E006 | V07-01 | L · W | Evidence qualification not authorization | 004.01-P01,004.02-P01 | M | No dispatch without fresh claim |
+| AP-E007 | V07-01 | P · S · SM · D | Authenticated producer, immutable validation revision | 004.01-N07,004.02-R05 | G | Authentication versus producer grant and revision lineage |
+| AP-E008 | V07-01 | P · S · SM · D | Evidence lifecycle and scoped payload ownership | 004.02-R05,004.01-N12 | G | Explicit legal transitions and access/retention conditions |
+| AP-E009 | V07-01 | R | Missing/stale evidence denies or defers; agreement insufficient | 004.01-N09,004.02-N01 | M | No substitute quorum |
+| AP-E010 | V07-02 | L · W | Tenant and project scoped envelope | 004.01-N08 | G | Independently change tenant/project |
+| AP-E011 | V07-02 | L · W | Evidence ID and task ID bound | 004.02-N10 | G | Absent, duplicate conflicting ID and wrong task independently |
+| AP-E012 | V07-02 | L · W | Producer and observation type validated | 004.01-N07,004.01-N20 | G | Distinguish identity, grant and type |
+| AP-E013 | V07-02 | L · W | Source reference and version present | 004.01-N10,004.02-R01 | G | Independent missing or stale version |
+| AP-E014 | V07-02 | L · W | Acquisition and observation timestamps present | 004.01-N21 | G | Separate absent/malformed fields and qualified time |
+| AP-E015 | V07-02 | L · W | Digest valid and content matches | 004.01-N11,004.02-N04 | M | Malformed vs tampered content |
+| AP-E016 | V07-02 | L · W | Freshness bound present and valid | 004.01-N21,004.02-N01 | G | Missing/invalid bound independent of timestamps |
+| AP-E017 | V07-02 | L · W | Confidentiality controls payload storage | 004.01-N12 | M | No unauthorized storage or disclosure |
+| AP-E018 | V07-02 | L · W | Inference reference and limitations recorded | 004.01-N20,004.01-N27 | G | Exact applicability and missing fields |
+| AP-E019 | V07-02 | L · W | Validation state and claimed/verified provenance distinguished | 004.01-N24,004.02-N05 | G | Unknown state cannot qualify; exact enum pending |
+| AP-E020 | V07-02 | R | Malformed/unauthorized evidence quarantined without payload disclosure | 004.01-N22,004.01-N12 | M | Audit metadata only within grant |
+| AP-E021 | V07-03 | L · W | Original source and retrieval method tracked | 004.01-N10,004.01-N24 | G | Independent retrieval provenance and authorization |
+| AP-E022 | V07-03 | L · W | Source revision and timestamp bound | 004.02-R01,004.01-N21 | G | Exact version and observation/retrieval time |
+| AP-E023 | V07-03 | L · W | Transformation chain traced to original source | 004.01-N04,004.01-N24 | M | No artificial independent group |
+| AP-E024 | V07-03 | L · W | Digest proves consistency not truth | 004.01-N23 | M | No correctness inference |
+| AP-E025 | V07-03 | L · W | Access authority validated | 004.01-N12,004.01-N24 | G | Separate source read and storage permissions |
+| AP-E026 | V07-03 | L · W | Multiple quotes of same source count one group | 004.01-N01 | M | Actual provenance oracle |
+| AP-E027 | V07-03 | R | Unavailable/changed source retains history and requalifies | 004.01-R02,004.02-R01 | M | Unverified current disposition |
+| AP-E028 | V07-04 | L · W | Peer conclusions isolated until signed/versioned cutoff | 004.01-N13 | G | Exact cutoff signature/version, all authorized read paths |
+| AP-E029 | V07-04 | L · W | Common data and model lineage logged | 004.01-N25 | G | Independent missing lineage fields |
+| AP-E030 | V07-04 | L · W | Aggregation reads only after cutoff or explicit missing disposition | 004.01-C07 | M | No early aggregation |
+| AP-E031 | V07-04 | L · W | Shared source access does not establish independence | 004.01-N01,004.01-N25 | M | No unsupported statistical independence |
+| AP-E032 | V07-04 | R | Late and missing submissions explicitly labeled | 004.01-C05,004.01-R01 | M | No fabricated votes |
+| AP-E033 | V07-04 | R | Changed evidence requires explicit new round | 004.01-R01,004.02-R03 | M | Sealed history preserved |
+| AP-E034 | V07-05 | L · W | Entity and scope normalized | 004.01-P02,004.01-N14 | G | Independent incompatible entity/scope |
+| AP-E035 | V07-05 | L · W | Time and unit normalized | 004.01-N15,004.01-P02 | G | Independent incompatible units and times |
+| AP-E036 | V07-05 | L · W | Comparable proposition defined | 004.01-N14 | G | Exact proposition normalization and comparability rules |
+| AP-E037 | V07-05 | L · W | Mutually incompatible claims flagged | 004.01-N26,004.02-N02 | M | No unsupported override |
+| AP-E038 | V07-05 | L · W | Material data gaps explicit | 004.01-N27 | M | No silent consistency |
+| AP-E039 | V07-05 | L · W | Deterministic checks where possible; model suggestions review-only | 004.01-N26 | G | Reproducible predicate versus model suggestion |
+| AP-E040 | V07-05 | L · W | Dissent/source links retained; resolve via evidence or escalate | 004.01-N05,004.01-R03 | G | Evidence-backed resolution and auditable escalation |
+| AP-E041 | V07-05 | R | Unknown comparability unresolved, not contradiction or consistency | 004.01-N14 | M | Distinct unresolved state |
+| AP-E042 | V07-06 | L · W | Model confidence distinct from calibrated probability | 004.01-N16 | M | Numeric gate cannot use uncalibrated score |
+| AP-E043 | V07-06 | L · W | Labeled outcomes and representative sample required | 004.01-N28,009.01-N06 | G | Separate missing labels and representativeness |
+| AP-E044 | V07-06 | L · W | Method, uncertainty and version required | 004.01-N28,009.01-P03 | G | Independent missing fields; exact protocol unapproved |
+| AP-E045 | V07-06 | L · W | Correlated scores not multiplied as independent | 004.01-N17 | M | No unsupported probability |
+| AP-E046 | V07-06 | L · W | Unknown calibration remains qualitative | 004.01-N16 | M | No numeric gate qualification |
+| AP-E047 | V07-06 | R | Drift or insufficient sample disables threshold | 004.02-R04 | G | Separate drift and insufficient sample, exact detection limits |
+| AP-E048 | V07-06 | Acceptance | Calibration reproducible | 009.01-P03 | M | Versioned raw outcomes and uncertainty |
+| AP-E049 | V07-07 | L · W | Schema valid | 004.01-N10,004.01-N11,004.01-N21 | G | Full V07-02 field-level binding |
+| AP-E050 | V07-07 | L · W | Producer authorized | 004.01-N07 | G | Separate producer authority from digest |
+| AP-E051 | V07-07 | L · W | Provenance verified | 004.01-N24 | M | No claimed provenance substitute |
+| AP-E052 | V07-07 | L · W | Digest matches | 004.02-N04 | M | Reject tampered evidence |
+| AP-E053 | V07-07 | L · W | Freshness verified | 004.02-N01,004.02-C03 | M | Qualified exclusive claim boundary |
+| AP-E054 | V07-07 | L · W | Scope matches | 004.01-N08 | M | Cross-tenant evidence no eligibility |
+| AP-E055 | V07-07 | L · W | Required independence satisfied | 004.01-N01,004.01-N25 | M | Policy-specific groups |
+| AP-E056 | V07-07 | L · W | Material contradictions disposed | 004.02-N02 | M | Unresolved blocks |
+| AP-E057 | V07-07 | L · W | Typed qualification/rejection/defer/escalate with reason | 004.02-N05,004.02-P01 | G | Exact state/reason precedence pending |
+| AP-E058 | V07-07 | L · W | Task/policy snapshot scoped and expiry bound | 004.02-N10,004.02-N01 | G | Separate task and policy mismatches |
+| AP-E059 | V07-07 | P · S · SM · D | Immutable observation and superseding validation distinct | 004.02-R05 | M | Preserve source history |
+| AP-E060 | V07-07 | R | Source/version/policy changes require revalidation | 004.02-R01,004.02-N10 | G | Separate triggering mutations |
+| AP-E061 | V07-07 | R | Unknown validator state blocks affected required execution | 004.02-N05 | M | No cached authorization |
+| AP-E062 | V07-07 | R | Permit binds required revision and freshness | 004.02-P01,004.02-C03 | G | Exact permit field and time proof |
+| AP-E063 | V07-07 | R | Invalidation and claim share guard ordering | 004.02-C01,004.02-C02,004.02-C08 | M | Both orders, retain earlier claim |
+| AP-E064 | V08-01 | L · W | Classify authority/resource/ownership/evidence/effect conflicts | 005.01-N25 | G | Each class independently represented |
+| AP-E065 | V08-01 | L · W | Conflict IDs, scope, versions and reason recorded | 005.01-N25,005.01-R08 | G | Independent missing fields |
+| AP-E066 | V08-01 | L · W | Unresolved conflict blocks affected execution | 005.01-N25 | M | No unsafe selection |
+| AP-E067 | V08-01 | L · W | Hard constraints and precedence before scheduling | 005.01-N26,005.01-N27 | M | No policy expansion |
+| AP-E068 | V08-01 | L · W/Q07-B | Server derives qualified canonical exclusion key | 005.02-N01,005.02-N02,005.02-N06 | M | Typed server-owned key |
+| AP-E069 | V08-01 | Q07-B | Shared key independent of requesting project | 005.02-N07,005.02-C01 | M | Same logical shared key |
+| AP-E070 | V08-01 | Q07-B | All required holds acquired atomically in canonical order | 005.02-C02 | M | No partial hold |
+| AP-E071 | V08-01 | Q07-B | Claim touches owned holds and exclusion-policy guard | 005.02-N03,005.02-N04 | G | Separate hold owner, state and actual guard write |
+| AP-E072 | V08-01 | Q07-B | Migration old/new keys or common scope guard | 005.02-C03,005.02-C04,005.02-R02 | M | Contain if unqualified |
+| AP-E073 | V08-01 | Q07-B/R | Unknown effect retains hold; expiry alone not release | 005.02-R01,002.02-N07 | M | No elapsed-time release |
+| AP-E074 | V08-01 | P · S · SM · D | Versioned conflict lifecycle; changed snapshot reopens | 005.01-R08 | G | Legal transitions and exact revision binding |
+| AP-E075 | V08-01 | R | Persist unresolved conflict/holds; authoritative re-evaluation | 005.02-R03,005.01-N26 | M | No agent persuasion authority |
+| AP-E076 | V08-02 | L · W | Conflict set and current snapshots bound | 005.01-C02,005.01-N11 | G | Exact versions and input schema |
+| AP-E077 | V08-02 | L · W | Priorities, reservations and evidence references bound | 005.01-N18,005.01-N27 | G | Separate missing/stale fields |
+| AP-E078 | V08-02 | L · W | Typed DENY/DEFER/SELECT_ELIGIBLE/ESCALATE and reason/IDs | 005.01-P01,005.01-P02 | G | Exact disposition/reason and selected IDs |
+| AP-E079 | V08-02 | L · W | Stable ordering only among policy-permitted alternatives | 005.01-P02,005.01-C02 | M | Equivalent permutation same result |
+| AP-E080 | V08-02 | L · W | Selected candidate repeats normal admission | 005.01-N11 | M | No arbitration permit |
+| AP-E081 | V08-02 | L · W | LLM advice nonbinding | 005.01-N26 | M | Reject prohibited alternative |
+| AP-E082 | V08-02 | R | Version change invalidates selection and recomputes | 005.01-R08 | M | New conflict revision |
+| AP-E083 | V08-02 | R | Unavailable arbiter cannot authorize effect | 005.01-R04 | M | Safe block |
+| AP-E084 | V08-03 | L · W | Scoped wait-for graph uses durable ownership/dependencies | 005.02-P02,005.02-N09 | G | Exact graph construction and scope membership |
+| AP-E085 | V08-03 | L · W | Consistent snapshot required for cycle detection | 005.02-N09,005.02-C07 | G | Separate inconsistent initial read from stale later snapshot |
+| AP-E086 | V08-03 | L · W | Cycle detected; ordinary wait not deadlock | 005.02-P02,005.02-N08 | M | Graph oracle |
+| AP-E087 | V08-03 | L · W | Unknown external effect not safe revocable victim | 005.02-N05 | M | Retain exposure |
+| AP-E088 | V08-03 | L · W | Victim selected only under approved priority/cost rule | 005.02-N09 | G | Separate revocability, policy and cost predicate |
+| AP-E089 | V08-03 | R | Abort conditional fence and no committed claim/possible effect | 005.02-C05,005.02-C06 | M | Actual ordering and no premature release |
+| AP-E090 | V08-03 | R | Requeue only fresh admission after safe disposition | 005.02-R04 | M | No inherited permit |
+| AP-E091 | V08-03 | R | Unresolvable cycle escalates with holds | 005.02-R03 | M | No forced unsafe release |
+| AP-E092 | V08-04 | L · W | Nonwaivable constraints and deny precedence first | 005.01-N08,005.01-N18 | M | No high-priority override |
+| AP-E093 | V08-04 | L · W | Authorized conflict class and priority | 005.01-N19,005.01-N23 | G | Explicit conflict class, not inferred emergency |
+| AP-E094 | V08-04 | L · W | Bounded aging and stable tie-break | 005.01-C07,005.01-P03 | G | Exact approved limits and tie semantics |
+| AP-E095 | V08-04 | L · W | Security, budget, fence, evidence independent | 005.01-N18,005.01-N27 | G | Separate missing constraint variants |
+| AP-E096 | V08-04 | L · W | Selected and rejected candidates recorded | 005.01-N27 | G | Complete decision trace and reasons |
+| AP-E097 | V08-04 | R | Missing/inconsistent priority defers or escalates | 005.01-N19 | M | No inferred emergency authority |
+| AP-E098 | V08-05 | L · W | Unresolved conflict creates durable escalation | 005.01-R06,005.01-R09 | G | Durable record even transport failure |
+| AP-E099 | V08-05 | L · W | Candidate dispositions, evidence, snapshot, exposure and deadline | 005.01-R09,003.02-N16 | G | Independent envelope field omissions |
+| AP-E100 | V08-05 | L · W | Scoped human only policy-permitted alternative | 011.01-N12,005.01-N21 | M | No prohibited choice |
+| AP-E101 | V08-05 | L · W | Amendment separate; informal message no permit | 005.01-N28,011.01-N25 | M | Fresh approval and admission |
+| AP-E102 | V08-05 | R | Timeout safe block and notify recovery owner | 005.01-R06,005.01-R09 | M | Preserve exposure |
+| AP-E103 | V08-05 | R | Deduplicate escalation and reject stale response | 003.02-R10,005.01-N20 | G | Conflict-specific identity and deadline |
+| AP-E104 | V09-01 | L · W | Round binds tenant/project/task/question | 004.01-N08,004.02-N10 | G | Separate question and scope mismatches |
+| AP-E105 | V09-01 | L · W | Round binds policy snapshot, roles, cutoff, quorum and rule | 004.01-N03,004.01-N06,004.01-C07 | G | Separate missing or stale bindings |
+| AP-E106 | V09-01 | L · W | Independent observation precedes deliberation | 004.01-N13 | M | No early peer conclusion |
+| AP-E107 | V09-01 | L · W | Qualified evidence references only | 004.01-N29 | M | No unqualified substitution |
+| AP-E108 | V09-01 | L · W | Retain unknowns and dissent | 004.01-N29,004.01-N05 | M | No fabricated agreement |
+| AP-E109 | V09-01 | L · W | Recommendations not permits | 004.01-P01,004.02-N11 | M | No replay or dispatch authority |
+| AP-E110 | V09-01 | P · S · SM · D | Round/evidence/permit logical owners distinct | 004.02-R05,004.02-N11 | G | Command authority and immutable version separation |
+| AP-E111 | V09-01 | R | Expiry/policy change invalidates and creates new version | 004.02-N01,004.02-N07,004.02-R03 | M | Historical round retained |
+| AP-E112 | V09-01 | R | Missing required evidence defer/escalate | 004.01-N09 | M | No unsupported unanimous qualification |
+| AP-E113 | V09-02 | L · W | OPEN to SEALED to VALIDATING to AGGREGATED lifecycle | 004.01-N30 | G | Each legal/illegal transition and prerequisites |
+| AP-E114 | V09-02 | L · W | Typed terminal dispositions | 004.01-N30,004.01-P01 | G | Separate QUALIFIED/REJECTED/DEFERRED/ESCALATED conditions |
+| AP-E115 | V09-02 | L · W | Distinct authenticated eligible principals | 004.01-N02,004.01-N07 | G | Separate duplicates, identity and eligibility |
+| AP-E116 | V09-02 | L · W | Required roles and evidence groups | 004.01-N03,004.01-N01 | M | Numeric majority insufficient |
+| AP-E117 | V09-02 | L · W | Quorum distinct from decision threshold | 004.01-C02,004.01-C03,004.01-C04 | M | Separate synthetic boundary cases |
+| AP-E118 | V09-02 | L · W | Abstention and missing explicit | 004.01-C05 | M | Policy-defined disposition |
+| AP-E119 | V09-02 | L · W | Explicit versioned rule regardless of impact | 004.01-N06,004.01-N31 | M | No implicit majority |
+| AP-E120 | V09-02 | R | Late submission creates new round | 004.01-R01 | M | Sealed history preserved |
+| AP-E121 | V09-02 | R | Material late evidence invalidates via shared guards | 004.02-N03,004.02-C01,004.02-C02 | M | Both claim orderings |
+| AP-E122 | V09-02 | R | Duplicate principal/round submissions deduplicate | 004.01-N02 | G | Exact principal and round-version key |
+| AP-E123 | V09-02 | R | Conflicting duplicate revisions quarantined | 004.01-C06 | M | No overwrite |
+| AP-E124 | V09-03 | L · W | Proposition/entity/time/unit/scope normalized | 004.01-P02,004.01-N15 | G | Each comparability predicate independently varied |
+| AP-E125 | V09-03 | L · W | Common source and transformation grouped | 004.01-N04,004.01-N32 | M | Repeated transformed evidence not independent |
+| AP-E126 | V09-03 | L · W | Quality/freshness/contradiction/independence assessed | 004.01-N14,004.02-N01,004.02-N02,004.01-N25 | G | Separate quality criterion and each required predicate |
+| AP-E127 | V09-03 | L · W | Weighting versioned and explainable | 004.01-N18 | G | Separate missing version and explanation |
+| AP-E128 | V09-03 | L · W | No assumed independence or uncalibrated probability | 004.01-N17,004.01-N16 | M | No numeric gate from raw confidence |
+| AP-E129 | V09-03 | R | Material correction/revocation invalidates dependent recommendation | 004.02-C08,004.02-C01,004.02-C02 | G | Correction and revocation separately, dependent scope closure |
+| AP-E130 | V09-03 | R | Expiry qualified at claim; historical digest retained | 004.02-C03,004.02-R05 | M | No stale gate or rewritten observation |
+| AP-E131 | V09-04 | L · W | Recommendation ID and round version bound | 004.01-N33,004.02-N10 | G | Independent identity/version mismatch |
+| AP-E132 | V09-04 | L · W | Alternatives and qualified evidence refs required | 004.01-N33,004.01-N29 | G | Separate missing alternative/evidence |
+| AP-E133 | V09-04 | L · W | Uncertainty, dissent, rule ID and reasoning summary required | 004.01-N33 | G | Separate missing fields; no hidden reasoning requirement |
+| AP-E134 | V09-04 | L · W | Typed recommendation disposition | 004.01-P01,004.01-N19 | G | Exact qualification/defer/escalate/reject conditions |
+| AP-E135 | V09-04 | L · W | Deterministic constraints dominate ranking | 004.01-N19 | M | Top-ranked prohibited alternative non-executable |
+| AP-E136 | V09-04 | L · W | Cannot waive authorization/reservation/fence/evidence | 004.02-N11,005.01-N27 | G | Independent missing prerequisite |
+| AP-E137 | V09-04 | R | Task intent change invalidates | 004.02-N06 | M | Preserve digest |
+| AP-E138 | V09-04 | R | Policy change invalidates | 004.02-N07 | M | Requalify |
+| AP-E139 | V09-04 | R | Material evidence change invalidates | 004.02-C08 | M | Dependent guard coverage qualification pending |
+| AP-E140 | V09-04 | R | Required recommendation and evidence guard writes; no replay | 004.02-C01,004.02-C02,004.02-N11 | G | Actual same-transaction required writes for both dependencies |
+| AP-E141 | V09-05 | L · W | Model/version, prompt and source lineage tracked | 004.01-N25,009.01-N09 | G | Independent omitted lineage fields |
+| AP-E142 | V09-05 | L · W | Tool, deployment and evaluator lineage tracked | 004.01-N25,009.01-R06 | G | Independent omitted lineage fields |
+| AP-E143 | V09-05 | L · W | Common-mode faults compared to independent perturbations | 009.01-C05 | M | Matched study design |
+| AP-E144 | V09-05 | L · W | Diversity not proof of independence | 009.01-N09 | M | No unsupported failure independence |
+| AP-E145 | V09-05 | L · W | Joint failure and false consensus separately counted | 009.01-P05 | M | Declared synthetic counts |
+| AP-E146 | V09-05 | L · W | Denominator and uncertainty distinct from individual accuracy | 009.01-P05,009.01-N07 | G | Exact metric estimands and uncertainty protocol |
+| AP-E147 | V09-05 | R | Common-source or judge failure quarantines evaluations | 009.01-R06,009.01-C02 | G | Separate source vs evaluator fault and quarantine |
+| AP-E148 | V09-05 | R | No consensus substitute for independent checks | 009.01-C02,009.01-C04 | M | No inflated denominator |
+| AP-E149 | V09-06 | L · W | Every eligible principal can record scoped dissent | 004.01-N05,004.01-R03 | G | Positive authorized minority submission and scope denial |
+| AP-E150 | V09-06 | L · W | Counter-evidence, uncertainty and materiality recorded | 004.01-N33,004.01-R04 | G | Separate missing fields and materiality rule |
+| AP-E151 | V09-06 | L · W | Minority reports retained | 004.01-R03 | M | Supersession preserves original |
+| AP-E152 | V09-06 | L · W | Policy-material contradiction disposed before qualification | 004.01-N05,004.01-N34 | M | No low-impact exception |
+| AP-E153 | V09-06 | L · W | No suppression to reach quorum; unresolved escalates | 004.01-N34 | M | Preserve dissent |
+| AP-E154 | V09-06 | L · W | Human adjudication within authority | 011.01-N12,005.01-N21 | M | No override prohibited alternative |
+| AP-E155 | V09-06 | R | Sensitive payload access restricted; reason/audit retained | 004.01-R05 | G | Separate disclosure denial and required audit fields |
+| AP-E156 | V09-06 | Acceptance | Unsupported or malicious dissent labeled not deleted | 004.01-R04 | G | Distinguish unsupported from malicious; no inferred misconduct |
+
+Totals: 156 proposed predicate rows; 82 M and 74 G across 18 sources. Preserve all 908 candidate fixture IDs. Residuals include exact evidence fields/provenance/comparability, calibration and statistical protocol, scoped exclusion-key and guard closure, graph consistency and victim policy, conflict and round state transitions, quorum and materiality rules, dissent access and independent oracle qualification. Source-level coverage is not semantic or independent acceptance. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only; no implementation authorization.
