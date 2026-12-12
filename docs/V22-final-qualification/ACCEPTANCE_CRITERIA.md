@@ -2995,3 +2995,244 @@ Pinned candidate baseline `b78102f7c57a04da3e0bdf6241088c68d001a751`. Source blo
 | AP-H201 | V14-08 | R | Uncertain operation blocks conflict; new generation no stale permit | 012.02-N12,006.02-R01 | M | Original IDs and holds |
 
 Totals: 201 proposed rows across 32 sources; 95 M, 87 G, 19 D. Preserve all 908 candidate fixtures. Exact SDK/provider/version, workflow and harness schema/transition, context and message binding, qualified runner isolation, statistical design, independent oracle, experiment budget and owner approval remain open. No SDK installation, inference, experiment, production chaos or runtime PASS. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-C3.5-C — Persistence, API, dashboard and observability predicate register
+Pinned candidate baseline `6908dcb717cabd1d6242d3a401633e955863363f`. Source blobs: V15-01 `f09042b5dd72ce2a7519bdb8a72c72b3d61b6bf6`; V15-02 `85daf6f49d4f8488e063817bbc52ec999b12fbd3`; V15-03 `45a87fae8623e599e9ea7fbd29b1ab6f2a076021`; V15-05 `19c24bf09dc27f530551173449e8b0f7fd5df8a1`; V15-06 `4eb9cd989220f450d5bc9537136aa071670ec14f`; V15-07 `8a5ce2be175474381604e04ec0b8320063e40d2f`; V16-01 `bc060b0e703184b9fa05053bb45fe5269477c4ed`; V16-02 `cd3cb2132f06bbe88f17bb195bddde65b6e472b7`; V16-03 `d257d9031ee998a23ac37320524cb2d52ae8c2eb`; V16-04 `ce004781d72b758af891417679be1c0f80469426`; V16-05 `df04b01eb7f092a75598a6b978962efecb34b846`; V16-06 `ba1e7317bcaf95a1edca45082776b7f45322f296`; V16-07 `a75ac78959d72636d7ee84e5ba9eb3ef57a9ff31`; V17-01 `8b5df062c034eaee027c1f1c2bde8f6367a3ccef`; V17-02 `afe0385e243dc98a2464c7d4c14a827114800ff4`; V17-03 `81532cff3be958d1bf3bff686c06b096ba39e1b0`; V17-04 `affc5504886b73f0f6fba82b190c6ec7b8f110df`; V17-05 `a1162d9604eb0ae79a6d581114031836ab6b06ae`; V17-06 `c3f3055576d6a9fe036a153f0e24c6a539017d2a`; V17-07 `d9889d304a1fda15616da0e09c7fe02a313e8b3b`; V17-08 `7d2b6281dbc7e9b99a96bfee783da9bb651f338c`; V18-01 `2d24b6f2fe2c0f87aa324de1e7bdea3284bc8465`; V18-02 `c0e2b1f7982dca031c8aea7e45c7d2f28fe8d1b7`; V18-03 `4833a3e1dcea7ccf71ce0039fc0afbcf88921540`; V18-04 `990acc79827ab1880f0890799bd61c34afc905ad`; V18-05 `a06b0b68b921731465828079daad4700e616fdb1`; V18-06 `90e3dd7f84f4968b2b3ce6a20871c28a216906b6`; V18-07 `8988350f9920a826df25e9a229634f2f3435d073`. M = aligned documentary candidate; G = incomplete/broad binding or qualification gap; D = documentary/owner evidence obligation without invented runtime fixture. Proposed section/predicate decomposition, not exhaustive atomic coverage or runtime PASS. V15-04 remains in C3.1. Exact independent oracles and C2 evidence reuse conditions apply. All NOT_RUN.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-I001 | V15-01 | L · W | Canonical entity types and references scoped | 010.01-N26,007.02-R09 | G | Separate missing/wrong reference per entity type |
+| AP-I002 | V15-01 | L · W | Guard scope/kind/key/revision/epoch/owner identify serialization boundary | 001.03-C134,001.03-C135 | G | Exact typed key and field binding |
+| AP-I003 | V15-01 | L · W | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | 005.02-N04,002.02-C04 | G | Independently vary identity and state |
+| AP-I004 | V15-01 | L · W | Stable ID, schema version, revision and timestamps required | 010.01-N29,006.01-N05 | G | Per-entity schema completeness |
+| AP-I005 | V15-01 | L · W | Shared canonical scope independent of requester | 005.02-N07,002.01-N06 | M | No per-project partition |
+| AP-I006 | V15-01 | L · W | Domain payload external by default | — | D | Data classification and approved storage contract |
+| AP-I007 | V15-01 | L · W | Permit references complete current dependencies | 001.03-N08,001.03-N09,001.01-N04 | G | Inherit AP-P field-level register |
+| AP-I008 | V15-01 | P · S · SM · D | Coordinator sole authoritative runtime writer | 010.01-N27 | M | No gateway write |
+| AP-I009 | V15-01 | P · S · SM · D | Local durable disposition, observed ack, reconciliation and effect distinct | 007.02-N07,007.02-N13 | M | No remote success inference |
+| AP-I010 | V15-01 | R | Inconsistent/missing references block and reconcile | 007.02-R09 | M | Authoritative reconstruction only |
+| AP-I011 | V15-02 | L · W | Replica-set primary/snapshot/majority candidate topology | — | D | Pin server/driver and topology; no Redis; no configured database |
+| AP-I012 | V15-02 | Q07-C | Snapshot alone not guard serialization | 001.03-N11,001.03-N12 | M | Real conditional writes |
+| AP-I013 | V15-02 | Q07-C | Failover preserves authoritative lookup and generation | 001.02-R06,007.02-N18 | G | Qualified read semantics and no false absence |
+| AP-I014 | V15-02 | Q07-C | Session/transaction/logical operation identity distinct | 001.02-R06,001.02-R07 | G | Separate original commit retry and body retry |
+| AP-I015 | V15-02 | Q07-C | Definite abort differs from unknown commit | 001.02-R06,001.02-R07 | M | No new invocation from unknown |
+| AP-I016 | V15-02 | Q07-C | No provider call inside transaction callback | 001.02-N07 | M | Actual fake-provider oracle |
+| AP-I017 | V15-02 | Q07-C | No automatic retry recreates fresh send authority | 001.02-R01,001.02-N02 | M | No recovered send |
+| AP-I018 | V15-02 | Q07-C | Qualified UTC interval/commit bound or atomic expiry mechanism | 001.01-N06,001.01-N08,001.01-R04 | M | No timeout or local wall-clock proof |
+| AP-I019 | V15-02 | Q07-C | Clock freshness/skew/backward step/failover/generation | 001.01-N09,001.01-R02,001.01-R03 | G | Independent clock fault variants |
+| AP-I020 | V15-02 | Q07-E | Authenticated encrypted coordinator-only writes | 010.01-N27,010.01-N32 | G | Actual TLS/identity/grants and network proof |
+| AP-I021 | V15-02 | Q07-E | No database credentials in gateway/agent/adapter/browser | 010.01-N07,010.01-N27 | G | Separate credential disclosure and connection denial |
+| AP-I022 | V15-02 | Q07-E | No public ingress/broad admin/cross-tenant/admin mutation | 010.01-N28,010.01-N33,010.01-N06 | G | Exact role action/resources and ingress matrix |
+| AP-I023 | V15-02 | Q07-E | Separate approved maintenance role and scoped read/export | 010.01-N38,007.02-N04 | G | Separate maintenance activation and read scope |
+| AP-I024 | V15-02 | Q07-E | Collection privileges not row isolation; TCB residual | — | D | Threat review; no privileged compromise guarantee |
+| AP-I025 | V15-02 | R | Unavailable primary/uncertain commit blocks dispatch; original lookup | 001.02-R06,007.02-N18 | M | Restore qualification separate |
+| AP-I026 | V15-03 | L · W | Unique scoped stable keys for every canonical collection | 010.01-N26,006.01-N05 | G | Exact compound index matrix and uniqueness under concurrency |
+| AP-I027 | V15-03 | Q07-B | Typed canonical tuples and encoding version | 005.02-N06 | M | No delimiter collision |
+| AP-I028 | V15-03 | Q07-B | GLOBAL/TENANT/PROJECT/SHARED scope identities explicit | 001.03-C119,001.03-C134,001.03-C129 | G | Exact deployment and shared topology |
+| AP-I029 | V15-03 | Q07-B | Shared owner/membership separately authorized | 010.01-C03,010.01-N39 | M | No implicit access |
+| AP-I030 | V15-03 | Q07-B | Guard/budget/exclusion canonical keys independent of requester | 005.02-N07,002.01-N06,001.03-C135 | M | Same key for competing commands |
+| AP-I031 | V15-03 | Q07-B | Eligibility revision separate from write sequence | 001.03-C137,001.03-C139 | M | Compatible writes not invalidation |
+| AP-I032 | V15-03 | Q07-B | Revision reset/overflow prohibited | 001.03-C138 | M | No generation reuse |
+| AP-I033 | V15-03 | Q07-B | Old/new key migration common guard or stopped scope | 005.02-C03,005.02-C04,005.02-R02 | M | No unsafe migration |
+| AP-I034 | V15-03 | Q07-B | Operation identity binds command kind and digest | 006.01-N05,002.02-N02 | G | Exact scoped command tuple |
+| AP-I035 | V15-03 | L · W | Schema types/units validated; active/deadline indexes | 010.01-N29,002.01-N03 | G | Per-field validators and index plan |
+| AP-I036 | V15-03 | L · W | TTL never releases exposure or authority | 002.02-N05 | M | No automatic release |
+| AP-I037 | V15-03 | R | Invalid migration blocks; unresolved intent preserved | 007.02-R10 | M | Reviewed version compatibility and rollback |
+| AP-I038 | V15-05 | L · W | Logical ownership distinct from transaction execution | 010.01-N10 | M | Coordinator cannot grant authority |
+| AP-I039 | V15-05 | L · W/Q07-B | Admit only scoped admission authority and atomic write set | 010.01-P02,002.01-C04 | G | Exact collection/field mutations and grants |
+| AP-I040 | V15-05 | Q07-B | Claim only assigned gateway attempt | 006.02-N21,001.02-N03 | M | No recovered authority |
+| AP-I041 | V15-05 | Q07-B | Invalidate only authorized record owner and shared guard | 001.03-N13,001.03-N14 | M | Atomic mutation and audit |
+| AP-I042 | V15-05 | Q07-B | Release unused requires authoritative proof and fencing | 002.02-C01,002.02-C02 | M | No independent deletion |
+| AP-I043 | V15-05 | Q07-B | Settle verified outcome/usage and safe exclusion release | 002.02-P02,002.02-R01 | M | No unverified terminal disposition |
+| AP-I044 | V15-05 | Q07-B | Stop exact emergency scope | 011.02-N01,011.02-N05 | M | Server-resolved scope |
+| AP-I045 | V15-05 | Q07-B | Resume owner and reconciled current state | 011.02-N02,011.02-N03,011.02-N09 | M | No stale epoch |
+| AP-I046 | V15-05 | Q07-B | Reconcile separately scoped recovery no business invocation | 010.01-N12,012.02-P02 | M | Read-only query |
+| AP-I047 | V15-05 | Q07-E | Every command binds actor/scope/kind/op/digest/revisions | 010.01-N08,010.01-N26,006.01-N05 | G | Exact command schemas and mutations |
+| AP-I048 | V15-05 | Q07-E | No arbitrary collection/filter/operator/script supplied by caller | 010.01-N08 | G | Separate arbitrary aggregation/script variants |
+| AP-I049 | V15-05 | Q07-E | Per-identity restricted grants; no broad runtime admin or DDL | 010.01-N28,010.01-N33 | G | Actual pinned role/action matrix |
+| AP-I050 | V15-05 | Q07-E | Audit insertion atomic; runtime cannot mutate history | 007.02-P01,010.01-N09 | M | No unauthorized deletion |
+| AP-I051 | V15-05 | Q07-E | Maintenance separate bounded migration/retention grant | 010.01-N38,007.02-N11 | G | Independent review and preservation |
+| AP-I052 | V15-05 | R | Projection divergence rebuild; authoritative disagreement freezes | 010.01-R03,007.02-R04 | M | No projection authority |
+| AP-I053 | V15-06 | L · W | Event ID/op/scope/aggregate/version/type/actor/guards/correlation/time/digest | 007.02-P01,007.02-N01 | G | Independent required field omissions |
+| AP-I054 | V15-06 | L · W | Invariant-changing event persists in same transaction | 007.02-P01,001.03-N14 | M | Audit failure prevents claim |
+| AP-I055 | V15-06 | L · W | Guard/hold/reservation/overrun/claim/outcome linkage | 007.02-P01,002.03-N04 | G | Each event class and authoritative references |
+| AP-I056 | V15-06 | L · W | No secrets in ledger | 007.02-N15 | G | Ledger-specific canary |
+| AP-I057 | V15-06 | L · W | Unknown ack independently correlated without rewriting commit | 007.02-R03 | M | Separate axes |
+| AP-I058 | V15-06 | L · W | Dedup by event ID and aggregate sequence tracking | 007.02-C01,007.02-C02 | M | No duplicate state |
+| AP-I059 | V15-06 | L · W | Append-oriented not tamper-proof | — | D | Qualified integrity controls separate |
+| AP-I060 | V15-06 | R | Projection replay only; gap/conflicting digest quarantine | 007.02-R04,007.02-C04,007.02-N02 | M | No external replay |
+| AP-I061 | V15-07 | L · W | Owner-approved sensitivity/legal/operational retention windows | — | D | Exact durations and policy decisions pending |
+| AP-I062 | V15-07 | L · W | Unresolved effects/active resources/exclusions protected | 002.02-N05,002.02-N07,007.01-N09 | M | No expiry release |
+| AP-I063 | V15-07 | L · W | Unresolved operation and idempotency risk-window key retained | 007.01-N09,012.02-N09 | M | No unsafe eviction |
+| AP-I064 | V15-07 | L · W | Fence/epoch high-water evidence protected | 008.02-N15 | M | No generation rollback |
+| AP-I065 | V15-07 | L · W | Investigation/legal holds protected | 007.02-N11 | M | No unauthorized deletion |
+| AP-I066 | V15-07 | L · W | Minimize data; deletion/anonymization authorized and audited | 004.01-N12,007.02-N11 | G | Scoped positive deletion and redaction |
+| AP-I067 | V15-07 | R | Projection/backup deletion consistency; uncertain disposition suspends | 007.02-R11 | G | Restore/deletion evidence and no silent loss |
+| AP-I068 | V16-01 | L · W | Versioned illustrative routes authenticate/authorize scope/body | 006.01-N19,006.01-N03,010.01-N06 | G | Per-route exact contract pending |
+| AP-I069 | V16-01 | L · W | Tenant derived from verified identity not caller | 006.01-N04 | M | Reject spoofed scope |
+| AP-I070 | V16-01 | L · W | Dispatch restricted gateway conditional claim | 006.02-N21,001.02-P01 | M | No provider secret exposure |
+| AP-I071 | V16-01 | L · W | Denied/unknown/duplicate/recovered claim never send | 001.02-R01,001.02-N01,001.02-N02 | M | No fresh authority |
+| AP-I072 | V16-01 | L · W | Emergency stop independent stale projection | 011.02-C04,011.02-N05 | M | Exact server-resolved scope |
+| AP-I073 | V16-01 | L · W | Resume separate owner/revision command | 011.02-N09,011.02-N02 | M | New epoch |
+| AP-I074 | V16-01 | L · W | Read/reconcile/settle separately scoped | 010.01-N12,012.02-P02 | G | Exact paths and role bindings |
+| AP-I075 | V16-01 | R | Lost response stable operation lookup; no generic POST retry | 006.01-R06 | M | Qualified idempotency |
+| AP-I076 | V16-02 | L · W | Schema/op/correlation/scope/revision/payload/digest envelope | 006.01-N03,006.01-N05,002.02-N03 | G | Independent required fields |
+| AP-I077 | V16-02 | L · W | Principal from verified credential | 006.01-N04 | M | No self assertion |
+| AP-I078 | V16-02 | L · W | Stop server-resolved current guard/state/epoch/audit atomic | 011.02-C04,011.02-N05,011.02-C03 | G | Atomic mutation and duplicate behavior |
+| AP-I079 | V16-02 | L · W | Unknown stop ack reconciled | 011.02-R01 | M | No confirmed containment |
+| AP-I080 | V16-02 | L · W | Resume current expected revision and new epoch | 011.02-N09,011.02-N04 | M | Explicit owner |
+| AP-I081 | V16-02 | L · W | Typed response includes reason/revision/result/retry/reconciliation | 007.02-N12,006.01-N03 | G | Exact response schema |
+| AP-I082 | V16-02 | L · W | HTTP success distinct from remote success and fresh claim | 007.02-N07,001.02-N02 | M | Separate outcome axes |
+| AP-I083 | V16-02 | L · W | Server derives exclusion keys and bound guards | 005.02-N02,001.03-N10 | M | No caller authority metadata |
+| AP-I084 | V16-02 | L · W | Unknown commit and effect distinct references | 007.02-N13 | M | No generic failure |
+| AP-I085 | V16-02 | L · W | Proposed HTTP codes and canonical serialization | — | D | RQ-04 exact status/reason precedence and compatibility |
+| AP-I086 | V16-02 | R | Matching duplicate original state; mismatched digest conflict | 006.01-C02,006.01-N05 | M | No additional invocation |
+| AP-I087 | V16-03 | L · W | 23 stable machine-readable reason codes | 007.02-N12 | G | RQ-04 complete code registry and per-command applicability |
+| AP-I088 | V16-03 | L · W | EXCLUSION_HELD defer; CLAIM_NOT_FRESH prohibit invocation | 005.02-N04,001.02-N02 | G | Exact reason assertions and precedence |
+| AP-I089 | V16-03 | L · W | COMMIT_UNKNOWN vs EFFECT_UNKNOWN separate recovery | 007.02-N13 | M | Distinct references |
+| AP-I090 | V16-03 | L · W | Reason alone never authorizes retry | 008.01-N12 | M | Fresh admission required |
+| AP-I091 | V16-03 | L · W | Severity/safe explanation/retry class/recovery action | 007.02-N12,007.02-N15 | G | Every code and redaction |
+| AP-I092 | V16-03 | L · W | Unknown code nonretryable | 007.02-N12 | M | Fail closed |
+| AP-I093 | V16-03 | R | Preserve cause/correlation and version taxonomy | 007.02-N13 | G | No semantic drift or silent overwrite |
+| AP-I094 | V16-04 | L · W/Q07-E | Pinned server identity/transport/schema/version/credential/approval | 006.02-N09,006.02-N10,006.02-N29 | G | Independent descriptor and protocol fields |
+| AP-I095 | V16-04 | Q07-E | Approved action/target/effect/resource/recovery bound | 006.02-N13,012.02-N04,010.01-N16 | G | Separate field and grant checks |
+| AP-I096 | V16-04 | L · W | Discovery and tool metadata untrusted; no grant/conflict key | 006.02-N11,005.02-N02 | M | Server approved derivation |
+| AP-I097 | V16-04 | Q07-E | No agent credential or unrestricted transport | 006.02-N12,006.02-N17 | M | No bypass |
+| AP-I098 | V16-04 | Q07-E | Nested invocation separately governed | 006.02-N03,006.02-P02 | M | No inherited authority |
+| AP-I099 | V16-04 | Q07-E | Read-only discovery scoped and budgeted | 006.02-N13 | G | Positive query and quota enforcement |
+| AP-I100 | V16-04 | Q07-E | Reject drift/substitution/forwarding/arbitrary URL/redirect | 006.02-N09,006.02-N10,006.02-N12,006.02-N05 | G | Separate transport cases |
+| AP-I101 | V16-04 | Q07-E | Local stdio/process egress isolation equivalent | 006.02-N04,006.02-N07 | G | Exact interception and subprocess boundary |
+| AP-I102 | V16-04 | R | Registry invalidation shared guard; disable unqualified; reconcile | 006.02-C01,006.02-C02,006.02-R03 | M | No direct fallback |
+| AP-I103 | V16-04 | Acceptance | Pinned MCP protocol/transport qualification | — | D | No approved runtime integration |
+| AP-I104 | V16-05 | L · W | Skill ID/version/provenance/digest/owner/review bound | 006.02-N22,006.02-N23 | G | Independent required fields |
+| AP-I105 | V16-05 | L · W | IO/capability/context/resource contract | 006.02-N25,002.03-N02 | G | Separate schema and limits |
+| AP-I106 | V16-05 | L · W | Skill instructions not authority; tools checked independently | 006.02-N25 | M | No capability escalation |
+| AP-I107 | V16-05 | L · W | No automatic install or execution from discovery | 006.02-N24 | M | No effect |
+| AP-I108 | V16-05 | Acceptance | Scoped project access | 010.01-N30 | M | No cross-project grant |
+| AP-I109 | V16-05 | R | Revocation/change guard ordering and quarantine | 006.02-C05,006.02-C06 | M | Preserve earlier claims |
+| AP-I110 | V16-05 | R | Preserve manifest/checkpoint; requalify before resume | 006.02-R01,006.02-N23 | G | Exact skill revision on restart |
+| AP-I111 | V16-06 | L · W | Neutral validate/execute/query/normalize interface | 012.01-P01,012.01-P02 | G | Exact method/schema and domain equivalence |
+| AP-I112 | V16-06 | Q07-D | Provider account/namespace/endpoint/action/digest bound | 012.02-N02,012.02-N03 | G | Each identity field separately |
+| AP-I113 | V16-06 | Q07-D | Effect cardinality and atomicity qualified | 012.02-N01 | G | Exact single/partial effect semantics |
+| AP-I114 | V16-06 | Q07-D | Dedup scope/retention/equivalence/concurrent behavior | 012.02-C01,012.02-N07,012.02-N03 | G | Separate retention and equivalence bounds |
+| AP-I115 | V16-06 | Q07-D | Timeout/delayed send/status lag qualified | 012.02-C03,012.02-N07,012.02-R01 | M | No timeout cancellation |
+| AP-I116 | V16-06 | Q07-D | Partial effect and measured final usage | 012.02-R02,002.02-R04 | G | Component-level accounting |
+| AP-I117 | V16-06 | Q07-D | Enforceable ceiling and canonical exclusion contract | 012.02-N04,005.02-N01 | M | No unqualified admission |
+| AP-I118 | V16-06 | Q07-D | Evidence provenance and authoritative outcome query | 007.01-N10,012.02-P02 | G | Exact provider evidence oracle |
+| AP-I119 | V16-06 | Q07-D | Even durable idempotency cannot replace unresolved effect | 012.02-N06 | M | Conservative profile |
+| AP-I120 | V16-06 | Q07-D | Definitive no-effect and delayed-send exclusion before fresh admission | 012.02-P01,012.02-C03 | M | All original dispositions reconciled |
+| AP-I121 | V16-06 | Q07-D | Completed effect no retry; terminal partial distinct residual | 007.01-P01,012.02-R02 | M | No original replay |
+| AP-I122 | V16-06 | Q07-D | New key requires reviewed contract and original business linkage | 012.02-N05,012.02-N10 | G | Positive reviewed key change distinct from bypass |
+| AP-I123 | V16-06 | Q07-D | Disable implicit SDK/client/proxy/queue retry/redirect | 001.02-R05,006.02-N05 | G | Each transport layer independently |
+| AP-I124 | V16-06 | Q07-D | Recovery query separately scoped/read-only/resource bound | 012.02-P02,010.01-N12 | G | Independent query ceiling |
+| AP-I125 | V16-06 | Acceptance | No concrete vendor certified or continuity extension approved | — | D | Pinned provider/transport qualification and owner decision |
+| AP-I126 | V16-07 | L · W | End-to-end authenticated ingress through settlement/projection/recovery | 006.01-P02,007.02-P01 | G | Exact integration manifest and state oracle |
+| AP-I127 | V16-07 | L · W | Isolated test database/provider and actual ledger/effect oracle | 009.02-N07,009.02-N06 | M | Simulation not transaction proof |
+| AP-I128 | V16-07 | L · W | Concurrent malformed/cross-tenant/revocation/unknown/idempotency/bypass | 006.01-N03,010.01-N06,001.02-R01,006.02-N08 | G | Exact case matrix |
+| AP-I129 | V16-07 | L · W | Shared guard/exclusion/release and evidence/approval races | 001.03-C129,005.02-C01,002.02-C01,004.02-C01,011.01-C01 | G | Both orders and exact scope |
+| AP-I130 | V16-07 | L · W | Clock/expiry/overrun/duplicate/recovered claim | 001.01-C01,002.03-C01,001.02-N01,001.02-N02 | G | Individual boundaries |
+| AP-I131 | V16-07 | L · W | Versioned seed/reason/evidence manifest | 009.02-N11,009.01-P02 | G | Exact independent oracle |
+| AP-I132 | V16-07 | R | Hard failure halts suite; verified reset | 009.02-N01,009.02-R07 | G | No retry-away failure |
+| AP-I133 | V16-07 | Acceptance | No test execution or independent acceptance authorized | — | D | Owner and reviewer packet |
+| AP-I134 | V17-01 | L · W | Every panel scoped revision and freshness | 010.02-P01,010.02-N01 | G | Per-panel stale indicator |
+| AP-I135 | V17-01 | L · W | Stop status and unresolved effects prominent | 011.02-R06 | G | Visible unconfirmed containment |
+| AP-I136 | V17-01 | L · W | Cached role alone cannot enable privilege | 010.02-N05 | M | Backend authority |
+| AP-I137 | V17-01 | L · W | Approval detail exact scope/digest/expiry/risk/ceiling/evidence | 011.01-N17,011.01-N23 | G | Each field displayed and verified |
+| AP-I138 | V17-01 | L · W | Keyboard/text labels and high-impact confirmation | 010.02-P02 | G | Separate accessibility and exact scope confirmation |
+| AP-I139 | V17-01 | R | Stale disables ordinary mutations; stop separately reachable | 010.02-R02,010.02-R03 | M | No stale authority |
+| AP-I140 | V17-01 | R | Unavailable API explicit stop failure/unknown and escalation | 011.02-R05 | M | No inferred success |
+| AP-I141 | V17-01 | Acceptance | Optional UI usability and accessibility qualification | — | D | No UI implemented |
+| AP-I142 | V17-02 | L · W | Optional Angular typed client/version/auth transport | — | D | Pinned implementation decision pending |
+| AP-I143 | V17-02 | L · W | Backend authorizes every request; project state scoped | 010.02-N02,010.02-C02 | M | UI not security boundary |
+| AP-I144 | V17-02 | L · W | No provider secret or restricted evidence in browser storage | 010.02-N06 | M | Inspect all storage paths |
+| AP-I145 | V17-02 | L · W | Untrusted rendering sanitized | 010.02-N07 | M | No injected execution |
+| AP-I146 | V17-02 | L · W | Read projections separate from command responses | 007.02-N07 | G | Distinct client state axes |
+| AP-I147 | V17-02 | R | Read-only stale mode/stop unavailable; reconnect lookup | 011.02-R05,010.02-R01 | M | No assumed success |
+| AP-I148 | V17-03 | L · W | Route guard UX only; server access checks | 010.02-N03 | M | Unauthorized deep link rejected |
+| AP-I149 | V17-03 | L · W | Project/object scope match and deep link refetch | 010.02-N03,010.02-C02 | G | Independent object mismatch |
+| AP-I150 | V17-03 | L · W | Navigation never mutates | 010.02-N04 | M | No implicit command |
+| AP-I151 | V17-03 | R | Safe scoped error and clear prior project data | 010.02-C02,010.02-N03 | M | No cached data exposure |
+| AP-I152 | V17-04 | L · W | Session/tenant/project generation keyed immutable typed state | 010.02-N01,010.02-C02 | G | Independent session and tenant/project generation |
+| AP-I153 | V17-04 | L · W | Pending op keyed separately; revision/sequence freshness | 010.02-R01,010.02-C03 | M | Discard stale response |
+| AP-I154 | V17-04 | L · W | Gap detection and refetch | 010.02-C03,007.02-C02 | G | Client gap-specific case |
+| AP-I155 | V17-04 | L · W | Local commit vs remote outcome; duplicate/recovered not fresh | 007.02-N07,001.02-N02 | G | Client projection-specific semantics |
+| AP-I156 | V17-04 | L · W | No optimistic approval/stop/dispatch success | 011.02-R06,011.01-R01 | G | Separate command types |
+| AP-I157 | V17-04 | R | Clear scoped state logout/project switch | 010.02-C01,010.02-C02 | M | Discard delayed response |
+| AP-I158 | V17-04 | R | Stale ordinary mutation denied; emergency stop independent | 010.02-R02,010.02-R03,011.02-C04 | M | Current server scope and guards |
+| AP-I159 | V17-04 | R | Unknown ack not containment; fresh owner resume | 011.02-R01,011.02-N09 | M | No automatic rearm |
+| AP-I160 | V17-05 | L · W | All budget scope/unit/window/limit/usage/reserved/uncertain displayed | 002.02-P03,002.02-N06 | G | Each field and applicable pool |
+| AP-I161 | V17-05 | L · W | Uncertainty not double counted | 002.02-P03 | M | Remaining admissible capacity 50 in supplied synthetic fixture |
+| AP-I162 | V17-05 | L · W | Parent/shared cap and known reset/freshness shown | 002.01-N01,002.01-C06,008.01-R12 | G | No invented reset or isolated child headroom |
+| AP-I163 | V17-05 | L · W | Actual overrun and blocked admission displayed | 002.03-N06 | M | No capped usage display |
+| AP-I164 | V17-05 | L · W | Exclusion/settlement unresolved separate; expiry not capacity | 002.02-N07,002.02-R02 | M | No inferred release |
+| AP-I165 | V17-05 | L · W | Budget change exact scoped approval and revision | 011.01-N23,002.02-N03 | G | Adjustment-specific grant |
+| AP-I166 | V17-05 | R | Unavailable ledger unknown; stale adjustment blocked | 002.02-R05 | M | No optimistic update |
+| AP-I167 | V17-06 | L · W | Active versions/candidate diff/scope/conflicts/approval/retirement dependencies | 005.01-R07,005.01-N25 | G | Each displayed field and dependency |
+| AP-I168 | V17-06 | L · W | Propose/review/approve/activate separate authority | 005.01-C03,011.01-N06 | G | Each UI command authorization |
+| AP-I169 | V17-06 | L · W | No agent autoactivation | 005.01-N22 | M | No implicit change |
+| AP-I170 | V17-06 | L · W | Reason codes and unresolved conflicts visible | 005.01-N25,007.02-N12 | G | Exact safe display |
+| AP-I171 | V17-06 | R | Stale digest/base requires refresh/review; prior authorized version retained | 005.01-R07,005.01-N17 | M | No silent activation |
+| AP-I172 | V17-07 | L · W | Principal/eligibility/obligation/task/lease/fence/permit/usage/hold/intent/outcome displayed | 003.01-N14,007.02-N14 | G | Field-level projection mapping |
+| AP-I173 | V17-07 | L · W | Durable claim distinct from remote invocation | 007.02-N07 | M | No inferred effect |
+| AP-I174 | V17-07 | L · W | Heartbeat distinct from completion and current ownership | 003.01-N14,003.02-N06 | M | No false active owner |
+| AP-I175 | V17-07 | L · W | Reported vs independently verified result | 007.02-N14 | M | No unsupported success |
+| AP-I176 | V17-07 | L · W | Scoped redacted views | 010.01-N06,004.01-N22 | G | Monitor-specific isolation |
+| AP-I177 | V17-07 | R | Stale heartbeat unknown not failure or automatic reassignment | 003.02-R12 | M | Ledger recovery only |
+| AP-I178 | V17-08 | L · W | Approval exact requester/operation/digest/policy/evidence/risk/budget/expiry/disposition | 011.01-N17,011.01-N23 | G | Each required displayed field |
+| AP-I179 | V17-08 | L · W | Explicit approve/deny/defer and rationale/confirmation | 011.01-N16,011.01-N24 | G | Separate disposition and rationale rules |
+| AP-I180 | V17-08 | L · W | Implementation approval distinct runtime; no direct dispatch | 011.01-N07,011.01-N08 | M | No P09 inference |
+| AP-I181 | V17-08 | L · W | Stop scope and in-flight warning; acknowledgement not cancellation | 011.02-C02,011.02-R06 | M | No remote cancellation claim |
+| AP-I182 | V17-08 | L · W | Rearm owner/reconciled state/new epoch | 011.02-N02,011.02-N03,011.02-N04 | M | No stale permit |
+| AP-I183 | V17-08 | L · W | Stale projection not stop veto; server guard resolution | 011.02-C04,011.02-N05 | M | Exact scope |
+| AP-I184 | V17-08 | R | Lost response uncertain; lookup; stale/expired approval disabled | 011.02-R06,011.01-N17 | M | No optimistic success |
+| AP-I185 | V17-08 | Acceptance | Duplicate submit original operation | 011.01-C03 | M | No extra decision |
+| AP-I186 | V18-01 | L · W | Telemetry nonauthoritative distinct from governance records | 009.01-N08,007.02-R01 | M | No health inference from missing signal |
+| AP-I187 | V18-01 | L · W | Scoped health/latency/queue/exposure/leases/denials/unknown/reconciliation age | 007.02-R01,009.01-N07 | G | Per-metric unit/window/scope |
+| AP-I188 | V18-01 | L · W | OpenTelemetry exporter/version candidate | — | D | No dependency qualification |
+| AP-I189 | V18-01 | P · S · SM · D | Diagnostic signals redacted; mandatory audit transactional | 007.02-P01,007.02-N15 | M | No audit bypass |
+| AP-I190 | V18-01 | R | Collector degraded visibility unknown, ledger failure blocks claims | 007.02-R01,007.02-R02 | M | Distinct outage behavior |
+| AP-I191 | V18-01 | R | Earlier claims reconcile; no telemetry replay effects | 007.02-R04,001.02-R03 | M | No fabricated evidence |
+| AP-I192 | V18-02 | L · W | Actor/scope/op/correlation/revision/policy/epoch/fence/reason/intent/outcome | 007.02-P01,007.02-P02 | G | Required audit field variants |
+| AP-I193 | V18-02 | L · W | Invariant-changing audit atomic | 007.02-P01,001.03-N14 | M | Audit failure blocks |
+| AP-I194 | V18-02 | L · W | Guard/exclusion/settlement/overrun/ack/outcome linked | 007.02-R03,002.03-N04 | G | Each event type |
+| AP-I195 | V18-02 | L · W | Denied and uncertain durable evidence; reported/observed/verified separate | 007.02-N14,007.02-N13 | G | Exact denied and uncertainty records |
+| AP-I196 | V18-02 | L · W | Redact; audit access independently authorized | 007.02-N04,007.02-N15 | M | No cross-scope disclosure |
+| AP-I197 | V18-02 | L · W | Append semantics not tamper resistance | — | D | Integrity qualification pending |
+| AP-I198 | V18-02 | R | Sequence/digest gap and duplicates quarantined/reconciled | 007.02-N02,007.02-C01,007.02-C04 | M | Preserve evidence and holds |
+| AP-I199 | V18-03 | L · W | Structured time/severity/service/version/event/pseudonymous IDs/correlation/op/reason/duration | 007.02-N16 | G | Exact allowlist and field schema |
+| AP-I200 | V18-03 | L · W | No credentials/raw prompts/secrets/unneeded personal data | 007.02-N15 | G | Separate sensitive classes and exports |
+| AP-I201 | V18-03 | L · W | Bound log size and cardinality | 007.02-N16 | G | Independent size/cardinality caps |
+| AP-I202 | V18-03 | L · W | Diagnostics not authority or effect proof | 007.02-N07 | M | No success inference |
+| AP-I203 | V18-03 | R | Redaction failure quarantines and escalates | 007.02-N15,004.01-N22 | G | Actual export denial and incident record |
+| AP-I204 | V18-03 | R | Bounded buffer drops optional with counters not mandatory events | 007.02-R12,007.02-R02 | M | Distinct sink and ledger failure |
+| AP-I205 | V18-04 | L · W | Propagate trace through API/admission/storage/gateway/provider/reconciliation | 007.02-R05 | G | Every boundary and async span link |
+| AP-I206 | V18-04 | L · W | Incoming trace metadata not identity or permission | 007.02-N03 | M | No forged authority |
+| AP-I207 | V18-04 | L · W | Durable operation correlation; no sensitive attributes | 007.02-N15,007.02-R05 | G | Trace-specific redaction |
+| AP-I208 | V18-04 | L · W | Sampling never removes mandatory audit | 007.02-C03 | M | Required ledger remains |
+| AP-I209 | V18-04 | L · W | Span success not verified effect; commit vs effect uncertainty | 007.02-N07,007.02-N13 | M | Separate outcomes |
+| AP-I210 | V18-04 | L · W | Fresh/recovered claim and invocation evidence distinct | 001.02-N02,001.02-P01 | G | Trace-specific field binding |
+| AP-I211 | V18-04 | R | Broken propagation durable IDs; missing span not failure | 007.02-R05 | M | No inferred outcome |
+| AP-I212 | V18-05 | L · W | Counters decisions/reasons/claims/verified/hard/uncertain/recovery/retry | 007.02-P01,009.01-N07 | G | Exact event-to-counter mapping |
+| AP-I213 | V18-05 | L · W | Gauges holds/exclusions/queue/reconciliation age and overrun | 002.02-P03,002.03-N06 | G | Separate scope/unit and actual usage |
+| AP-I214 | V18-05 | L · W | Uncertainty not counted twice | 002.02-P03 | M | Ledger totals |
+| AP-I215 | V18-05 | L · W | Latency units and bounded labels; scoped drilldown | 007.02-N16,002.02-N06 | G | Exact histogram and cardinality |
+| AP-I216 | V18-05 | L · W | Window/denominator/gaps reported; uptime not reliability | 009.01-N07,009.01-N08 | M | No fabricated rate |
+| AP-I217 | V18-05 | R | Missing denominator unavailable; reset-aware reconciliation | 007.02-R13,009.01-N07 | M | No incorrect resource totals |
+| AP-I218 | V18-05 | Acceptance | Duplicate delivery and unit mismatch detected | 007.02-C01,002.02-N06 | G | Metric-specific dedup |
+| AP-I219 | V18-06 | L · W | P1/P2 trigger taxonomy and owner-approved thresholds/routing/targets | — | D | No adopted numerical thresholds |
+| AP-I220 | V18-06 | L · W | Alert scope/correlation/evidence/severity/safe action | 007.02-C06 | G | Independent required fields |
+| AP-I221 | V18-06 | L · W | Dedup/rate-limit notifications not incident records | 007.02-C06 | G | Notification-specific limit and incident completeness |
+| AP-I222 | V18-06 | L · W | Alert not stop/rearm authority | 011.02-N07 | M | Separate authenticated command |
+| AP-I223 | V18-06 | L · W | Unknown stop not confirmed; preserve in-flight exposure | 011.02-R07 | M | No false containment |
+| AP-I224 | V18-06 | R | Transport failure persists pending and eligible routing | 008.01-R16 | M | No notification-success inference |
+| AP-I225 | V18-06 | Acceptance | False positive and missing ack separate | 011.02-R07,007.02-C06 | G | No automatic action on false alert |
+| AP-I226 | V18-07 | L · W | Evidence exact source/commit/blob/environment/config/procedure/output/ledger/digest/reviewer/time/disposition | 007.02-P02,007.02-N06 | G | Each required field and exact procedure coverage |
+| AP-I227 | V18-07 | L · W | PASS/FAIL/NOT_RUN/INCONCLUSIVE distinct; missing cannot pass | 009.02-N05,007.02-N06 | M | No false pass |
+| AP-I228 | V18-07 | L · W | Scoped redacted export; chain of custody qualified | 007.02-N04,007.02-N01 | G | Exact integrity and export grants |
+| AP-I229 | V18-07 | L · W | Owner approval separately recorded | — | D | No independent acceptance or owner decision inferred |
+| AP-I230 | V18-07 | L · W | Changed artifact revalidated; partial scan not exhaustive | 008.01-N13,007.02-N06 | G | Exact baseline and coverage |
+| AP-I231 | V18-07 | L · W | Self-review not independent | 007.02-N05 | M | Distinct reviewer |
+| AP-I232 | V18-07 | R | Incomplete export/digest mismatch invalid; retain original/re-export authorized | 007.02-R06,007.02-N01 | M | Preserve negative results |
+
+Totals: 232 proposed rows across 28 sources; 118 M, 99 G, 15 D. Preserve all 908 candidate fixtures. Exact collection schemas, canonical keys/indexes, database roles/driver/time, API status/reason precedence, MCP/provider contracts, UI projection state and observability/evidence oracles remain unqualified. No configured database, network probe, SDK, UI, telemetry collector or runtime test. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
