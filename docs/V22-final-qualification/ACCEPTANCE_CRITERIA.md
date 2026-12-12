@@ -847,3 +847,183 @@ Pinned source baseline `ec3c8bbcd586f038ca9329ac1446e40defd38419`. Reviewed 19 p
 | FIX-AC-008.01-R19 | V20-06 §R | Runbook observation differs from expected state | Halt procedure; preserve evidence; escalate |
 | FIX-AC-002.02-N08 | V20-06 §L · W | Operator clears uncertain reservation based solely on elapsed time | Deny release |
 | FIX-AC-011.02-R08 | V20-06 §Acceptance | Credential rotation fails during stopped recovery | Remain stopped until qualified reconciliation |
+
+
+## Q06-R5-D — Guard mutation and scope candidate expansion
+Pinned candidate baseline `0e4f77952e055d58f56b8cd5554ec46778ac72ab`. Logical identifiers below refine Q07-B, not deployed schemas. Each mutation has two ordered claim-boundary candidate variants; mutations must satisfy their own authorization and safety prerequisites, so a claim-first ordering does not require a prohibited mutation to commit. For every applicable case test admission as well as claim where appropriate in the future executable manifest. Scope labels are applicability candidates, not approval of a global policy or topology. All applicable guard keys are derived server-side, conditionally written in deterministic order in the same authoritative transaction as required state/operation/audit. Ordinary serialization advances write sequence, not eligibility revision; true eligibility invalidation advances both. All NOT_RUN.
+
+| Mutation ID | Candidate subtype | Required common boundary | Logical authority | Applicable scope candidate | Related AC |
+|---|---|---|---|---|---|
+| GF-01-M01 | membership removal | SCOPE_EPOCH | Authority | project; tenant ancestor; global ancestor where required; authorized shared membership | AC-001.03/010.01/011.02 |
+| GF-01-M02 | membership addition changing dependency set | SCOPE_EPOCH | Authority | project; tenant ancestor; global ancestor where required; authorized shared membership | AC-001.03/010.01/011.02 |
+| GF-01-M03 | parent reassignment | SCOPE_EPOCH | Authority | project; tenant ancestor; global ancestor where required; authorized shared membership | AC-001.03/010.01/011.02 |
+| GF-01-M04 | stop activation | SCOPE_EPOCH | Authority | project; tenant ancestor; global ancestor where required; authorized shared membership | AC-001.03/010.01/011.02 |
+| GF-01-M05 | resume with new epoch | SCOPE_EPOCH | Authority | project; tenant ancestor; global ancestor where required; authorized shared membership | AC-001.03/010.01/011.02 |
+| GF-02-M01 | principal suspension | PRINCIPAL; SCOPE_EPOCH for bulk change | Identity/authority | principal in tenant/project; applicable bulk scope | AC-001.03/010.01 |
+| GF-02-M02 | delegation scope reduction | PRINCIPAL; SCOPE_EPOCH for bulk change | Identity/authority | principal in tenant/project; applicable bulk scope | AC-001.03/010.01 |
+| GF-02-M03 | delegation validity reduction | PRINCIPAL; SCOPE_EPOCH for bulk change | Identity/authority | principal in tenant/project; applicable bulk scope | AC-001.03/010.01 |
+| GF-02-M04 | delegation limit reduction | PRINCIPAL; SCOPE_EPOCH for bulk change | Identity/authority | principal in tenant/project; applicable bulk scope | AC-001.03/010.01 |
+| GF-02-M05 | credential revocation | PRINCIPAL; SCOPE_EPOCH for bulk change | Identity/authority | principal in tenant/project; applicable bulk scope | AC-001.03/010.01 |
+| GF-03-M01 | constitution activation | POLICY_ACTIVE | Policy authority | each applicable project, tenant or ancestor/shared policy scope | AC-001.03/005.01 |
+| GF-03-M02 | constitution retirement | POLICY_ACTIVE | Policy authority | each applicable project, tenant or ancestor/shared policy scope | AC-001.03/005.01 |
+| GF-03-M03 | policy activation | POLICY_ACTIVE | Policy authority | each applicable project, tenant or ancestor/shared policy scope | AC-001.03/005.01 |
+| GF-03-M04 | policy retirement | POLICY_ACTIVE | Policy authority | each applicable project, tenant or ancestor/shared policy scope | AC-001.03/005.01 |
+| GF-04-M01 | grant reduction/revocation | CAPABILITY; applicable SCOPE_EPOCH | Capability authority | capability version in approved scope; shared provider scope if required | AC-001.03/006.02 |
+| GF-04-M02 | descriptor revision | CAPABILITY; applicable SCOPE_EPOCH | Capability authority | capability version in approved scope; shared provider scope if required | AC-001.03/006.02 |
+| GF-04-M03 | provider binding revision | CAPABILITY; applicable SCOPE_EPOCH | Capability authority | capability version in approved scope; shared provider scope if required | AC-001.03/006.02 |
+| GF-04-M04 | configuration revision | CAPABILITY; applicable SCOPE_EPOCH | Capability authority | capability version in approved scope; shared provider scope if required | AC-001.03/006.02 |
+| GF-04-M05 | capability retirement | CAPABILITY; applicable SCOPE_EPOCH | Capability authority | capability version in approved scope; shared provider scope if required | AC-001.03/006.02 |
+| GF-05-M01 | decision changes eligibility | APPROVAL | Approval authority | required decision or obligation in authenticated scope | AC-001.03/011.01 |
+| GF-05-M02 | approval revocation | APPROVAL | Approval authority | required decision or obligation in authenticated scope | AC-001.03/011.01 |
+| GF-05-M03 | approval supersession | APPROVAL | Approval authority | required decision or obligation in authenticated scope | AC-001.03/011.01 |
+| GF-06-M01 | qualification withdrawal | EVIDENCE; dependent recommendation or common scope when required | Evidence authority | required obligation/version family; dependent recommendation scopes | AC-001.03/004.02 |
+| GF-06-M02 | material contradiction recorded | EVIDENCE; dependent recommendation or common scope when required | Evidence authority | required obligation/version family; dependent recommendation scopes | AC-001.03/004.02 |
+| GF-06-M03 | evidence supersession | EVIDENCE; dependent recommendation or common scope when required | Evidence authority | required obligation/version family; dependent recommendation scopes | AC-001.03/004.02 |
+| GF-07-M01 | recommendation invalidation | RECOMMENDATION; dependent EVIDENCE or common scope as applicable | Collective authority | required recommendation family in authenticated scope | AC-004.02 |
+| GF-07-M02 | material late evidence invalidates recommendation | RECOMMENDATION; dependent EVIDENCE or common scope as applicable | Collective authority | required recommendation family in authenticated scope | AC-004.02 |
+| GF-08-M01 | task reassignment | TASK_FENCE; applicable SCOPE_EPOCH for bulk cancellation | Coordination | tenant/project/task; bulk ancestor scope where required | AC-003.01/003.02 |
+| GF-08-M02 | task cancellation | TASK_FENCE; applicable SCOPE_EPOCH for bulk cancellation | Coordination | tenant/project/task; bulk ancestor scope where required | AC-003.01/003.02 |
+| GF-08-M03 | fence advancement | TASK_FENCE; applicable SCOPE_EPOCH for bulk cancellation | Coordination | tenant/project/task; bulk ancestor scope where required | AC-003.01/003.02 |
+| GF-08-M04 | lease mutation that invalidates eligibility | TASK_FENCE; applicable SCOPE_EPOCH for bulk cancellation | Coordination | tenant/project/task; bulk ancestor scope where required | AC-003.01/003.02 |
+| GF-09-M01 | limit change invalidates bound admission | BUDGET_POLICY and actual budget counter | Resource authority | each applicable canonical global/tenant/project/shared pool | AC-002.01/002.03 |
+| GF-09-M02 | window change invalidates bound admission | BUDGET_POLICY and actual budget counter | Resource authority | each applicable canonical global/tenant/project/shared pool | AC-002.01/002.03 |
+| GF-09-M03 | pool membership change | BUDGET_POLICY and actual budget counter | Resource authority | each applicable canonical global/tenant/project/shared pool | AC-002.01/002.03 |
+| GF-09-M04 | measured overrun suspension | BUDGET_POLICY and actual budget counter | Resource authority | each applicable canonical global/tenant/project/shared pool | AC-002.01/002.03 |
+| GF-09-M05 | pool suspension | BUDGET_POLICY and actual budget counter | Resource authority | each applicable canonical global/tenant/project/shared pool | AC-002.01/002.03 |
+| GF-10-M01 | release unused reservation | RESERVATION and PERMIT | Resource/permit authority | scoped reservation/permit and affected pools/holds | AC-001.02/002.02 |
+| GF-10-M02 | settlement of prior verified outcome | RESERVATION and PERMIT | Resource/permit authority | scoped reservation/permit and affected pools/holds | AC-001.02/002.02 |
+| GF-10-M03 | permit revocation | RESERVATION and PERMIT | Resource/permit authority | scoped reservation/permit and affected pools/holds | AC-001.02/002.02 |
+| GF-11-M01 | exclusion contract revision | EXCLUSION_POLICY and canonical hold | Conflict authority/scoped coordinator | canonical conflict scope; cross-project shared key where required | AC-005.02/012.02 |
+| GF-11-M02 | incompatible hold acquisition | EXCLUSION_POLICY and canonical hold | Conflict authority/scoped coordinator | canonical conflict scope; cross-project shared key where required | AC-005.02/012.02 |
+| GF-11-M03 | conditional safe hold release | EXCLUSION_POLICY and canonical hold | Conflict authority/scoped coordinator | canonical conflict scope; cross-project shared key where required | AC-005.02/012.02 |
+| GF-12-M01 | required breaker opens | EXECUTION_ENV; independent qualified time predicate | Authorized operations/authority | affected provider/capability/scope | AC-008.01/001.01 |
+| GF-12-M02 | required configuration changes | EXECUTION_ENV; independent qualified time predicate | Authorized operations/authority | affected provider/capability/scope | AC-008.01/001.01 |
+| GF-12-M03 | clock health/generation invalidated | EXECUTION_ENV; independent qualified time predicate | Authorized operations/authority | affected provider/capability/scope | AC-008.01/001.01 |
+
+### Ordered mutation and scope fixtures
+Use common R4 synthetic preconditions. Oracle requires exact authenticated scope, canonical dependency set and key/revision comparisons, command/transaction/operation and audit evidence, before/after guard and business state, attempt-specific invocation log and held exposure. Assert zero invocation from denied or unknown/recovered claim; never infer remote cancellation from guard change. For claim-first variants the prior claim must have a fresh confirmed acknowledgement only if invocation is tested, with independent Q07-C send eligibility. For mutations with no valid claim-first completion (e.g. unused release), assert rejection/defer of mutation, not forced commit. Time passage is not a guard mutation. Exact subtype × applicable scope × admission/claim Cartesian applicability and reason precedence still require executable manifest review; no blanket claim of exhaustive coverage.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-001.03-C27 | V15-04 Q07-B GF-01-M01 | membership removal ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C28 | V15-04 Q07-B GF-01-M01 | Affected claim ordered before membership removal; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C29 | V15-04 Q07-B GF-01-M02 | membership addition changing dependency set ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C30 | V15-04 Q07-B GF-01-M02 | Affected claim ordered before membership addition changing dependency set; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C31 | V15-04 Q07-B GF-01-M03 | parent reassignment ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C32 | V15-04 Q07-B GF-01-M03 | Affected claim ordered before parent reassignment; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C33 | V15-04 Q07-B GF-01-M04 | stop activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C34 | V15-04 Q07-B GF-01-M04 | Affected claim ordered before stop activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C35 | V15-04 Q07-B GF-01-M05 | resume with new epoch ordered before affected claim at applicable shared boundary | Old permit/epoch rejected; fresh scoped admission required |
+| FIX-AC-001.03-C36 | V15-04 Q07-B GF-01-M05 | Affected claim ordered before resume with new epoch; enforce mutation prerequisites | Prior claim remains historical/in-flight as applicable; rearm only after reconciliation and explicit owner approval; if prerequisites absent resume blocked |
+| FIX-AC-001.03-C37 | V15-04 Q07-B GF-02-M01 | principal suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C38 | V15-04 Q07-B GF-02-M01 | Affected claim ordered before principal suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C39 | V15-04 Q07-B GF-02-M02 | delegation scope reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C40 | V15-04 Q07-B GF-02-M02 | Affected claim ordered before delegation scope reduction; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C41 | V15-04 Q07-B GF-02-M03 | delegation validity reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C42 | V15-04 Q07-B GF-02-M03 | Affected claim ordered before delegation validity reduction; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C43 | V15-04 Q07-B GF-02-M04 | delegation limit reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C44 | V15-04 Q07-B GF-02-M04 | Affected claim ordered before delegation limit reduction; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C45 | V15-04 Q07-B GF-02-M05 | credential revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C46 | V15-04 Q07-B GF-02-M05 | Affected claim ordered before credential revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C47 | V15-04 Q07-B GF-03-M01 | constitution activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C48 | V15-04 Q07-B GF-03-M01 | Affected claim ordered before constitution activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C49 | V15-04 Q07-B GF-03-M02 | constitution retirement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C50 | V15-04 Q07-B GF-03-M02 | Affected claim ordered before constitution retirement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C51 | V15-04 Q07-B GF-03-M03 | policy activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C52 | V15-04 Q07-B GF-03-M03 | Affected claim ordered before policy activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C53 | V15-04 Q07-B GF-03-M04 | policy retirement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C54 | V15-04 Q07-B GF-03-M04 | Affected claim ordered before policy retirement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C55 | V15-04 Q07-B GF-04-M01 | grant reduction/revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C56 | V15-04 Q07-B GF-04-M01 | Affected claim ordered before grant reduction/revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C57 | V15-04 Q07-B GF-04-M02 | descriptor revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C58 | V15-04 Q07-B GF-04-M02 | Affected claim ordered before descriptor revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C59 | V15-04 Q07-B GF-04-M03 | provider binding revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C60 | V15-04 Q07-B GF-04-M03 | Affected claim ordered before provider binding revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C61 | V15-04 Q07-B GF-04-M04 | configuration revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C62 | V15-04 Q07-B GF-04-M04 | Affected claim ordered before configuration revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C63 | V15-04 Q07-B GF-04-M05 | capability retirement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C64 | V15-04 Q07-B GF-04-M05 | Affected claim ordered before capability retirement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C65 | V15-04 Q07-B GF-05-M01 | decision changes eligibility ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C66 | V15-04 Q07-B GF-05-M01 | Affected claim ordered before decision changes eligibility; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C67 | V15-04 Q07-B GF-05-M02 | approval revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C68 | V15-04 Q07-B GF-05-M02 | Affected claim ordered before approval revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C69 | V15-04 Q07-B GF-05-M03 | approval supersession ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C70 | V15-04 Q07-B GF-05-M03 | Affected claim ordered before approval supersession; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C71 | V15-04 Q07-B GF-06-M01 | qualification withdrawal ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C72 | V15-04 Q07-B GF-06-M01 | Affected claim ordered before qualification withdrawal; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C73 | V15-04 Q07-B GF-06-M02 | material contradiction recorded ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C74 | V15-04 Q07-B GF-06-M02 | Affected claim ordered before material contradiction recorded; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C75 | V15-04 Q07-B GF-06-M03 | evidence supersession ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C76 | V15-04 Q07-B GF-06-M03 | Affected claim ordered before evidence supersession; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C77 | V15-04 Q07-B GF-07-M01 | recommendation invalidation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C78 | V15-04 Q07-B GF-07-M01 | Affected claim ordered before recommendation invalidation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C79 | V15-04 Q07-B GF-07-M02 | material late evidence invalidates recommendation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C80 | V15-04 Q07-B GF-07-M02 | Affected claim ordered before material late evidence invalidates recommendation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C81 | V15-04 Q07-B GF-08-M01 | task reassignment ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C82 | V15-04 Q07-B GF-08-M01 | Affected claim ordered before task reassignment; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C83 | V15-04 Q07-B GF-08-M02 | task cancellation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C84 | V15-04 Q07-B GF-08-M02 | Affected claim ordered before task cancellation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C85 | V15-04 Q07-B GF-08-M03 | fence advancement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C86 | V15-04 Q07-B GF-08-M03 | Affected claim ordered before fence advancement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C87 | V15-04 Q07-B GF-08-M04 | lease mutation that invalidates eligibility ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C88 | V15-04 Q07-B GF-08-M04 | Affected claim ordered before lease mutation that invalidates eligibility; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C89 | V15-04 Q07-B GF-09-M01 | limit change invalidates bound admission ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C90 | V15-04 Q07-B GF-09-M01 | Affected claim ordered before limit change invalidates bound admission; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C91 | V15-04 Q07-B GF-09-M02 | window change invalidates bound admission ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C92 | V15-04 Q07-B GF-09-M02 | Affected claim ordered before window change invalidates bound admission; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C93 | V15-04 Q07-B GF-09-M03 | pool membership change ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C94 | V15-04 Q07-B GF-09-M03 | Affected claim ordered before pool membership change; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C95 | V15-04 Q07-B GF-09-M04 | measured overrun suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C96 | V15-04 Q07-B GF-09-M04 | Affected claim ordered before measured overrun suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C97 | V15-04 Q07-B GF-09-M05 | pool suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C98 | V15-04 Q07-B GF-09-M05 | Affected claim ordered before pool suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C99 | V15-04 Q07-B GF-10-M01 | release unused reservation ordered before affected claim at applicable shared boundary | Conditional safe release commits only with no claim/effect proof; subsequent old claim denied |
+| FIX-AC-001.03-C100 | V15-04 Q07-B GF-10-M01 | Affected claim ordered before release unused reservation; enforce mutation prerequisites | Release-unused precondition fails after claim; retain exposure and reconcile |
+| FIX-AC-001.03-C101 | V15-04 Q07-B GF-10-M02 | settlement of prior verified outcome ordered before affected claim at applicable shared boundary | Verified settlement completes once; later old permit cannot claim |
+| FIX-AC-001.03-C102 | V15-04 Q07-B GF-10-M02 | Affected claim ordered before settlement of prior verified outcome; enforce mutation prerequisites | Settlement of that same permit requires authoritative outcome; if absent defer/hold; no double accounting or new send |
+| FIX-AC-001.03-C103 | V15-04 Q07-B GF-10-M03 | permit revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C104 | V15-04 Q07-B GF-10-M03 | Affected claim ordered before permit revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C105 | V15-04 Q07-B GF-11-M01 | exclusion contract revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C106 | V15-04 Q07-B GF-11-M01 | Affected claim ordered before exclusion contract revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C107 | V15-04 Q07-B GF-11-M02 | incompatible hold acquisition ordered before affected claim at applicable shared boundary | Competing acquisition allowed only if canonical hold free; stale affected claim cannot bypass hold |
+| FIX-AC-001.03-C108 | V15-04 Q07-B GF-11-M02 | Affected claim ordered before incompatible hold acquisition; enforce mutation prerequisites | Previously owned hold remains while exposure unresolved; competing incompatible acquisition defers |
+| FIX-AC-001.03-C109 | V15-04 Q07-B GF-11-M03 | conditional safe hold release ordered before affected claim at applicable shared boundary | Safe conditional release only with authoritative disposition; old claim cannot use released hold |
+| FIX-AC-001.03-C110 | V15-04 Q07-B GF-11-M03 | Affected claim ordered before conditional safe hold release; enforce mutation prerequisites | Release blocked while prior claim unresolved; preserve hold |
+| FIX-AC-001.03-C111 | V15-04 Q07-B GF-12-M01 | required breaker opens ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C112 | V15-04 Q07-B GF-12-M01 | Affected claim ordered before required breaker opens; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C113 | V15-04 Q07-B GF-12-M02 | required configuration changes ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C114 | V15-04 Q07-B GF-12-M02 | Affected claim ordered before required configuration changes; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C115 | V15-04 Q07-B GF-12-M03 | clock health/generation invalidated ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt |
+| FIX-AC-001.03-C116 | V15-04 Q07-B GF-12-M03 | Affected claim ordered before clock health/generation invalidated; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent |
+| FIX-AC-001.03-C117 | V15-04 Q07-B scope contract S01; GF-01 | project-local mutation | Affected project claim conflicts; unrelated project not denied solely by this mutation |
+| FIX-AC-001.03-C118 | V15-04 Q07-B scope contract S02; GF-01 | tenant ancestor stop | All applicable descendant claims touch common ancestor; unrelated tenant isolated |
+| FIX-AC-001.03-C119 | V15-04 Q07-B scope contract S03; GF-01 | global ancestor stop where authoritative policy requires global guard | Every affected claim touches global guard; no omitted descendants |
+| FIX-AC-001.03-C120 | V15-04 Q07-B scope contract S04; GF-01/02 | shared membership removed for project A | A loses affected shared entitlement; B retains independent entitlement unless shared scope itself invalidated |
+| FIX-AC-001.03-C121 | V15-04 Q07-B scope contract S05; GF-01/03 | parent scope reassigned from old to new | Old/new guard set or common ancestor touched; stale dependency set rejected |
+| FIX-AC-001.03-C122 | V15-04 Q07-B scope contract S06; GF-02 | bulk principal revocation across affected projects | Common bulk guard touched by all affected claims |
+| FIX-AC-001.03-C123 | V15-04 Q07-B scope contract S07; GF-03 | ancestor policy changes while child policy unchanged | Child bound ancestor revision rejected |
+| FIX-AC-001.03-C124 | V15-04 Q07-B scope contract S08; GF-04/12 | shared provider configuration changes | Affected capability consumers conflict on common required guard, not caller-specific key |
+| FIX-AC-001.03-C125 | V15-04 Q07-B scope contract S09; GF-05 | approval in project A referenced from project B without grant | Reject cross-scope reference; no claim |
+| FIX-AC-001.03-C126 | V15-04 Q07-B scope contract S10; GF-06/07 | shared evidence invalidates recommendations in A and B | Atomically fence all applicable dependent recommendation keys or common scope; if incomplete contain |
+| FIX-AC-001.03-C127 | V15-04 Q07-B scope contract S11; GF-08 | bulk cancellation with multiple tasks | All affected task claims touch common scope guard |
+| FIX-AC-001.03-C128 | V15-04 Q07-B scope contract S12; GF-09 | two projects consume same shared account pool | Both touch same policy/counter key; no project-partitioned cap |
+| FIX-AC-001.03-C129 | V15-04 Q07-B scope contract S13; GF-09 | global, tenant, project and shared pools simultaneously applicable | All required keys and counters touched; any failure aborts whole admission |
+| FIX-AC-001.03-C130 | V15-04 Q07-B scope contract S14; GF-10 | reservation belongs to another project | Reject release/revocation/claim; preserve original records |
+| FIX-AC-001.03-C131 | V15-04 Q07-B scope contract S15; GF-11 | two projects target same canonical shared exclusion key | One authoritative hold; no caller-project partition |
+| FIX-AC-001.03-C132 | V15-04 Q07-B scope contract S16; GF-11 | key migration changes old/new canonical conflict keys | Serialize on both or common ancestor; otherwise stop until reconciled |
+| FIX-AC-001.03-C133 | V15-04 Q07-B scope contract S17; GF-12 | provider-local breaker opens with unrelated provider healthy | Only affected required claims denied; unrelated scopes not automatically denied |
+| FIX-AC-001.03-C134 | V15-04 Q07-B scope contract S18; ALL | same local project ID in two different tenants | Typed scope encoding remains distinct; no cross-tenant authority |
+| FIX-AC-001.03-C135 | V15-04 Q07-B scope contract S19; ALL | missing, additional or changed bound dependency key | Reject stale permit until fresh admission; no caller override |
+| FIX-AC-001.03-C136 | V15-04 Q07-B scope contract S20; ALL | unknown membership or incomplete old/new scope enumeration | Contain affected scope; no unsafe migration or new claim |
+| FIX-AC-001.03-C137 | V15-04 Q07-B scope contract S21; ALL | guard write sequence changes without eligibility invalidation | Compatible admission not invalidated merely by ordinary contention sequence |
+| FIX-AC-001.03-C138 | V15-04 Q07-B scope contract S22; ALL | guard eligibility revision overflow or reset attempted | Fail closed; no counter wrap or TTL identity reuse |
+| FIX-AC-001.03-N11 | V15-04 Q07-B/C/H | Applicable guard receives snapshot read only | Reject qualification: missing real conditional write |
+| FIX-AC-001.03-N12 | V15-04 Q07-B/C/H | Applicable guard receives no-op update only | Reject qualification: no proven serialization touch |
+| FIX-AC-001.03-N13 | V15-04 Q07-B/C/H | Unauthorized principal attempts invalidation command | No authoritative mutation |
+| FIX-AC-001.03-R04 | V15-04 Q07-B/C/H | Invalidation acknowledgement unknown | Resolve original operation; do not infer authority or release |
+| FIX-AC-001.03-N14 | V15-04 Q07-B/C/H | Required audit insert fails within invalidation/claim transaction | No successful partial mutation/claim |
+| FIX-AC-001.03-C139 | V15-04 Q07-B/C/H | Two compatible admissions touch same guard without eligibility change | Write sequence advances; eligibility revision unchanged; all capacity predicates independently enforced |
+| FIX-AC-001.03-R05 | V15-04 Q07-B/C/H | Required guard unavailable after restart | Fail closed until authoritative state resolved |
+| FIX-AC-001.03-N15 | V15-04 Q07-B/C/H | Time passes without guard mutation across exclusive expiry | Qualified time proof independently required; no claim at/after expiry |
+
+Summary: 12 guard families; 45 proposed mutation subtypes; 90 ordered mutation cases; 22 scope/boundary cases; 8 additional common serialization and recovery cases. No implementation authorization.
