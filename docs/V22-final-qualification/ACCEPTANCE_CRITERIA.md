@@ -2282,3 +2282,169 @@ Pinned candidate baseline `45a1adbf2e4c9e7d9b17d0cb3cd63f8894d8e9c0`. Source blo
 | AP-S106 | V11-08 | Q07-B | Authorized stop independent of stale projection | 011.02-C04 | M | Current authoritative guard not client revision |
 
 Totals: 106 proposed predicate rows; 56 M and 50 G. Preserve all 908 fixture IDs. Shared execution inherits C2 exact binding and independent oracle requirements; TCB compromise remains residual risk. No implementation authorization. RQ-01/RQ-02 OPEN, G00 pending, G01–G06 closed, ADR-009 research only.
+
+
+## RQ-01-C3.3 — Resource, task ownership and responsibility atomic predicates
+Pinned candidate baseline `07f3591b30bb0074044346857ca5d6d56b1972a1`. Source blobs: V04-01 `d76341d4066c586f844a5e15458d364d51dcf659`; V04-02 `5f31877820495c7363aef4843be203fb7da85f5a`; V04-03 `243c51626ce9023d3252668c0b45381b0637ea8a`; V04-04 `b3ebb6427948e09add395fa419ef63413e3d21f2`; V04-05 `982a3eb46fafb7eefb0b0d1f681ffaefbd490a34`; V04-06 `49aeee3e602e45ef757e18c08ada1696ce71b614`; V04-07 `413c4abed2483077687fd4a65ea40e4edace729d`; V04-08 `88f15f47805d3a8f1bcd54cf6519f2412b8ccf36`; V05-01 `7b250e9655bb9202892417003570fa644f76a5d4`; V05-02 `9014bf29679ccc1f8fedd8d4edc8e02e8678f278`; V05-03 `5c66bda697d5b921d4db45d71886915641c5d6b6`; V05-04 `61c40015e23cf58801c37c85ea636265093af4d8`; V05-05 `0894d692d92658043b850c7cc7eecf9cea0963ac`; V05-06 `cb7511a9a50268e1e4e77b96ed173908a7046849`; V05-07 `2b962e81e934625c8a7cb7cec7d3d889a4049ccc`; V06-01 `7daad3d552b301fc83df501ad3b9be23005e42a3`; V06-02 `256e14ee4d664686908a840d68b2dcebbc85faea`; V06-03 `3f7d4df3c1ac42ef73ee69a5e7b728bf7033e375`; V06-04 `b1a962f4f17be0797defe91f5cfe3fb5ad501989`; V06-05 `27995246b1e416072dbb05801e49fb3721d2251d`; V06-06 `9bdc789a545d7d9cefe6eec39bcb3b92f32b0a86`. M = aligned documentary candidate, G = incomplete/broad binding or qualification gap. These are proposed predicate decompositions, not exhaustive atomic coverage or runtime PASS. Each candidate requires independently observable authoritative oracle and exact fixture binding under C2. No new fixtures or adopted numerical limits. All NOT_RUN.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-R001 | V04-01 | L · W | Every applicable tenant/project/agent/shared pool checked | 002.01-P01,002.01-C04 | G | Independently omit or exhaust each pool; exact topology pending |
+| AP-R002 | V04-01 | L · W | Used plus reserved plus requested at most limit | 002.01-C01,002.01-C05 | M | Exact typed arithmetic and boundary equality |
+| AP-R003 | V04-01 | L · W | Compatible units and windows only | 002.01-N03,002.01-C02 | G | Separate unit mismatch from wrong window |
+| AP-R004 | V04-01 | L · W | All ledgers reserve atomically or none | 002.01-C04,002.01-C01 | M | Authoritative counters and no partial holds |
+| AP-R005 | V04-01 | L · W | No check-then-write admission | 002.01-C01 | G | Deliberate isolated read/write skew control; actual conditional writes |
+| AP-R006 | V04-01 | L · W | Critical reserve separately authorized | 002.01-N04 | M | No unauthorized borrowing |
+| AP-R007 | V04-01 | P · S · SM · D | Resource ledger owner; no direct agent mutation | 002.01-N07 | M | Inspect command authority and unchanged counters |
+| AP-R008 | V04-01 | R | Unknown commit lookup and consumption retained | 002.01-R01,002.02-R03 | M | Stable reservation identity; no blind retry |
+| AP-R009 | V04-02 | L · W | Budget scope/resource/unit identity | 002.01-N03,002.01-N06 | G | Separate malformed or mismatched fields |
+| AP-R010 | V04-02 | L · W | Limit/window start/end typed and valid | 002.01-C02,002.01-C05 | G | Missing, inverted or incompatible intervals and limits |
+| AP-R011 | V04-02 | L · W | Committed usage/reserved/version/policy reference | 002.01-P01,002.01-R02 | G | Independently bind counters, expected revision and policy |
+| AP-R012 | V04-02 | L · W | Parent cap cannot be bypassed by child headroom | 002.01-N01 | M | No reservation |
+| AP-R013 | V04-02 | L · W | Child cap also mandatory | 002.01-N02 | M | No reservation despite parent headroom |
+| AP-R014 | V04-02 | L · W | Exact decimal or integer money arithmetic | 002.01-N08,002.01-C05 | M | No binary floating comparison |
+| AP-R015 | V04-02 | L · W | Rollover preserves unresolved prior liabilities | 002.01-C02 | M | Old window remains attributable |
+| AP-R016 | V04-02 | R | Counter divergence freezes and requires authorized event reconstruction | 002.01-R02 | G | Separate freeze, authorization and reconstruction completeness |
+| AP-R017 | V04-03 | L · W | Provider endpoint account and window define quota | 002.01-C06,002.01-N06 | G | Separate provider, endpoint, account and window key changes |
+| AP-R018 | V04-03 | L · W | Provider limits and local headroom both enforced | 002.03-N05,002.01-C06 | G | Independently exhaust upstream and local capacity |
+| AP-R019 | V04-03 | L · W | Rate-limit signal reduces eligible capacity | 002.03-N05 | M | Authoritative lower eligible bound |
+| AP-R020 | V04-03 | L · W | Retries consume fresh quota absent qualified exception | 002.03-N08 | G | Separate ordinary retry from qualified provider exception |
+| AP-R021 | V04-03 | R | Throttle defers until known eligible reset | 008.01-R12 | G | No invented reset; bind actual provider reset evidence |
+| AP-R022 | V04-03 | R | Credential rotation cannot bypass quota | 006.02-C03 | G | Explicit rotation with same account quota exhaustion |
+| AP-R023 | V04-03 | R | Unknown dispatch conservatively counted | 002.02-R01,007.01-R02 | G | Request-unit usage distinct from token/cost liability |
+| AP-R024 | V04-04 | L · W | Enforceable upper bound includes input and output | 002.03-P01,002.03-N01,002.03-N02 | M | Estimate alone insufficient |
+| AP-R025 | V04-04 | L · W | Provider output ceiling and accounting semantics qualified | 002.03-N07 | M | Configuration alone not proof |
+| AP-R026 | V04-04 | L · W | Tool loop and retry independently admitted | 002.03-N08 | G | Separate loop iteration and retry cases |
+| AP-R027 | V04-04 | L · W | Unqualified required bound denies workload | 002.03-N02 | M | No invocation |
+| AP-R028 | V04-04 | L · W | Observed overrun fully measured and escalated | 002.03-N04,002.03-C01,002.03-C02 | M | Record full usage; block affected admission |
+| AP-R029 | V04-04 | L · W | Measured usage settled once by correlated request ID | 002.02-C03,002.02-C05 | G | Provider request correlation independently tested |
+| AP-R030 | V04-04 | L · W | Token and monetary units distinct | 002.03-N03 | M | No unit conversion assumption |
+| AP-R031 | V04-04 | R | Streaming interruption absent usage held and reconciled | 002.03-R01 | M | No zero-usage inference |
+| AP-R032 | V04-04 | R | Insufficient budget denies further generation | 002.01-N02,002.03-N08 | G | Explicit subsequent generation at exhausted bound |
+| AP-R033 | V04-05 | L · W | Concurrent worker slots bounded | 002.03-C03 | M | One remaining slot; concurrent contention |
+| AP-R034 | V04-05 | L · W | CPU time ceiling enforced independently | 002.03-C03,002.03-N09 | G | CPU-specific hard enforcement and units |
+| AP-R035 | V04-05 | L · W | GPU time ceiling enforced independently | 002.03-C03,002.03-N09 | G | GPU-specific hard enforcement and units |
+| AP-R036 | V04-05 | L · W | Memory ceiling enforced by OS/container | 002.03-N09,002.03-R03 | M | Missing enforcement denies; crash held |
+| AP-R037 | V04-05 | L · W | Bounded worker deadline | 002.03-N10 | G | Worker deadline distinct from slot lease |
+| AP-R038 | V04-05 | L · W | Expired slot lease cannot authorize new task | 002.03-N10 | M | No new allocation |
+| AP-R039 | V04-05 | R | Orphan fenced or terminated before reuse | 002.03-R02,002.03-R03 | M | Unknown capacity retained |
+| AP-R040 | V04-06 | L · W | Reservation key scoped to tenant/project/task/attempt and idempotency | 002.01-N05,002.02-N02 | G | Separate each key component and scope mismatch |
+| AP-R041 | V04-06 | L · W | Compatible duplicate returns prior result | 002.01-C03 | M | No duplicate reserve |
+| AP-R042 | V04-06 | L · W | Mismatched digest denied | 002.01-N05 | M | Original reservation unchanged |
+| AP-R043 | V04-06 | L · W | HELD/CONSUMED/RELEASED/UNCERTAIN disposition | 002.02-P02,002.02-N09 | G | Enumerate legal/illegal state transitions; clarify UNCERTAIN representation |
+| AP-R044 | V04-06 | L · W | All ledgers and reservation/audit atomic | 002.01-C04 | G | Inject failure at each write including mandatory audit |
+| AP-R045 | V04-06 | R | Conditional fence prevents new claim before unused release | 002.02-C01,002.02-C02 | M | Opposing orders distinct |
+| AP-R046 | V04-06 | R | Authoritative safe no-claim or final usage proof | 002.02-P01,002.02-P02 | M | No possible delayed effect where required |
+| AP-R047 | V04-06 | R | TTL/lease elapsed or absent response not release proof | 002.02-N04,002.02-N01,002.02-N08 | M | No premature release |
+| AP-R048 | V04-06 | Q07-D | Partial measured components monotonic and deduplicated | 002.02-C05,002.02-R01 | G | Stable component IDs and conflicting duplicate amounts |
+| AP-R049 | V04-06 | Q07-D | Unknown remainder and exclusions held | 002.02-R01,002.02-C04,002.02-N09 | M | No terminalization from partial observation |
+| AP-R050 | V04-06 | Q07-D | Terminal no effect may still have measured usage | 002.02-R04 | M | Account actual usage |
+| AP-R051 | V04-06 | R/Q07-D | Unknown settlement acknowledgement resolves original operation | 002.02-R02 | M | No repeated accounting or release |
+| AP-R052 | V04-06 | R | Overrun fully recorded and affected admission blocked | 002.03-N04,002.03-C01,002.03-C02 | M | Escalation and full usage |
+| AP-R053 | V04-06 | Q07-D | No replacement or exposure-transfer while unresolved | 012.02-N06,007.01-C02 | M | Future continuity not adopted |
+| AP-R054 | V04-07 | L · W | Only authorized priority class | 005.01-N23,005.01-N19 | M | No prompt escalation |
+| AP-R055 | V04-07 | L · W | Emergency reserve independent | 002.01-N04 | M | No unauthorized borrowing |
+| AP-R056 | V04-07 | L · W | Class then age then stable ID | 005.01-P03 | G | Different classes and ages separately ordered |
+| AP-R057 | V04-07 | L · W | Bounded aging and per-scope fairness | 005.01-C07 | G | Exact aging bound and fairness policy unapproved |
+| AP-R058 | V04-07 | L · W | Scheduler cannot bypass admission | 005.01-N18,005.01-N27 | M | Hard caps/fence/evidence first |
+| AP-R059 | V04-07 | R | Expired queue request removed with reason | 005.01-N24 | M | No invocation |
+| AP-R060 | V04-07 | R | Overload defers low priority and protects recovery reserve | 002.01-N04,008.01-R14 | G | Exact recovery eligibility and reserve bound |
+| AP-R061 | V04-08 | L · W | Insufficient capacity returns DEFER with reason | 002.01-N01,002.01-N02 | G | Exact reason and disposition binding pending |
+| AP-R062 | V04-08 | L · W | Earliest retry only when known | 008.01-R12 | G | Unknown reset must omit retry time |
+| AP-R063 | V04-08 | L · W | Pause noncritical and protect recovery reserve | 008.01-R14 | M | Separately authorized recovery |
+| AP-R064 | V04-08 | L · W | Resume through normal admission after reconciliation | 002.01-R02,008.01-R14 | G | No automatic resume or cap increase; explicit cap mutation denial |
+| AP-R065 | V04-08 | R | Inconsistent ledger stops effects and correction approved | 002.01-R02 | G | Separate approval and before/after evidence |
+| AP-R066 | V05-01 | L · W | One active lease generation per scoped task | 003.01-C01 | M | At most one current owner |
+| AP-R067 | V05-01 | L · W | Immutable intent digest | 003.01-N15 | M | Reject changed digest |
+| AP-R068 | V05-01 | L · W | Owner/deadline/fence/status/attempt bound | 003.01-N01,003.01-N02,003.01-N08 | G | Independent field mismatch and missing field cases |
+| AP-R069 | V05-01 | L · W | Claim requires eligibility and completed dependencies | 003.01-N12,003.01-N13 | G | Explicit claim against blocked task |
+| AP-R070 | V05-01 | L · W | Ownership alone no effect authority | 003.01-N16,001.01-N18 | M | Fresh permit and claim mandatory |
+| AP-R071 | V05-01 | P · S · SM · D | Coordination owns task lease; scheduler proposes | 003.01-C01 | G | Unauthorized direct mutation and index qualification |
+| AP-R072 | V05-01 | R | Lost owner fenced before safe reassignment | 003.02-C01,003.02-C02,003.02-P01 | M | Reconcile prior dispatch first |
+| AP-R073 | V05-02 | L · W | PROPOSED to READY only eligible | 003.01-N09,003.01-N12 | G | Exact transition prerequisites pending |
+| AP-R074 | V05-02 | L · W | READY to BLOCKED and back on verified dependencies | 003.01-N12,003.01-N13,003.01-N18 | G | Explicit unblock positive and invalid unblock |
+| AP-R075 | V05-02 | L · W | READY to CLAIMED then RUNNING | 003.01-P01,003.01-N09 | G | Separate ownership and execution state; no direct VERIFIED |
+| AP-R076 | V05-02 | L · W | RUNNING to VERIFIED/FAILED only appropriate disposition | 003.01-R07,003.02-N11 | G | Known failure vs verified success separately |
+| AP-R077 | V05-02 | L · W | CLAIMED to READY only fenced and safe proof | 003.01-P03 | M | Fresh admission before effect |
+| AP-R078 | V05-02 | L · W | Unknown dispatch claim moves task to UNCERTAIN | 003.01-R06 | M | No READY or replay |
+| AP-R079 | V05-02 | L · W | RUNNING uncertain effect to UNCERTAIN | 003.02-R01 | M | Hold exposure |
+| AP-R080 | V05-02 | L · W | Terminal result immutable except authorized correction | 003.02-N11 | G | Positive authorized correction with immutable history |
+| AP-R081 | V05-02 | R | UNCERTAIN terminal only authoritative evidence otherwise escalate | 003.01-R07,003.02-R11 | M | No automatic replay |
+| AP-R082 | V05-03 | L · W | Conditional tenant/project/task match | 003.01-N01 | G | Separate all scope tuple components |
+| AP-R083 | V05-03 | L · W | Expected version matches | 003.01-N07 | M | No stale mutation |
+| AP-R084 | V05-03 | L · W | Eligible state and absent/definitely expired safe lease | 003.01-P01,003.01-N05 | G | Separate state, active lease, expiry and prior effect safety |
+| AP-R085 | V05-03 | L · W | Fence increment owner expiry and claim audit atomic | 003.01-C01 | G | Each required write and monotonic generation |
+| AP-R086 | V05-03 | L · W | Coupled admission atomic or non-dispatchable intermediate | 003.01-C06,003.01-N16 | M | No dispatch on partial eligibility |
+| AP-R087 | V05-03 | R | Lost ack original claim op lookup | 003.01-R01 | M | No double claim |
+| AP-R088 | V05-03 | R | Definite abort and matching duplicate handled distinctly | 003.01-R02,003.01-C08 | M | Stable operation; no extra fence |
+| AP-R089 | V05-04 | L · W | Authoritative time and bounded TTL/heartbeat | 003.01-N04,003.01-N06 | G | TTL and heartbeat interval exact bounds pending |
+| AP-R090 | V05-04 | L · W | Renewal same principal | 003.01-N08 | M | No ownership extension |
+| AP-R091 | V05-04 | L · W | Renewal current generation and eligibility | 003.01-N02,003.01-C03 | G | Explicit stale generation renewal |
+| AP-R092 | V05-04 | L · W | Maximum extension and task deadline enforced | 003.01-N06 | G | Separate each limit |
+| AP-R093 | V05-04 | Q07-C | Old lease valid through renewal commit | 003.01-P02,003.01-N17 | M | Exclusive upper boundary |
+| AP-R094 | V05-04 | Q07-C | Definite expiry lower bound at decision | 003.01-N05,003.01-C09 | M | Uncertain clock not expiry |
+| AP-R095 | V05-04 | Q07-C | Reassignment fences atomically and classifies prior claims | 003.01-C02,003.01-C03,003.01-R04 | M | Earlier claim retained |
+| AP-R096 | V05-04 | R | TTL and heartbeat do not release exposure | 003.01-R03,002.02-N04 | M | No stale restoration |
+| AP-R097 | V05-05 | L · W | Monotonic per-task generation | 003.01-C01,008.02-C05 | G | Explicit generation increment/overflow and scoped uniqueness |
+| AP-R098 | V05-05 | L · W | Every mutation checks tenant owner current fence | 003.01-N01,003.01-N02 | G | Independently wrong owner with valid scope/fence |
+| AP-R099 | V05-05 | L · W | Dispatch checks current fence and records intent atomically | 003.01-N03,003.01-C04 | M | No stale claim |
+| AP-R100 | V05-05 | R | Fence invalidation and claim same task guard | 003.01-C04,003.01-C05 | M | Both commit orders |
+| AP-R101 | V05-05 | R | Provider may not honor local fence; prior effects reconcile | 003.01-C05,007.01-C02 | M | No remote cancellation inference |
+| AP-R102 | V05-06 | L · W | Scoped key namespace and canonical digest | 012.02-N02,012.02-N03 | G | Exact local tenant/project/capability/operation tuple distinct from provider namespace |
+| AP-R103 | V05-06 | L · W | Matching duplicate returns compatible prior result | 012.02-C01 | M | No extra send |
+| AP-R104 | V05-06 | L · W | Different digest conflicts | 012.02-N03 | M | No incompatible reuse |
+| AP-R105 | V05-06 | Q07-D | Business effect/local command/dispatch attempt/gateway generation distinct | 012.02-N10,012.02-N12 | G | Independently mutate each identity |
+| AP-R106 | V05-06 | Q07-D | Provider key and target/account/capability/digest bound | 012.02-N02,012.02-N03,012.02-N08 | G | Approved canonical derivation and version binding |
+| AP-R107 | V05-06 | Q07-D | Actual key/correlation durable not guessed | 012.02-N11 | M | Authoritative mapping required |
+| AP-R108 | V05-06 | Q07-D | Retention covers unresolved exposure and delayed delivery | 012.02-N09,012.02-N07,012.02-R03 | M | No TTL eviction or expired-key inference |
+| AP-R109 | V05-06 | R | Replacement only resolved original disposition and fresh admission | 012.02-N06,012.02-C03,012.02-P01 | M | No idempotency-only retry |
+| AP-R110 | V05-06 | Q07-D | New key/fence/attempt cannot bypass unresolved intent | 012.02-N05,012.02-N12 | M | Preserve business identity |
+| AP-R111 | V05-07 | L · W | Versioned task DAG with typed scoped edges | 003.01-N10,003.01-N11 | G | Version and graph digest independent |
+| AP-R112 | V05-07 | L · W | Cycles rejected | 003.01-N10 | M | No READY |
+| AP-R113 | V05-07 | L · W | Unauthorized cross-scope edge rejected | 003.01-N11 | M | No dependency bypass |
+| AP-R114 | V05-07 | L · W | Required terminal state and verified typed output | 003.01-N12,003.01-N18 | G | Separate terminal state, type, scope and verification |
+| AP-R115 | V05-07 | L · W | Failed predecessor blocks or authorized fallback | 003.01-N13 | G | Positive separately authorized fallback |
+| AP-R116 | V05-07 | R | Durable recomputation; late/ambiguous predecessor blocks | 003.01-C07,003.01-R05 | M | No authority from late event |
+| AP-R117 | V06-01 | L · W | Every mandatory obligation accountable owner | 003.02-R03,003.02-C04 | M | Assigned or explicitly blocked/escalated |
+| AP-R118 | V06-01 | L · W | Separate verifier where required | 003.02-N12 | M | No conflicting closure |
+| AP-R119 | V06-01 | L · W | Obligation/task/role/due/owner/fallback/evidence/version modeled | 003.02-N07,003.02-N09 | G | Independently missing or mismatched required fields |
+| AP-R120 | V06-01 | L · W | Responsibility duty not execution grant | 003.02-N08 | M | No invocation |
+| AP-R121 | V06-01 | L · W | Completion requires verifier evidence | 003.02-N07 | M | Agent claim insufficient |
+| AP-R122 | V06-01 | P · S · SM · D | Conditional assignment acknowledgement completion/escalation lifecycle | 003.02-C04,003.02-N09,003.02-R13 | G | Enumerate transitions and version conditions |
+| AP-R123 | V06-01 | R | No eligible owner blocks work; preserve obligation on reassignment | 003.02-R03,003.02-P01 | M | Durable escalation |
+| AP-R124 | V06-02 | L · W | Accepted assignment and lease/fence recorded | 003.02-N09,003.02-R13 | G | Separate acknowledgement and current ownership evidence |
+| AP-R125 | V06-02 | L · W | Expected outcome/deadline/progress/final disposition | 003.02-N07,003.02-R15 | G | Field-level missing evidence and deadline |
+| AP-R126 | V06-02 | L · W | Action attributable to authenticated principal and attempt | 010.01-N31,001.02-N03 | G | Bind obligation/action/verifier correlation |
+| AP-R127 | V06-02 | L · W | Reported versus verified outcome distinct | 003.02-N07 | M | Unsupported completion denied |
+| AP-R128 | V06-02 | R | Missing heartbeat review not success/failure or punishment | 003.02-N06,003.02-R12 | G | Explicit no automatic misconduct/punitive disposition |
+| AP-R129 | V06-03 | L · W | Required capability eligibility | 003.02-N13 | G | Isolate capability deficiency |
+| AP-R130 | V06-03 | L · W | Required authorization eligibility | 003.02-N13 | G | Isolate authorization deficiency |
+| AP-R131 | V06-03 | L · W | Available capacity eligibility | 003.02-N13 | G | Isolate capacity deficiency |
+| AP-R132 | V06-03 | L · W | Separation of duties eligibility | 003.02-N12 | M | Independent verifier restriction |
+| AP-R133 | V06-03 | L · W | Deterministic tie-break | 003.02-P02 | M | Same eligible set same selection |
+| AP-R134 | V06-03 | L · W | Atomic assignment version and ack deadline | 003.02-C04,003.02-R13 | G | Atomic writes and exact deadline boundary |
+| AP-R135 | V06-03 | L · W | Explicit decline recorded with reason and eligible fallback | 003.02-R08 | M | No assumed acceptance |
+| AP-R136 | V06-03 | R | Stale ack version denied; no eligible candidate escalates | 003.02-N09,003.02-R03 | M | No second accountable owner |
+| AP-R137 | V06-04 | L · W | Versioned schedule, stable eligible order, epoch and slot | 003.02-P03 | G | Independent stale schedule/epoch and slot mutation |
+| AP-R138 | V06-04 | L · W | Advance only completed or explicitly skipped slot | 003.02-N14 | M | No silent advance |
+| AP-R139 | V06-04 | L · W | No timed rotation of in-flight effectful duty | 003.02-N10 | M | Retain exposure |
+| AP-R140 | V06-04 | L · W | Eligibility/capacity override rotation preference | 003.02-R07,003.02-N13 | G | Separate unavailable versus capacity/authorization |
+| AP-R141 | V06-04 | R | Persist skip reason and choose eligible successor | 003.02-R07 | M | Stable rotation order |
+| AP-R142 | V06-04 | R | Bounded attempts avoid endless rotation | 003.02-R14 | M | Escalate exhausted candidate set |
+| AP-R143 | V06-05 | L · W | Fallback candidate not simultaneous owner | 003.02-N04 | M | No active second owner |
+| AP-R144 | V06-05 | L · W | Reassignment invalidates lease/fence and classifies dispatch | 003.02-C01,003.02-C02 | M | Both orders and hold retention |
+| AP-R145 | V06-05 | L · W | Original obligation retained, new generation for attempt | 003.02-P01,012.02-N12 | G | Explicit identity continuity and generation increment |
+| AP-R146 | V06-05 | L · W | Unknown effect blocks replacement regardless of impact | 003.02-N01,003.02-N15 | M | No impact-class exception |
+| AP-R147 | V06-05 | R | Recovery owner no business invocation | 003.02-N05 | M | Separate read-only reconciliation |
+| AP-R148 | V06-05 | R | Fallback only eligible after safe disposition | 003.02-P01,003.02-N02,003.02-C03 | M | Race exclusive assignment |
+| AP-R149 | V06-06 | L · W | Escalate no eligible owner or missed duty deadline | 003.02-R03,003.02-R15 | G | Distinct trigger and deadline boundary |
+| AP-R150 | V06-06 | L · W | Escalate contradiction, unsafe request or unresolved effect | 007.01-N02,003.02-N01 | G | Independent trigger and scoped disposition |
+| AP-R151 | V06-06 | L · W | Envelope correlation/obligation/scope/reason | 003.02-N16 | G | Independent required field omissions |
+| AP-R152 | V06-06 | L · W | Envelope attempted actions/evidence/exposure/requested decision | 003.02-N16 | G | Separate missing/mismatched fields |
+| AP-R153 | V06-06 | L · W | Route to scoped human or authorized recovery role | 011.01-N11,011.01-N10 | G | Wrong role or scope with authenticated response |
+| AP-R154 | V06-06 | L · W | Bounded retry and acknowledgement | 003.02-R15 | G | Separate attempt/elapsed/ack bounds; no numeric defaults |
+| AP-R155 | V06-06 | R | Delivery failure durable pending and risky work blocked | 003.02-R09 | M | No authority from transport failure |
+| AP-R156 | V06-06 | R | Authenticated scoped current response required | 011.01-N10,011.01-N11 | M | Stale or unauthenticated cannot grant |
+| AP-R157 | V06-06 | Acceptance | Duplicate escalation deduplicated | 003.02-R10 | M | Original correlation and no duplicated authority |
+
+Totals: 157 predicate rows, 86 M and 71 G across 21 sources. All 908 candidate fixture IDs retained. Explicitly unresolved: exact resource schemas and arithmetic, topology and provider bounds, CPU/GPU/memory enforcement, lease and scheduler timing, task and responsibility transitions, evidence/identity linkage and independent oracle acceptance. RQ-01/RQ-02 OPEN; 31 direct topology cells unresolved; G00 pending; G01–G06 closed; ADR-009 research only; no implementation authorization.
