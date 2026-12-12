@@ -1740,3 +1740,83 @@ Pinned candidate baseline `5b19b6bfeccf536432852cf1e42d7786cd3b9860`. Reviewed a
 | V06-06 §R — delivery failure and duplicate | 003.02-R09/R10; 011.01-N10/N11 | Durable pending record, deduplicate, authenticated scoped response, no authority from missing ack |
 
 Residual: exact per-pool arithmetic and window schemas, provider accounting/headroom, OS/container ceilings, priority/aging/fairness parameters, lease bounds, full task transition matrix, canonical identity retention, assignment/escalation deadlines, combined-scope applicability and independent oracle acceptance remain unqualified. No claim of exhaustive atomic-clause coverage. RQ-01/RQ-02 OPEN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-A4 — Evidence, conflict arbitration and collective intelligence clause reconciliation
+Pinned candidate baseline `cb41a9fc05a4adbc0e6734f1d603ca85ec0bd8a1`. All 18 canonical V07/V08/V09 documents reviewed in one batch. 36 source-clause groups map existing candidate fixtures or combined-scope templates, with 32 additional explicit candidate variants for selected gaps. Short fixture references use FIX-AC prefix and slash suffix inheritance as in RQ-01-A1. Multi-field perturbations require individually bound variants before execution; illustrative metric counts are synthetic, not study results or adopted thresholds. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-004.01-N20 | V07-01 §L · W | Inference supplied as if it were independently acquired observation | Reject unsupported observation status; retain inference label and provenance |
+| FIX-AC-004.01-N21 | V07-02 §L · W | Evidence envelope omits required observed_at or acquired_at or freshness bound | Reject or quarantine each missing-field variant; no qualification from inferred time |
+| FIX-AC-004.01-N22 | V07-02 §R | Unauthorized evidence quarantined but diagnostic export includes confidential payload | Reject export and fail confidentiality qualification; preserve permitted audit metadata |
+| FIX-AC-004.01-N23 | V07-03 §L · W | Matching content digest asserted as proof source proposition is true | Reject truth inference; require qualified provenance and independent evidence |
+| FIX-AC-004.01-N24 | V07-03 §L · W | Producer claims verified provenance without authorized retrieval/transformation chain | Retain claimed versus verified distinction; no unsupported independent corroboration |
+| FIX-AC-004.01-C07 | V07-04 §L · W | Aggregation attempts to read observations before cutoff without explicit missing-member disposition | Block premature aggregation; retain round and cutoff version |
+| FIX-AC-004.01-N25 | V07-04 §L · W; V09-05 §L · W | Different agent identities share model/prompt/tool lineage but independence asserted without proof | Record common lineage; no assumed statistical independence |
+| FIX-AC-004.01-N26 | V07-05 §L · W | Comparable mutually incompatible propositions receive model-suggested override without supporting evidence | Retain material contradiction; block required qualification or escalate |
+| FIX-AC-004.01-N27 | V07-05 §L · W | Material data gap omitted from contradiction disposition | Reject incomplete qualification; preserve explicit unknown |
+| FIX-AC-004.01-N28 | V07-06 §L · W | Calibration report lacks labeled representative outcomes, method version or uncertainty | Reject numeric gate qualification; retain qualitative confidence only |
+| FIX-AC-004.02-N10 | V07-07 §L · W | Evidence qualified for another task or policy snapshot reused as current required evidence | Reject required gate; requalify under actual scope and snapshot |
+| FIX-AC-004.02-R05 | V07-07 §P · S · SM · D/R | Superseding validation overwrites original immutable observation revision | Reject overwrite; retain historical evidence and current validation separately |
+| FIX-AC-005.01-N25 | V08-01 §L · W | Unresolved authority/resource/ownership/evidence conflict omitted from affected execution evaluation | Block affected execution; retain conflict classification, scope and versions |
+| FIX-AC-005.01-N26 | V08-02 §L · W | LLM arbitration advice attempts selection prohibited by current policy | Reject candidate; no authority from advice |
+| FIX-AC-005.01-R08 | V08-01/02 §P · S · SM · D | Resolved conflict snapshot changes and prior selection is reused without recorded reopen/revalidation | Invalidate selection; record new conflict revision and fresh admission |
+| FIX-AC-005.02-P02 | V08-03 §L · W | Consistent synthetic wait-for graph has cycle with eligible revocable victim and no possible effect | Detect cycle; select under approved priority/cost rule; conditional safe fencing before release and fresh requeue |
+| FIX-AC-005.02-N08 | V08-03 §L · W | Acyclic ordinary resource waiting classified as deadlock | Do not initiate deadlock victim action; preserve normal bounded wait disposition |
+| FIX-AC-005.02-N09 | V08-03 §L · W/R | Victim selected on unapproved cost/priority rule or without consistent graph evidence | Reject victim action; retain holds and escalate if unresolved |
+| FIX-AC-005.01-N27 | V08-04 §L · W | High priority candidate lacks current fence or required evidence despite spare resources | Reject affected candidate; record selected and rejected alternatives with reasons |
+| FIX-AC-005.01-N28 | V08-05 §L · W | Dispute response requests policy amendment and immediately invokes prohibited alternative | Reject invocation; require separate amendment lifecycle and fresh admission |
+| FIX-AC-005.01-R09 | V08-05 §L · W/R | Dispute escalation lacks authority snapshot or exposure while decision deadline passes | Retain safe block; persist complete scoped escalation and notify authorized recovery owner |
+| FIX-AC-004.01-N29 | V09-01 §L · W | Aggregation includes unqualified evidence reference or drops explicit unknowns | Reject unsupported recommendation qualification; preserve unknowns and dissent |
+| FIX-AC-004.01-N30 | V09-02 §L · W | Round attempts transition OPEN directly to QUALIFIED without sealing and validation | Reject lifecycle transition; no recommendation eligibility |
+| FIX-AC-004.01-N31 | V09-02 §L · W | Low-impact round uses implicit majority rather than explicit versioned decision rule | Reject qualification regardless of impact class |
+| FIX-AC-004.01-N32 | V09-03 §L · W | Aggregation counts repeated transformed observation as new independent support under weighting rule | Reject inflated corroboration; group actual source lineage |
+| FIX-AC-004.02-C08 | V09-03 §R; V15-04 Q07-B | Material source correction invalidates required recommendations in two authorized dependent scopes | Require atomic dependent guard coverage or common scope; block affected stale claims; retain unrelated eligibility where proven |
+| FIX-AC-004.01-N33 | V09-04 §L · W | Recommendation omits required alternative, uncertainty, dissent or policy rule reference | Reject incomplete recommendation qualification; preserve explicit limitations |
+| FIX-AC-004.02-N11 | V09-04 §R | Required recommendation treated as permit or replay authority after recovery | Deny invocation; fresh guarded claim independently required |
+| FIX-AC-009.01-N09 | V09-05 §L · W | Model diversity alone presented as proof of independent failures | Reject independence claim; record shared lineage and empirical uncertainty |
+| FIX-AC-009.01-P05 | V09-05 §L · W | Synthetic four team trials have two joint failures and one false consensus with approved common denominator four | Report distinct 2/4 joint-failure and 1/4 false-consensus counts under declared definitions; no production inference |
+| FIX-AC-004.01-N34 | V09-06 §L · W | Material unresolved dissent suppressed to achieve quorum in low-impact round | Reject qualification; preserve original dissent and escalate |
+| FIX-AC-004.01-R05 | V09-06 §R | Round supersession retains minority report but exposes restricted counter-evidence to unauthorized recipient | Preserve scoped report and audit; deny unauthorized payload disclosure |
+
+| Source clause group | Candidate reference | Required refinement / evidence |
+|---|---|---|
+| V07-01 §L · W — observation separation and minimum evidence | 004.01-N09/N13; FIX-AC-004.01-N20 | Separate observations, inference, confidence, contradiction and decision; policy minimum evidence and contradiction handling |
+| V07-01 §P · S · SM · D/R — qualified evidence not authorization | 004.02-P01/N01/N05; 004.01-P01 | Immutable scoped revision; missing/stale evidence denies or defers per policy |
+| V07-02 §L · W — typed evidence envelope | 004.01-N07/N08/N10/N11/N12; FIX-AC-004.01-N21 | Bind every required field including producer, type, source version, times, digest, freshness, classification, inference, limitations and state; field permutations pending |
+| V07-02 §R — quarantine and confidentiality | 004.01-N12; FIX-AC-004.01-N22 | Quarantine unauthorized/malformed evidence without exposing payload; preserve permitted audit |
+| V07-03 §L · W — provenance and dependence | 004.01-N01/N04; FIX-AC-004.01-N23; FIX-AC-004.01-N24 | Original source, retrieval, revision, transform chain, timestamp and access authority; digest consistency not truth |
+| V07-03 §R — source unavailable or changed | 004.01-R02; 004.02-R01 | Historical reference retained, unverified status and requalification |
+| V07-04 §L · W — sealed observation cutoff | 004.01-N13/C05; FIX-AC-004.01-C07 | No peer conclusion exposure; aggregation after cutoff or explicit missing-member disposition |
+| V07-04 §L · W/R — common lineage and missing/late inputs | 004.01-N01/R01; FIX-AC-004.01-N25 | Record common data/model lineage; distinct missing and late labels; no fabricated vote |
+| V07-05 §L · W — normalize comparable claims | 004.01-P02/N14/N15 | Entity, scope, time, units and proposition; unknown comparability not consistency |
+| V07-05 §L · W/R — contradiction and data gaps | 004.02-N02; FIX-AC-004.01-N26; FIX-AC-004.01-N27 | Deterministic check where possible; model suggestion review-only; retain evidence and dissent |
+| V07-06 §L · W — empirical calibration | 004.01-N16/N17; 009.01-P03/N06; FIX-AC-004.01-N28 | Representative labeled outcomes, versioned method and uncertainty; no independent multiplication |
+| V07-06 §R — drift and insufficient samples | 004.02-R04; 009.01-R07 | Disable calibrated threshold; retain qualitative confidence and review |
+| V07-07 §L · W — validation predicates and scoped disposition | 004.01-N07/N08; 004.02-P01/N01/N02/N04/N05; FIX-AC-004.02-N10 | Schema, producer, provenance, digest, freshness, scope, independence, contradiction and reason; task/policy binding |
+| V07-07 §P · S · SM · D/R — immutable revision and invalidation | 004.02-C01/C02/C03/R01/R02; FIX-AC-004.02-R05; RQ02-X11 | Authoritative revision and shared guard writes, separate qualified time, preserve earlier claims |
+| V08-01 §L · W — conflict classification and hard constraints | 005.01-N08/N09; FIX-AC-005.01-N25 | Record conflicting IDs, scope, versions and reason; unresolved affected execution blocked |
+| V08-01 Q07-B — exclusion ownership and key derivation | 005.02-P01/N01/N02/N03/N04/C01/C02; RQ02-X20 | Server-approved canonical shared key, all holds acquired atomically; claim touches owned hold and policy guard |
+| V08-01 Q07-B/R — migration and uncertainty | 005.02-C03/C04/R01/R02; RQ02-X21 | Old/new keys or common guard; retain unresolved holds; no expiry release |
+| V08-02 §L · W — deterministic arbitration | 005.01-P01/P02/C02; FIX-AC-005.01-N26 | Versioned inputs, selected IDs and reason; DENY/DEFER/SELECT_ELIGIBLE/ESCALATE; nonbinding advice |
+| V08-01/02 §P · S · SM · D/R — conflict lifecycle | 005.01-N11/R04; FIX-AC-005.01-R08 | Versioned conflict state and recorded reopen; re-admit; no authority from stale selection |
+| V08-03 §L · W — consistent graph and revocable victim | 005.02-N05/C07; FIX-AC-005.02-P02; FIX-AC-005.02-N08; FIX-AC-005.02-N09 | Scoped durable graph; distinguish cycle, ordinary waiting, unknown effect; approved cost/priority only |
+| V08-03 §R — safe abort and requeue | 005.02-C05/C06/R03/R04 | Atomic fence and definitive no-claim/no-effect before release; unresolved exposure preserved |
+| V08-04 §L · W/R — priority constraints | 005.01-N18/N19/N23/P03/C07; FIX-AC-005.01-N27 | Hard constraints first, then authorized class/priority/aging/tie; record accepted/rejected alternatives |
+| V08-05 §L · W — durable dispute and authority | 005.01-N20/N21; 011.01-N10/N11/N12; FIX-AC-005.01-N28 | Scoped human only policy-permitted choice or separate amendment; no informal permit |
+| V08-05 §R — deadline, exposure and deduplication | 005.01-R06; 003.02-R09/R10; FIX-AC-005.01-R09 | Durable evidence, snapshot, exposure and requested decision; timeout retain block |
+| V09-01 §L · W — scoped round and evidence cutoff | 004.01-P01/N03/N06/N09; FIX-AC-004.01-N29 | Bind task/question/policy/roles/cutoff/quorum/rule; qualified evidence only; preserve unknowns |
+| V09-01 §R — stale round | 004.02-N01/N07/R03 | New version on expiry/policy change; no unsupported recommendation |
+| V09-02 §L · W — round transition and explicit rule | 004.01-N02/N03/N06/C02/C03/C04/C05; FIX-AC-004.01-N30; FIX-AC-004.01-N31 | Separate quorum and threshold; authenticated eligible principals/groups; no default majority |
+| V09-02 §R — duplicate, late and material evidence | 004.01-C06/R01; 004.02-N03/C01/C02/R03 | Preserve sealed history, quarantine conflicting revision, new round and guarded invalidation |
+| V09-03 §L · W — normalized grouping and weighting | 004.01-P02/N01/N04/N15/N17/N18; FIX-AC-004.01-N32 | Versioned explainable weighting, common source/transform lineage, source quality and freshness |
+| V09-03 §R — dependent invalidation | 004.02-C01/C02/C03/R01; FIX-AC-004.02-C08; RQ02-X11 | Atomic required dependent revision/common guard; historical digest preserved; independent expiry proof |
+| V09-04 §L · W — recommendation contract | 004.01-N19/P01; FIX-AC-004.01-N33 | Complete versioned recommendation, alternatives, evidence, uncertainty, dissent, rule, reasoning summary and disposition |
+| V09-04 §R — changed intent/policy/evidence | 004.02-N06/N07/C01/C02; FIX-AC-004.02-N11 | Recommendation plus evidence guards at admission/claim; no replay authority |
+| V09-05 §L · W — common-mode evaluation | 009.01-C02/C04/C05; FIX-AC-004.01-N25; FIX-AC-009.01-N09; FIX-AC-009.01-P05 | Shared model/prompt/source/tool/deployment/evaluator lineage; distinct joint failure/false consensus/individual accuracy, denominators and uncertainty |
+| V09-05 §R — quarantine common-source/judge failure | 009.01-R06; 004.02-C04/C05 | Quarantine affected evaluations; required recommendation guards fenced; no consensus substitute |
+| V09-06 §L · W — dissent rights and materiality | 004.01-N05/R03/R04; FIX-AC-004.01-N34 | Every eligible principal scoped dissent; material unresolved blocks required gate regardless of impact; human within authority |
+| V09-06 §R — minority history and confidentiality | 004.01-R03/R04; FIX-AC-004.01-R05 | Retain minority report, reason and audit references; unsupported/malicious labeled not deleted |
+
+Residual: exact evidence schemas, comparability and materiality rules, calibration samples/methods/thresholds, round transition bindings, approved exclusion key derivation, consistent graph/victim policies, dispute deadlines, guard dependency closure, qualified oracle completeness and independent acceptance remain unqualified. No exhaustive atomic-clause coverage or research result claimed. RQ-01/RQ-02 OPEN; all NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
