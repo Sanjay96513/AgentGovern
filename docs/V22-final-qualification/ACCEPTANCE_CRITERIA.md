@@ -1510,3 +1510,68 @@ G = deployment-global, T = tenant, P = project, S = explicitly authorized shared
 6. For each scenario record exact command owner, approved mutation set, authority proof, ordered barriers, actual transaction order, complete ledger and invocation oracle. Unknown acknowledgement is separate from durable disposition and effect; no new send or unsafe release from uncertainty.
 
 Eight logical command bindings and 28 combined-scope scenario templates proposed. These are reusable qualification specifications, not independently qualified cases or a complete combinatorial enumeration. Exact canonical key encodings, collection/field privileges, command schemas, driver/time/transport/provider semantics, per-fixture bindings and independent review remain open. RQ-02-C documentary draft complete; RQ-02 remains OPEN. RQ-01 exhaustive source-clause and semantic reconciliation remains OPEN. All NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation authorization.
+
+
+## RQ-01-A1 — Priority invariant source-clause reconciliation
+Pinned candidate baseline `161cbeaa7dc16274c4f19f2cc09d0371161cdd35`. Reviewed V11-06, V15-04, V19-02 and V19-05 canonical source sections. The following 37 clause groups map existing candidate fixtures or qualification templates and identify required oracle refinements. Short fixture references denote FIX-AC prefix; slash suffixes inherit the preceding subcase. Mapping is source-section/clause-group level, not proof of every atomic predicate or independent acceptance. Sixteen additional candidate variants cover selected missing explicit obligations; preserve existing IDs. All NOT_RUN.
+
+| Fixture ID | Source section | Input / ordered perturbation | Expected observation |
+|---|---|---|---|
+| FIX-AC-001.01-N16 | V15-04 Q07-C | Required dependency validity intervals have empty intersection | Deny admission and claim; no usable permit |
+| FIX-AC-001.01-N17 | V15-04 Q07-C | Required approval validity bound missing from effective interval | Deny; do not substitute permit expiry |
+| FIX-AC-001.02-N08 | V15-04 Q07-C acknowledgement boundary | Clock health invalidated after confirmed claim but before send | No send; reconcile durable claim and retain exposure |
+| FIX-AC-001.02-N09 | V11-06 Q07-C/D | Claimed permit is expired or revoked by attempted transition to EXPIRED or REVOKED | Reject illegal transition; retain original intent and accounting; block new stale claims |
+| FIX-AC-001.02-N10 | V11-06 Q07-D | ESCALATED permit attempts transition to ISSUED or DISPATCH_CLAIMED | Reject; no recovery invocation authority |
+| FIX-AC-001.02-R08 | V11-06 Q07-D; V19-05 Q07-D | ESCALATED permit receives authorized new evidence that remains nonterminal | Return to UNCERTAIN under authorized recovery; preserve exposure |
+| FIX-AC-001.02-R09 | V11-06 Q07-D; V19-05 Q07-D | ESCALATED permit receives authoritative terminal evidence and confirmed conditional settlement | SETTLED once; no business replay; outcome separately recorded |
+| FIX-AC-007.02-N18 | V15-04 Q07-C/H | Unqualified read finds no operation after unknown commit | NOT_ESTABLISHED; historical UNKNOWN_ACK preserved; no release or send |
+| FIX-AC-008.02-N19 | V19-02 Q07-F; V15-04 Q07-F | New generation becomes usable before independent upper bound durable | Reject issuance qualification; remain stopped for restore |
+| FIX-AC-008.02-C06 | V19-02 Q07-F | Two synthetic allocators attempt overlapping scoped preallocated ranges | Reject overlap; no usable duplicate allocation; prove independent durability |
+| FIX-AC-008.02-N20 | V19-02 Q07-F | Restored snapshot reuses replay-sensitive write sequence or namespace without invalidation proof | Block rearm; qualify generation migration and stale session/permit invalidation |
+| FIX-AC-008.02-N21 | V19-02 Q07-F | Restored environment starts effectful worker before independent stopped-state isolation established | Fail restore admission; no effectful egress |
+| FIX-AC-008.02-N22 | V19-02 Q07-F | Independent upper bound provided for different canonical scope | Reject evidence attribution; remain stopped |
+| FIX-AC-008.02-N23 | V19-02 Q07-F | Post-snapshot history omits outstanding provider key/digest or attempt identity | Block affected rearm; reconstruct original identities and exposure |
+| FIX-AC-007.01-N10 | V19-05 Q07-D | Provider outcome matches account and digest but terminality or provenance unqualified | Retain UNKNOWN; no terminal release or replacement |
+| FIX-AC-007.01-R07 | V19-05 §R; Q07-D | Recovery elapsed-time bound exhausted before query count limit | Escalate with scope, evidence, original identities and held exposure |
+
+| Source clause group | Candidate reference | Required refinement / evidence |
+|---|---|---|
+| V11-06 §L · W — bound permit fields and single-use default | 001.01-N04/N05/N13/N14; 001.02-C01 | Bind and individually mutate each required field; multi-use not adopted |
+| V11-06 §P · S · SM · D — logical ownership and gateway boundary | 006.02-P01; 001.02-N03 | Observe scoped coordinator command and original gateway attempt; no direct writes |
+| V11-06 Q07-C — exclusive effective validity and changed dependency | 001.01-P01/C01/C02; 001.03-N08/N09; FIX-AC-001.01-N16; FIX-AC-001.01-N17 | Inspect actual intersection and guard set, not response only |
+| V11-06 Q07-C — fresh acknowledgement and send age | 001.02-P01/N01/N02/N04/N05/R03; FIX-AC-001.02-N08 | Original process/attempt and complete invocation oracle |
+| V11-06 Q07-D — ISSUED to claimed | 001.02-C01; 001.01-P01 | Unique intent and atomic permit transition |
+| V11-06 Q07-D — ISSUED to expired/revoked | 001.01-N02/N03; 002.02-C01/C02; FIX-AC-001.02-N09 | Conditional unclaimed transition; release separate |
+| V11-06 Q07-D — claimed to settled/uncertain | 007.01-P01/R02/R03/R04; 002.02-R02 | Terminal authoritative outcome plus confirmed accounting or retain uncertainty |
+| V11-06 Q07-D — uncertain to escalated | 007.01-R05; 008.01-R08 | Bounded recovery; exposure preserved |
+| V11-06 Q07-D — authorized escalation recovery and settlement | 007.01-R06; FIX-AC-001.02-N10; FIX-AC-001.02-R08; FIX-AC-001.02-R09 | Separate recovery authority, terminal evidence and confirmed commit; never return to ISSUED |
+| V15-04 §L · W and command matrix — all-or-none admission | 002.01-C01; 005.02-C01/C02; RQ02-X15 | All pools/holds, reservation, permit, operation/audit in one transaction |
+| V15-04 §L · W and Q07-B — guarded claim | 001.02-C01; 001.03-P01; RQ02-X01 | All required guard writes, task, reservation, hold, permit and unique intent |
+| V15-04 Q07-B — guard dependency set and real writes | 001.03-N08/N09; RQ02-X25/X27 | Missing/additional/changed keys rejected; inspect actual write set and revision/sequence |
+| V15-04 Q07-B — GF-01–12 mutation authority and scope | RQ-02-A/B/C; RQ02-X01–X28 | 45 subtypes and scope dispositions; unresolved topology and exact bindings retained |
+| V15-04 Q07-B — migration old/new common boundary | 005.02-C03/C04/R02; RQ02-X04/X17/X21 | No migration without complete serialization or containment |
+| V15-04 Q07-B — release and settle | 002.02-P01/P02/C01/C02/C03/R01/R02 | No premature release; actual usage once; safe hold release only |
+| V15-04 Q07-B — stop/resume | 011.02-P01/C01/C02/R01/R02; RQ02-X05/X06 | Monotonic epoch, scoped stop and explicit rearm |
+| V15-04 Q07-B — audit atomicity and idempotency | 007.02-P01/R02; 001.02-N01; RQ02-X26/X27 | Required audit atomic; stable digest; unknown result not authority |
+| V15-04 Q07-C — qualified conservative time interval | 001.01-P01/N06/N07/N08/N09/C01/C02/R02/R04; FIX-AC-001.01-N16; FIX-AC-001.01-N17 | Time proof covers actual commit; numerical bounds unqualified |
+| V15-04 Q07-C — renewed retry and driver acknowledgement | 001.01-C05; 001.02-R01/R02/R06/R07/N07 | Same logical identity; no callback I/O; new transaction renews predicates |
+| V15-04 Q07-C — original assigned one-shot send | 001.02-P01/N01/N02/N03/N04/N05/R03/R05; FIX-AC-001.02-N08 | Fresh ack and independent send eligibility; no recovered send |
+| V15-04 Q07-H — four disposition axes | 001.02-R01/R02; 007.02-R03/N07/N08/N13; FIX-AC-007.02-N18 | Preserve historical acknowledgement, authoritative disposition, reconciliation and effect separately |
+| V15-04 Q07-F — independent generation issuance | 008.02-N01/N11/N12/C04/C05; FIX-AC-008.02-N19; FIX-AC-008.02-C06 | Independent durable bound before usability; exact protocol unqualified |
+| V19-02 §L · W and Q07-F — stopped isolation and closure | 008.02-N05/N06/N10/C01/C02; FIX-AC-008.02-N21 | Independent old worker/allocator closure; no effectful egress |
+| V19-02 Q07-F — delayed send and original effect exposure | 008.02-C03; 007.01-C02; 011.02-R04 | Revocation not proof of no delayed send; retain exposure |
+| V19-02 Q07-F — scoped complete upper bound | 008.02-P02/N02/N03/N04/N08/N14/C04/C05/R01; FIX-AC-008.02-N19; FIX-AC-008.02-C06; FIX-AC-008.02-N22 | All potentially usable ranges; strict greater; no scope mixing |
+| V19-02 Q07-F — replay-sensitive revision continuity | 008.02-R05; FIX-AC-008.02-N20 | Invalidate stale caches, sessions and permits; namespace alone insufficient |
+| V19-02 Q07-F — post-snapshot history and liabilities | 008.02-N07/N16/R02/R03/R08; FIX-AC-008.02-N23 | Prove completeness, original identities, all exposure and hold reconstruction |
+| V19-02 Q07-F — independent review and explicit rearm | 008.02-P01/N09/N13/R04/R07; 011.02-R02 | Unknown rearm disabled; narrow scope requires proven separation |
+| V19-02 §Acceptance — RPO/RTO | Documentary evidence disposition | Workload and owner thresholds unqualified; measured RPO/RTO NOT_RUN |
+| V19-05 §L · W and Q07-D — local absent/no possible send | 002.02-P01; 007.01-P02 | Fence and safe conditional release; no inference from timeout |
+| V19-05 Q07-D — durable claim unknown send | 007.01-R02; 001.02-R03 | Potentially effectful; qualified read-only recovery |
+| V19-05 Q07-D — terminal no effect | 007.01-P02/C02; 002.02-R04; 012.02-N06 | No delayed send, actual cost settlement, fresh admission only |
+| V19-05 Q07-D — complete effect | 007.01-P01/C01 | Return compatible result; no replay |
+| V19-05 Q07-D — partial unresolved/terminal partial | 007.01-N07/C03; 002.02-R01; 012.02-R02 | Known usage once; residual intent separate only when terminal |
+| V19-05 Q07-D — unknown/contradictory outcome | 007.01-N01/N02/N03/N04/N05; FIX-AC-007.01-N10 | Bind namespace, digest, key, terminality, usage, provenance |
+| V19-05 Q07-D — unknown settlement | 007.01-R04; 002.02-R02; 008.01-R07 | Original settlement lookup, no repeated accounting/release |
+| V19-05 §R and Q07-D — bounded escalation/reopen | 007.01-R05/R06/N08; FIX-AC-007.01-R07 | Both query count and elapsed cap; new evidence and separate authority |
+
+Residual: individual permit field permutations, exact typed bindings, admission/claim applicability, actual driver/time/transport/provider/restore protocols and independent oracle coverage remain unqualified. RQ-01-A1 is a bounded draft for four sources, not exhaustive review of 162 documents. No implementation authorization.
