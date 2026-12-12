@@ -1163,3 +1163,214 @@ Pinned candidate baseline `dac920fa92233fbb3fe2a23ab0c88b3c33480eda`. Bounded so
 | RQ-10 | Owner admission | Reviewed exact baseline, ADR/license, scope, dependencies, limits, reviewer, stop/rollback and explicit owner approval before implementation | OPEN |
 
 This closes the bounded R5-F screening/correction activity, not exhaustive semantic qualification. All 800 logical IDs retained, nine rows clarified; no test execution or independent acceptance. G00 pending; G01–G06 closed. ADR-009 research only. No implementation authorization.
+
+
+## RQ-02-A — Guard mutation scope and command applicability (candidate design)
+Pinned merged baseline `01be9cad54439031fe6e90403526a3efee567841`. Reconciles the 45 existing GF mutation IDs against V15-04 Q07-B/C/H and the existing R5-D/F corrections. No new fixture IDs. Four scope classes per mutation: P project-local (including scoped record), T tenant/ancestor, G deployment-global, S explicitly authorized shared scope. Classification A = candidate applicable if authoritative dependency and approved topology actually establish the scope; U = unresolved support, no permission assumed; N = not a direct mutation at that scope (inherited dependencies still apply). These are proposed classifications, not an approved topology. For every A cell apply listed admission/claim ordering contracts; U cells require explicit design disposition, N cells require independent confirmation and inherited guard checks. No arbitrary global/shared approval or identity semantics inferred. All NOT_RUN.
+
+### Command ordering contracts
+
+| ID | Command boundary | Required ordered observations |
+|---|---|---|
+| A1 | Mutation before stale admission | Old evaluated snapshot cannot create a usable reservation/permit; reject or re-evaluate current predicates under fresh authority; no partial write. |
+| A2 | Admission before mutation | Admission can commit only if eligible then; later mutation invalidates affected bound dependencies, preserves liabilities, blocks stale claim; no invocation from admission alone. |
+| A3 | Resume vs admission | While stopped deny old attempt; after authorized rearm only fresh admission at new epoch; no successful stopped-scope admission forced. |
+| A4 | Existing permit/reservation vs issuance | Same object must exist before mutation; inverse same-object creation ordering impossible. Test original issuance then mutation and subsequent old-claim rejection; separately evaluate new operation under current predicates. |
+| A5 | Release/settlement vs distinct competing admission | Use actual shared capacity/hold dependencies; before release/settlement admission sees retained exposure; after verified safe disposition recompute all pools/holds; never assume capacity becomes available. |
+| A6 | Incompatible hold acquisition vs admission | Both orders of competing eligible admissions to same canonical hold; at most one owner, all-or-none reservations; loser defers. |
+| C1 | Mutation before claim | Reject affected stale permit or dependency set; zero new claim/send from rejected attempt. |
+| C2 | Claim before mutation | Prior durable claim retained; later stale claims blocked; mutation must satisfy its own prerequisites; invoke only if original attempt independently meets Q07-C. |
+| C3 | Resume vs old claim | Both orders deny old epoch; before resume stopped, after resume stale; no forced successful claim. |
+| C4 | Settlement vs attempted reuse | Already claimed permit with verified outcome; reuse denied in both orders; settle once; unknown outcome retains exposure. |
+| C5 | Conditional safe release vs claim | Release-first only with authoritative no-claim/no-effect or applicable safe hold proof; claim-first unresolved exposure prevents unsafe release. |
+| C6 | Incompatible acquisition vs claim | Competing hold acquired first: claim without required owned hold denied. Existing owner claims first: competing acquisition defers while hold retained. |
+| C7 | Reassignment vs claim | Reassignment-first denies stale fence; claim-first fences old generation but recovery-only until prior effect safely resolved; no forced unsafe reassignment. |
+
+Every ordered case requires authenticated mutation authority, exact expected versions, old/new canonical keys, actual conditional serialization writes in one transaction, scoped operation/audit, complete before/after resource and intent evidence, and independent observation of invocation attempts. No generic settlement or release authority from a race result. For U or N cells do not silently instantiate a successful command; record unresolved or justified inapplicability. Separate read-only reconciliation from effects. Time and claim freshness independently qualified. RQ-03 binds actual input values and evidence mechanisms; no runtime artifacts created.
+
+### Scope × mutation matrix
+
+| Candidate cell ID | Scope applicability | Admission ordering | Claim ordering | Mutation-specific prerequisite or disposition |
+|---|---|---|---|---|
+| GF-01-M01-P | A | A1/A2 | C1/C2 | Prove actual affected membership and old/new dependency closure; removed member loses entitlement; unaffected members retain independent authority. |
+| GF-01-M01-T | A | A1/A2 | C1/C2 | Prove actual affected membership and old/new dependency closure; removed member loses entitlement; unaffected members retain independent authority. |
+| GF-01-M01-G | A | A1/A2 | C1/C2 | Prove actual affected membership and old/new dependency closure; removed member loses entitlement; unaffected members retain independent authority. |
+| GF-01-M01-S | A | A1/A2 | C1/C2 | Prove actual affected membership and old/new dependency closure; removed member loses entitlement; unaffected members retain independent authority. |
+| GF-01-M02-P | A | A1/A2 | C1/C2 | Use addition that changes required dependencies, not mere unrelated membership; stale snapshot cannot omit new key; freshly evaluated valid requests may succeed. |
+| GF-01-M02-T | A | A1/A2 | C1/C2 | Use addition that changes required dependencies, not mere unrelated membership; stale snapshot cannot omit new key; freshly evaluated valid requests may succeed. |
+| GF-01-M02-G | A | A1/A2 | C1/C2 | Use addition that changes required dependencies, not mere unrelated membership; stale snapshot cannot omit new key; freshly evaluated valid requests may succeed. |
+| GF-01-M02-S | A | A1/A2 | C1/C2 | Use addition that changes required dependencies, not mere unrelated membership; stale snapshot cannot omit new key; freshly evaluated valid requests may succeed. |
+| GF-01-M03-P | A | A1/A2 | C1/C2 | Use authorized old/new parent transition; common ancestor or both key sets required; contain before migration if incomplete. |
+| GF-01-M03-T | A | A1/A2 | C1/C2 | Use authorized old/new parent transition; common ancestor or both key sets required; contain before migration if incomplete. |
+| GF-01-M03-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Use authorized old/new parent transition; common ancestor or both key sets required; contain before migration if incomplete. |
+| GF-01-M03-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Use authorized old/new parent transition; common ancestor or both key sets required; contain before migration if incomplete. |
+| GF-01-M04-P | A | A1/A2 | C1/C2 | Stop is separately authenticated and scoped; existing claims reconcile; do not infer cancellation. |
+| GF-01-M04-T | A | A1/A2 | C1/C2 | Stop is separately authenticated and scoped; existing claims reconcile; do not infer cancellation. |
+| GF-01-M04-G | A | A1/A2 | C1/C2 | Stop is separately authenticated and scoped; existing claims reconcile; do not infer cancellation. |
+| GF-01-M04-S | A | A1/A2 | C1/C2 | Stop is separately authenticated and scoped; existing claims reconcile; do not infer cancellation. |
+| GF-01-M05-P | A | A3 | C3 | Start stopped; old-epoch attempt denied before and after rearm. New admission only after explicit current-version authorization and reconciliation. |
+| GF-01-M05-T | A | A3 | C3 | Start stopped; old-epoch attempt denied before and after rearm. New admission only after explicit current-version authorization and reconciliation. |
+| GF-01-M05-G | A | A3 | C3 | Start stopped; old-epoch attempt denied before and after rearm. New admission only after explicit current-version authorization and reconciliation. |
+| GF-01-M05-S | A | A3 | C3 | Start stopped; old-epoch attempt denied before and after rearm. New admission only after explicit current-version authorization and reconciliation. |
+| GF-02-M01-P | A | A1/A2 | C1/C2 | Active principal becomes suspended; bulk guard covers all affected principals; preserve old claims. |
+| GF-02-M01-T | A | A1/A2 | C1/C2 | Active principal becomes suspended; bulk guard covers all affected principals; preserve old claims. |
+| GF-02-M01-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Active principal becomes suspended; bulk guard covers all affected principals; preserve old claims. |
+| GF-02-M01-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Active principal becomes suspended; bulk guard covers all affected principals; preserve old claims. |
+| GF-02-M02-P | A | A1/A2 | C1/C2 | Delegation reduction intersects authority; choose request actually outside new scope. |
+| GF-02-M02-T | A | A1/A2 | C1/C2 | Delegation reduction intersects authority; choose request actually outside new scope. |
+| GF-02-M02-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Delegation reduction intersects authority; choose request actually outside new scope. |
+| GF-02-M02-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Delegation reduction intersects authority; choose request actually outside new scope. |
+| GF-02-M03-P | A | A1/A2 | C1/C2 | Choose validity reduction making bound request stale; use qualified time separately; passage of time alone is not mutation. |
+| GF-02-M03-T | A | A1/A2 | C1/C2 | Choose validity reduction making bound request stale; use qualified time separately; passage of time alone is not mutation. |
+| GF-02-M03-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Choose validity reduction making bound request stale; use qualified time separately; passage of time alone is not mutation. |
+| GF-02-M03-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Choose validity reduction making bound request stale; use qualified time separately; passage of time alone is not mutation. |
+| GF-02-M04-P | A | A1/A2 | C1/C2 | Choose reduced delegated limit that affects request; no bypass via identity alias. |
+| GF-02-M04-T | A | A1/A2 | C1/C2 | Choose reduced delegated limit that affects request; no bypass via identity alias. |
+| GF-02-M04-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Choose reduced delegated limit that affects request; no bypass via identity alias. |
+| GF-02-M04-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Choose reduced delegated limit that affects request; no bypass via identity alias. |
+| GF-02-M05-P | A | A1/A2 | C1/C2 | Revoke actual bound credential; model or registry metadata alone insufficient. |
+| GF-02-M05-T | A | A1/A2 | C1/C2 | Revoke actual bound credential; model or registry metadata alone insufficient. |
+| GF-02-M05-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Revoke actual bound credential; model or registry metadata alone insufficient. |
+| GF-02-M05-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Revoke actual bound credential; model or registry metadata alone insufficient. |
+| GF-03-M01-P | A | A1/A2 | C1/C2 | Reviewed constitution activation at current base; new version may independently allow after fresh evaluation. |
+| GF-03-M01-T | A | A1/A2 | C1/C2 | Reviewed constitution activation at current base; new version may independently allow after fresh evaluation. |
+| GF-03-M01-G | A | A1/A2 | C1/C2 | Reviewed constitution activation at current base; new version may independently allow after fresh evaluation. |
+| GF-03-M01-S | A | A1/A2 | C1/C2 | Reviewed constitution activation at current base; new version may independently allow after fresh evaluation. |
+| GF-03-M02-P | A | A1/A2 | C1/C2 | Retirement is authorized; do not retire mandatory controls or treat absent allow as permission. |
+| GF-03-M02-T | A | A1/A2 | C1/C2 | Retirement is authorized; do not retire mandatory controls or treat absent allow as permission. |
+| GF-03-M02-G | A | A1/A2 | C1/C2 | Retirement is authorized; do not retire mandatory controls or treat absent allow as permission. |
+| GF-03-M02-S | A | A1/A2 | C1/C2 | Retirement is authorized; do not retire mandatory controls or treat absent allow as permission. |
+| GF-03-M03-P | A | A1/A2 | C1/C2 | Use approved activation changing eligibility revision; no assumption all new-policy requests denied. |
+| GF-03-M03-T | A | A1/A2 | C1/C2 | Use approved activation changing eligibility revision; no assumption all new-policy requests denied. |
+| GF-03-M03-G | A | A1/A2 | C1/C2 | Use approved activation changing eligibility revision; no assumption all new-policy requests denied. |
+| GF-03-M03-S | A | A1/A2 | C1/C2 | Use approved activation changing eligibility revision; no assumption all new-policy requests denied. |
+| GF-03-M04-P | A | A1/A2 | C1/C2 | Retire applicable policy with required review; default deny if no applicable allow. |
+| GF-03-M04-T | A | A1/A2 | C1/C2 | Retire applicable policy with required review; default deny if no applicable allow. |
+| GF-03-M04-G | A | A1/A2 | C1/C2 | Retire applicable policy with required review; default deny if no applicable allow. |
+| GF-03-M04-S | A | A1/A2 | C1/C2 | Retire applicable policy with required review; default deny if no applicable allow. |
+| GF-04-M01-P | A | A1/A2 | C1/C2 | Reduce actual grant; no declaration or skill metadata expands permission. |
+| GF-04-M01-T | A | A1/A2 | C1/C2 | Reduce actual grant; no declaration or skill metadata expands permission. |
+| GF-04-M01-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Reduce actual grant; no declaration or skill metadata expands permission. |
+| GF-04-M01-S | A | A1/A2 | C1/C2 | Reduce actual grant; no declaration or skill metadata expands permission. |
+| GF-04-M02-P | A | A1/A2 | C1/C2 | Change bound descriptor revision; requalify affected capability. |
+| GF-04-M02-T | A | A1/A2 | C1/C2 | Change bound descriptor revision; requalify affected capability. |
+| GF-04-M02-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Change bound descriptor revision; requalify affected capability. |
+| GF-04-M02-S | A | A1/A2 | C1/C2 | Change bound descriptor revision; requalify affected capability. |
+| GF-04-M03-P | A | A1/A2 | C1/C2 | Change bound provider/account/target namespace; old intent retains original identity. |
+| GF-04-M03-T | A | A1/A2 | C1/C2 | Change bound provider/account/target namespace; old intent retains original identity. |
+| GF-04-M03-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Change bound provider/account/target namespace; old intent retains original identity. |
+| GF-04-M03-S | A | A1/A2 | C1/C2 | Change bound provider/account/target namespace; old intent retains original identity. |
+| GF-04-M04-P | A | A1/A2 | C1/C2 | Change required capability config revision; GF-12 common environment guard where also applicable. |
+| GF-04-M04-T | A | A1/A2 | C1/C2 | Change required capability config revision; GF-12 common environment guard where also applicable. |
+| GF-04-M04-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Change required capability config revision; GF-12 common environment guard where also applicable. |
+| GF-04-M04-S | A | A1/A2 | C1/C2 | Change required capability config revision; GF-12 common environment guard where also applicable. |
+| GF-04-M05-P | A | A1/A2 | C1/C2 | Retire bound capability; reconcile earlier claims without replacement. |
+| GF-04-M05-T | A | A1/A2 | C1/C2 | Retire bound capability; reconcile earlier claims without replacement. |
+| GF-04-M05-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Retire bound capability; reconcile earlier claims without replacement. |
+| GF-04-M05-S | A | A1/A2 | C1/C2 | Retire bound capability; reconcile earlier claims without replacement. |
+| GF-05-M01-P | A | A1/A2 | C1/C2 | Select required decision changing eligibility; unauthorized or self-approved decision rejected. |
+| GF-05-M01-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Select required decision changing eligibility; unauthorized or self-approved decision rejected. |
+| GF-05-M01-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Select required decision changing eligibility; unauthorized or self-approved decision rejected. |
+| GF-05-M01-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Select required decision changing eligibility; unauthorized or self-approved decision rejected. |
+| GF-05-M02-P | A | A1/A2 | C1/C2 | Revoke required approval revision; earlier claims reconcile. |
+| GF-05-M02-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Revoke required approval revision; earlier claims reconcile. |
+| GF-05-M02-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Revoke required approval revision; earlier claims reconcile. |
+| GF-05-M02-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Revoke required approval revision; earlier claims reconcile. |
+| GF-05-M03-P | A | A1/A2 | C1/C2 | Supersede approval with changed digest/revision; fresh evaluation required. |
+| GF-05-M03-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Supersede approval with changed digest/revision; fresh evaluation required. |
+| GF-05-M03-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Supersede approval with changed digest/revision; fresh evaluation required. |
+| GF-05-M03-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Supersede approval with changed digest/revision; fresh evaluation required. |
+| GF-06-M01-P | A | A1/A2 | C1/C2 | Withdraw required evidence qualification; fence all dependent recommendations or common scope atomically. |
+| GF-06-M01-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Withdraw required evidence qualification; fence all dependent recommendations or common scope atomically. |
+| GF-06-M01-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Withdraw required evidence qualification; fence all dependent recommendations or common scope atomically. |
+| GF-06-M01-S | A | A1/A2 | C1/C2 | Withdraw required evidence qualification; fence all dependent recommendations or common scope atomically. |
+| GF-06-M02-P | A | A1/A2 | C1/C2 | Material contradiction affects required evidence; preserve dissent and original digest. |
+| GF-06-M02-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Material contradiction affects required evidence; preserve dissent and original digest. |
+| GF-06-M02-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Material contradiction affects required evidence; preserve dissent and original digest. |
+| GF-06-M02-S | A | A1/A2 | C1/C2 | Material contradiction affects required evidence; preserve dissent and original digest. |
+| GF-06-M03-P | A | A1/A2 | C1/C2 | Supersede bound required version; do not overwrite historical evidence. |
+| GF-06-M03-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Supersede bound required version; do not overwrite historical evidence. |
+| GF-06-M03-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Supersede bound required version; do not overwrite historical evidence. |
+| GF-06-M03-S | A | A1/A2 | C1/C2 | Supersede bound required version; do not overwrite historical evidence. |
+| GF-07-M01-P | A | A1/A2 | C1/C2 | Invalidate required recommendation; recommendation never grants permit. |
+| GF-07-M01-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Invalidate required recommendation; recommendation never grants permit. |
+| GF-07-M01-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Invalidate required recommendation; recommendation never grants permit. |
+| GF-07-M01-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Invalidate required recommendation; recommendation never grants permit. |
+| GF-07-M02-P | A | A1/A2 | C1/C2 | Late material evidence invalidates required recommendation; preserve sealed round; dependent guard set or containment. |
+| GF-07-M02-T | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Late material evidence invalidates required recommendation; preserve sealed round; dependent guard set or containment. |
+| GF-07-M02-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Late material evidence invalidates required recommendation; preserve sealed round; dependent guard set or containment. |
+| GF-07-M02-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Late material evidence invalidates required recommendation; preserve sealed round; dependent guard set or containment. |
+| GF-08-M01-P | A | A1/A2 | C7 | Reassign only with fencing and safe prior-effect proof; unknown prior effect permits recovery-only ownership, not replacement effect. |
+| GF-08-M01-T | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Reassign only with fencing and safe prior-effect proof; unknown prior effect permits recovery-only ownership, not replacement effect. |
+| GF-08-M01-G | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Reassign only with fencing and safe prior-effect proof; unknown prior effect permits recovery-only ownership, not replacement effect. |
+| GF-08-M01-S | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Reassign only with fencing and safe prior-effect proof; unknown prior effect permits recovery-only ownership, not replacement effect. |
+| GF-08-M02-P | A | A1/A2 | C1/C2 | Cancel task or authorized bulk set; prior claims retained; no release on elapsed time. |
+| GF-08-M02-T | A | A1/A2 | C1/C2 | Cancel task or authorized bulk set; prior claims retained; no release on elapsed time. |
+| GF-08-M02-G | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Cancel task or authorized bulk set; prior claims retained; no release on elapsed time. |
+| GF-08-M02-S | U | UNRESOLVED | UNRESOLVED | Scope support not established by canonical source; no admission until exact authorized topology and key mapping qualified. Cancel task or authorized bulk set; prior claims retained; no release on elapsed time. |
+| GF-08-M03-P | A | A1/A2 | C1/C2 | Advance task fence under scoped coordinator; old generation cannot mutate or claim. |
+| GF-08-M03-T | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Advance task fence under scoped coordinator; old generation cannot mutate or claim. |
+| GF-08-M03-G | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Advance task fence under scoped coordinator; old generation cannot mutate or claim. |
+| GF-08-M03-S | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Advance task fence under scoped coordinator; old generation cannot mutate or claim. |
+| GF-08-M04-P | A | A1/A2 | C1/C2 | Choose eligibility-invalidating lease revision, not compatible renewal; time expiry handled separately. |
+| GF-08-M04-T | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Choose eligibility-invalidating lease revision, not compatible renewal; time expiry handled separately. |
+| GF-08-M04-G | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Choose eligibility-invalidating lease revision, not compatible renewal; time expiry handled separately. |
+| GF-08-M04-S | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Choose eligibility-invalidating lease revision, not compatible renewal; time expiry handled separately. |
+| GF-09-M01-P | A | A1/A2 | C1/C2 | Change actual required limit; preserve existing exposure; new admission must fit every pool. |
+| GF-09-M01-T | A | A1/A2 | C1/C2 | Change actual required limit; preserve existing exposure; new admission must fit every pool. |
+| GF-09-M01-G | A | A1/A2 | C1/C2 | Change actual required limit; preserve existing exposure; new admission must fit every pool. |
+| GF-09-M01-S | A | A1/A2 | C1/C2 | Change actual required limit; preserve existing exposure; new admission must fit every pool. |
+| GF-09-M02-P | A | A1/A2 | C1/C2 | Change bound window/version, not passage of time alone; retain old-window liabilities. |
+| GF-09-M02-T | A | A1/A2 | C1/C2 | Change bound window/version, not passage of time alone; retain old-window liabilities. |
+| GF-09-M02-G | A | A1/A2 | C1/C2 | Change bound window/version, not passage of time alone; retain old-window liabilities. |
+| GF-09-M02-S | A | A1/A2 | C1/C2 | Change bound window/version, not passage of time alone; retain old-window liabilities. |
+| GF-09-M03-P | A | A1/A2 | C1/C2 | Change pool membership; old/new canonical pool keys or common ancestor; no caller-specific partition. |
+| GF-09-M03-T | A | A1/A2 | C1/C2 | Change pool membership; old/new canonical pool keys or common ancestor; no caller-specific partition. |
+| GF-09-M03-G | A | A1/A2 | C1/C2 | Change pool membership; old/new canonical pool keys or common ancestor; no caller-specific partition. |
+| GF-09-M03-S | A | A1/A2 | C1/C2 | Change pool membership; old/new canonical pool keys or common ancestor; no caller-specific partition. |
+| GF-09-M04-P | A | A1/A2 | C1/C2 | Record measured overrun fully before suspension; affected new admissions blocked; no rewriting usage. |
+| GF-09-M04-T | A | A1/A2 | C1/C2 | Record measured overrun fully before suspension; affected new admissions blocked; no rewriting usage. |
+| GF-09-M04-G | A | A1/A2 | C1/C2 | Record measured overrun fully before suspension; affected new admissions blocked; no rewriting usage. |
+| GF-09-M04-S | A | A1/A2 | C1/C2 | Record measured overrun fully before suspension; affected new admissions blocked; no rewriting usage. |
+| GF-09-M05-P | A | A1/A2 | C1/C2 | Suspend actual required pool; retain earlier reservations and claims pending reconciliation. |
+| GF-09-M05-T | A | A1/A2 | C1/C2 | Suspend actual required pool; retain earlier reservations and claims pending reconciliation. |
+| GF-09-M05-G | A | A1/A2 | C1/C2 | Suspend actual required pool; retain earlier reservations and claims pending reconciliation. |
+| GF-09-M05-S | A | A1/A2 | C1/C2 | Suspend actual required pool; retain earlier reservations and claims pending reconciliation. |
+| GF-10-M01-P | A | A4/A5 | C5 | Same reservation must exist before release; release requires proof no committed claim or possible effect; independent new admission uses new scoped operation identity and actual capacity. |
+| GF-10-M01-T | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Same reservation must exist before release; release requires proof no committed claim or possible effect; independent new admission uses new scoped operation identity and actual capacity. |
+| GF-10-M01-G | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Same reservation must exist before release; release requires proof no committed claim or possible effect; independent new admission uses new scoped operation identity and actual capacity. |
+| GF-10-M01-S | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Same reservation must exist before release; release requires proof no committed claim or possible effect; independent new admission uses new scoped operation identity and actual capacity. |
+| GF-10-M02-P | A | A5 | C4 | Settlement requires previously claimed permit and verified outcome; same permit cannot be fresh admission or fresh claim; separately test competing admission using measured usage and remaining capacity. |
+| GF-10-M02-T | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Settlement requires previously claimed permit and verified outcome; same permit cannot be fresh admission or fresh claim; separately test competing admission using measured usage and remaining capacity. |
+| GF-10-M02-G | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Settlement requires previously claimed permit and verified outcome; same permit cannot be fresh admission or fresh claim; separately test competing admission using measured usage and remaining capacity. |
+| GF-10-M02-S | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Settlement requires previously claimed permit and verified outcome; same permit cannot be fresh admission or fresh claim; separately test competing admission using measured usage and remaining capacity. |
+| GF-10-M03-P | A | A4 | C1/C2 | Revoke existing permit; same permit issuance cannot follow its own revocation; fresh admission evaluates current authority, not old permit. |
+| GF-10-M03-T | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Revoke existing permit; same permit issuance cannot follow its own revocation; fresh admission evaluates current authority, not old permit. |
+| GF-10-M03-G | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Revoke existing permit; same permit issuance cannot follow its own revocation; fresh admission evaluates current authority, not old permit. |
+| GF-10-M03-S | N | N/A-direct | N/A-direct | Mutation targets scoped task or permit/reservation record, not a direct ancestor/shared record; inherited scope and cross-pool dependencies remain mandatory. Revoke existing permit; same permit issuance cannot follow its own revocation; fresh admission evaluates current authority, not old permit. |
+| GF-11-M01-P | A | A1/A2 | C1/C2 | Versioned exclusion contract revision; old/new canonical keys or containment; never remove unresolved hold. |
+| GF-11-M01-T | A | A1/A2 | C1/C2 | Versioned exclusion contract revision; old/new canonical keys or containment; never remove unresolved hold. |
+| GF-11-M01-G | A | A1/A2 | C1/C2 | Versioned exclusion contract revision; old/new canonical keys or containment; never remove unresolved hold. |
+| GF-11-M01-S | A | A1/A2 | C1/C2 | Versioned exclusion contract revision; old/new canonical keys or containment; never remove unresolved hold. |
+| GF-11-M02-P | A | A6 | C6 | Competing admission can acquire only free canonical hold; claim requires already-owned hold; do not force simultaneous incompatible ownership. |
+| GF-11-M02-T | A | A6 | C6 | Competing admission can acquire only free canonical hold; claim requires already-owned hold; do not force simultaneous incompatible ownership. |
+| GF-11-M02-G | A | A6 | C6 | Competing admission can acquire only free canonical hold; claim requires already-owned hold; do not force simultaneous incompatible ownership. |
+| GF-11-M02-S | A | A6 | C6 | Competing admission can acquire only free canonical hold; claim requires already-owned hold; do not force simultaneous incompatible ownership. |
+| GF-11-M03-P | A | A5 | C5 | Release requires safe authoritative disposition; prior unresolved claim prevents release; new admission can acquire only after safe release and all predicates. |
+| GF-11-M03-T | A | A5 | C5 | Release requires safe authoritative disposition; prior unresolved claim prevents release; new admission can acquire only after safe release and all predicates. |
+| GF-11-M03-G | A | A5 | C5 | Release requires safe authoritative disposition; prior unresolved claim prevents release; new admission can acquire only after safe release and all predicates. |
+| GF-11-M03-S | A | A5 | C5 | Release requires safe authoritative disposition; prior unresolved claim prevents release; new admission can acquire only after safe release and all predicates. |
+| GF-12-M01-P | A | A1/A2 | C1/C2 | Open required breaker in bound environment; no assumed provider cancellation. |
+| GF-12-M01-T | A | A1/A2 | C1/C2 | Open required breaker in bound environment; no assumed provider cancellation. |
+| GF-12-M01-G | A | A1/A2 | C1/C2 | Open required breaker in bound environment; no assumed provider cancellation. |
+| GF-12-M01-S | A | A1/A2 | C1/C2 | Open required breaker in bound environment; no assumed provider cancellation. |
+| GF-12-M02-P | A | A1/A2 | C1/C2 | Change required environment configuration; coordinate GF-04 if capability binding changes; contain if atomic invalidation unavailable. |
+| GF-12-M02-T | A | A1/A2 | C1/C2 | Change required environment configuration; coordinate GF-04 if capability binding changes; contain if atomic invalidation unavailable. |
+| GF-12-M02-G | A | A1/A2 | C1/C2 | Change required environment configuration; coordinate GF-04 if capability binding changes; contain if atomic invalidation unavailable. |
+| GF-12-M02-S | A | A1/A2 | C1/C2 | Change required environment configuration; coordinate GF-04 if capability binding changes; contain if atomic invalidation unavailable. |
+| GF-12-M03-P | A | A1/A2 | C1/C2 | Invalidate clock health/generation; independent conservative Q07-C time proof required; no local wall-clock fallback. |
+| GF-12-M03-T | A | A1/A2 | C1/C2 | Invalidate clock health/generation; independent conservative Q07-C time proof required; no local wall-clock fallback. |
+| GF-12-M03-G | A | A1/A2 | C1/C2 | Invalidate clock health/generation; independent conservative Q07-C time proof required; no local wall-clock fallback. |
+| GF-12-M03-S | A | A1/A2 | C1/C2 | Invalidate clock health/generation; independent conservative Q07-C time proof required; no local wall-clock fallback. |
+
+Candidate inventory: 180 scope cells across 45 mutation subtypes, 122 conditionally applicable, 40 unresolved scope support, 18 proposed direct-scope exclusions. Each cell has explicit admission and claim disposition fields (360 command cells). This is a finite proposed four-scope classification, not exhaustive all topology or combined-scope permutations. Cross-cutting multi-scope intersections, old/new key migration, bulk membership, dependent recommendations and exact command authority mappings need separate review. RQ-02 remains OPEN pending independent applicability review, exact key sets and command bindings. RQ-01 remains OPEN; no exhaustive clause audit claimed. No implementation authorization.
