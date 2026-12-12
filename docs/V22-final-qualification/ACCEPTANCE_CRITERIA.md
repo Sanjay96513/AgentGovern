@@ -2084,3 +2084,86 @@ The generic family order references are templates, not additional independent tr
 Reuse only an identical canonical fixture binding: same baseline, schema, principal/workload grant, scope, required guard set and revisions, command, immutable intent/digest, operation identity semantics, initial ledger, fault boundary, forced ordering, qualified clock/driver/provider, resource limits and full oracle observations. A run ID may satisfy multiple logical obligations if each separately asserted predicate has sufficient authoritative evidence. Record many-to-one obligation-to-run mapping, explicit oracle IDs and reviewer disposition. Count each run once per frozen statistical denominator, never count multiple linked obligations as independent trials; paired orderings require separate executions. Missing evidence cannot PASS; observed hard violation remains FAIL. Different mutations, scopes or initial liabilities require distinct binding even when expected response wording matches. No new runtime tests or adopted execution reuse. Exact semantic equivalence, non-lexical paraphrases, missing atomic predicates, B1/B2 source mapping and independent acceptance remain open.
 
 Adjudication totals: 21 ordering distinctions, 43 distinct mutation/resource predicates, 7 conditional generic/specific overlap candidates. All 71 retained; all 908 fixture IDs unchanged. RQ-01 remains OPEN; RQ-02 retains 31 unresolved direct topology cells. No implementation authorization.
+
+
+## RQ-01-C3.1 — Priority atomic-predicate register
+Pinned candidate baseline `23846dce632dd52c96aefb877f10794d9cec8984`. Source blobs: V11-06 `5a47a453a53f7f9d3c1765edbedeaad412106434`; V15-04 `3f99438f38873bda19fe2a735e3e6efe1b66d57b`; V19-02 `32e3e1499292b9951bcbbcc760bfbc3be8a2bbf6`; V19-05 `668a353f9ad64a8f702b1d6ccb6d565457790b52`. This is a proposed author-level decomposition of selected mandatory predicates, not exhaustive atomic coverage. M = existing candidate mapping aligned at documentary level, G = incomplete or broad candidate mapping requiring explicit additional binding or variant; neither is runtime PASS. Fixture references are FIX-AC suffixes. Every row requires independently observable authoritative state, exact preconditions and separately approved oracle; source locators are section plus predicate rather than line-level evidence. No new fixture IDs or executable tests. All NOT_RUN.
+
+| Predicate ID | Source | Section | Required predicate | Candidate references | Disposition | Binding / oracle requirement |
+|---|---|---|---|---|---|---|
+| AP-P001 | V11-06 | L · W | permit ID resolves exact scoped record | 001.01-N01 | G | Separate unknown ID, absent ID and wrong scope; no claim |
+| AP-P002 | V11-06 | L · W | authenticated principal bound to permit | 010.01-N01 | G | Independently change permit principal while caller remains authenticated |
+| AP-P003 | V11-06 | L · W | tenant and project each match | 001.01-N05 | G | Separate tenant and project mismatch |
+| AP-P004 | V11-06 | L · W | task and attempt each match | 001.02-N03 | G | Separate task ID, task attempt and gateway attempt |
+| AP-P005 | V11-06 | L · W | capability version current | 001.03-C07,001.03-C08 | G | Bind GF-04 subtype and exact descriptor revision |
+| AP-P006 | V11-06 | L · W | canonical argument digest matches | 001.01-N04 | G | Alter argument only |
+| AP-P007 | V11-06 | L · W | canonical target digest matches | 001.01-N04 | G | Alter target only |
+| AP-P008 | V11-06 | L · W | constitution snapshot current | 001.03-C05,001.03-C06 | G | Separate constitution from policy |
+| AP-P009 | V11-06 | L · W | policy snapshot current | 001.03-C05,001.03-C06 | G | Separate policy from constitution |
+| AP-P010 | V11-06 | L · W | required evidence revision current | 001.03-C11,001.03-C12 | G | Separate required evidence refs and actual freshness |
+| AP-P011 | V11-06 | L · W | required approval revision current | 001.03-C09,001.03-C10 | G | Separate approval revision and scope |
+| AP-P012 | V11-06 | L · W | required recommendation revision current | 001.03-C13,001.03-C14 | G | Applicable only when required; missing required ref denies |
+| AP-P013 | V11-06 | L · W | task fence current | 001.01-N14,003.01-C04,003.01-C05 | G | Missing versus stale fence independently |
+| AP-P014 | V11-06 | L · W | reservation ID and state match | 001.01-N13,002.02-C01,002.02-C02 | G | Wrong scoped reservation and terminal state separate |
+| AP-P015 | V11-06 | L · W | applicable exclusion keys and ownership match | 001.03-C21,001.03-C22 | G | Exact canonical set and hold owner independently |
+| AP-P016 | V11-06 | L · W | authority epoch current | 011.02-C01,011.02-C02 | G | Bind old epoch after rearm; no stale claim |
+| AP-P017 | V11-06 | L · W | issued_at and expiry valid | 001.01-N02,001.01-N07 | G | Issued_at schema and effective validity distinct; not inventing not_before rule |
+| AP-P018 | V11-06 | L · W | usage limit and single-use consumption | 001.02-C01,001.02-C02 | G | One claim; usage limits and resource ceilings independently enforced |
+| AP-P019 | V11-06 | Q07-D | unclaimed expiry/revocation only | 001.01-N02,001.01-N03,001.02-N09 | M | Observe conditional state transition and retain claimed intent |
+| AP-P020 | V11-06 | Q07-D | claimed to settled only terminal outcome and confirmed accounting | 007.01-P01,007.01-R04 | M | Outcome and settlement acknowledgement separate |
+| AP-P021 | V11-06 | Q07-D | claimed to uncertain retains holds | 001.02-R04,007.01-R02 | M | No replacement or release |
+| AP-P022 | V11-06 | Q07-D | uncertain to escalated on bounded exhaustion | 007.01-R05,007.01-R07 | M | Both elapsed and attempt limits |
+| AP-P023 | V11-06 | Q07-D | escalated to uncertain requires new evidence and recovery grant | 001.02-R08 | G | Independently remove grant and new evidence |
+| AP-P024 | V11-06 | Q07-D | escalated/uncertain to settled needs authoritative evidence and confirmed settlement | 001.02-R09,007.01-R04 | M | Accounting terminal not business success |
+| AP-P025 | V11-06 | Q07-D | no reverse transition to issued/claimed | 001.02-N06,001.02-N10 | G | Enumerate forbidden source/target pairs; no invocation |
+| AP-P026 | V15-04 | Q07-B | derive guard set server-side | 001.03-C01,001.03-C02 | G | Caller supplied set cannot replace authoritative derivation |
+| AP-P027 | V15-04 | Q07-B | missing/additional/changed dependencies reject | 001.03-C01,001.03-C02 | G | Separate three variants at claim |
+| AP-P028 | V15-04 | Q07-B | real conditional write on each applicable guard | 001.03-C01,001.03-C02 | G | Snapshot/no-op write negative control in isolated harness only |
+| AP-P029 | V15-04 | Q07-B | eligibility revision separate from write sequence | 001.03-C01,001.03-C02 | G | Compatible touch must not invalidate unrelated eligibility |
+| AP-P030 | V15-04 | Q07-B | no wraparound or TTL identity reset | 008.02-N08,008.02-N20 | M | Preserve monotonic identity and replay protection |
+| AP-P031 | V15-04 | Command matrix | admission all pools, holds, reservation, permit, op and audit atomically | 002.01-N01,002.01-N02 | G | Inject failure before each required write; no partial commit |
+| AP-P032 | V15-04 | Command matrix | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | 001.02-C01 | G | Inject failure before each write; no usable claim |
+| AP-P033 | V15-04 | Command matrix | invalidate authoritative revision and shared guards with audit | 001.03-C01,001.03-C02 | G | Atomic mutation and all applicable guards; no partial invalidation |
+| AP-P034 | V15-04 | Command matrix | release fenced and authoritative no possible claim/effect | 002.02-C01,002.02-C02 | M | Both orders with safe release prerequisites |
+| AP-P035 | V15-04 | Command matrix | settlement measured usage and stable op, release only safe holds | 007.01-C01,007.01-R04 | M | Observe usage components, terminal state and holds |
+| AP-P036 | V15-04 | Q07-B | old/new key migration or common guard | 001.03-C31,001.03-C32 | G | Actual affected scope closure; incomplete means contain |
+| AP-P037 | V15-04 | Q07-B | deterministic key ordering and scoped digest | 005.02-C01,005.02-C02 | G | Compare permutation ordering and incompatible duplicate digest |
+| AP-P038 | V15-04 | Q07-C | intersection of every applicable validity bound | 001.01-N16,001.01-N17 | G | Individual lease/deadline/approval/evidence/recommendation/credential/capability/window bounds |
+| AP-P039 | V15-04 | Q07-C | lower bound inclusive | 001.01-P01,001.01-N07 | G | Explicit L=start positive with all other predicates valid |
+| AP-P040 | V15-04 | Q07-C | upper bound exclusive | 001.01-C01,001.01-C02 | M | Equality and greater deny |
+| AP-P041 | V15-04 | Q07-C | qualified commit proof or atomic enforcement | 001.01-N08,001.01-R04 | M | No timeout-only proof; positive alternative mechanism unqualified |
+| AP-P042 | V15-04 | Q07-C | fresh healthy clock generation | 001.01-N06,001.01-N09,001.01-R02,001.02-N08 | M | Check interval, sample freshness and current generation |
+| AP-P043 | V15-04 | Q07-C | renew time/guards on definitely aborted retry | 001.01-C05,001.02-R07 | M | Stable logical op, fresh predicates, bounded retry |
+| AP-P044 | V15-04 | Q07-C | original uninterrupted attempt fresh ack only | 001.02-P01,001.02-N01,001.02-N02,001.02-N03,001.02-R03 | M | Separate process generation from attempt and permit identity |
+| AP-P045 | V15-04 | Q07-C | ack age and claim-to-send bound independently | 001.02-N04,001.02-N05 | M | Exact boundary policy/threshold unqualified |
+| AP-P046 | V15-04 | Q07-C | one-shot send outside callback, no transport replay | 001.02-C01,001.02-C02,001.02-N07,001.02-R05 | M | Complete invocation oracle; no automatic retries |
+| AP-P047 | V15-04 | Q07-C/H | unknown ack remains historical after authoritative lookup | 001.02-R01,001.02-R02 | M | No recovered send; distinct four axes |
+| AP-P048 | V15-04 | Q07-H | missing unqualified record not definitive abort | 007.02-N18 | G | Verify actual fixture input before binding; no invocation or release |
+| AP-P049 | V19-02 | Q07-F | independently stopped restore and effectful egress disabled | 008.02-N10,008.02-N21 | M | Independent isolation, old secrets unusable |
+| AP-P050 | V19-02 | Q07-F | old allocator closure and worker fencing separately | 008.02-N05,008.02-N06,008.02-C01,008.02-C02 | M | No new old claims or issuance |
+| AP-P051 | V19-02 | Q07-F | delayed original invocation separately excluded | 008.02-C03,007.01-C02 | M | Revocation alone not proof; hold exposure |
+| AP-P052 | V19-02 | Q07-F | independent issuance bound durable before usability | 008.02-N19,008.02-C06 | M | No overlapping ranges; qualify independent failure domain |
+| AP-P053 | V19-02 | Q07-F | all allocated unused ranges and unresolved issuance included | 008.02-C04,008.02-N11 | G | Separate unresolved issuance from observed unused range |
+| AP-P054 | V19-02 | Q07-F | all scopes and generation families enumerated | 008.02-N03,008.02-N04,008.02-N22 | M | No comparison of unrelated scope |
+| AP-P055 | V19-02 | Q07-F | new generation strictly greater than H | 008.02-P02,008.02-C05,008.02-N08 | M | Equality/overflow reject; no default reset |
+| AP-P056 | V19-02 | Q07-F | independent provenance integrity and contradiction handling | 008.02-N01,008.02-N02,008.02-N12,008.02-N14 | G | Separate authentication/integrity and independence of evidence |
+| AP-P057 | V19-02 | Q07-F | replay-sensitive migration invalidates old sessions/permits | 008.02-N20,008.02-R05 | M | Namespace change not sufficient |
+| AP-P058 | V19-02 | Q07-F | complete post-snapshot history and original IDs | 008.02-N07,008.02-N16,008.02-N23 | M | Completeness not known record matching |
+| AP-P059 | V19-02 | Q07-F | reconstruct liabilities and exclusions | 008.02-R02,008.02-R03,008.02-R08 | M | No missing remainder or unknown hold released |
+| AP-P060 | V19-02 | Q07-F | explicit owner rearm and confirmed acknowledgement | 008.02-P01,008.02-N13,008.02-R04 | M | Independent review separate; keep disabled on unknown |
+| AP-P061 | V19-02 | Q07-F | narrow unaffected scope proven separate | 008.02-R07 | G | Separate scope isolation and explicit approval negative cases |
+| AP-P062 | V19-05 | Q07-D | local absence and no possible send proven before release | 007.01-P02,002.02-C01 | G | Distinguish definitely absent claim from terminal provider no-effect |
+| AP-P063 | V19-05 | Q07-D | durable claim unknown send potentially effectful | 007.01-R02,001.02-R03 | M | No recovered send; hold exposure |
+| AP-P064 | V19-05 | Q07-D | terminal no effect and no delayed original send | 007.01-P02,007.01-C02 | M | Fresh admission only after safe original disposition |
+| AP-P065 | V19-05 | Q07-D | settle all actual usage including query/send costs | 007.01-P02,007.01-C01 | G | Explicit component-level query and send accounting |
+| AP-P066 | V19-05 | Q07-D | complete effect returns compatible prior result | 007.01-P01,007.01-C01 | M | No replay; stable accounting |
+| AP-P067 | V19-05 | Q07-D | partial unresolved retains remainder and exclusions | 007.01-N07 | M | Verified components once; no terminal release |
+| AP-P068 | V19-05 | Q07-D | terminal partial separately authorized residual intent | 007.01-C03 | M | No replay of original whole intent |
+| AP-P069 | V19-05 | Q07-D | provider evidence account/namespace and business digest | 007.01-N03,007.01-N04 | M | Reject mismatched attribution |
+| AP-P070 | V19-05 | Q07-D | provider key/correlation, effect, terminality, usage, provenance | 007.01-N05,007.01-N10 | G | Individual missing/mismatch bindings; expired key not no-effect |
+| AP-P071 | V19-05 | Q07-D | unknown/contradictory evidence retains original IDs and holds | 007.01-N01,007.01-N02,007.01-N06 | M | No idempotency-only replacement |
+| AP-P072 | V19-05 | Q07-D | unknown settlement resolves original operation | 007.01-R04 | M | No repeated accounting or release |
+| AP-P073 | V19-05 | R/Q07-D | bounded read-only queries and escalation | 007.01-R03,007.01-R05,007.01-R07 | M | Both bounds; durable evidence and exposure |
+| AP-P074 | V19-05 | Q07-D | reopen only separately authorized new evidence | 007.01-R06,007.01-N08 | G | Separate no new evidence and no grant; no business invocation |
+
+Totals: 74 proposed predicate rows; 35 mapped documentary candidates, 39 explicit binding gaps. A G row may require multiple independently varied fields; do not treat it as a single executed negative case. Preserve all 908 fixtures, prior RQ-02 applicability and seven conditional reuse candidates. Exact schema, runtime oracle, dependency and independent review remain unqualified; no gate opened. RQ-01/RQ-02 OPEN.
