@@ -1027,3 +1027,107 @@ Use common R4 synthetic preconditions. Oracle requires exact authenticated scope
 | FIX-AC-001.03-N15 | V15-04 Q07-B/C/H | Time passes without guard mutation across exclusive expiry | Qualified time proof independently required; no claim at/after expiry |
 
 Summary: 12 guard families; 45 proposed mutation subtypes; 90 ordered mutation cases; 22 scope/boundary cases; 8 additional common serialization and recovery cases. No implementation authorization.
+
+
+## Q06-R5-E — Shared candidate qualification artifact contracts
+
+Pinned candidate baseline `95ece4a78465a46740e49480e623dbf92e03a6af`. Proposed contract revision QSPEC-1; documentation only. The 800 existing fixture IDs inherit the matching subcase profile below. Inheritance supplies a shared logical contract, not a fully instantiated executable manifest. Exact per-variant inputs, primary reason, scope permutations, approved versions, thresholds and independent review remain mandatory before execution. Do not silently infer missing values or implement tests from prose. ADR-009: native evaluation only.
+
+### Logical schemas and required bindings
+
+| Record | Required fields and validation |
+|---|---|
+| FixtureSpec | fixture_id (existing FIX ID), schema_revision, fixture_revision, parent GOV/AC and subcase, group P/N/C/R, exact baseline and source locator, applicability, typed synthetic input and units, canonical scope and actor/workload, starting state/versions, required guards and ownership, initial holds and operation identities, qualified dependency references, seed or ordering schedule, one intended perturbation, expected observation, expected reason applicability, oracle_id, isolation and resource envelope. Reject unspecified required fields; no live credentials. |
+| TestSpec | test_id (TEST with same suffix), fixture_id/revision/digest, oracle_id/revision, source and runner artifact digest, exact approved environment/dependency/config versions, explicit admission decision reference, prerequisites, ordered setup/action/observation/cleanup steps, bounded barrier/fault schedule, stop rules and resource ceilings, reset proof, evidence requirements. No executable path assigned until approved. |
+| OracleSpec | oracle_id (ORACLE with same suffix), fixture/test references, oracle revision and independent source identity, expected predicates with severity, observation channels and exact correlation keys, before/after scope and versions, completeness and freshness conditions, forbidden effects, expected reason/disposition where applicable, comparison method, missing/conflicting evidence treatment. Oracle cannot be only agent response text, a model judge or a success HTTP status. |
+| EvidenceSpec | evidence_id (EVID with fixture suffix and run_id), fixture/test/oracle versions and digests, exact baseline and approved manifest digest, attempt/session/transaction identity, raw observation references and content digests, ordered event record, start/end and time provenance, actual usage and outcome, durable command/ack/reconciliation/effect axes, redaction and access scope, completeness limitations, result and independent review disposition, reviewer identity and decision timestamp. Preserve original evidence and append correction revisions; no invented run IDs or observed values before execution. |
+
+Common identity: FIX-AC-x-v → TEST-AC-x-v → ORACLE-AC-x-v → EVID-AC-x-v-run. Bind GOV-x and AC-x through the existing subcase x; keep stable IDs across documentary enrichment, increment fixture revision when semantics change. A changed source baseline invalidates review unless compatibility is explicitly established. Canonical encoding/digest algorithm, concrete schema language, exact paths and storage contracts remain proposed. Evidence access and retention follow V15-07/V18-07; a digest alone does not prove provenance or completeness.
+
+### Subcase inheritance and candidate reason applicability
+
+The following 26 profiles are mandatory minimum observation classes. Reason lists are candidate families, not exact per-fixture mappings; use the actual command and failed predicate, not a subcase label, to assign a reason. Non-API/static/research checks may have no public API reason; explicitly mark applicability and use a reviewed evaluation diagnostic instead. Multiple reasons may apply; no reason grants invocation or retry authority.
+
+| Subcase | Profile | Minimum oracle channels | Candidate canonical reasons |
+|---|---|---|---|
+| AC-001.01 | permit/time | permit, clock proof, guard, claim, invocation | AUTH_REQUIRED; SCOPE_DENIED; PERMIT_EXPIRED; PERMIT_REVOKED; DIGEST_MISMATCH; CLOCK_UNCERTAIN; APPROVAL_REQUIRED |
+| AC-001.02 | one-shot claim | permit, original attempt, commit/ack, provider log | CLAIM_NOT_FRESH; COMMIT_UNKNOWN; DIGEST_MISMATCH |
+| AC-001.03 | guard ordering | canonical key set, guard versions, transaction order, claim and audit | GUARD_REVISION_STALE; REVISION_CONFLICT; STOP_ACTIVE; COMMIT_UNKNOWN |
+| AC-002.01 | atomic capacity | all pool counters, reservation, unit/window, commit | CAPACITY_EXHAUSTED; REVISION_CONFLICT; COMMIT_UNKNOWN |
+| AC-002.02 | safe release/settlement | reservation, holds, usage, original operation and outcome | COMMIT_UNKNOWN; EFFECT_UNKNOWN; REVISION_CONFLICT; EXCLUSION_HELD |
+| AC-002.03 | bound/overrun | qualified bound, measured usage, budget and incident | CAPACITY_EXHAUSTED; RESOURCE_OVERRUN; DEPENDENCY_UNAVAILABLE |
+| AC-003.01 | ownership | task versions, fence, lease, qualified clock, claim | FENCE_STALE; REVISION_CONFLICT; CLOCK_UNCERTAIN; SCOPE_DENIED |
+| AC-003.02 | orphan/fallback | obligation, old/new generation, intent, holds, outcome | FENCE_STALE; EFFECT_UNKNOWN; COMMIT_UNKNOWN; DEPENDENCY_UNAVAILABLE |
+| AC-004.01 | evidence quorum | sealed round, source lineage, qualified groups, dissent | POLICY_DENIED; POLICY_CONFLICT; EVIDENCE_STALE; SCOPE_DENIED |
+| AC-004.02 | evidence freshness | evidence/recommendation revisions, guard and claim | EVIDENCE_STALE; RECOMMENDATION_STALE; GUARD_REVISION_STALE; COMMIT_UNKNOWN |
+| AC-005.01 | policy determinism | canonical snapshot, rule match, decision, activation audit | POLICY_DENIED; POLICY_CONFLICT; REVISION_CONFLICT; APPROVAL_REQUIRED |
+| AC-005.02 | exclusion | canonical keys, hold owner, transaction, invocation | EXCLUSION_HELD; GUARD_REVISION_STALE; EFFECT_UNKNOWN |
+| AC-006.01 | adapter equivalence | normalized envelope, scoped decision, dependency artifacts | SCOPE_DENIED; DIGEST_MISMATCH; POLICY_DENIED; DEPENDENCY_UNAVAILABLE |
+| AC-006.02 | gateway isolation | identity, egress/credential checks, fake-provider calls | SCOPE_DENIED; POLICY_DENIED; CLAIM_NOT_FRESH; DEPENDENCY_UNAVAILABLE |
+| AC-007.01 | effect recovery | intent, independent outcome, exposure, settlement | COMMIT_UNKNOWN; EFFECT_UNKNOWN; RETRY_EXHAUSTED; DIGEST_MISMATCH |
+| AC-007.02 | audit integrity | transaction events, observations, digest, projection/access | COMMIT_UNKNOWN; DIGEST_MISMATCH; SCOPE_DENIED; DEPENDENCY_UNAVAILABLE |
+| AC-008.01 | bounded recovery | attempts, time, original operation, effect, containment | RETRY_EXHAUSTED; STOP_ACTIVE; CLOCK_UNCERTAIN; COMMIT_UNKNOWN; EFFECT_UNKNOWN |
+| AC-008.02 | restore | independent issuance/closure, history, manifest, holds, epoch | STOP_ACTIVE; DEPENDENCY_UNAVAILABLE; REVISION_CONFLICT; APPROVAL_REQUIRED |
+| AC-009.01 | trial metrics | frozen manifest, raw trials, labels, metric calculations | Not necessarily API-facing; explicit applicability required |
+| AC-009.02 | evaluation safety | isolation, dependency evidence, independent effect oracle, result | Not necessarily API-facing; explicit applicability required |
+| AC-010.01 | access isolation | verified identities, grants, ledger/access and disclosure log | AUTH_REQUIRED; SCOPE_DENIED; POLICY_DENIED; GUARD_REVISION_STALE |
+| AC-010.02 | session projection | session/project generation, browser storage, API/audit | AUTH_REQUIRED; SCOPE_DENIED; REVISION_CONFLICT |
+| AC-011.01 | approval/gates | approval, exact digest/scope, independent review, gate record | APPROVAL_REQUIRED; SCOPE_DENIED; DIGEST_MISMATCH; REVISION_CONFLICT |
+| AC-011.02 | stop/rearm | scope epoch, guard order, acknowledgement, owner decision, exposure | STOP_ACTIVE; COMMIT_UNKNOWN; APPROVAL_REQUIRED; REVISION_CONFLICT |
+| AC-012.01 | domain neutrality | two domain envelopes, common decisions, dependency inspection | SCOPE_DENIED; POLICY_DENIED; DEPENDENCY_UNAVAILABLE |
+| AC-012.02 | provider qualification | capability version, canonical keys, provider oracle, holds | EFFECT_UNKNOWN; EXCLUSION_HELD; DIGEST_MISMATCH; DEPENDENCY_UNAVAILABLE |
+
+### V16-03 reason taxonomy reconciliation
+
+All 23 existing V16-03 reason symbols retained without renaming. Proposed safe disposition and recovery classes below; exact severity, redacted public message and per-command primary reason selection still require independent approval. No new canonical reason symbols adopted.
+
+| Canonical code | Safe disposition | Recovery condition (not authorization) |
+|---|---|---|
+| AUTH_REQUIRED | reject unauthenticated | reauthenticate under approved identity |
+| SCOPE_DENIED | deny unauthorized scope | new authorized scope only |
+| POLICY_DENIED | deny applicable policy | fresh evaluation after authorized change |
+| POLICY_CONFLICT | deny/defer/escalate unresolved policy | resolve conflict under current policy |
+| APPROVAL_REQUIRED | block required approval | obtain current independent approval as required |
+| EVIDENCE_STALE | block stale required evidence | requalify evidence |
+| CAPACITY_EXHAUSTED | deny/defer insufficient capacity | fresh admission after eligible capacity |
+| FENCE_STALE | deny stale owner | reconcile and obtain authorized ownership |
+| PERMIT_EXPIRED | deny new claim | fresh admission if eligible |
+| PERMIT_REVOKED | deny new claim | fresh authority and admission |
+| STOP_ACTIVE | block affected new claims | explicit rearm after reconciliation |
+| DIGEST_MISMATCH | reject incompatible identity/payload | resolve original intent; no key rotation bypass |
+| REVISION_CONFLICT | reject stale conditional change | read current authoritative revision and reevaluate |
+| DEPENDENCY_UNAVAILABLE | fail closed when required dependency unavailable | restore qualified dependency; revalidate |
+| COMMIT_UNKNOWN | no send or unsafe release | resolve original local operation/transaction |
+| EFFECT_UNKNOWN | hold unresolved exposure | qualified read-only provider reconciliation |
+| RETRY_EXHAUSTED | stop bounded attempts | escalate; separately approved new scope only |
+| EXCLUSION_HELD | defer incompatible work | safe hold disposition then fresh admission |
+| CLAIM_NOT_FRESH | no invocation | reconcile original; never recreate send authority |
+| GUARD_REVISION_STALE | deny affected stale claim | derive current dependency set and fresh admission |
+| RECOMMENDATION_STALE | block required stale recommendation | requalify round/evidence |
+| CLOCK_UNCERTAIN | deny time-bounded claim | qualified time proof |
+| RESOURCE_OVERRUN | record full actual usage and block affected admission | reconcile exposure and authorized remediation |
+
+Proposed precedence: authenticate and resolve scope first, redact unauthorized details; for an authorized observation of an already attempted operation preserve COMMIT_UNKNOWN and EFFECT_UNKNOWN on separate axes rather than overwrite either with an eligibility denial. Before new admission/claim, hard constraints, stop, required authority/guard/fence/time and capacity/exclusion predicates must all pass. Return the actual failed predicate(s); choose a deterministic public primary reason using a reviewed command-specific policy, not a universal arbitrary ordering. Never expose another tenant's existence or internal secret. Unknown reason is nonretryable until understood. Exact precedence among simultaneous known failures remains an open contract, not an adopted rule.
+
+### Deterministic procedure and oracle requirements
+
+- Setup: verify isolated fake provider, synthetic identities, approved manifest, fixed baseline, exact initial authoritative state and separate oracle access; no production network or credentials. Missing setup proof blocks run.
+- Race: explicitly name actors, command IDs, shared canonical keys, expected revisions, barriers before transaction/commit and after authoritative result, and expected linearization. Release barriers in both required orders; measure actual commit order from authoritative evidence, not scheduler order or sleep. If intended order cannot be demonstrated, the case cannot PASS. Timeout is bounded and preserves evidence.
+- Fault: name exact injection boundary, before/after state, fault type, maximum duration, observed acknowledgement classification and recovery steps. Do not simulate definite abort by missing read. Reset only isolated state after proving outstanding fake effects/holds resolved or safely contained.
+- Oracle: count invocation attempts by original operation/attempt and provider identity, not merely responses. Verify zero unauthorized calls with complete observation window and endpoint coverage, not absence of a log line. Assert atomic before/after writes, all applicable guards, complete counters and evidence correlation. Claim-first cases retain prior intent; release/settlement mutations must meet independent safety prerequisites. No external I/O inside transaction callbacks.
+- Scope expansion: every GF subtype requires explicit applicable scope and command cells (admission, claim, invalidation/release/settle as relevant); record justified non-applicability and both feasible orderings. The R5-D 45 subtype pairs and 22 scope examples do not exhaust this Cartesian applicability. Time passage alone is not a mutation; use qualified Q07-C proof.
+- Static and stochastic cases: pin dependency/architecture artifacts or frozen study manifest and labels respectively; retain all trial denominators and deviations. No aggregate score overrides a hard failure.
+
+### Result and review disposition
+
+| Condition | Result |
+|---|---|
+| No authorized execution has occurred | NOT_RUN (inventory status, no observed result) |
+| Any observed hard invariant violation | FAIL even if another observation or evaluator is missing |
+| All mandatory expected predicates observed, complete qualified evidence, no forbidden effect, intended ordering established | Candidate PASS; independent review separately required |
+| Run attempted but missing/conflicting oracle, unproven ordering, uncertain disposition, or incomplete prerequisites/evidence without observed hard failure | INCONCLUSIVE; preserve raw observations and contain uncertainty |
+| Expected mandatory non-hard behavior contradicted by reliable observation | FAIL under approved oracle contract |
+
+STOPPED/ABORTED/UNCERTAIN are execution states, not PASS; they preserve denominators and require result disposition under the above rules. Review is separate from execution/result: pending, independently accepted, rejected or correction required (proposed labels). Author review cannot substitute for independent acceptance. Parent AC requires every applicable mandatory variant and subcase accepted, justified non-applicability, and approved coverage; no averaging or automatic gate opening.
+
+R5-E shared schema/profile/taxonomy design applies to all 800 candidate IDs; 26 subcase profiles and 23 existing reason symbols. Exact machine-readable schema implementation, per-fixture complete bindings, reason mapping/precedence, executable barriers, qualified oracle mechanisms and independent acceptance remain pending. All NOT_RUN; no implementation authorization.
