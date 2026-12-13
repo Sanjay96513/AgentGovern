@@ -491,3 +491,18 @@ Dependent baseline `3f9a643c2dd9e8cfa4bbbf97bf72075018b1d5f0` (PR #39 draft). [R
 ## RQ-03-L — GOV-012 consolidated candidate fixture bindings
 
 Dependent baseline `cdb41fa3d9b3a912cea62b896b6520783223269b` (PR #40 draft). [RQ-03-L contract register](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md#rq-03-l--gov-012-domain-neutral-governance-and-provider-independence-candidate-contracts) proposes synthetic inputs, transitions, conditional reasons and independent observations for 30 existing GOV-012 fixtures: AC-012.01 9 (2 P/3 N/2 C/2 R); AC-012.02 21 (2 P/12 N/3 C/4 R). Domain ownership, common governance equivalence, scoped provider qualification, stable business-effect and actual key identity, shared capacity/exclusion, conservative recovery and no replay retained. No new fixture IDs, shared execution credit or runtime evidence. Exact schema, encoding, command/key/guard, provider/transport/driver/time, reason precedence, independent oracle qualification, exhaustive semantic review and independent acceptance remain OPEN. All 526 G, 99 D, 31 topology cells remain open; RQ-01–10 OPEN. Runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only; no implementation authorization. Dependent draft review only. Next reconcile actual RQ-03 coverage against all canonical fixture IDs; no closure inferred from this batch.
+
+
+## RQ-03-A–E — Consolidated gap-closure candidate register
+
+Dependent baseline `7f0f9db6df1596d7a07bb5315f896442844489a1` (PR #41 draft). Five requirement groups cover 485 existing IDs with shared subcase profiles, original source/perturbation/outcome preservation and per-ID overlays. This is preliminary documentary binding coverage, not complete executable contracts. Rows marked source-specific review need concrete parameter/command/key/reason refinement; no shared runtime evidence credit. Selected canonical sources reviewed only. All NOT_RUN; independent acceptance OPEN.
+
+| Requirement | Existing fixture IDs | Candidate register |
+|---|---:|---|
+| GOV-001 | 212 | [RQ-03-A](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md#rq-03-a--gov-001-execution-authority-time-and-guard-serialization-candidate-contracts) |
+| GOV-002 | 56 | [RQ-03-B](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md#rq-03-b--gov-002-resource-governance-and-accounting-candidate-contracts) |
+| GOV-003 | 75 | [RQ-03-C](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md#rq-03-c--gov-003-ownership-fencing-and-responsibility-candidate-contracts) |
+| GOV-004 | 73 | [RQ-03-D](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md#rq-03-d--gov-004-evidence-and-recommendation-governance-candidate-contracts) |
+| GOV-005 | 69 | [RQ-03-E](../docs/V22-final-qualification/ACCEPTANCE_CRITERIA.md#rq-03-e--gov-005-policy-and-conflict-resolution-candidate-contracts) |
+
+Total 485; 219 targeted overlays, 266 source-specific refinement rows. Prior 423 dedicated candidate rows retained; 908/908 candidate register representation, not complete executable or independently accepted contracts. Next verify exact combined ID set, inherited profiles, source/expected-outcome consistency, anchors and full semantic/parameter gap ledger. Exact executable schema, command/key/guard topology, clock/driver/provider/transport, reason applicability/precedence and independent oracle qualification remain OPEN. All 526 G, 99 D, 31 topology cells remain open; RQ-01–10 OPEN. Runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only; no implementation authorization. Dependent draft review only.
