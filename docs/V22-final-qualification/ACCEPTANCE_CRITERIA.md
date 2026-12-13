@@ -9914,3 +9914,955 @@ Authenticate then validate scope before object-specific disclosure. For authoriz
 ### Redaction, versioning and oracle admission
 
 Public envelope uses only authorized correlation/reference and approved reason/disposition; never include credentials, raw payload, other tenant identity, object existence, private policy, guard keys, internal balances or confidential evidence in unauthorized response. Verify redaction against structured response, logs and adapter normalization; internal causes are access-controlled and correlated. Unknown reason defaults nonretryable, retain raw code only in authorized internal evidence and preserve unresolved original axes. Version taxonomy and mapping separately; reject silent semantic changes, review compatibility, test unknown/new codes and old-client normalization. HTTP mappings remain proposed per V16-02; status alone never proves effect or commit. Every reason test requires eligible control, isolated failed predicate, applicable command/scope, authoritative before/after version, expected and prohibited effects, independent observation and explicit public/secondary redaction assertions. Simultaneous failures need permutation and feasible order variants; no duplicate execution credit. Unrun NOT_RUN, inadequate evidence after attempt INCONCLUSIVE, hard prohibited effect FAIL. Exact per-command mapping, severity approval, all 635 E-field semantic dispositions, 273 H/D candidate semantics, complete precedence combinations and independent acceptance remain OPEN. All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
+
+
+## RQ-04-D — Command reason applicability and fixture review crosswalk
+
+Pinned PR #48 baseline `5fc6d1d25f1e002bb2314ccf9e94477d2a60ce8f`. RQ-02-C eight logical bindings and V16-03 23 canonical symbols; no additional command grant. 184 potential cells, author-side candidates only: A = generally applicable when named predicate independently fails; C = conditional, exact source/command predicate or separate original-outcome axis needed; P = prohibited as a direct command denial mapping under this proposed contract, not prohibition on retaining the same reason as an independent historical fact; U = unresolved. Counts {"A":80,"C":61,"P":43,"U":0}. All cells OPEN for independent semantic acceptance. No cell closes any of the 31 topology gaps. A does not mean unconditional use. Exact HTTP mapping and precedence not approved. In particular capacity/exclusion/permit failure must not prevent authorized containment, terminal accounting or original reconciliation; unknown original effect is not a new admission result.
+
+| Reason | ADMIT | CLAIM | INVALIDATE | RELEASE_UNUSED | SETTLE | STOP | RESUME | RECONCILE | Boundary qualification | Status |
+|---|---|---|---|---|---|---|---|---|---|---|
+| AUTH_REQUIRED | A | A | A | A | A | A | A | A | Authentication is required at every protected boundary; no object lookup first. | OPEN |
+| SCOPE_DENIED | A | A | A | A | A | A | A | A | Verified principal lacks exact command/read scope; preserve original axes. | OPEN |
+| POLICY_DENIED | A | A | C | C | C | C | C | C | Applicable resolved prohibition; never deny authorized containment or reconciliation merely because original execution prohibited. | OPEN |
+| POLICY_CONFLICT | A | A | C | C | C | C | C | C | Unresolved applicable policy conflict; isolate from original operation; containment cannot be defeated by unrelated conflict. | OPEN |
+| APPROVAL_REQUIRED | A | A | C | C | C | C | A | C | Required scoped approval only; resume explicitly owner-approved. | OPEN |
+| EVIDENCE_STALE | A | A | C | C | A | A | C | C | Required current evidence only; stale outcome evidence cannot settle/release/rearm. | OPEN |
+| CAPACITY_EXHAUSTED | A | C | P | P | P | P | P | P | New reservation capacity denial; claim only if actual reservation predicate demands capacity validation; no capacity gate on accounting or containment. | OPEN |
+| FENCE_STALE | C | A | C | C | C | P | C | C | Current ownership generation required only for ownership-bound commands. | OPEN |
+| PERMIT_EXPIRED | C | A | P | P | P | P | P | P | Proven invalid permit for new admission/claim only; expiry cannot prevent settlement, containment or reconciliation. | OPEN |
+| PERMIT_REVOKED | C | A | P | P | P | P | P | P | Revocation before new claim; never erase already committed intent. | OPEN |
+| STOP_ACTIVE | A | A | P | P | P | P | C | C | Stop blocks new admission/claim; does not block authorized stop, release or settlement; resume and recovery retain stop state. | OPEN |
+| DIGEST_MISMATCH | A | A | A | A | A | A | A | A | Authorized immutable binding comparison; scope first, preserve original. | OPEN |
+| REVISION_CONFLICT | A | A | C | A | A | P | A | C | Conditional authoritative revision conflict; stale client projection not sufficient for STOP. | OPEN |
+| DEPENDENCY_UNAVAILABLE | A | A | A | A | A | A | A | A | Required qualified dependency only; unrelated dependency cannot block safe containment; original uncertainty independent. | OPEN |
+| COMMIT_UNKNOWN | A | A | A | A | A | A | A | A | Original local mutation acknowledgement unresolved; RECONCILE observes original, not new mutation authority. | OPEN |
+| EFFECT_UNKNOWN | C | C | C | A | A | C | A | A | Original effect axis; new admission denial does not erase it; release/settlement require safe proof; stop retains prior intent. | OPEN |
+| RETRY_EXHAUSTED | C | C | C | C | C | C | C | C | Only actual applicable approved bounded attempt policy; never blocks mandatory authorized containment simply because business retry exhausted. | OPEN |
+| EXCLUSION_HELD | A | C | P | P | P | P | P | P | Conflicting qualified hold blocks admission/claim, not safe release, settlement or stop. | OPEN |
+| CLAIM_NOT_FRESH | P | A | P | P | P | P | P | C | Invocation boundary only; recovered claim never fresh; RECONCILE observes original without send. | OPEN |
+| GUARD_REVISION_STALE | A | A | A | A | A | C | A | C | Applicable authoritative guard set; STOP derives server-side current guards; read-only recovery conditional. | OPEN |
+| RECOMMENDATION_STALE | A | A | C | P | P | P | P | P | Applicable recommendation for new admission/claim or its own invalidation; not settlement/containment gate. | OPEN |
+| CLOCK_UNCERTAIN | A | A | C | C | C | C | C | C | Only required qualified temporal proof; do not impose execution expiry on containment or original reconciliation. | OPEN |
+| RESOURCE_OVERRUN | A | C | P | P | A | C | C | C | Authoritative actual overrun; record full consumption, affected admission block; no accounting denial that hides usage. | OPEN |
+
+### Command-specific primary and secondary review policy
+
+All commands: authenticate and scope before object disclosure; select only independently established applicable facts, preserve correlated internal secondary facts; no universal order. ADMIT: applicable hard policy/approval/time/stop/capacity/exclusion checks before admission; unresolved competing denials require exact deterministic rule. CLAIM: revalidate guards, ownership, permit/digest and reservation; prior claim never fresh; stop fences new claim. INVALIDATE: exact logical owner and dependency coverage; stale mutation denied without erasing earlier claim. RELEASE_UNUSED: authoritative no claim/no possible effect and atomic fence; uncertainty prohibits release. SETTLE: authoritative outcome and measured usage; record actual overrun rather than denying accounting. STOP: authorized monotonic containment, derive current scope/guards; stale client projection or business retry exhaustion alone cannot block stop. RESUME: explicit current owner approval, reconciliation and new epoch; never reuse old permit. RECONCILE: original authorized read-only provider path; no new claim or send; any mutation separately authorized. Local commit and remote effect uncertainty are independent; primary selection must not collapse axes. For simultaneous applicable causes require exact command, scope, snapshot, deterministic permutation and feasible ordering assertions; public redaction and secondary evidence must be independently reviewed. No automatic retry, release, rearm or invocation.
+
+### Exact 908 fixture candidate crosswalk
+
+All 635 E, 219 H and 54 D existing IDs matched to RQ-04-A/B reason fields. Candidate commands are a lexical union of matrix A/C cells for named tokens, NOT actual fixture command assignments; prohibited-direct column is union of P cells and may overlap candidate commands when different tokens occur. D rows have no inferred API command. NA/DIAG without code requires observation-specific disposition. This crosswalk is structural triage, not exhaustive per-fixture semantic adjudication. Every row requires source-specific predicate, actual command, separate primary/secondary and uncertainty axes, recovery and independent oracle review. No new IDs or execution credit.
+
+| Existing fixture | Mode | Canonical candidates | Potential command candidates | Potential prohibited direct mappings | Review disposition | Status |
+|---|---|---|---|---|---|---|
+| FIX-AC-001.01-C01 | H | PERMIT_EXPIRED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-C02 | H | PERMIT_EXPIRED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-C03 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-C04 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-C05 | H | PERMIT_EXPIRED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N01 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N02 | H | PERMIT_EXPIRED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N03 | H | PERMIT_REVOKED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N04 | H | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N05 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N06 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N07 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N08 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N09 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N10 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N11 | H | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N12 | H | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N13 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N14 | H | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N15 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N16 | H | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N17 | H | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-N18 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-P01 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.01-R01 | E | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-R02 | E | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-R03 | E | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.01-R04 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-C01 | E | REVISION_CONFLICT, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-C02 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N01 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N02 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N03 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N04 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N05 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N06 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.02-N08 | E | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N09 | H | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-N10 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.02-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R02 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R03 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R04 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R06 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.02-R08 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.02-R09 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C01 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C03 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C04 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C05 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C06 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C07 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C08 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C09 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C10 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C100 | H | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C101 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C102 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C103 | H | PERMIT_REVOKED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C104 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C105 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C106 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C107 | H | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C108 | H | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C109 | H | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C11 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C110 | H | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C111 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C112 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C113 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C114 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C115 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C116 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C117 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C118 | H | STOP_ACTIVE | ADMIT, CLAIM, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C119 | H | STOP_ACTIVE | ADMIT, CLAIM, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C12 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C120 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C121 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C122 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C123 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C124 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C125 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C126 | H | RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C127 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C128 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C129 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C13 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C130 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C131 | H | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C132 | H | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C133 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C134 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C135 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C136 | H | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C137 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C138 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C139 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C14 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C15 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C16 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C17 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C18 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C19 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C20 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C21 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C22 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C23 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C24 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C25 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C26 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C27 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C28 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C29 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C30 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C31 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C32 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C33 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C34 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C35 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C36 | H | STOP_ACTIVE | ADMIT, CLAIM, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C37 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C38 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C39 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C40 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C41 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C42 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C43 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C44 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C45 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C46 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C47 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C48 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C49 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C50 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C51 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C52 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C53 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C54 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C55 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C56 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C57 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C58 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C59 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C60 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C61 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C62 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C63 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C64 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C65 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C66 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C67 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C68 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C69 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C70 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C71 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C72 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C73 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C74 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C75 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C76 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C77 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C78 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C79 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C80 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C81 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C82 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C83 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C84 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C85 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C86 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C87 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C88 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C89 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C90 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C91 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C92 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C93 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C94 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C95 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C96 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C97 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-C98 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-C99 | H | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N01 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N02 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N03 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N04 | E | EVIDENCE_STALE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N05 | E | GUARD_REVISION_STALE, RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N06 | E | APPROVAL_REQUIRED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N07 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N08 | H | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N09 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N10 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N11 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-N12 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-N13 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N14 | H | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N15 | H | PERMIT_EXPIRED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-N16 | H | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-P02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-R02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-R03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-001.03-R04 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-001.03-R05 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-C01 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-C03 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-C04 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-C05 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.01-C06 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-N01 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-N02 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-N03 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.01-N04 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-N05 | H | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-N06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.01-N07 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-N08 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.01-R02 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-C01 | E | FENCE_STALE, REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-C02 | E | REVISION_CONFLICT, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-C03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-C04 | E | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-C05 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-N01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-N02 | E | SCOPE_DENIED, DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-N03 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-N04 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-N05 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-N06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-N07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-N08 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-N09 | H | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-P01 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-P02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-P03 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-R01 | H | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-R02 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-R03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.02-R04 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.02-R05 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-C01 | E | GUARD_REVISION_STALE, RESOURCE_OVERRUN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-C02 | E | RESOURCE_OVERRUN | ADMIT, CLAIM, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-C03 | H | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N01 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.03-N04 | H | RESOURCE_OVERRUN | ADMIT, CLAIM, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N05 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N06 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.03-N07 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N08 | E | CAPACITY_EXHAUSTED, CLAIM_NOT_FRESH | ADMIT, CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N09 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-N10 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-002.03-R01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-R02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-002.03-R03 | E | EFFECT_UNKNOWN, RESOURCE_OVERRUN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C01 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C02 | E | FENCE_STALE, REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C03 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C04 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C06 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-C07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-C08 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-C09 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-N01 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N02 | H | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N03 | H | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N04 | E | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N05 | H | CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N06 | H | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N07 | H | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N08 | H | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N09 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-N10 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-N11 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N12 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N13 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N14 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-N15 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N16 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N17 | H | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-N18 | E | SCOPE_DENIED, DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-P03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-R02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.01-R03 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-R04 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-R05 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-R06 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.01-R07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-C01 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-C03 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-C04 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N02 | E | SCOPE_DENIED, DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N03 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N04 | E | SCOPE_DENIED, FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N05 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-N07 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N08 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N09 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N10 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N11 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N12 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N13 | E | SCOPE_DENIED, CAPACITY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N14 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N15 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-N16 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-P02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-P03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R03 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R04 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R05 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R08 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R09 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R10 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R11 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R12 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R13 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-003.02-R14 | H | RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-003.02-R15 | E | RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-C01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-C02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-C03 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-C04 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-C05 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-C06 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-C07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N01 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N03 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N05 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N06 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N07 | E | SCOPE_DENIED, DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N08 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N09 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N10 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N11 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N12 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N13 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N14 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N15 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N16 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N17 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N18 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N19 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N20 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N21 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N22 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N23 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N24 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N25 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N26 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N27 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N28 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N29 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N30 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N31 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-N32 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N33 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-N34 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-R01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-R02 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.01-R03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-R04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.01-R05 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C01 | E | EVIDENCE_STALE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C02 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C03 | H | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C04 | E | RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C06 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-C07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.02-C08 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N01 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N02 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N03 | E | RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N04 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N05 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N06 | E | RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N07 | E | RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N08 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N09 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N10 | E | SCOPE_DENIED, EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-N11 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.02-R01 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-R02 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-R03 | E | RECOMMENDATION_STALE | ADMIT, CLAIM, INVALIDATE | RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-004.02-R04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-004.02-R05 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-C01 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-C02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-C03 | H | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-C04 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-C05 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-C06 | E | POLICY_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-C07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N04 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N05 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N06 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N07 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N08 | H | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N09 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N10 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N11 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N12 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N13 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N14 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N15 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N16 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N17 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N18 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N19 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N20 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N21 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N22 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N23 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N24 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-N25 | E | POLICY_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N26 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N27 | E | EVIDENCE_STALE, FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-N28 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-P03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R03 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R04 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R05 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.01-R07 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R08 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.01-R09 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.02-C01 | H | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-C02 | H | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-C03 | E | EXCLUSION_HELD | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-C04 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-C05 | E | FENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-C06 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-C07 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-N01 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-N02 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-N03 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-N04 | E | EXCLUSION_HELD, CLAIM_NOT_FRESH | ADMIT, CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-N05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-N06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.02-N07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.02-N08 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.02-N09 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.02-P02 | H | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-005.02-R01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-R02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-R03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-005.02-R04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-C01 | E | REVISION_CONFLICT, EXCLUSION_HELD | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-C02 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-C03 | E | POLICY_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-C04 | E | POLICY_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-C05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N01 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-N04 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N05 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N06 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N07 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N08 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N09 | E | RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N10 | E | APPROVAL_REQUIRED, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N11 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-N12 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N13 | E | SCOPE_DENIED, POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N14 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N15 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N16 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-N17 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-N18 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-N19 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.01-R01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-R02 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-R03 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-R05 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.01-R06 | E | COMMIT_UNKNOWN, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-C01 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-C03 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-C04 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-C05 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-C06 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N01 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N02 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N03 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N04 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N05 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N06 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N07 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N08 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N09 | E | DIGEST_MISMATCH, DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N10 | E | SCOPE_DENIED, DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N11 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N12 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N13 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N14 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.02-N15 | E | SCOPE_DENIED, POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N16 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N17 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N18 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N19 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N20 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N21 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N22 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N23 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N24 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N25 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N26 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N27 | E | SCOPE_DENIED, POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N28 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N29 | E | SCOPE_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-N30 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.02-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-006.02-R01 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-R02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-R03 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-006.02-R04 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-C01 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-C03 | E | APPROVAL_REQUIRED, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N03 | E | SCOPE_DENIED, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N04 | E | DIGEST_MISMATCH, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N06 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N07 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N08 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N09 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-N10 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-R02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-R03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-R04 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-R05 | E | EFFECT_UNKNOWN, RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-R06 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.01-R07 | E | RETRY_EXHAUSTED, CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-C01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-C02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-C03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-C04 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-C05 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-C06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N01 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N03 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N04 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N05 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N08 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N09 | E | EVIDENCE_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N10 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N11 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N12 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N13 | E | COMMIT_UNKNOWN, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N14 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N15 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N16 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-N17 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-N18 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-P03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-R01 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R02 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R03 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-R05 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-R06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-R07 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R08 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R09 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R10 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R11 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-007.02-R12 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-007.02-R13 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.01-C01 | E | CAPACITY_EXHAUSTED, REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-C02 | E | GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-C03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-C04 | E | STOP_ACTIVE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-C05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-C06 | E | REVISION_CONFLICT, RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N01 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N02 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N03 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N04 | E | POLICY_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N05 | E | STOP_ACTIVE | ADMIT, CLAIM, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N06 | E | PERMIT_EXPIRED, PERMIT_REVOKED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N07 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N08 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N09 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N10 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N11 | E | SCOPE_DENIED, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N12 | E | CLAIM_NOT_FRESH | CLAIM, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-N13 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R02 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R03 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R04 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R06 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R07 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R08 | E | STOP_ACTIVE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R09 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R10 | E | DIGEST_MISMATCH, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R11 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R12 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R13 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R14 | E | RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R15 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R16 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R17 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R18 | E | POLICY_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.01-R19 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.01-R20 | E | CAPACITY_EXHAUSTED | ADMIT, CLAIM | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-C01 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-C02 | E | FENCE_STALE, STOP_ACTIVE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-C03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-C04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-C05 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-C06 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N01 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N03 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N04 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N05 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N06 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N07 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N08 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N09 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N10 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N11 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N12 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-N13 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N14 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N15 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N16 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N17 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N18 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-N19 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-N20 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N21 | E | STOP_ACTIVE | ADMIT, CLAIM, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N22 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-N23 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-R01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-008.02-R02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R03 | E | EFFECT_UNKNOWN, EXCLUSION_HELD | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R04 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R05 | E | SCOPE_DENIED, FENCE_STALE, PERMIT_REVOKED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R06 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R07 | E | APPROVAL_REQUIRED, DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R08 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R09 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-008.02-R10 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-009.01-C01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C03 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C04 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C05 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C06 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C07 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-C08 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N03 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N04 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N05 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N06 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N07 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N08 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-N09 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-P01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-P02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-P03 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-P04 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-P05 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R03 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R04 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R05 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R06 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R07 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.01-R08 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-C01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-C02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N03 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N04 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N05 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N06 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N07 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N08 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N09 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N10 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N11 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-N12 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-P01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-P02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R01 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R02 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R03 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R04 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R05 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R06 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R07 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-009.02-R08 | D | — | — | — | DIAG — actual API command not inferred | OPEN |
+| FIX-AC-010.01-C01 | E | SCOPE_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-C03 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-C04 | E | SCOPE_DENIED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-C05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N01 | E | AUTH_REQUIRED, SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N02 | E | AUTH_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N03 | E | AUTH_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N04 | E | AUTH_REQUIRED, CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N05 | E | AUTH_REQUIRED, SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N06 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N07 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N08 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N09 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N10 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N11 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N12 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N13 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N14 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-N15 | E | SCOPE_DENIED, POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N16 | E | SCOPE_DENIED, POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N17 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-N18 | E | POLICY_DENIED, APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N19 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N20 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N21 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N22 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N23 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-N24 | E | CLAIM_NOT_FRESH, CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N25 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N26 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N27 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N28 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N29 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-N30 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N31 | E | AUTH_REQUIRED, SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N32 | E | AUTH_REQUIRED, SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N33 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-N34 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N35 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N36 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N37 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N38 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-N39 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.01-R01 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-R02 | E | AUTH_REQUIRED, SCOPE_DENIED, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.01-R03 | E | REVISION_CONFLICT, DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.02-C01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-C02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-C03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-N01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-N02 | E | AUTH_REQUIRED, SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.02-N03 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.02-N04 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-N05 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.02-N06 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-N07 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-010.02-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.02-R02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-010.02-R03 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-C01 | E | APPROVAL_REQUIRED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-C03 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N01 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N02 | E | APPROVAL_REQUIRED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N03 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N04 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N05 | E | SCOPE_DENIED, APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N06 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N07 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N08 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N09 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N10 | E | APPROVAL_REQUIRED, REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N11 | E | AUTH_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N12 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N13 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N14 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N15 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N16 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N17 | E | APPROVAL_REQUIRED, DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N18 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N19 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N20 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N21 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N22 | E | APPROVAL_REQUIRED, CLOCK_UNCERTAIN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N23 | E | POLICY_DENIED, CAPACITY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N24 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-N25 | E | AUTH_REQUIRED, APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-011.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.01-R02 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C01 | E | STOP_ACTIVE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C02 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C03 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C04 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C05 | E | STOP_ACTIVE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C06 | E | STOP_ACTIVE, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-C07 | E | STOP_ACTIVE | ADMIT, CLAIM, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N01 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N02 | E | SCOPE_DENIED, APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N03 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N04 | E | PERMIT_REVOKED, GUARD_REVISION_STALE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N05 | E | SCOPE_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N06 | E | SCOPE_DENIED, APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N07 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N08 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-N09 | E | REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | STOP | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-011.02-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-011.02-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R02 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R03 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R05 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R06 | E | COMMIT_UNKNOWN, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R07 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-011.02-R08 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.01-C01 | E | CAPACITY_EXHAUSTED, REVISION_CONFLICT | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.01-C02 | E | SCOPE_DENIED, POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.01-N01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-012.01-N02 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.01-N03 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-012.01-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-012.01-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-012.01-R01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.01-R02 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | ADMIT, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-C01 | E | COMMIT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-C02 | E | REVISION_CONFLICT, EXCLUSION_HELD | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, RESUME, RECONCILE | INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-C03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N01 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N02 | E | SCOPE_DENIED, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N03 | E | DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N04 | E | DEPENDENCY_UNAVAILABLE | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N05 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N06 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N07 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N08 | E | SCOPE_DENIED, DIGEST_MISMATCH | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N09 | E | POLICY_DENIED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N10 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N11 | E | DIGEST_MISMATCH, EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-N12 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-P01 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-012.02-P02 | E | — | — | — | NA/DIAG — no canonical token inferred | OPEN |
+| FIX-AC-012.02-R01 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-R02 | E | APPROVAL_REQUIRED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-R03 | E | EFFECT_UNKNOWN | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+| FIX-AC-012.02-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN, RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
+
+All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
