@@ -9182,3 +9182,680 @@ Pinned dependent baseline `d14dd90e4e507aa133fd13d5c0e6095d3dfc5c5e` (PR #45 dra
 ### Proposed public reason selection review constraints
 
 Authenticate before scoped disclosure; unauthorized request receives safe authentication/scope disposition without revealing existence, digest, balances, guard keys or another tenant's state. For an authorized original-operation lookup, return correlated local acknowledgement and remote outcome dispositions separately; never overwrite uncertainty with a new admission denial. For new admission/claim, evaluate all applicable hard constraints, stop, authority, guard/fence/time and capacity/exclusion predicates; preserve allowed internal secondary facts and choose public primary only by an independently reviewed command-specific deterministic rule. A rejected conditional mutation is not proof of a completed effect. Preserve denial versus defer, definite abort versus unknown commit, and hard evaluation FAIL versus INCONCLUSIVE/NOT_RUN. No universal total ordering adopted. Unknown code: nonretryable until qualified interpretation, redacted public response, preserve internal correlation. Internal diagnostics are scoped/redacted; no secret or raw confidential evidence in public errors. Next review 635 existing explicit fields and all 23 canonical severity/retry/public-message contracts; adjudicate actual simultaneous-failure combinations and independent oracle observations. All 526 G, 99 D and 31 topology cells remain OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
+
+
+## RQ-04-B — Explicit reason field screening and bounded adjudication
+
+Pinned baseline `a0a1745b067391a02a5b2b939bd2bf3dfa8fb5f9` (PR #46). Exact 635 unique E-mode IDs matched to effective candidate reason rows, with baseline line locators. V16-03 taxonomy blob `d257d9031ee998a23ac37320524cb2d52ae8c2eb`: 23 proposed symbols. This is exhaustive field-level lexical screening, NOT exhaustive source-specific semantic adjudication. Flags overlap; AMBIG 230; SUCCESS 97; UNCERTAIN 128; DIAG 116; SINGLE_REVIEW 173; TIME 10. Candidate tokens are not selected primary or secondary codes. Every row remains OPEN for exact command/predicate, primary/secondary, severity, redaction, retry and independent oracle review. No retry or recovery action authorized by this register. Success/DIAG are documentary labels only. Unknown tokens require interpretation, not a new canonical reason. 
+
+| Existing fixture | Baseline line | Original reason field | Canonical token candidates | Screening flags | Required adjudication | Status |
+|---|---:|---|---|---|---|---|
+| FIX-AC-006.01-C01 | 5198 | REVISION_CONFLICT or EXCLUSION_HELD subject to command | REVISION_CONFLICT, EXCLUSION_HELD | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-C02 | 5199 | NA compatible lookup; COMMIT_UNKNOWN if unresolved | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.01-C03 | 5200 | GUARD_REVISION_STALE or POLICY_DENIED | GUARD_REVISION_STALE, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-C04 | 5201 | POLICY_DENIED or GUARD_REVISION_STALE candidate | POLICY_DENIED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-C05 | 5202 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.01-N01 | 5203 | CLAIM_NOT_FRESH candidate; exact missing-permit mapping open | CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N02 | 5204 | non-API diagnostic; EFFECT_UNKNOWN if applicable | EFFECT_UNKNOWN | DIAG, AMBIG, UNCERTAIN | no public code inferred; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.01-N03 | 5205 | validation diagnostic; public mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-006.01-N04 | 5206 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.01-N05 | 5207 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.01-N06 | 5208 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.01-N07 | 5209 | policy diagnostic; POLICY_DENIED candidate | POLICY_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N08 | 5210 | policy diagnostic; POLICY_DENIED candidate | POLICY_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N09 | 5211 | RETRY_EXHAUSTED | RETRY_EXHAUSTED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.01-N10 | 5212 | APPROVAL_REQUIRED if required; CLAIM_NOT_FRESH at send | APPROVAL_REQUIRED, CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N11 | 5213 | non-API diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-006.01-N12 | 5214 | SCOPE_DENIED candidate | SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N13 | 5215 | SCOPE_DENIED or POLICY_DENIED candidate | SCOPE_DENIED, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N14 | 5216 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.01-N15 | 5217 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.01-N16 | 5218 | NA selection; exclusion diagnostic | — | SUCCESS, DIAG | separate success from denial; no public code inferred | OPEN |
+| FIX-AC-006.01-N17 | 5219 | non-API validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-006.01-N18 | 5220 | EVIDENCE_STALE only if applicable; validation diagnostic otherwise | EVIDENCE_STALE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-N19 | 5221 | validation diagnostic; public mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-006.01-P01 | 5222 | NA on success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-006.01-P02 | 5223 | NA on success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-006.01-R01 | 5224 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.01-R02 | 5225 | CLAIM_NOT_FRESH or EFFECT_UNKNOWN as applicable | CLAIM_NOT_FRESH, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.01-R03 | 5226 | DIGEST_MISMATCH candidate for checked digest; otherwise diagnostic | DIGEST_MISMATCH | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-R04 | 5227 | EFFECT_UNKNOWN or DEPENDENCY_UNAVAILABLE as applicable | EFFECT_UNKNOWN, DEPENDENCY_UNAVAILABLE | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.01-R05 | 5228 | APPROVAL_REQUIRED if mandated | APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.01-R06 | 5229 | COMMIT_UNKNOWN or EFFECT_UNKNOWN on distinct axes | COMMIT_UNKNOWN, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.02-C01 | 5230 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-C02 | 5231 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.02-C03 | 5232 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-C04 | 5233 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.02-C05 | 5234 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-C06 | 5235 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.02-N01 | 5236 | SCOPE_DENIED candidate; network diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N02 | 5237 | SCOPE_DENIED candidate; DB diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N03 | 5238 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N04 | 5239 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N05 | 5240 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N06 | 5241 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N07 | 5242 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N08 | 5243 | SCOPE_DENIED candidate | SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N09 | 5244 | DIGEST_MISMATCH or DEPENDENCY_UNAVAILABLE | DIGEST_MISMATCH, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N10 | 5245 | SCOPE_DENIED or DIGEST_MISMATCH candidate | SCOPE_DENIED, DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N11 | 5246 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N12 | 5247 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N13 | 5248 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N14 | 5249 | non-API diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-006.02-N15 | 5250 | SCOPE_DENIED or POLICY_DENIED | SCOPE_DENIED, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N16 | 5251 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N17 | 5252 | SCOPE_DENIED candidate; network diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N18 | 5253 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N19 | 5254 | SCOPE_DENIED candidate | SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N20 | 5255 | non-API diagnostic; EVIDENCE_STALE if applicable | EVIDENCE_STALE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N21 | 5256 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N22 | 5257 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N23 | 5258 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N24 | 5259 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N25 | 5260 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-N26 | 5261 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N27 | 5262 | SCOPE_DENIED or POLICY_DENIED candidate | SCOPE_DENIED, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N28 | 5263 | SCOPE_DENIED candidate; network diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N29 | 5264 | SCOPE_DENIED or GUARD_REVISION_STALE candidate | SCOPE_DENIED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-006.02-N30 | 5265 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-P01 | 5266 | NA on success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-006.02-P02 | 5267 | NA on success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-006.02-R01 | 5268 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-006.02-R02 | 5269 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.02-R03 | 5270 | DEPENDENCY_UNAVAILABLE; EFFECT_UNKNOWN separately | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-006.02-R04 | 5271 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-007.01-C01 | 5288 | REVISION_CONFLICT if stale; NA compatible lookup | REVISION_CONFLICT | SUCCESS, AMBIG | separate success from denial; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.01-C02 | 5289 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-C03 | 5290 | APPROVAL_REQUIRED or EFFECT_UNKNOWN if prerequisite missing | APPROVAL_REQUIRED, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N01 | 5291 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N02 | 5292 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N03 | 5293 | SCOPE_DENIED candidate; EFFECT_UNKNOWN original | SCOPE_DENIED, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N04 | 5294 | DIGEST_MISMATCH candidate; EFFECT_UNKNOWN original | DIGEST_MISMATCH, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N05 | 5295 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N06 | 5296 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N07 | 5297 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-N08 | 5298 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-007.01-N09 | 5299 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.01-N10 | 5300 | EFFECT_UNKNOWN; DEPENDENCY_UNAVAILABLE if qualification missing | EFFECT_UNKNOWN, DEPENDENCY_UNAVAILABLE | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-P01 | 5301 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.01-P02 | 5302 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.01-R01 | 5303 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-R02 | 5304 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-R03 | 5305 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-R04 | 5306 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-R05 | 5307 | RETRY_EXHAUSTED; EFFECT_UNKNOWN retained | RETRY_EXHAUSTED, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.01-R06 | 5308 | NA if authorized; SCOPE_DENIED otherwise | SCOPE_DENIED | SUCCESS, AMBIG | separate success from denial; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.01-R07 | 5309 | RETRY_EXHAUSTED candidate; CLOCK_UNCERTAIN if time unqualified | RETRY_EXHAUSTED, CLOCK_UNCERTAIN | AMBIG, TIME | isolate failed predicate; select primary and secondary only after command review; distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-007.02-C01 | 5310 | NA dedupe | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.02-C02 | 5311 | non-API gap diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-C03 | 5312 | NA diagnostic sampling | — | SUCCESS, DIAG | separate success from denial; no public code inferred | OPEN |
+| FIX-AC-007.02-C04 | 5313 | DIGEST_MISMATCH candidate | DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-C05 | 5314 | REVISION_CONFLICT if stale; NA compatible duplicate | REVISION_CONFLICT | SUCCESS, AMBIG | separate success from denial; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-C06 | 5315 | NA dedupe | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.02-N01 | 5316 | DIGEST_MISMATCH candidate | DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-N02 | 5317 | non-API gap diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N03 | 5318 | SCOPE_DENIED if attempted action; diagnostic otherwise | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-N04 | 5319 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-007.02-N05 | 5320 | non-API independence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N06 | 5321 | non-API completeness diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N07 | 5322 | non-API semantic diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N08 | 5323 | non-API semantic diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N09 | 5324 | EVIDENCE_STALE candidate; diagnostic otherwise | EVIDENCE_STALE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-N10 | 5325 | non-API evidence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N11 | 5326 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-N12 | 5327 | non-API unknown-code diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N13 | 5328 | COMMIT_UNKNOWN; EFFECT_UNKNOWN separately if applicable | COMMIT_UNKNOWN, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-N14 | 5329 | non-API semantic diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N15 | 5330 | non-API redaction diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N16 | 5331 | non-API validation diagnostic; mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-N17 | 5332 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-N18 | 5333 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-P01 | 5334 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.02-P02 | 5335 | NA documentary diagnostic | — | SUCCESS, DIAG | separate success from denial; no public code inferred | OPEN |
+| FIX-AC-007.02-P03 | 5336 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.02-R01 | 5337 | DEPENDENCY_UNAVAILABLE diagnostic candidate | DEPENDENCY_UNAVAILABLE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-R02 | 5338 | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN according to ack | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-R03 | 5339 | COMMIT_UNKNOWN for caller observation | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-R04 | 5340 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-007.02-R05 | 5341 | non-API trace diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-R06 | 5342 | non-API completeness diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-R07 | 5343 | NA resolved; historical COMMIT_UNKNOWN preserved | COMMIT_UNKNOWN | SUCCESS, UNCERTAIN | separate success from denial; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-R08 | 5344 | NA resolved; historical COMMIT_UNKNOWN preserved | COMMIT_UNKNOWN | SUCCESS, UNCERTAIN | separate success from denial; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-R09 | 5345 | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN as applicable | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-007.02-R10 | 5346 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-R11 | 5347 | non-API retention diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-007.02-R12 | 5348 | DEPENDENCY_UNAVAILABLE diagnostic candidate | DEPENDENCY_UNAVAILABLE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-007.02-R13 | 5349 | non-API metric diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-008.01-C01 | 5364 | CAPACITY_EXHAUSTED or REVISION_CONFLICT | CAPACITY_EXHAUSTED, REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-C02 | 5365 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.01-C03 | 5366 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-C04 | 5367 | GUARD_REVISION_STALE or STOP_ACTIVE candidate | GUARD_REVISION_STALE, STOP_ACTIVE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-C05 | 5368 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-C06 | 5369 | RETRY_EXHAUSTED or REVISION_CONFLICT | RETRY_EXHAUSTED, REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N01 | 5370 | validation diagnostic; POLICY_DENIED if applicable | POLICY_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N02 | 5371 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.01-N03 | 5372 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N04 | 5373 | POLICY_DENIED or GUARD_REVISION_STALE candidate | POLICY_DENIED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N05 | 5374 | STOP_ACTIVE | STOP_ACTIVE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.01-N06 | 5375 | PERMIT_REVOKED or PERMIT_EXPIRED as applicable | PERMIT_REVOKED, PERMIT_EXPIRED | AMBIG, TIME | isolate failed predicate; select primary and secondary only after command review; distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-008.01-N07 | 5376 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-N08 | 5377 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N09 | 5378 | CAPACITY_EXHAUSTED | CAPACITY_EXHAUSTED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.01-N10 | 5379 | validation diagnostic; POLICY_DENIED candidate | POLICY_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N11 | 5380 | SCOPE_DENIED or CLAIM_NOT_FRESH | SCOPE_DENIED, CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-N12 | 5381 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.01-N13 | 5382 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.01-P01 | 5383 | NA eligible success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-008.01-P02 | 5384 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-008.01-R01 | 5385 | COMMIT_UNKNOWN until resolved | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R02 | 5386 | COMMIT_UNKNOWN if ack lost | COMMIT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R03 | 5387 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R04 | 5388 | CLAIM_NOT_FRESH; EFFECT_UNKNOWN if unresolved | CLAIM_NOT_FRESH, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R05 | 5389 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R06 | 5390 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R07 | 5391 | COMMIT_UNKNOWN historical observation | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R08 | 5392 | EFFECT_UNKNOWN; STOP_ACTIVE if containment committed | EFFECT_UNKNOWN, STOP_ACTIVE | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R09 | 5393 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R10 | 5394 | DIGEST_MISMATCH candidate; EFFECT_UNKNOWN retained | DIGEST_MISMATCH, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R11 | 5395 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R12 | 5396 | CAPACITY_EXHAUSTED candidate | CAPACITY_EXHAUSTED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R13 | 5397 | NA success; CAPACITY_EXHAUSTED if unavailable | CAPACITY_EXHAUSTED | SUCCESS, AMBIG | separate success from denial; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R14 | 5398 | RETRY_EXHAUSTED candidate | RETRY_EXHAUSTED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R15 | 5399 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R16 | 5400 | DEPENDENCY_UNAVAILABLE diagnostic | DEPENDENCY_UNAVAILABLE | DIAG | no public code inferred | OPEN |
+| FIX-AC-008.01-R17 | 5401 | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.01-R18 | 5402 | POLICY_DENIED or GUARD_REVISION_STALE | POLICY_DENIED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.01-R19 | 5403 | non-API runbook diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-008.01-R20 | 5404 | CAPACITY_EXHAUSTED for noncritical | CAPACITY_EXHAUSTED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-C01 | 5405 | GUARD_REVISION_STALE or DEPENDENCY_UNAVAILABLE | GUARD_REVISION_STALE, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-C02 | 5406 | FENCE_STALE or STOP_ACTIVE | FENCE_STALE, STOP_ACTIVE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-C03 | 5407 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-C04 | 5408 | NA bound calculation | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-008.02-C05 | 5409 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-C06 | 5410 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N01 | 5411 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N02 | 5412 | non-API evidence conflict; DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N03 | 5413 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N04 | 5414 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N05 | 5415 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N06 | 5416 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N07 | 5417 | EFFECT_UNKNOWN or DEPENDENCY_UNAVAILABLE | EFFECT_UNKNOWN, DEPENDENCY_UNAVAILABLE | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-N08 | 5418 | non-API overflow diagnostic; DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N09 | 5419 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N10 | 5420 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N11 | 5421 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N12 | 5422 | non-API independence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-008.02-N13 | 5423 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N14 | 5424 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N15 | 5425 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N16 | 5426 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-N17 | 5427 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N18 | 5428 | non-API topology diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-008.02-N19 | 5429 | non-API hard invariant failure | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-008.02-N20 | 5430 | GUARD_REVISION_STALE or DEPENDENCY_UNAVAILABLE candidate | GUARD_REVISION_STALE, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N21 | 5431 | STOP_ACTIVE candidate | STOP_ACTIVE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N22 | 5432 | SCOPE_DENIED candidate | SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-N23 | 5433 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-P01 | 5434 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-008.02-P02 | 5435 | NA generation check | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-008.02-R01 | 5436 | NA generation recovery; no automatic rearm | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-008.02-R02 | 5437 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-R03 | 5438 | EXCLUSION_HELD or EFFECT_UNKNOWN candidate | EXCLUSION_HELD, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-R04 | 5439 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-R05 | 5440 | PERMIT_REVOKED or FENCE_STALE or SCOPE_DENIED as applicable | PERMIT_REVOKED, FENCE_STALE, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-R06 | 5441 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-008.02-R07 | 5442 | APPROVAL_REQUIRED or DEPENDENCY_UNAVAILABLE | APPROVAL_REQUIRED, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-R08 | 5443 | EFFECT_UNKNOWN or DEPENDENCY_UNAVAILABLE | EFFECT_UNKNOWN, DEPENDENCY_UNAVAILABLE | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-008.02-R09 | 5444 | GUARD_REVISION_STALE or DEPENDENCY_UNAVAILABLE | GUARD_REVISION_STALE, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-008.02-R10 | 5445 | DEPENDENCY_UNAVAILABLE or EFFECT_UNKNOWN | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-010.01-C01 | 5528 | GUARD_REVISION_STALE or SCOPE_DENIED | GUARD_REVISION_STALE, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-C02 | 5529 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-010.01-C03 | 5530 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-C04 | 5531 | GUARD_REVISION_STALE or SCOPE_DENIED | GUARD_REVISION_STALE, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-C05 | 5532 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-010.01-N01 | 5533 | AUTH_REQUIRED or SCOPE_DENIED depending on failed authentication/binding | AUTH_REQUIRED, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N02 | 5534 | AUTH_REQUIRED | AUTH_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N03 | 5535 | AUTH_REQUIRED | AUTH_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N04 | 5536 | AUTH_REQUIRED; CLOCK_UNCERTAIN if time unqualified | AUTH_REQUIRED, CLOCK_UNCERTAIN | AMBIG, TIME | isolate failed predicate; select primary and secondary only after command review; distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-010.01-N05 | 5537 | AUTH_REQUIRED or SCOPE_DENIED | AUTH_REQUIRED, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N06 | 5538 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N07 | 5539 | SCOPE_DENIED candidate; database diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N08 | 5540 | validation diagnostic; SCOPE_DENIED if unauthorized | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N09 | 5541 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N10 | 5542 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N11 | 5543 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N12 | 5544 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N13 | 5545 | POLICY_DENIED candidate; validation diagnostic | POLICY_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N14 | 5546 | validation diagnostic; API mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.01-N15 | 5547 | SCOPE_DENIED or POLICY_DENIED | SCOPE_DENIED, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N16 | 5548 | SCOPE_DENIED or POLICY_DENIED | SCOPE_DENIED, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N17 | 5549 | validation diagnostic; API mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.01-N18 | 5550 | APPROVAL_REQUIRED or POLICY_DENIED candidate | APPROVAL_REQUIRED, POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N19 | 5551 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N20 | 5552 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N21 | 5553 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N22 | 5554 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N23 | 5555 | validation diagnostic; API mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.01-N24 | 5556 | CLAIM_NOT_FRESH candidate; CLOCK_UNCERTAIN if applicable | CLAIM_NOT_FRESH, CLOCK_UNCERTAIN | AMBIG, TIME | isolate failed predicate; select primary and secondary only after command review; distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-010.01-N25 | 5557 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N26 | 5558 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N27 | 5559 | SCOPE_DENIED candidate; DB diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N28 | 5560 | SCOPE_DENIED candidate; DB diagnostic | SCOPE_DENIED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N29 | 5561 | validation diagnostic; API mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.01-N30 | 5562 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N31 | 5563 | AUTH_REQUIRED or SCOPE_DENIED | AUTH_REQUIRED, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N32 | 5564 | AUTH_REQUIRED or SCOPE_DENIED | AUTH_REQUIRED, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.01-N33 | 5565 | non-API configuration diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.01-N34 | 5566 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N35 | 5567 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N36 | 5568 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N37 | 5569 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N38 | 5570 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-N39 | 5571 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-P01 | 5572 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-010.01-P02 | 5573 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-010.01-R01 | 5574 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.01-R02 | 5575 | AUTH_REQUIRED or SCOPE_DENIED; EFFECT_UNKNOWN if applicable | AUTH_REQUIRED, SCOPE_DENIED, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-010.01-R03 | 5576 | REVISION_CONFLICT or DEPENDENCY_UNAVAILABLE candidate | REVISION_CONFLICT, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.02-C01 | 5577 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-C02 | 5578 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-C03 | 5579 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-N01 | 5580 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-N02 | 5581 | AUTH_REQUIRED or SCOPE_DENIED | AUTH_REQUIRED, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.02-N03 | 5582 | SCOPE_DENIED; UI diagnostic | SCOPE_DENIED | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-N04 | 5583 | non-API route diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-N05 | 5584 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-010.02-N06 | 5585 | non-API storage/redaction diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-N07 | 5586 | non-API rendering diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-P01 | 5587 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-010.02-P02 | 5588 | non-API accessibility diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-010.02-R01 | 5589 | COMMIT_UNKNOWN if ack uncertain | COMMIT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-010.02-R02 | 5590 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-010.02-R03 | 5591 | NA confirmed; COMMIT_UNKNOWN if uncertain | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.01-C01 | 5606 | GUARD_REVISION_STALE or APPROVAL_REQUIRED | GUARD_REVISION_STALE, APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-C02 | 5607 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.01-C03 | 5608 | NA compatible lookup; COMMIT_UNKNOWN if unresolved | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.01-N01 | 5609 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N02 | 5610 | APPROVAL_REQUIRED or GUARD_REVISION_STALE | APPROVAL_REQUIRED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-N03 | 5611 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N04 | 5612 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N05 | 5613 | SCOPE_DENIED or APPROVAL_REQUIRED | SCOPE_DENIED, APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-N06 | 5614 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N07 | 5615 | APPROVAL_REQUIRED; documentary diagnostic | APPROVAL_REQUIRED | DIAG | no public code inferred | OPEN |
+| FIX-AC-011.01-N08 | 5616 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N09 | 5617 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N10 | 5618 | REVISION_CONFLICT or APPROVAL_REQUIRED | REVISION_CONFLICT, APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-N11 | 5619 | AUTH_REQUIRED | AUTH_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N12 | 5620 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N13 | 5621 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N14 | 5622 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N15 | 5623 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N16 | 5624 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N17 | 5625 | APPROVAL_REQUIRED or DIGEST_MISMATCH | APPROVAL_REQUIRED, DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-N18 | 5626 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N19 | 5627 | non-API independence diagnostic; APPROVAL_REQUIRED if applicable | APPROVAL_REQUIRED | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-N20 | 5628 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N21 | 5629 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N22 | 5630 | APPROVAL_REQUIRED; CLOCK_UNCERTAIN if applicable | APPROVAL_REQUIRED, CLOCK_UNCERTAIN | AMBIG, TIME | isolate failed predicate; select primary and secondary only after command review; distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-011.01-N23 | 5631 | POLICY_DENIED or CAPACITY_EXHAUSTED conditional on actual failed predicate | POLICY_DENIED, CAPACITY_EXHAUSTED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-N24 | 5632 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.01-N25 | 5633 | APPROVAL_REQUIRED or AUTH_REQUIRED | APPROVAL_REQUIRED, AUTH_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.01-P01 | 5634 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-011.01-R01 | 5635 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.01-R02 | 5636 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-C01 | 5637 | STOP_ACTIVE or GUARD_REVISION_STALE | STOP_ACTIVE, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.02-C02 | 5638 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-C03 | 5639 | NA compatible lookup; COMMIT_UNKNOWN if unresolved | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-C04 | 5640 | NA confirmed or COMMIT_UNKNOWN | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-C05 | 5641 | STOP_ACTIVE or GUARD_REVISION_STALE | STOP_ACTIVE, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.02-C06 | 5642 | STOP_ACTIVE or GUARD_REVISION_STALE | STOP_ACTIVE, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.02-C07 | 5643 | NA prior admission; STOP_ACTIVE for later claim | STOP_ACTIVE | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-011.02-N01 | 5644 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-N02 | 5645 | SCOPE_DENIED or APPROVAL_REQUIRED | SCOPE_DENIED, APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.02-N03 | 5646 | DEPENDENCY_UNAVAILABLE or EFFECT_UNKNOWN as applicable | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-N04 | 5647 | GUARD_REVISION_STALE or PERMIT_REVOKED as applicable | GUARD_REVISION_STALE, PERMIT_REVOKED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.02-N05 | 5648 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-N06 | 5649 | SCOPE_DENIED or APPROVAL_REQUIRED | SCOPE_DENIED, APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-011.02-N07 | 5650 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-N08 | 5651 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-N09 | 5652 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-P01 | 5653 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-011.02-P02 | 5654 | NA scoped recovery success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-011.02-R01 | 5655 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-R02 | 5656 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-R03 | 5657 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-011.02-R04 | 5658 | DEPENDENCY_UNAVAILABLE or EFFECT_UNKNOWN | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-R05 | 5659 | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN if attempted | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-R06 | 5660 | COMMIT_UNKNOWN; EFFECT_UNKNOWN separately if applicable | COMMIT_UNKNOWN, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-R07 | 5661 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-011.02-R08 | 5662 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-012.01-C01 | 5677 | CAPACITY_EXHAUSTED or REVISION_CONFLICT as applicable | CAPACITY_EXHAUSTED, REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.01-C02 | 5678 | POLICY_DENIED or SCOPE_DENIED | POLICY_DENIED, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.01-N01 | 5679 | non-API architecture diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-012.01-N02 | 5680 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.01-N03 | 5681 | validation diagnostic; API mapping open | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-012.01-P01 | 5682 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-012.01-P02 | 5683 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-012.01-R01 | 5684 | NA compatible lookup; COMMIT_UNKNOWN if unresolved | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.01-R02 | 5685 | EFFECT_UNKNOWN or CLAIM_NOT_FRESH | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-C01 | 5686 | NA compatible duplicate; COMMIT_UNKNOWN if unresolved | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-C02 | 5687 | EXCLUSION_HELD or REVISION_CONFLICT | EXCLUSION_HELD, REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.02-C03 | 5688 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N01 | 5689 | DEPENDENCY_UNAVAILABLE; EFFECT_UNKNOWN if applicable | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N02 | 5690 | SCOPE_DENIED candidate; EFFECT_UNKNOWN original | SCOPE_DENIED, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N03 | 5691 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-012.02-N04 | 5692 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.02-N05 | 5693 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N06 | 5694 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N07 | 5695 | DEPENDENCY_UNAVAILABLE; EFFECT_UNKNOWN if applicable | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N08 | 5696 | SCOPE_DENIED or DIGEST_MISMATCH candidate | SCOPE_DENIED, DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.02-N09 | 5697 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-012.02-N10 | 5698 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N11 | 5699 | DIGEST_MISMATCH candidate; EFFECT_UNKNOWN original | DIGEST_MISMATCH, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-N12 | 5700 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-P01 | 5701 | NA eligibility only | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-012.02-P02 | 5702 | NA scoped query | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-012.02-R01 | 5703 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-R02 | 5704 | NA verified partial; APPROVAL_REQUIRED for unauthorized residual | APPROVAL_REQUIRED | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-012.02-R03 | 5705 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-012.02-R04 | 5706 | DEPENDENCY_UNAVAILABLE or RETRY_EXHAUSTED; EFFECT_UNKNOWN retained | DEPENDENCY_UNAVAILABLE, RETRY_EXHAUSTED, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.01-C03 | 6370 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.01-C04 | 6371 | NA prior claim; GUARD_REVISION_STALE later | GUARD_REVISION_STALE | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-001.01-N15 | 6372 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-001.01-R01 | 6373 | CLOCK_UNCERTAIN | CLOCK_UNCERTAIN | TIME | distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-001.01-R02 | 6374 | CLOCK_UNCERTAIN | CLOCK_UNCERTAIN | TIME | distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-001.01-R03 | 6375 | CLOCK_UNCERTAIN | CLOCK_UNCERTAIN | TIME | distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-001.02-C01 | 6381 | REVISION_CONFLICT or CLAIM_NOT_FRESH | REVISION_CONFLICT, CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-001.02-C02 | 6382 | CLAIM_NOT_FRESH for duplicate | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.02-N01 | 6383 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.02-N02 | 6384 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.02-N07 | 6385 | non-API invariant diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-001.02-N08 | 6386 | CLOCK_UNCERTAIN | CLOCK_UNCERTAIN | TIME | distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-001.02-P01 | 6387 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-001.02-R01 | 6388 | COMMIT_UNKNOWN historical | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R02 | 6389 | COMMIT_UNKNOWN historical | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R03 | 6390 | CLAIM_NOT_FRESH; EFFECT_UNKNOWN if unresolved | CLAIM_NOT_FRESH, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R04 | 6391 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R05 | 6392 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R06 | 6393 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R07 | 6394 | NA eligible retry; conditional denial otherwise | — | SUCCESS, AMBIG | separate success from denial; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-001.02-R08 | 6395 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.02-R09 | 6396 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-001.03-N01 | 6402 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.03-N02 | 6403 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.03-N03 | 6404 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.03-N04 | 6405 | EVIDENCE_STALE or GUARD_REVISION_STALE | EVIDENCE_STALE, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-001.03-N05 | 6406 | RECOMMENDATION_STALE or GUARD_REVISION_STALE | RECOMMENDATION_STALE, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-001.03-N06 | 6407 | APPROVAL_REQUIRED or GUARD_REVISION_STALE | APPROVAL_REQUIRED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-001.03-N07 | 6408 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.03-P01 | 6409 | NA eligibility | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-001.03-R01 | 6410 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.03-R02 | 6411 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-001.03-R03 | 6412 | non-API containment diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-001.03-R04 | 6413 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-001.03-R05 | 6414 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.01-C02 | 6420 | NA rollover; EFFECT_UNKNOWN retained | EFFECT_UNKNOWN | SUCCESS, UNCERTAIN | separate success from denial; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.01-C03 | 6421 | NA duplicate; COMMIT_UNKNOWN if unresolved | COMMIT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.01-N06 | 6422 | non-API key diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-002.01-N07 | 6423 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.01-N08 | 6424 | non-API exactness diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-002.01-P01 | 6425 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-002.01-R01 | 6426 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.01-R02 | 6427 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.02-C01 | 6433 | FENCE_STALE or REVISION_CONFLICT | FENCE_STALE, REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.02-C02 | 6434 | EFFECT_UNKNOWN or REVISION_CONFLICT | EFFECT_UNKNOWN, REVISION_CONFLICT | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.02-C03 | 6435 | NA duplicate | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-002.02-C04 | 6436 | EXCLUSION_HELD | EXCLUSION_HELD | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.02-N01 | 6437 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.02-N02 | 6438 | DIGEST_MISMATCH or SCOPE_DENIED candidate | DIGEST_MISMATCH, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.02-N03 | 6439 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.02-N04 | 6440 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.02-N05 | 6441 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.02-N06 | 6442 | non-API units diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-002.02-N07 | 6443 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-002.02-N08 | 6444 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.02-R02 | 6445 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.02-R03 | 6446 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.02-R05 | 6447 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-C01 | 6453 | RESOURCE_OVERRUN or GUARD_REVISION_STALE | RESOURCE_OVERRUN, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.03-C02 | 6454 | NA prior admission; RESOURCE_OVERRUN later | RESOURCE_OVERRUN | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-002.03-N01 | 6455 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-N02 | 6456 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-N03 | 6457 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-002.03-N05 | 6458 | CAPACITY_EXHAUSTED | CAPACITY_EXHAUSTED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-N07 | 6459 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-N08 | 6460 | CAPACITY_EXHAUSTED or CLAIM_NOT_FRESH | CAPACITY_EXHAUSTED, CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.03-N09 | 6461 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-N10 | 6462 | FENCE_STALE candidate | FENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-002.03-P01 | 6463 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-002.03-R01 | 6464 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-002.03-R02 | 6465 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-002.03-R03 | 6466 | RESOURCE_OVERRUN or EFFECT_UNKNOWN | RESOURCE_OVERRUN, EFFECT_UNKNOWN | AMBIG, UNCERTAIN | isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.01-C01 | 6472 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-C02 | 6473 | REVISION_CONFLICT or FENCE_STALE | REVISION_CONFLICT, FENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.01-C03 | 6474 | FENCE_STALE | FENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-C04 | 6475 | FENCE_STALE | FENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-C05 | 6476 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.01-C06 | 6477 | CAPACITY_EXHAUSTED | CAPACITY_EXHAUSTED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-C07 | 6478 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.01-C08 | 6479 | NA duplicate | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.01-N01 | 6480 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-N04 | 6481 | CLOCK_UNCERTAIN | CLOCK_UNCERTAIN | TIME | distinguish actual expiry from insufficient proof | OPEN |
+| FIX-AC-003.01-N09 | 6482 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.01-N10 | 6483 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.01-N11 | 6484 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-N12 | 6485 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-N13 | 6486 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-N14 | 6487 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.01-N15 | 6488 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-N16 | 6489 | CLAIM_NOT_FRESH candidate | CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.01-N18 | 6490 | DEPENDENCY_UNAVAILABLE or SCOPE_DENIED | DEPENDENCY_UNAVAILABLE, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.01-P01 | 6491 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.01-P02 | 6492 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.01-P03 | 6493 | NA recovery | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.01-R01 | 6494 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.01-R02 | 6495 | NA resolved abort | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.01-R03 | 6496 | FENCE_STALE | FENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-R04 | 6497 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.01-R05 | 6498 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.01-R06 | 6499 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.01-R07 | 6500 | NA resolved | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-C01 | 6506 | FENCE_STALE | FENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-C02 | 6507 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-C03 | 6508 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-C04 | 6509 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-N01 | 6510 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-N02 | 6511 | SCOPE_DENIED or DEPENDENCY_UNAVAILABLE | SCOPE_DENIED, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N03 | 6512 | FENCE_STALE | FENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-N04 | 6513 | FENCE_STALE or SCOPE_DENIED | FENCE_STALE, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N05 | 6514 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-N06 | 6515 | non-API attribution diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.02-N07 | 6516 | EVIDENCE_STALE candidate | EVIDENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N08 | 6517 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-N09 | 6518 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-N10 | 6519 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-N11 | 6520 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N12 | 6521 | APPROVAL_REQUIRED candidate | APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N13 | 6522 | conditional SCOPE_DENIED/CAPACITY_EXHAUSTED | SCOPE_DENIED, CAPACITY_EXHAUSTED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N14 | 6523 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-003.02-N15 | 6524 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-N16 | 6525 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.02-P01 | 6526 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-P03 | 6527 | NA comparison | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-R01 | 6528 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-R02 | 6529 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-R03 | 6530 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-R04 | 6531 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-R05 | 6532 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-R06 | 6533 | NA recovery | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-R07 | 6534 | NA authorized fallback | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-R08 | 6535 | NA disposition | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-R09 | 6536 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-003.02-R10 | 6537 | NA duplicate | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-003.02-R11 | 6538 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-003.02-R12 | 6539 | non-API projection diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.02-R13 | 6540 | non-API deadline diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-003.02-R15 | 6541 | RETRY_EXHAUSTED candidate | RETRY_EXHAUSTED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-C01 | 6547 | NA comparison | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.01-C06 | 6548 | DIGEST_MISMATCH candidate | DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-C07 | 6549 | non-API lifecycle diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N03 | 6550 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N04 | 6551 | non-API provenance diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N05 | 6552 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N06 | 6553 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N07 | 6554 | SCOPE_DENIED or DIGEST_MISMATCH | SCOPE_DENIED, DIGEST_MISMATCH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N08 | 6555 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.01-N09 | 6556 | EVIDENCE_STALE candidate | EVIDENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N10 | 6557 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N11 | 6558 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N12 | 6559 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.01-N13 | 6560 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.01-N14 | 6561 | non-API evidence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N15 | 6562 | non-API evidence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N16 | 6563 | EVIDENCE_STALE candidate | EVIDENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N17 | 6564 | non-API statistics diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N18 | 6565 | non-API aggregation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N19 | 6566 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.01-N20 | 6567 | non-API provenance diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N21 | 6568 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N22 | 6569 | non-API hard failure | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N23 | 6570 | non-API evidence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N24 | 6571 | non-API provenance diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N25 | 6572 | non-API dependence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N26 | 6573 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N27 | 6574 | non-API completeness diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N28 | 6575 | non-API calibration diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N29 | 6576 | EVIDENCE_STALE candidate | EVIDENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N30 | 6577 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N31 | 6578 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-N32 | 6579 | non-API aggregation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N33 | 6580 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-N34 | 6581 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-P01 | 6582 | NA success | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.01-P02 | 6583 | NA comparison | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.01-R01 | 6584 | NA recovery | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.01-R02 | 6585 | EVIDENCE_STALE candidate | EVIDENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.01-R03 | 6586 | NA recovery | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.01-R04 | 6587 | non-API evidence diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.01-R05 | 6588 | SCOPE_DENIED; hard failure if leaked | SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-C01 | 6594 | EVIDENCE_STALE or GUARD_REVISION_STALE | EVIDENCE_STALE, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-C02 | 6595 | NA prior claim; EVIDENCE_STALE later | EVIDENCE_STALE | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.02-C04 | 6596 | RECOMMENDATION_STALE | RECOMMENDATION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-C05 | 6597 | NA prior claim; EFFECT_UNKNOWN if unresolved | EFFECT_UNKNOWN | SUCCESS, AMBIG, UNCERTAIN | separate success from denial; isolate failed predicate; select primary and secondary only after command review; preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-004.02-C06 | 6598 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-C07 | 6599 | NA prior claim | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.02-C08 | 6600 | GUARD_REVISION_STALE; DEPENDENCY_UNAVAILABLE if incomplete | GUARD_REVISION_STALE, DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-N01 | 6601 | EVIDENCE_STALE | EVIDENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N02 | 6602 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-N03 | 6603 | RECOMMENDATION_STALE | RECOMMENDATION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N04 | 6604 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N05 | 6605 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N06 | 6606 | RECOMMENDATION_STALE | RECOMMENDATION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N07 | 6607 | RECOMMENDATION_STALE | RECOMMENDATION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N08 | 6608 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-N09 | 6609 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-N10 | 6610 | EVIDENCE_STALE or SCOPE_DENIED | EVIDENCE_STALE, SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-N11 | 6611 | CLAIM_NOT_FRESH | CLAIM_NOT_FRESH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-P01 | 6612 | NA eligibility | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-004.02-R01 | 6613 | EVIDENCE_STALE | EVIDENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-004.02-R02 | 6614 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-004.02-R03 | 6615 | RECOMMENDATION_STALE candidate | RECOMMENDATION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-004.02-R04 | 6616 | non-API calibration diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-004.02-R05 | 6617 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-C01 | 6623 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-C02 | 6624 | NA comparison | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.01-C04 | 6625 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-C05 | 6626 | NA prior claim | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.01-C06 | 6627 | POLICY_DENIED or GUARD_REVISION_STALE | POLICY_DENIED, GUARD_REVISION_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-C07 | 6628 | NA scheduling comparison | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.01-N01 | 6629 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-N02 | 6630 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-N03 | 6631 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-N04 | 6632 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N05 | 6633 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-N06 | 6634 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N07 | 6635 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N09 | 6636 | POLICY_CONFLICT or validation diagnostic | POLICY_CONFLICT | DIAG, AMBIG | no public code inferred; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N10 | 6637 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N11 | 6638 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N12 | 6639 | validation diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-N13 | 6640 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N14 | 6641 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N15 | 6642 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N16 | 6643 | DIGEST_MISMATCH | DIGEST_MISMATCH | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N17 | 6644 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N18 | 6645 | CAPACITY_EXHAUSTED | CAPACITY_EXHAUSTED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N19 | 6646 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N20 | 6647 | APPROVAL_REQUIRED candidate | APPROVAL_REQUIRED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N21 | 6648 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N22 | 6649 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N23 | 6650 | SCOPE_DENIED | SCOPE_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N24 | 6651 | non-API queue diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-N25 | 6652 | POLICY_CONFLICT candidate | POLICY_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N26 | 6653 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-N27 | 6654 | FENCE_STALE or EVIDENCE_STALE | FENCE_STALE, EVIDENCE_STALE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-N28 | 6655 | POLICY_DENIED | POLICY_DENIED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-P01 | 6656 | NA eligibility | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.01-P02 | 6657 | NA selection | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.01-P03 | 6658 | NA scheduling | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.01-R01 | 6659 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-005.01-R02 | 6660 | DEPENDENCY_UNAVAILABLE candidate | DEPENDENCY_UNAVAILABLE | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-R03 | 6661 | APPROVAL_REQUIRED | APPROVAL_REQUIRED | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-R04 | 6662 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-R05 | 6663 | COMMIT_UNKNOWN | COMMIT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-005.01-R06 | 6664 | non-API deadline diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.01-R07 | 6665 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.01-R08 | 6666 | REVISION_CONFLICT candidate | REVISION_CONFLICT | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.01-R09 | 6667 | validation/deadline diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.02-C03 | 6673 | NA prior acquisition; EXCLUSION_HELD if competing | EXCLUSION_HELD | SUCCESS, AMBIG | separate success from denial; isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.02-C04 | 6674 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.02-C05 | 6675 | FENCE_STALE | FENCE_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.02-C06 | 6676 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-005.02-C07 | 6677 | REVISION_CONFLICT | REVISION_CONFLICT | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.02-N01 | 6678 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.02-N02 | 6679 | SCOPE_DENIED candidate | SCOPE_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.02-N03 | 6680 | GUARD_REVISION_STALE | GUARD_REVISION_STALE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.02-N04 | 6681 | EXCLUSION_HELD or CLAIM_NOT_FRESH | EXCLUSION_HELD, CLAIM_NOT_FRESH | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.02-N05 | 6682 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-005.02-N06 | 6683 | non-API key diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.02-N07 | 6684 | non-API key diagnostic | — | DIAG | no public code inferred | OPEN |
+| FIX-AC-005.02-N09 | 6685 | POLICY_DENIED candidate | POLICY_DENIED | AMBIG | isolate failed predicate; select primary and secondary only after command review | OPEN |
+| FIX-AC-005.02-P01 | 6686 | NA eligibility | — | SUCCESS | separate success from denial | OPEN |
+| FIX-AC-005.02-R01 | 6687 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-005.02-R02 | 6688 | DEPENDENCY_UNAVAILABLE | DEPENDENCY_UNAVAILABLE | SINGLE_REVIEW | verify actual failed predicate and public applicability | OPEN |
+| FIX-AC-005.02-R03 | 6689 | EFFECT_UNKNOWN | EFFECT_UNKNOWN | UNCERTAIN | preserve local commit and remote effect axes; reconcile original; no replay | OPEN |
+| FIX-AC-005.02-R04 | 6690 | NA recovery | — | SUCCESS | separate success from denial | OPEN |
+
+### Bounded semantic corrections
+
+006.01-C02: compatible lookup is not failure; unknown local commit separately. 006.01-C05: preserve prior committed claim despite later cancellation. 006.01-R02: CLAIM_NOT_FRESH prohibits invocation; EFFECT_UNKNOWN retains original exposure independently. 006.01-R06: local commit and remote effect require separate reconciliation. 006.02-C04: credential invalidation does not erase intent. 006.02-R03: dependency loss denies new admission but does not settle prior effect. 007.01-C02: no-effect evidence without delayed-send closure cannot authorize replacement. 007.01-C03: residual intent requires distinct binding, safe settlement and new admission. 007.01-N03/N04: scope or digest attribution denial does not resolve original effect. These are bounded author-side candidate clarifications, not independent acceptance.
+
+### Canonical token inventory
+
+| Code | Explicit fields containing code |
+|---|---:|
+| AUTH_REQUIRED | 11 |
+| SCOPE_DENIED | 95 |
+| POLICY_DENIED | 48 |
+| POLICY_CONFLICT | 8 |
+| APPROVAL_REQUIRED | 36 |
+| EVIDENCE_STALE | 15 |
+| CAPACITY_EXHAUSTED | 12 |
+| FENCE_STALE | 13 |
+| PERMIT_EXPIRED | 1 |
+| PERMIT_REVOKED | 3 |
+| STOP_ACTIVE | 9 |
+| DIGEST_MISMATCH | 23 |
+| REVISION_CONFLICT | 28 |
+| DEPENDENCY_UNAVAILABLE | 72 |
+| COMMIT_UNKNOWN | 45 |
+| EFFECT_UNKNOWN | 86 |
+| RETRY_EXHAUSTED | 7 |
+| EXCLUSION_HELD | 6 |
+| CLAIM_NOT_FRESH | 22 |
+| GUARD_REVISION_STALE | 40 |
+| RECOMMENDATION_STALE | 6 |
+| CLOCK_UNCERTAIN | 9 |
+| RESOURCE_OVERRUN | 3 |
+
+No universal reason precedence adopted. Authenticate before scoped disclosure; keep safe public responses separate from internal supporting evidence. No code alone authorizes retry, release, rearm or invocation. Unknown code nonretryable until understood. Exact per-code severity, public message, retry class, recovery and simultaneous-failure precedence remain OPEN. All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
