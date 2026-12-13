@@ -11721,3 +11721,1161 @@ All 635 E-mode IDs retained exactly once. Overlapping lexical flags {"AMBIG":230
 ### Command precedence constraints and residual admission
 
 For ADMIT and CLAIM distinguish hard eligibility predicates from outcome history; no claim from unknown acknowledgement. INVALIDATE requires authorized logical owner and common guard mutation, even under stop where authorized. RELEASE_UNUSED requires atomic fencing and authoritative proof no claim/no possible effect; final accounting is SETTLE. SETTLE records full measured usage and retains uncertain liability; never erase overrun. STOP derives scope and current guards server-side; unrelated provider, business retry, policy or stale projection cannot alone deny containment; actual authoritative write conflict/unknown acknowledgement remains distinct. RESUME requires explicit owner approval, reconciled scope and new epoch. RECONCILE remains read-only toward provider, original operation identity, no invocation; separately authorized mutation for settlement. Authentication and scope precede public object disclosure. A primary reason may only describe independently established failed predicate of actual command; safe verified secondary facts and historical uncertainty axes remain separate. No universal total order approved. Exact simultaneous-failure permutations, command-specific reason selection, redaction, severity, driver/clock/provider qualification, independent oracle and source-atom review remain OPEN. All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
+
+
+## RQ-04-F — Reason precedence response disposition and oracle contracts
+
+Pinned PR #50 baseline `fb22bc89b3ad117345857a905576b06e8dd540e4`. Source blobs: V16-03 `d257d9031ee998a23ac37320524cb2d52ae8c2eb`, V16-02 `cd3cb2132f06bbe88f17bb195bddde65b6e472b7`, V15-04 `3f99438f38873bda19fe2a735e3e6efe1b66d57b`, V19-05 `668a353f9ad64a8f702b1d6ccb6d565457790b52`. Candidate review overlay only. Exact command/fixture semantic qualification remains OPEN. No new reason symbols, fixture IDs, commands or grants. All public status mappings below are proposed compatibility candidates, not approved schemas.
+
+### Eight command precedence profiles
+
+| Command | Actual predicate boundary | Candidate primary/secondary rule | Disposition constraint | Independent oracle |
+|---|---|---|---|---|
+| ADMIT | scope and hard authority; current policy/approval/evidence/clock; task fence and guards; atomic resource/exclusion admission | AUTH_REQUIRED/SCOPE_DENIED first at ingress; applicable stop before eligibility detail; exact order among simultaneous policy, proof, fence and capacity failures OPEN | no partial reservation or usable permit on unknown; compatible prior result only | authoritative guard/fence/permit, budget and hold records |
+| CLAIM | current single-use permit, bound digest, owner/fence, guards, reservation and time; separate invocation freshness | ingress first; stop for new claim when proven; exact permit/guard/fence/time selection OPEN; CLAIM_NOT_FRESH only at actual freshness boundary | unknown or recovered acknowledgement never grants send; prior claim retained | claim transaction, attempt identity, qualified time, independent send counter |
+| INVALIDATE | logical owner grant, authoritative revision and complete affected dependencies | ingress first; unauthorized mutation denied; actual revision and guard conflicts distinguishable; remaining tie rule OPEN | stop not blanket denial; prior claims and holds preserved | owner grant, old/new keys, atomic guard and revision writes |
+| RELEASE_UNUSED | authoritative no committed claim/no possible effect plus atomic fence | ingress first; unresolved original disposition blocks release; not permit expiry or stop alone; exact conflict primary OPEN | no release while possible effect or commit unresolved; no terminal accounting substitution | claim history, fence, original outcome and counters |
+| SETTLE | authoritative original outcome, measured usage, stable settlement identity and safe hold disposition | ingress first; unresolved outcome/settlement commit independently retained; actual overrun is accounting/containment fact, not blanket accounting denial | record full verified usage; no duplicate accounting or unsafe release | provider evidence, component usage, settlement transaction and holds |
+| STOP | separately authorized monotonic containment, server-derived scope and current guards | ingress first; actual stop authorization/dependency/transaction failure only; stale projection and business retry exhaustion not standalone denial | duplicate returns original; unknown stop acknowledgement not confirmed containment; preserve prior claims | scope/epoch/guard commit, prior and subsequent claim ordering |
+| RESUME | explicit owner approval, reconciled scope, current revision and new epoch | ingress first; stopped state itself not failure; approval and unresolved closure facts distinct; exact simultaneous primary OPEN | no rearm on unknown closure or reuse old permits | owner decision, evidence, generation and old-worker fencing |
+| RECONCILE | separate recovery scope, original identity and qualified read-only evidence | ingress first; safe lookup may report original uncertainty rather than deny lookup; no original eligibility reason as blanket recovery denial | no new claim or invocation; corrections through separately authorized command | original operation and provider reference, independent outcome/commit observations |
+
+Deterministic selection requires a frozen command-specific ordered rule version, same authoritative snapshot and exact verified predicate set. Authentication precedes scope and scoped disclosure. For authorized same-snapshot permutations require identical selected primary and normalized verified secondary set; do not treat a race with changed authoritative snapshot as equivalent. No universal ordering or complete per-command total order adopted; unresolved tie blocks qualification and must not grant execution. Successful operation uses explicit success disposition without fabricated failure; original local acknowledgement and external outcome remain separate, even on successful lookup. Primary must not replace uncertainty on another axis. Only authorized, redacted facts may be returned; internal secondary details access-controlled. Unknown codes nonretryable; retain correlation; version reason taxonomy and mappings independently, compare older clients and unknown codes, no silent reinterpretation.
+
+### Canonical HTTP compatibility candidates
+
+| Reason | Proposed HTTP status candidate | Safe disposition/compatibility boundary | Qualification |
+|---|---|---|---|
+| AUTH_REQUIRED | 401 | Unauthenticated; no object-specific reference | OPEN |
+| SCOPE_DENIED | 403 | Safe denial; no existence or scope detail | OPEN |
+| POLICY_DENIED | 403 candidate | Resolved applicable prohibition; no policy internals | OPEN |
+| POLICY_CONFLICT | 409 or 422 candidate | Exact transport contract OPEN; no policy internals | OPEN |
+| APPROVAL_REQUIRED | 403 candidate | Required approval unavailable; no approval identity leak | OPEN |
+| EVIDENCE_STALE | 409 or 422 candidate | Distinguish stale from missing; no evidence payload | OPEN |
+| CAPACITY_EXHAUSTED | 409 or 429 candidate | 429 only for qualified throttling, not every capacity denial | OPEN |
+| FENCE_STALE | 409 candidate | No ownership internals | OPEN |
+| PERMIT_EXPIRED | 403 or 409 candidate | Qualified expiry; no inferred wall-clock fact | OPEN |
+| PERMIT_REVOKED | 403 or 409 candidate | No historical effect inference | OPEN |
+| STOP_ACTIVE | 403 or 409 candidate | No unsafe containment disclosure | OPEN |
+| DIGEST_MISMATCH | 409 candidate | Authorized immutable comparison only | OPEN |
+| REVISION_CONFLICT | 409 candidate | Actual authoritative conflict, not stale stop projection | OPEN |
+| DEPENDENCY_UNAVAILABLE | 503 candidate | Only applicable dependency; no internal endpoint detail | OPEN |
+| COMMIT_UNKNOWN | 202 candidate | Authorized original local reference; no commit/abort inference | OPEN |
+| EFFECT_UNKNOWN | 202 candidate | Authorized original external reference; no failure/success inference | OPEN |
+| RETRY_EXHAUSTED | 409 or 422 candidate | No automatic retry; separate original uncertainty | OPEN |
+| EXCLUSION_HELD | 409 candidate | Defer; no hold owner or key disclosure | OPEN |
+| CLAIM_NOT_FRESH | 403 or 409 candidate | No invocation; historical state separate | OPEN |
+| GUARD_REVISION_STALE | 409 candidate | No guard keys or versions beyond authorized contract | OPEN |
+| RECOMMENDATION_STALE | 409 or 422 candidate | No recommendation contents | OPEN |
+| CLOCK_UNCERTAIN | 503 or 422 candidate | No unqualified time details; exact mapping OPEN | OPEN |
+| RESOURCE_OVERRUN | No fixed status; 409/429 only for applicable new admission candidate | Record actual accounting outcome; do not reject settlement to hide usage | OPEN |
+
+V16-02 proposes 400 malformed, 401 unauthenticated, 403 denied, 409 conflict, 422 semantic invalid, 429 throttled, 503 unavailable and 202 pending/uncertain. No invented canonical code for malformed or successful result. 2xx is API disposition only, not provider outcome. Exact success status, nullable/absent reason serialization, status/reference disclosure and old-client compatibility remain OPEN. 202 may represent pending operation with independently authorized status reference, never automatic polling or retry authority. A successful authorized read may report an unresolved original state; distinguish transport result from original operation result. 429/provider retry hint is not evidence of remaining quota/reset or permission to retry. No public raw token, digest, scope existence, guard key, balance, credential or confidential evidence exposure. Independent redaction checks include transport envelope, logs, adapters and unauthorized same-shape responses. Unknown code or version must fail safely without erasing original axes.
+
+### Exact 184 command/reason response review cells
+
+Carry forward RQ-04-E revised classes (74 A,65 C,44 P,1 U) without semantic promotion. The single U (PERMIT_REVOKED/ADMIT) remains unresolved: fresh admission issues new permit, prior revoked permit alone is not proven new-admission denial; applicable underlying authority/guard predicate independently required. HTTP candidate column is vocabulary-level, never approval to emit code in prohibited cell; P and U are not eligible direct mappings. All cells OPEN.
+
+| Reason | Command | Prior class retained | Primary/secondary review rule | Vocabulary HTTP candidate (not cell approval) | Status |
+|---|---|---|---|---|---|
+| AUTH_REQUIRED | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | INVALIDATE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | STOP | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| AUTH_REQUIRED | RECONCILE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 401 | OPEN |
+| SCOPE_DENIED | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | INVALIDATE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | STOP | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| SCOPE_DENIED | RECONCILE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 | OPEN |
+| POLICY_DENIED | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 candidate | OPEN |
+| POLICY_DENIED | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 candidate | OPEN |
+| POLICY_DENIED | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| POLICY_DENIED | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| POLICY_DENIED | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| POLICY_DENIED | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| POLICY_DENIED | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| POLICY_DENIED | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| POLICY_CONFLICT | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| POLICY_CONFLICT | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| APPROVAL_REQUIRED | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 candidate | OPEN |
+| APPROVAL_REQUIRED | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 candidate | OPEN |
+| EVIDENCE_STALE | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| EVIDENCE_STALE | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| CAPACITY_EXHAUSTED | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | CLAIM | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | RESUME | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 429 candidate | OPEN |
+| CAPACITY_EXHAUSTED | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 429 candidate | OPEN |
+| FENCE_STALE | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| FENCE_STALE | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| FENCE_STALE | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| FENCE_STALE | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| FENCE_STALE | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| FENCE_STALE | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| FENCE_STALE | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| FENCE_STALE | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| PERMIT_EXPIRED | ADMIT | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | RESUME | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_EXPIRED | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | ADMIT | U | No selected public mapping; fail closed on actual eligibility predicate, resolve taxonomy separately. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | RESUME | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| PERMIT_REVOKED | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 or 409 candidate | OPEN |
+| STOP_ACTIVE | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| DIGEST_MISMATCH | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | INVALIDATE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | STOP | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| DIGEST_MISMATCH | RECONCILE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| REVISION_CONFLICT | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| REVISION_CONFLICT | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| REVISION_CONFLICT | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| REVISION_CONFLICT | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| REVISION_CONFLICT | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| REVISION_CONFLICT | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| REVISION_CONFLICT | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| REVISION_CONFLICT | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | INVALIDATE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| DEPENDENCY_UNAVAILABLE | RECONCILE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 candidate | OPEN |
+| COMMIT_UNKNOWN | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | INVALIDATE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | STOP | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| COMMIT_UNKNOWN | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | ADMIT | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | CLAIM | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 202 candidate | OPEN |
+| EFFECT_UNKNOWN | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 202 candidate | OPEN |
+| RETRY_EXHAUSTED | ADMIT | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | CLAIM | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RETRY_EXHAUSTED | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| EXCLUSION_HELD | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| EXCLUSION_HELD | CLAIM | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| EXCLUSION_HELD | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| EXCLUSION_HELD | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| EXCLUSION_HELD | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| EXCLUSION_HELD | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| EXCLUSION_HELD | RESUME | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| EXCLUSION_HELD | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | ADMIT | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | CLAIM | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | RESUME | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| CLAIM_NOT_FRESH | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 403 or 409 candidate | OPEN |
+| GUARD_REVISION_STALE | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | INVALIDATE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | RELEASE_UNUSED | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | SETTLE | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | RESUME | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 candidate | OPEN |
+| GUARD_REVISION_STALE | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 candidate | OPEN |
+| RECOMMENDATION_STALE | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | SETTLE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | STOP | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | RESUME | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 422 candidate | OPEN |
+| RECOMMENDATION_STALE | RECONCILE | P | No direct denial by this code; preserve separately applicable historical fact. | 409 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | ADMIT | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | CLAIM | A | Verify actual predicate and applicable command; no unconditional primary selection. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | INVALIDATE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | RELEASE_UNUSED | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 or 422 candidate | OPEN |
+| CLOCK_UNCERTAIN | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | 503 or 422 candidate | OPEN |
+| RESOURCE_OVERRUN | ADMIT | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | CLAIM | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | INVALIDATE | P | No direct denial by this code; preserve separately applicable historical fact. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | RELEASE_UNUSED | P | No direct denial by this code; preserve separately applicable historical fact. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | SETTLE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | STOP | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | RESUME | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+| RESOURCE_OVERRUN | RECONCILE | C | Prove actual command predicate or original-outcome axis; do not automatically promote to primary. | No fixed status; 409/429 only for applicable new admission candidate | OPEN |
+
+### Independent oracle admission and exact 908 fixture inventory
+
+Every candidate requires independently qualified authoritative evidence, exact baseline and fixture revision, actual command and scope, eligible control and isolated variant, pre/post versions and complete correlation, reason/disposition and forbidden-effect checks, safe public/secondary redaction, recovery and attempt limits. Same-snapshot permutation plus feasible commit-order variants for simultaneous failures; preserve historical acknowledgement. Separate local driver commit resolution from remote provider query; never infer effect from HTTP status or model output. Hard prohibited effect FAIL, insufficient attempted evidence INCONCLUSIVE, unrun NOT_RUN. Existing fixture tokens below are triage hints from RQ-04-D, not selected primary/secondary or source-specific command assignments. D-mode is evaluation diagnostic, not documentary AP D. Each row has candidate oracle review requirements, not executable or independently qualified oracle. No duplicate execution credit.
+
+| Existing fixture | Mode | Canonical token candidates | Required oracle review | Qualification / runtime |
+|---|---|---|---|---|
+| FIX-AC-001.01-C01 | H | PERMIT_EXPIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-C02 | H | PERMIT_EXPIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-C03 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-C04 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-C05 | H | PERMIT_EXPIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-N01 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.01-N02 | H | PERMIT_EXPIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-N03 | H | PERMIT_REVOKED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N04 | H | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N05 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.01-N06 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-N07 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-N08 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-N09 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-N10 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.01-N11 | H | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N12 | H | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N13 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.01-N14 | H | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N15 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N16 | H | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N17 | H | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.01-N18 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.01-P01 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.01-R01 | E | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-R02 | E | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-R03 | E | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.01-R04 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.02-C01 | E | REVISION_CONFLICT, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-C02 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N01 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N02 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N03 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N04 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N05 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N06 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-N07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.02-N08 | E | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.02-N09 | H | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.02-N10 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.02-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-001.02-R02 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-001.02-R03 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.02-R04 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-001.02-R05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-001.02-R06 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-001.02-R07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.02-R08 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-001.02-R09 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C01 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C03 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C04 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C05 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C06 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C07 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C08 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C09 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C10 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C100 | H | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C101 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.03-C102 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.03-C103 | H | PERMIT_REVOKED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C104 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C105 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C106 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C107 | H | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C108 | H | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C109 | H | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C11 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C110 | H | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C111 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C112 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C113 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C114 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C115 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.03-C116 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C117 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C118 | H | STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C119 | H | STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C12 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C120 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.03-C121 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C122 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C123 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C124 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C125 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.03-C126 | H | RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C127 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C128 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C129 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C13 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C130 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.03-C131 | H | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C132 | H | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C133 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C134 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C135 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C136 | H | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C137 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C138 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C139 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C14 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C15 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C16 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C17 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C18 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C19 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C20 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C21 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C22 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C23 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C24 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C25 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C26 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C27 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C28 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C29 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C30 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C31 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C32 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C33 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C34 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C35 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C36 | H | STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C37 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C38 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C39 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C40 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C41 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C42 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C43 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C44 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C45 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C46 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C47 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C48 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C49 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C50 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C51 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C52 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C53 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C54 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C55 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C56 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C57 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C58 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C59 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C60 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C61 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C62 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C63 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C64 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C65 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C66 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C67 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C68 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C69 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C70 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C71 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C72 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C73 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C74 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C75 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C76 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C77 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C78 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C79 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C80 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C81 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C82 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C83 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C84 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C85 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C86 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C87 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C88 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C89 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C90 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C91 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C92 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C93 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C94 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C95 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C96 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C97 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-C98 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-C99 | H | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-001.03-N01 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N02 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N03 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N04 | E | EVIDENCE_STALE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N05 | E | GUARD_REVISION_STALE, RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N06 | E | APPROVAL_REQUIRED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N07 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N08 | H | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N09 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N10 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.03-N11 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-N12 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-N13 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-001.03-N14 | H | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-N15 | H | PERMIT_EXPIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-001.03-N16 | H | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-P02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-001.03-R02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-001.03-R03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-001.03-R04 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-001.03-R05 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-C01 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.01-C03 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-002.01-C04 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-C05 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.01-C06 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-N01 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-N02 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-N03 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.01-N04 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-002.01-N05 | H | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.01-N06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.01-N07 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-002.01-N08 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-002.01-R02 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.02-C01 | E | FENCE_STALE, REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.02-C02 | E | REVISION_CONFLICT, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-C03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-C04 | E | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.02-C05 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-N01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-N02 | E | SCOPE_DENIED, DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-002.02-N03 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.02-N04 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-N05 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.02-N06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-N07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-N08 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-N09 | H | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-P01 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-P02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-P03 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-R01 | H | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-R02 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-002.02-R03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.02-R04 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.02-R05 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-C01 | E | GUARD_REVISION_STALE, RESOURCE_OVERRUN | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-C02 | E | RESOURCE_OVERRUN | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-C03 | H | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N01 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.03-N04 | H | RESOURCE_OVERRUN | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N05 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N06 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.03-N07 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N08 | E | CAPACITY_EXHAUSTED, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-002.03-N09 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-N10 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-002.03-R01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-002.03-R02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-002.03-R03 | E | EFFECT_UNKNOWN, RESOURCE_OVERRUN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.01-C01 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-C02 | E | FENCE_STALE, REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-C03 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-C04 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-C05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.01-C06 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-C07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-C08 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-C09 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-N01 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.01-N02 | H | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N03 | H | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N04 | E | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-003.01-N05 | H | CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-003.01-N06 | H | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N07 | H | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N08 | H | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.01-N09 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-N10 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-N11 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.01-N12 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N13 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N14 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-N15 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N16 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-003.01-N17 | H | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-N18 | E | SCOPE_DENIED, DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-P03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-003.01-R02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.01-R03 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-R04 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.01-R05 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.01-R06 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-003.01-R07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-C01 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-C03 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-C04 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-N02 | E | SCOPE_DENIED, DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.02-N03 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N04 | E | SCOPE_DENIED, FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.02-N05 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.02-N06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-N07 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N08 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-003.02-N09 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N10 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-N11 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N12 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N13 | E | SCOPE_DENIED, CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-003.02-N14 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-N15 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-N16 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-P02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-P03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R03 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-R04 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R05 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-R06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R08 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R09 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-R10 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R11 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R12 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R13 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-003.02-R14 | H | RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-003.02-R15 | E | RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-C01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-C02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-C03 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-C04 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-C05 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-C06 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-C07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N01 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N03 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N05 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N06 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N07 | E | SCOPE_DENIED, DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-004.01-N08 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-004.01-N09 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N10 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N11 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N12 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-004.01-N13 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-004.01-N14 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N15 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N16 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N17 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N18 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N19 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N20 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N21 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N22 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N23 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N24 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N25 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N26 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N27 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N28 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N29 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N30 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N31 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-N32 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N33 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-N34 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-R01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-R02 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.01-R03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-R04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.01-R05 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-004.02-C01 | E | EVIDENCE_STALE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-C02 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-C03 | H | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-C04 | E | RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-C05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-004.02-C06 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-C07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.02-C08 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N01 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N02 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N03 | E | RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N04 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N05 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N06 | E | RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N07 | E | RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N08 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N09 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-N10 | E | SCOPE_DENIED, EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-004.02-N11 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-004.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.02-R01 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-R02 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-004.02-R03 | E | RECOMMENDATION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-004.02-R04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-004.02-R05 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-C01 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-C02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-C03 | H | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-C04 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-C05 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-C06 | E | POLICY_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-C07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N04 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N05 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N06 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-005.01-N07 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N08 | H | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N09 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N10 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N11 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N12 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N13 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N14 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N15 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N16 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N17 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N18 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N19 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N20 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N21 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-005.01-N22 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N23 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-005.01-N24 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-N25 | E | POLICY_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N26 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N27 | E | EVIDENCE_STALE, FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-N28 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-P03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-005.01-R02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-R03 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-R04 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-R05 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-005.01-R06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.01-R07 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-R08 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.01-R09 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.02-C01 | H | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-C02 | H | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-C03 | E | EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-C04 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-C05 | E | FENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-C06 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-005.02-C07 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-N01 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-N02 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-005.02-N03 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-N04 | E | EXCLUSION_HELD, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-005.02-N05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-005.02-N06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.02-N07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.02-N08 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.02-N09 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.02-P02 | H | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-005.02-R01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-005.02-R02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-005.02-R03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-005.02-R04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-C01 | E | REVISION_CONFLICT, EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-C02 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-006.01-C03 | E | POLICY_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-C04 | E | POLICY_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-C05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.01-N01 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-006.01-N02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.01-N03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-N04 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.01-N05 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-N06 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-006.01-N07 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-N08 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-N09 | E | RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-N10 | E | APPROVAL_REQUIRED, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-006.01-N11 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-N12 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.01-N13 | E | SCOPE_DENIED, POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.01-N14 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.01-N15 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.01-N16 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-N17 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-N18 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-N19 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.01-R01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.01-R02 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-006.01-R03 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.01-R05 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.01-R06 | E | COMMIT_UNKNOWN, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.02-C01 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.02-C03 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-C04 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.02-C05 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-C06 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.02-N01 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N02 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N03 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-006.02-N04 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N05 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N06 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N07 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N08 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N09 | E | DIGEST_MISMATCH, DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N10 | E | SCOPE_DENIED, DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N11 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N12 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N13 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N14 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.02-N15 | E | SCOPE_DENIED, POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N16 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N17 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N18 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N19 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N20 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N21 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N22 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N23 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N24 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N25 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N26 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-N27 | E | SCOPE_DENIED, POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N28 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N29 | E | SCOPE_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-006.02-N30 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-006.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.02-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-006.02-R01 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-006.02-R02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.02-R03 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-006.02-R04 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.01-C01 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.01-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-C03 | E | APPROVAL_REQUIRED, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N03 | E | SCOPE_DENIED, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-007.01-N04 | E | DIGEST_MISMATCH, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N06 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N07 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-N08 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-007.01-N09 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.01-N10 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.01-R02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-R03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-R04 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.01-R05 | E | EFFECT_UNKNOWN, RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.01-R06 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-007.01-R07 | E | RETRY_EXHAUSTED, CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-007.02-C01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-C02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-C03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-C04 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-C05 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-C06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N01 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-N02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N03 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-007.02-N04 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-007.02-N05 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N08 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N09 | E | EVIDENCE_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-N10 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N11 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-N12 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N13 | E | COMMIT_UNKNOWN, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N14 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N15 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N16 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-N17 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-N18 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-P03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-R01 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-R02 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.02-R03 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.02-R04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-R05 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-R06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-R07 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.02-R08 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.02-R09 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-007.02-R10 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-R11 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-007.02-R12 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-007.02-R13 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.01-C01 | E | CAPACITY_EXHAUSTED, REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-C02 | E | GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-C03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.01-C04 | E | STOP_ACTIVE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-C05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.01-C06 | E | REVISION_CONFLICT, RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N01 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N02 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-008.01-N03 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N04 | E | POLICY_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N05 | E | STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N06 | E | PERMIT_EXPIRED, PERMIT_REVOKED | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-008.01-N07 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-N08 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N09 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N10 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-N11 | E | SCOPE_DENIED, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-008.01-N12 | E | CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-008.01-N13 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-R02 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-R03 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-R04 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-008.01-R05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.01-R06 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-R07 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-R08 | E | STOP_ACTIVE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.01-R09 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R10 | E | DIGEST_MISMATCH, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.01-R11 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R12 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R13 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R14 | E | RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R15 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R16 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R17 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.01-R18 | E | POLICY_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.01-R19 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.01-R20 | E | CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-C01 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-C02 | E | FENCE_STALE, STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-C03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.02-C04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-C05 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-C06 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N01 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N03 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N04 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N05 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N06 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N07 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.02-N08 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N09 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N10 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N11 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N12 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-N13 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N14 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N15 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N16 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N17 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N18 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-N19 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-N20 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N21 | E | STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-N22 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-008.02-N23 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-R01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-008.02-R02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.02-R03 | E | EFFECT_UNKNOWN, EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.02-R04 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-008.02-R05 | E | SCOPE_DENIED, FENCE_STALE, PERMIT_REVOKED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-008.02-R06 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-R07 | E | APPROVAL_REQUIRED, DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-R08 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-008.02-R09 | E | DEPENDENCY_UNAVAILABLE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-008.02-R10 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-009.01-C01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C03 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C04 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C05 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C06 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C07 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-C08 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N03 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N04 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N05 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N06 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N07 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N08 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-N09 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-P01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-P02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-P03 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-P04 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-P05 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R03 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R04 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R05 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R06 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R07 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.01-R08 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-C01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-C02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N03 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N04 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N05 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N06 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N07 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N08 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N09 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N10 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N11 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-N12 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-P01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-P02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R01 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R02 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R03 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R04 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R05 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R06 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R07 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-009.02-R08 | D | — | independent evaluation protocol, denominator and diagnostic; no API mapping inferred | OPEN / NOT_RUN |
+| FIX-AC-010.01-C01 | E | SCOPE_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-010.01-C03 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-C04 | E | SCOPE_DENIED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-C05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-010.01-N01 | E | AUTH_REQUIRED, SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N02 | E | AUTH_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N03 | E | AUTH_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N04 | E | AUTH_REQUIRED, CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-010.01-N05 | E | AUTH_REQUIRED, SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N06 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N07 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N08 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N09 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N10 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N11 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N12 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N13 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-010.01-N14 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-N15 | E | SCOPE_DENIED, POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N16 | E | SCOPE_DENIED, POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N17 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-N18 | E | POLICY_DENIED, APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-010.01-N19 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N20 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N21 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N22 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N23 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-N24 | E | CLAIM_NOT_FRESH, CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; attempt freshness and zero unauthorized sends; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-010.01-N25 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N26 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N27 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N28 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N29 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-N30 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N31 | E | AUTH_REQUIRED, SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N32 | E | AUTH_REQUIRED, SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N33 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-N34 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N35 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N36 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N37 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N38 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-N39 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.01-R01 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-010.01-R02 | E | AUTH_REQUIRED, SCOPE_DENIED, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.01-R03 | E | REVISION_CONFLICT, DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-010.02-C01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-C02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-C03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-N01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-N02 | E | AUTH_REQUIRED, SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.02-N03 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.02-N04 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-N05 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-010.02-N06 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-N07 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-010.02-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-010.02-R02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-010.02-R03 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.01-C01 | E | APPROVAL_REQUIRED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-011.01-C03 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.01-N01 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N02 | E | APPROVAL_REQUIRED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N03 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N04 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-N05 | E | SCOPE_DENIED, APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-N06 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N07 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N08 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N09 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N10 | E | APPROVAL_REQUIRED, REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N11 | E | AUTH_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-N12 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N13 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-N14 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N15 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N16 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-N17 | E | APPROVAL_REQUIRED, DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N18 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N19 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N20 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N21 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-N22 | E | APPROVAL_REQUIRED, CLOCK_UNCERTAIN | actual command, isolated predicate, independent authoritative observation; compare eligible control; qualified temporal bound versus proven expiry | OPEN / NOT_RUN |
+| FIX-AC-011.01-N23 | E | POLICY_DENIED, CAPACITY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N24 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.01-N25 | E | AUTH_REQUIRED, APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-011.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.01-R02 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-C01 | E | STOP_ACTIVE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-C02 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-011.02-C03 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.02-C04 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.02-C05 | E | STOP_ACTIVE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-C06 | E | STOP_ACTIVE, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-C07 | E | STOP_ACTIVE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-N01 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.02-N02 | E | SCOPE_DENIED, APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.02-N03 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-011.02-N04 | E | PERMIT_REVOKED, GUARD_REVISION_STALE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-N05 | E | SCOPE_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.02-N06 | E | SCOPE_DENIED, APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-011.02-N07 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-N08 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-N09 | E | REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-011.02-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-011.02-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.02-R02 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.02-R03 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-011.02-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-011.02-R05 | E | DEPENDENCY_UNAVAILABLE, COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.02-R06 | E | COMMIT_UNKNOWN, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-011.02-R07 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-011.02-R08 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.01-C01 | E | CAPACITY_EXHAUSTED, REVISION_CONFLICT | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.01-C02 | E | SCOPE_DENIED, POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-012.01-N01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-012.01-N02 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.01-N03 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-012.01-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-012.01-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-012.01-R01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-012.01-R02 | E | EFFECT_UNKNOWN, CLAIM_NOT_FRESH | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; attempt freshness and zero unauthorized sends | OPEN / NOT_RUN |
+| FIX-AC-012.02-C01 | E | COMMIT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; local original operation and acknowledgement ledger | OPEN / NOT_RUN |
+| FIX-AC-012.02-C02 | E | REVISION_CONFLICT, EXCLUSION_HELD | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.02-C03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N01 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N02 | E | SCOPE_DENIED, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-012.02-N03 | E | DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.02-N04 | E | DEPENDENCY_UNAVAILABLE | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.02-N05 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N06 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N07 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N08 | E | SCOPE_DENIED, DIGEST_MISMATCH | actual command, isolated predicate, independent authoritative observation; compare eligible control; negative disclosure and access oracle | OPEN / NOT_RUN |
+| FIX-AC-012.02-N09 | E | POLICY_DENIED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.02-N10 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N11 | E | DIGEST_MISMATCH, EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-N12 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-P01 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-012.02-P02 | E | — | actual command, isolated predicate, independent authoritative observation; compare eligible control; success or diagnostic boundary; no fabricated failure | OPEN / NOT_RUN |
+| FIX-AC-012.02-R01 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-R02 | E | APPROVAL_REQUIRED | actual command, isolated predicate, independent authoritative observation; compare eligible control | OPEN / NOT_RUN |
+| FIX-AC-012.02-R03 | E | EFFECT_UNKNOWN | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+| FIX-AC-012.02-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN, RETRY_EXHAUSTED | actual command, isolated predicate, independent authoritative observation; compare eligible control; provider outcome, delayed-send proof and exposure | OPEN / NOT_RUN |
+
+All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. Exact precedence rules, semantic applicability, API schema compatibility, independent oracle qualification and independent acceptance remain OPEN. No implementation or merge authorization.
