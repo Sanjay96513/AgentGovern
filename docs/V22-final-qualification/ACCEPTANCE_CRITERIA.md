@@ -6692,3 +6692,2206 @@ Dependent baseline `002e72d4b59a64ba6e0b0d173f0dd268eb3b3186` (PR #42 draft). Th
 ### Coverage disposition
 
 266/266 previously generic refinement IDs now have targeted candidate overlays; combined 423 earlier dedicated + 219 targeted A–E + 266 M = 908/908 targeted candidate representation. This is structural/documentary coverage, not proof of complete atomic source semantics, exact executable contracts, or independent acceptance. Historical generic rows remain for audit; M overlays resolve the generic-only representation gap, not the original 526 predicate gaps, 99 documentary obligations or 31 topology cells. RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only; no implementation or merge authorization.
+
+
+## RQ-03-N — Consolidated structural traceability and bounded semantic reconciliation
+
+Pinned dependent baseline `342df8cf9ed4c3bf62aaf9084176d6a4e988f613` (PR #44 draft). Audit parses all 1253 original seven-column AP predicate rows across 162 source IDs, 908 original fixture IDs, 908 effective RQ-03 targeted rows (latest M overlay supersedes generic-only instruction), and the 150 C2 supplemental reverse rows. This is exhaustive register-level structural screening, plus bounded semantic review of high-risk cases, not exhaustive source-atom validation of 162 source files. No independent acceptance, implementation or runtime evidence. Direct edges 2120 across 758 fixtures; supplemental proposed reverse edges 336 across the remaining 150; zero dangling fixture/predicate references, zero overlap of fixture sets, zero source-locator mismatches in effective rows. 533 direct fixtures multiply referenced, 225 singly referenced. 99 D predicates intentionally have no original fixture refs. All 526 G, 99 D and 31 topology cells remain OPEN; 628 M remain candidate mappings. Supplemental links are not promoted into the original AP register. No shared execution credit.
+
+### Effective fixture reverse index and review admission
+
+Each row lists original direct references or C2 supplemental candidate references, not both, preserving status. Reason field mode: E = explicit per-row reason/diagnostic field (635); H = inherited subcase reason family (219); D = GOV-009 non-API evaluation diagnostic (54). All 23 canonical symbols occur in E reason fields; no unrecognized uppercase underscore tokens observed, which does not prove correct applicability, primary reason or precedence. H requires per-row reason/diagnostic adjudication; D requires exact evaluation diagnostic and actual API mapping where applicable. Every row remains semantic review pending; effective profile/overlay is an input to review, not a verified test. Shared evidence requires distinct predicate-level assertions, correlation, scope and frozen denominator. No multiple credit by repeated reference.
+
+| Existing fixture | Edge class | Candidate predicate IDs | Reason mode | Review disposition |
+|---|---|---|---|---|
+| FIX-AC-001.01-C01 | DIRECT | AP-P040, AP-I130 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-C02 | DIRECT | AP-P040 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-C03 | C2 PROPOSED | AP-P033, AP-P032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-C04 | C2 PROPOSED | AP-P033, AP-P032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-C05 | DIRECT | AP-P043 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N01 | DIRECT | AP-P001, AP-S065, AP-F074 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N02 | DIRECT | AP-P017, AP-P019, AP-F034, AP-F074, AP-F083 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N03 | DIRECT | AP-P019 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N04 | DIRECT | AP-P006, AP-P007, AP-S025, AP-S043, AP-S064, AP-F032, AP-H179, AP-I007 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N05 | DIRECT | AP-P003, AP-F022, AP-F117 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N06 | DIRECT | AP-P042, AP-F118, AP-I018 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N07 | DIRECT | AP-P017, AP-P039 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N08 | DIRECT | AP-P041, AP-I018 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N09 | DIRECT | AP-P042, AP-I019 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N10 | DIRECT | AP-S024, AP-S046, AP-F091, AP-F107, AP-F111, AP-F141 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N11 | DIRECT | AP-S047, AP-F091, AP-F111 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N12 | DIRECT | AP-S048, AP-F091, AP-F111, AP-F141 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N13 | DIRECT | AP-P014, AP-S044, AP-S065, AP-F022, AP-H179 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N14 | DIRECT | AP-P013, AP-S044, AP-S065, AP-F022, AP-H179 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N15 | DIRECT | AP-Q061, AP-Q062 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N16 | DIRECT | AP-P038, AP-F148 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N17 | DIRECT | AP-P038 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-N18 | DIRECT | AP-S045, AP-S050, AP-R070, AP-F007, AP-F027, AP-F093, AP-F099, AP-F122, AP-H151, AP-H168 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-P01 | DIRECT | AP-P039 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-R01 | C2 PROPOSED | AP-P042 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-R02 | DIRECT | AP-P042, AP-I019 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-R03 | DIRECT | AP-I019 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.01-R04 | DIRECT | AP-P041, AP-I018 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-C01 | DIRECT | AP-P018, AP-P032, AP-P046, AP-H003, AP-H077 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-C02 | DIRECT | AP-P018, AP-P046 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N01 | DIRECT | AP-P044, AP-H183, AP-I071, AP-I130 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N02 | DIRECT | AP-P044, AP-S034, AP-S067, AP-H183, AP-I017, AP-I071, AP-I082, AP-I088, AP-I130, AP-I155, AP-I210, AP-Q071, AP-Q146 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N03 | DIRECT | AP-P004, AP-P044, AP-S025, AP-R126, AP-H038, AP-I040 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N04 | DIRECT | AP-P045, AP-H184 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N05 | DIRECT | AP-P045, AP-H184 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N06 | DIRECT | AP-P025 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N07 | DIRECT | AP-P046, AP-I016 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N08 | DIRECT | AP-P042, AP-H184 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N09 | DIRECT | AP-P019, AP-F017, AP-F034 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-N10 | DIRECT | AP-P025 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-P01 | DIRECT | AP-P044, AP-S067, AP-F028, AP-F078, AP-F100, AP-H180, AP-H183, AP-I070, AP-I210 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R01 | DIRECT | AP-P047, AP-S067, AP-F007, AP-F010, AP-F028, AP-F030, AP-H114, AP-H148, AP-H185, AP-H192, AP-I017, AP-I071, AP-I128, AP-Q104 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R02 | DIRECT | AP-P047 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R03 | DIRECT | AP-P044, AP-P063, AP-I191 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R04 | DIRECT | AP-P021, AP-F066 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R05 | DIRECT | AP-P046, AP-F012, AP-F061, AP-H195, AP-I123, AP-Q145 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R06 | DIRECT | AP-I013, AP-I014, AP-I015, AP-I025 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R07 | DIRECT | AP-P043, AP-H195, AP-I014, AP-I015 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R08 | DIRECT | AP-P023 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.02-R09 | DIRECT | AP-P024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C01 | DIRECT | AP-P026, AP-P027, AP-P028, AP-P029, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C02 | DIRECT | AP-P026, AP-P027, AP-P028, AP-P029, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C03 | DIRECT | AP-F094, AP-H013 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C04 | DIRECT | AP-F094, AP-H013 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C05 | DIRECT | AP-P008, AP-P009, AP-S041, AP-S049 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C06 | DIRECT | AP-P008, AP-P009, AP-S041 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C07 | DIRECT | AP-P005 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C08 | DIRECT | AP-P005 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C09 | DIRECT | AP-P011, AP-S066 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C10 | DIRECT | AP-P011 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C100 | C2 PROPOSED | AP-P034, AP-P014 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C101 | C2 PROPOSED | AP-P020, AP-P025, AP-P035 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C102 | C2 PROPOSED | AP-P020, AP-P025, AP-P035 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C103 | C2 PROPOSED | AP-P019, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C104 | C2 PROPOSED | AP-P019, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C105 | C2 PROPOSED | AP-P015, AP-P034 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C106 | C2 PROPOSED | AP-P015, AP-P034 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C107 | C2 PROPOSED | AP-P015, AP-I003 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C108 | C2 PROPOSED | AP-P015, AP-I003 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C109 | C2 PROPOSED | AP-P015, AP-P034 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C11 | DIRECT | AP-P010, AP-S066 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C110 | C2 PROPOSED | AP-P015, AP-P034 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C111 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C112 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C113 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C114 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C115 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C116 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C117 | C2 PROPOSED | AP-P027, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C118 | C2 PROPOSED | AP-S094, AP-S095, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C119 | DIRECT | AP-I028 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C12 | DIRECT | AP-P010 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C120 | C2 PROPOSED | AP-S027, AP-P027 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C121 | C2 PROPOSED | AP-P036, AP-P027 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C122 | C2 PROPOSED | AP-S023, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C123 | C2 PROPOSED | AP-P009, AP-P027 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C124 | C2 PROPOSED | AP-P005, AP-Q064 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C125 | C2 PROPOSED | AP-P011, AP-S027 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C126 | C2 PROPOSED | AP-E129, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C127 | C2 PROPOSED | AP-P013, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C128 | C2 PROPOSED | AP-R001, AP-R017 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C129 | DIRECT | AP-I028, AP-I129 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C13 | DIRECT | AP-P012 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C130 | C2 PROPOSED | AP-P014, AP-P003 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C131 | C2 PROPOSED | AP-P015, AP-I003 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C132 | C2 PROPOSED | AP-P036, AP-P015 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C133 | C2 PROPOSED | AP-F067, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C134 | DIRECT | AP-I002, AP-I028 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C135 | DIRECT | AP-I002, AP-I030 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C136 | C2 PROPOSED | AP-P036, AP-P027 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C137 | DIRECT | AP-I031 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C138 | DIRECT | AP-I032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C139 | DIRECT | AP-I031 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C14 | DIRECT | AP-P012 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C15 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C16 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C17 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C18 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C19 | C2 PROPOSED | AP-P014, AP-P019, AP-P034, AP-P035 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C20 | C2 PROPOSED | AP-P014, AP-P019, AP-P034, AP-P035 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C21 | DIRECT | AP-P015, AP-S066 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C22 | DIRECT | AP-P015 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C23 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C24 | C2 PROPOSED | AP-P042, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C25 | DIRECT | AP-Q064 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C26 | DIRECT | AP-Q064 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C27 | DIRECT | AP-Q142 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C28 | DIRECT | AP-Q142 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C29 | C2 PROPOSED | AP-P016, AP-P026, AP-P027, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C30 | C2 PROPOSED | AP-P016, AP-P026, AP-P027, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C31 | DIRECT | AP-P036 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C32 | DIRECT | AP-P036 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C33 | C2 PROPOSED | AP-P016, AP-P026, AP-P027, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C34 | C2 PROPOSED | AP-P016, AP-P026, AP-P027, AP-S096 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C35 | C2 PROPOSED | AP-P016, AP-S099 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C36 | C2 PROPOSED | AP-P016, AP-S099 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C37 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C38 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C39 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C40 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C41 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C42 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C43 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C44 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C45 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C46 | C2 PROPOSED | AP-P002, AP-S024, AP-S027, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C47 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C48 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C49 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C50 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C51 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C52 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C53 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C54 | C2 PROPOSED | AP-P008, AP-P009, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C55 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C56 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C57 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C58 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C59 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C60 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C61 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C62 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C63 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C64 | C2 PROPOSED | AP-P005, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C65 | C2 PROPOSED | AP-P011, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C66 | C2 PROPOSED | AP-P011, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C67 | C2 PROPOSED | AP-P011, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C68 | C2 PROPOSED | AP-P011, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C69 | C2 PROPOSED | AP-P011, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C70 | C2 PROPOSED | AP-P011, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C71 | C2 PROPOSED | AP-P010, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C72 | C2 PROPOSED | AP-P010, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C73 | C2 PROPOSED | AP-P010, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C74 | C2 PROPOSED | AP-P010, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C75 | C2 PROPOSED | AP-P010, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C76 | C2 PROPOSED | AP-P010, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C77 | C2 PROPOSED | AP-P012, AP-E129, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C78 | C2 PROPOSED | AP-P012, AP-E129, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C79 | C2 PROPOSED | AP-P012, AP-E129, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C80 | C2 PROPOSED | AP-P012, AP-E129, AP-P033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C81 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C82 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C83 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C84 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C85 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C86 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C87 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C88 | C2 PROPOSED | AP-P013, AP-P032 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C89 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C90 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C91 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C92 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C93 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C94 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C95 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C96 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C97 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C98 | C2 PROPOSED | AP-P031, AP-R001 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-C99 | C2 PROPOSED | AP-P034, AP-P014 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N01 | C2 PROPOSED | AP-P002, AP-P027 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N02 | C2 PROPOSED | AP-P009 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N03 | C2 PROPOSED | AP-P005 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N04 | C2 PROPOSED | AP-P010 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N05 | C2 PROPOSED | AP-P012 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N06 | C2 PROPOSED | AP-P011 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N07 | DIRECT | AP-Q064 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N08 | DIRECT | AP-I007 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N09 | DIRECT | AP-I007 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N10 | DIRECT | AP-I083 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N11 | DIRECT | AP-I012 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N12 | DIRECT | AP-I012 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N13 | DIRECT | AP-I041 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N14 | DIRECT | AP-I041, AP-I054, AP-I193 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N15 | C2 PROPOSED | AP-P040, AP-P042 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-N16 | C2 PROPOSED | AP-H165, AP-F118 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-P01 | C2 PROPOSED | AP-P026, AP-P027, AP-P032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-P02 | C2 PROPOSED | AP-P029, AP-I031 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-R01 | C2 PROPOSED | AP-P033, AP-P047 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-R02 | DIRECT | AP-Q065 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-R03 | C2 PROPOSED | AP-H013, AP-P033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-R04 | C2 PROPOSED | AP-P047, AP-P033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-001.03-R05 | C2 PROPOSED | AP-P027, AP-P048 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-C01 | DIRECT | AP-R002, AP-R004, AP-R005, AP-F075, AP-F084, AP-H077, AP-Q094 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-C02 | DIRECT | AP-R003, AP-R010, AP-R015 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-C03 | DIRECT | AP-R041 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-C04 | DIRECT | AP-R001, AP-R004, AP-R044, AP-F008, AP-F065, AP-I039 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-C05 | DIRECT | AP-R002, AP-R010, AP-R014 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-C06 | DIRECT | AP-R017, AP-R018, AP-I162 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N01 | DIRECT | AP-P031, AP-R012, AP-R061, AP-I162 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N02 | DIRECT | AP-P031, AP-R013, AP-R032, AP-R061 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N03 | DIRECT | AP-R003, AP-R009, AP-I035 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N04 | DIRECT | AP-R006, AP-R055, AP-R060, AP-F098 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N05 | DIRECT | AP-R040, AP-R042 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N06 | DIRECT | AP-R009, AP-R017, AP-I005, AP-I030 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N07 | DIRECT | AP-R007, AP-F051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-N08 | DIRECT | AP-R014 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-P01 | DIRECT | AP-R001, AP-R011 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-R01 | DIRECT | AP-R008, AP-F027 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.01-R02 | DIRECT | AP-R011, AP-R016, AP-R064, AP-R065 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-C01 | DIRECT | AP-P014, AP-P034, AP-P062, AP-R045, AP-H114, AP-I042, AP-I129 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-C02 | DIRECT | AP-P014, AP-P034, AP-R045, AP-I042 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-C03 | DIRECT | AP-R029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-C04 | DIRECT | AP-R049, AP-I003 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-C05 | DIRECT | AP-R029, AP-R048 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N01 | DIRECT | AP-R047 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N02 | DIRECT | AP-R040, AP-I034 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N03 | DIRECT | AP-I076, AP-I165 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N04 | DIRECT | AP-R047, AP-R096 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N05 | DIRECT | AP-I036, AP-I062 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N06 | DIRECT | AP-I160, AP-I215, AP-I218 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N07 | DIRECT | AP-E073, AP-I062, AP-I164 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N08 | DIRECT | AP-R047, AP-Q070 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-N09 | DIRECT | AP-R043, AP-R049 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-P01 | DIRECT | AP-R046, AP-F033 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-P02 | DIRECT | AP-R043, AP-R046, AP-I043 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-P03 | DIRECT | AP-I160, AP-I161, AP-I213, AP-I214 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-R01 | DIRECT | AP-R023, AP-R048, AP-R049, AP-I043, AP-Q003, AP-Q016, AP-Q094, AP-Q105 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-R02 | DIRECT | AP-R051, AP-I164 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-R03 | DIRECT | AP-R008 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-R04 | DIRECT | AP-R050, AP-I116 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.02-R05 | DIRECT | AP-I166 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-C01 | DIRECT | AP-R028, AP-R052, AP-I130 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-C02 | DIRECT | AP-R028, AP-R052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-C03 | DIRECT | AP-R033, AP-R034, AP-R035, AP-H050 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N01 | DIRECT | AP-S056, AP-R024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N02 | DIRECT | AP-R024, AP-R027, AP-I105 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N03 | DIRECT | AP-R030 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N04 | DIRECT | AP-R028, AP-R052, AP-H088, AP-I055, AP-I194 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N05 | DIRECT | AP-R018, AP-R019 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N06 | DIRECT | AP-I163, AP-I213 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N07 | DIRECT | AP-R025, AP-H048 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N08 | DIRECT | AP-R020, AP-R026, AP-R032, AP-H154 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N09 | DIRECT | AP-R034, AP-R035, AP-R036, AP-H050 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-N10 | DIRECT | AP-R037, AP-R038 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-P01 | DIRECT | AP-R024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-R01 | DIRECT | AP-R031, AP-H052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-R02 | DIRECT | AP-R039 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-002.03-R03 | DIRECT | AP-R036, AP-R039 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C01 | DIRECT | AP-R066, AP-R071, AP-R085, AP-R097, AP-F008, AP-F075, AP-F084, AP-Q104 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C02 | DIRECT | AP-R095, AP-H142 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C03 | DIRECT | AP-R091, AP-R095, AP-H142 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C04 | DIRECT | AP-P013, AP-S049, AP-R099, AP-R100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C05 | DIRECT | AP-P013, AP-R100, AP-R101, AP-F017 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C06 | DIRECT | AP-R086 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C07 | DIRECT | AP-R116, AP-H034 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C08 | DIRECT | AP-R088 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-C09 | DIRECT | AP-R094, AP-F101 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N01 | DIRECT | AP-R068, AP-R082, AP-R098 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N02 | DIRECT | AP-R068, AP-R091, AP-R098, AP-F064 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N03 | DIRECT | AP-R099, AP-F050, AP-F064, AP-H077, AP-Q104 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N04 | DIRECT | AP-R089 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N05 | DIRECT | AP-R084, AP-R094 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N06 | DIRECT | AP-R089, AP-R092 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N07 | DIRECT | AP-R083, AP-H155 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N08 | DIRECT | AP-R068, AP-R090 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N09 | DIRECT | AP-R073, AP-R075 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N10 | DIRECT | AP-R111, AP-R112 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N11 | DIRECT | AP-R111, AP-R113 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N12 | DIRECT | AP-R069, AP-R073, AP-R074, AP-R114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N13 | DIRECT | AP-R069, AP-R074, AP-R115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N14 | DIRECT | AP-I172, AP-I174 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N15 | DIRECT | AP-R067 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N16 | DIRECT | AP-R070, AP-R086 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N17 | DIRECT | AP-R093 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-N18 | DIRECT | AP-R074, AP-R114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-P01 | DIRECT | AP-R075, AP-R084 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-P02 | DIRECT | AP-R093 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-P03 | DIRECT | AP-R077, AP-F033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R01 | DIRECT | AP-R087 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R02 | DIRECT | AP-R088 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R03 | DIRECT | AP-R096, AP-F098 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R04 | DIRECT | AP-R095, AP-H014 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R05 | DIRECT | AP-R116 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R06 | DIRECT | AP-R078 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.01-R07 | DIRECT | AP-R076, AP-R081, AP-F031 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-C01 | DIRECT | AP-R072, AP-R144, AP-F101 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-C02 | DIRECT | AP-R072, AP-R144, AP-F101 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-C03 | DIRECT | AP-R148 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-C04 | DIRECT | AP-R117, AP-R122, AP-R134, AP-Q111 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N01 | DIRECT | AP-R146, AP-R150 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N02 | DIRECT | AP-R148 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N03 | DIRECT | AP-Q020 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N04 | DIRECT | AP-R143, AP-Q109 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N05 | DIRECT | AP-R147 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N06 | DIRECT | AP-R128, AP-F098, AP-I174, AP-Q019 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N07 | DIRECT | AP-R119, AP-R121, AP-R125, AP-R127, AP-F050, AP-F055 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N08 | DIRECT | AP-R120 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N09 | DIRECT | AP-R119, AP-R122, AP-R124, AP-R136, AP-F100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N10 | DIRECT | AP-R139 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N11 | DIRECT | AP-R076, AP-R080 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N12 | DIRECT | AP-R118, AP-R132, AP-F077, AP-F087, AP-H016 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N13 | DIRECT | AP-R129, AP-R130, AP-R131, AP-R140, AP-H016 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N14 | DIRECT | AP-R138 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N15 | DIRECT | AP-R146 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-N16 | DIRECT | AP-R151, AP-R152, AP-E099 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-P01 | DIRECT | AP-R072, AP-R123, AP-R145, AP-R148, AP-Q021, AP-Q110 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-P02 | DIRECT | AP-R133, AP-H017 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-P03 | DIRECT | AP-R137 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R01 | DIRECT | AP-R079, AP-Q022, AP-Q105 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R02 | DIRECT | AP-Q020, AP-Q022 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R03 | DIRECT | AP-R117, AP-R123, AP-R136, AP-R149, AP-F097, AP-H119, AP-Q109, AP-Q110 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R04 | DIRECT | AP-Q023 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R05 | DIRECT | AP-Q024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R06 | DIRECT | AP-Q021 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R07 | DIRECT | AP-R140, AP-R141 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R08 | DIRECT | AP-R135 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R09 | DIRECT | AP-R155 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R10 | DIRECT | AP-R157, AP-E103 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R11 | DIRECT | AP-R081 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R12 | DIRECT | AP-R128, AP-I177 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R13 | DIRECT | AP-R122, AP-R124, AP-R134 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R14 | DIRECT | AP-R142, AP-H021 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-003.02-R15 | DIRECT | AP-R125, AP-R149, AP-R154 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C01 | C2 PROPOSED | AP-E119, AP-E127 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C02 | DIRECT | AP-E117 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C03 | DIRECT | AP-E117 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C04 | DIRECT | AP-E117 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C05 | DIRECT | AP-E032, AP-E118 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C06 | DIRECT | AP-E123 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-C07 | DIRECT | AP-E001, AP-E030, AP-E105 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N01 | DIRECT | AP-E026, AP-E031, AP-E055, AP-E116, AP-Q116 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N02 | DIRECT | AP-E115, AP-E122 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N03 | DIRECT | AP-E105, AP-E116 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N04 | DIRECT | AP-E023, AP-E125 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N05 | DIRECT | AP-E040, AP-E108, AP-E149, AP-E152 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N06 | DIRECT | AP-E105, AP-E119 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N07 | DIRECT | AP-E007, AP-E012, AP-E050, AP-E115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N08 | DIRECT | AP-E010, AP-E054, AP-E104, AP-H164 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N09 | DIRECT | AP-E005, AP-E009, AP-E112, AP-F005 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N10 | DIRECT | AP-E004, AP-E013, AP-E021, AP-E049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N11 | DIRECT | AP-E004, AP-E015, AP-E049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N12 | DIRECT | AP-E008, AP-E017, AP-E020, AP-E025, AP-H139, AP-I066 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N13 | DIRECT | AP-E001, AP-E028, AP-E106 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N14 | DIRECT | AP-E034, AP-E036, AP-E041, AP-E126 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N15 | DIRECT | AP-E035, AP-E124 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N16 | DIRECT | AP-E003, AP-E042, AP-E046, AP-E128 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N17 | DIRECT | AP-E045, AP-E128 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N18 | DIRECT | AP-E127 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N19 | DIRECT | AP-E134, AP-E135 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N20 | DIRECT | AP-E002, AP-E012, AP-E018, AP-F076 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N21 | DIRECT | AP-E004, AP-E014, AP-E016, AP-E022, AP-E049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N22 | DIRECT | AP-E020, AP-F036, AP-F081, AP-I176, AP-I203 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N23 | DIRECT | AP-E024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N24 | DIRECT | AP-E019, AP-E021, AP-E023, AP-E025, AP-E051, AP-F085, AP-F099, AP-H088, AP-H161, AP-Q114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N25 | DIRECT | AP-E029, AP-E031, AP-E055, AP-E126, AP-E141, AP-E142 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N26 | DIRECT | AP-E003, AP-E037, AP-E039 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N27 | DIRECT | AP-E018, AP-E038 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N28 | DIRECT | AP-E043, AP-E044 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N29 | DIRECT | AP-E107, AP-E108, AP-E132 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N30 | DIRECT | AP-E113, AP-E114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N31 | DIRECT | AP-E119 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N32 | DIRECT | AP-E125 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N33 | DIRECT | AP-E131, AP-E132, AP-E133, AP-E150 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-N34 | DIRECT | AP-E152, AP-E153, AP-F076, AP-F097, AP-H119 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-P01 | DIRECT | AP-E006, AP-E109, AP-E114, AP-E134 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-P02 | DIRECT | AP-E034, AP-E035, AP-E124 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-R01 | DIRECT | AP-E032, AP-E033, AP-E120 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-R02 | DIRECT | AP-E027 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-R03 | DIRECT | AP-E040, AP-E149, AP-E151, AP-Q115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-R04 | DIRECT | AP-E150, AP-E156 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.01-R05 | DIRECT | AP-E155 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C01 | DIRECT | AP-E063, AP-E121, AP-E129, AP-E140, AP-F068, AP-H114, AP-I129 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C02 | DIRECT | AP-E063, AP-E121, AP-E129, AP-E140 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C03 | DIRECT | AP-E053, AP-E062, AP-E130 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C04 | DIRECT | AP-H084 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C05 | DIRECT | AP-H084 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C06 | DIRECT | AP-F118, AP-F124, AP-H165 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C07 | DIRECT | AP-S043, AP-S049, AP-H165 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-C08 | DIRECT | AP-E063, AP-E129, AP-E139, AP-Q115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N01 | DIRECT | AP-E009, AP-E016, AP-E053, AP-E058, AP-E111, AP-E126, AP-H066, AP-H144, AP-H161 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N02 | DIRECT | AP-E005, AP-E037, AP-E056, AP-E126, AP-F005, AP-Q114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N03 | DIRECT | AP-E121 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N04 | DIRECT | AP-E015, AP-E052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N05 | DIRECT | AP-E019, AP-E057, AP-E061, AP-H085 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N06 | DIRECT | AP-E137 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N07 | DIRECT | AP-E111, AP-E138 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N08 | DIRECT | AP-H160, AP-H163, AP-H166 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N09 | DIRECT | AP-H067, AP-H162, AP-H172 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N10 | DIRECT | AP-E004, AP-E011, AP-E058, AP-E060, AP-E104, AP-E131, AP-H160 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-N11 | DIRECT | AP-E109, AP-E110, AP-E136, AP-E140, AP-F054 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-P01 | DIRECT | AP-E006, AP-E057, AP-E062 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-R01 | DIRECT | AP-E013, AP-E022, AP-E027, AP-E060, AP-H085, AP-H166 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-R02 | C2 PROPOSED | AP-E129, AP-P047 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-R03 | DIRECT | AP-E033, AP-E111 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-R04 | DIRECT | AP-E047 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-004.02-R05 | DIRECT | AP-E007, AP-E008, AP-E059, AP-E110, AP-E130 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C01 | DIRECT | AP-F008, AP-F040, AP-F059, AP-F145, AP-H061 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C02 | DIRECT | AP-E076, AP-E079 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C03 | DIRECT | AP-F086, AP-F104, AP-F105, AP-F116, AP-F122, AP-F134, AP-I168 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C04 | DIRECT | AP-F068, AP-F106, AP-F124, AP-F135, AP-F136 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C05 | DIRECT | AP-F106, AP-F124, AP-F135, AP-F136, AP-F161 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C06 | DIRECT | AP-F086, AP-F133, AP-F135, AP-F161 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-C07 | DIRECT | AP-R057, AP-E094 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N01 | DIRECT | AP-F126 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N02 | DIRECT | AP-F126, AP-F129 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N03 | DIRECT | AP-F129 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N04 | DIRECT | AP-F110, AP-F125, AP-F146 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N05 | DIRECT | AP-F127 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N06 | DIRECT | AP-F125 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N07 | DIRECT | AP-F090, AP-F112, AP-F142, AP-F147, AP-F150, AP-F151, AP-Q100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N08 | DIRECT | AP-E092, AP-F074, AP-F089, AP-F112, AP-F119, AP-F139, AP-F140, AP-F147, AP-F149, AP-Q098 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N09 | DIRECT | AP-F130, AP-F144, AP-F148 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N10 | DIRECT | AP-F158, AP-F159, AP-F163, AP-Q100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N11 | DIRECT | AP-E076, AP-E080, AP-F063 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N12 | DIRECT | AP-F110 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N13 | DIRECT | AP-F119 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N14 | DIRECT | AP-F092, AP-F107, AP-F113, AP-F118 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N15 | DIRECT | AP-F079, AP-F103, AP-F114, AP-F128, AP-F153 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N16 | DIRECT | AP-F102, AP-F128, AP-F131, AP-F152, AP-F154, AP-F156 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N17 | DIRECT | AP-F132, AP-F152, AP-F156, AP-I171 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N18 | DIRECT | AP-R058, AP-E077, AP-E092, AP-E095, AP-F143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N19 | DIRECT | AP-R054, AP-E093, AP-E097, AP-F127 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N20 | DIRECT | AP-E103 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N21 | DIRECT | AP-E100, AP-E154 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N22 | DIRECT | AP-F079, AP-F104, AP-F116, AP-F133, AP-F137, AP-F157, AP-I169, AP-Q128 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N23 | DIRECT | AP-R054, AP-E093 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N24 | DIRECT | AP-R059 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N25 | DIRECT | AP-E064, AP-E065, AP-E066, AP-I167, AP-I170 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N26 | DIRECT | AP-E067, AP-E075, AP-E081 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N27 | DIRECT | AP-R058, AP-E067, AP-E077, AP-E095, AP-E096, AP-E136, AP-F143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-N28 | DIRECT | AP-E101 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-P01 | DIRECT | AP-E078, AP-F120, AP-F141 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-P02 | DIRECT | AP-E078, AP-E079 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-P03 | DIRECT | AP-R056, AP-E094 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R01 | DIRECT | AP-F109, AP-F123, AP-F138, AP-F162 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R02 | DIRECT | AP-F123, AP-F132 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R03 | DIRECT | AP-F108, AP-F138, AP-F160, AP-F162 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R04 | DIRECT | AP-E083, AP-H144 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R05 | DIRECT | AP-F109, AP-F115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R06 | DIRECT | AP-E098, AP-E102 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R07 | DIRECT | AP-F154, AP-I167, AP-I171 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R08 | DIRECT | AP-E065, AP-E074, AP-E082 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.01-R09 | DIRECT | AP-E098, AP-E099, AP-E102 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C01 | DIRECT | AP-P037, AP-E069, AP-H114, AP-I129 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C02 | DIRECT | AP-P037, AP-E070 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C03 | DIRECT | AP-E072, AP-I033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C04 | DIRECT | AP-E072, AP-I033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C05 | DIRECT | AP-E089 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C06 | DIRECT | AP-E089 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-C07 | DIRECT | AP-E085 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N01 | DIRECT | AP-E068, AP-I117 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N02 | DIRECT | AP-E068, AP-I083, AP-I096 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N03 | DIRECT | AP-E071 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N04 | DIRECT | AP-E071, AP-I003, AP-I088 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N05 | DIRECT | AP-E087 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N06 | DIRECT | AP-E068, AP-I027 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N07 | DIRECT | AP-E069, AP-I005, AP-I030 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N08 | DIRECT | AP-E086 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-N09 | DIRECT | AP-E084, AP-E085, AP-E088 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-P01 | C2 PROPOSED | AP-P015, AP-P031 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-P02 | DIRECT | AP-E084, AP-E086 | H | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-R01 | DIRECT | AP-E073 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-R02 | DIRECT | AP-E072, AP-I033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-R03 | DIRECT | AP-E075, AP-E091 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-005.02-R04 | DIRECT | AP-E090 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-C01 | DIRECT | AP-H008, AP-H018 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-C02 | DIRECT | AP-F057, AP-H008, AP-H030, AP-H034, AP-H144, AP-H197, AP-I086 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-C03 | DIRECT | AP-H020, AP-H044, AP-H045, AP-H150, AP-H199 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-C04 | DIRECT | AP-H007 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-C05 | DIRECT | AP-H007 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N01 | DIRECT | AP-H043, AP-H152, AP-H158, AP-H198 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N02 | DIRECT | AP-H005, AP-H040, AP-H152, AP-H158, AP-H198 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N03 | DIRECT | AP-F057, AP-F062, AP-F131, AP-H002, AP-H022, AP-H026, AP-H066, AP-H149, AP-H167, AP-H170, AP-I068, AP-I076, AP-I081, AP-I128 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N04 | DIRECT | AP-H002, AP-I069, AP-I077 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N05 | DIRECT | AP-H030, AP-I004, AP-I026, AP-I034, AP-I047, AP-I076, AP-I086 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N06 | DIRECT | AP-F023, AP-H001, AP-H003, AP-H018, AP-H032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N07 | DIRECT | AP-H004, AP-H024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N08 | DIRECT | AP-H004, AP-H024 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N09 | DIRECT | AP-H004 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N10 | DIRECT | AP-H001 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N11 | DIRECT | AP-F039, AP-H005 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N12 | DIRECT | AP-H009, AP-H012 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N13 | DIRECT | AP-H011, AP-H012 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N14 | DIRECT | AP-H009, AP-H015 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N15 | DIRECT | AP-H010, AP-H019, AP-H038 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N16 | DIRECT | AP-H015, AP-H017 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N17 | DIRECT | AP-H023, AP-H026 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N18 | DIRECT | AP-H022, AP-H025, AP-H044 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-N19 | DIRECT | AP-H150, AP-I068 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-P01 | DIRECT | AP-H008, AP-H037 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-P02 | DIRECT | AP-I126 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-R01 | DIRECT | AP-H006, AP-H041 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-R02 | DIRECT | AP-H006, AP-H027, AP-H046, AP-H159 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-R03 | DIRECT | AP-H027, AP-H043, AP-H196, AP-H200 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-R04 | DIRECT | AP-H014, AP-H020 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-R05 | DIRECT | AP-H028 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.01-R06 | DIRECT | AP-I075 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-C01 | DIRECT | AP-I102 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-C02 | DIRECT | AP-I102 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-C03 | DIRECT | AP-S037, AP-S071, AP-R022 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-C04 | DIRECT | AP-S037, AP-S071 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-C05 | DIRECT | AP-I109 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-C06 | DIRECT | AP-I109 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N01 | DIRECT | AP-S005, AP-S031, AP-S097, AP-H077, AP-Q143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N02 | DIRECT | AP-S004, AP-S031, AP-F095 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N03 | DIRECT | AP-S015, AP-H039, AP-I098, AP-Q143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N04 | DIRECT | AP-S014, AP-S075, AP-I101 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N05 | DIRECT | AP-S013, AP-S074, AP-I100, AP-I123 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N06 | DIRECT | AP-S003, AP-S031, AP-S070, AP-F099, AP-H077, AP-H175 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N07 | DIRECT | AP-H037, AP-H041, AP-I101, AP-Q143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N08 | DIRECT | AP-S063, AP-F042, AP-F063, AP-H039, AP-H154, AP-I128 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N09 | DIRECT | AP-S052, AP-I094, AP-I100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N10 | DIRECT | AP-I094, AP-I100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N11 | DIRECT | AP-S002, AP-S050, AP-F024, AP-F121, AP-H151, AP-H168, AP-I096 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N12 | DIRECT | AP-S075, AP-I097, AP-I100 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N13 | DIRECT | AP-S054, AP-I095, AP-I099 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N14 | DIRECT | AP-F060 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N15 | DIRECT | AP-H048, AP-H049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N16 | DIRECT | AP-H052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N17 | DIRECT | AP-S005, AP-S006, AP-S012, AP-S075, AP-F044, AP-H175, AP-I097, AP-Q055 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N18 | DIRECT | AP-S009, AP-S076 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N19 | DIRECT | AP-S003, AP-S069 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N20 | DIRECT | AP-H051, AP-H157, AP-H172, AP-H181 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N21 | DIRECT | AP-S063, AP-F023, AP-F048, AP-H180, AP-I040, AP-I070 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N22 | DIRECT | AP-I104 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N23 | DIRECT | AP-I104, AP-I110 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N24 | DIRECT | AP-I107 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N25 | DIRECT | AP-I105, AP-I106 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N26 | DIRECT | AP-S012, AP-S072 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N27 | DIRECT | AP-S013, AP-Q143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N28 | DIRECT | AP-S014 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N29 | DIRECT | AP-S068, AP-S072, AP-I094 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-N30 | DIRECT | AP-S057, AP-S073, AP-H051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-P01 | DIRECT | AP-S063 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-P02 | DIRECT | AP-S015, AP-I098 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-R01 | DIRECT | AP-H046, AP-H201, AP-I110 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-R02 | DIRECT | AP-S058, AP-S074 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-R03 | DIRECT | AP-I102 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-006.02-R04 | DIRECT | AP-S009, AP-S058, AP-S076 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-C01 | DIRECT | AP-P035, AP-P065, AP-P066 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-C02 | DIRECT | AP-P051, AP-P064, AP-R053, AP-R101, AP-H186, AP-H194 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-C03 | DIRECT | AP-P068, AP-F038, AP-H187, AP-H194, AP-Q008 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N01 | DIRECT | AP-P071, AP-H190, AP-H192 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N02 | DIRECT | AP-P071, AP-R150 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N03 | DIRECT | AP-P069, AP-Q015 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N04 | DIRECT | AP-P069 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N05 | DIRECT | AP-P070, AP-Q015 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N06 | DIRECT | AP-P071, AP-F037, AP-F061, AP-F066, AP-F088, AP-H186 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N07 | DIRECT | AP-P067 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N08 | DIRECT | AP-P074, AP-Q004, AP-Q146 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N09 | DIRECT | AP-I062, AP-I063 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-N10 | DIRECT | AP-P070, AP-H181, AP-I118 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-P01 | DIRECT | AP-P020, AP-P066, AP-F031, AP-H187, AP-I121, AP-Q008 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-P02 | DIRECT | AP-P062, AP-P064, AP-P065, AP-H186, AP-H194, AP-Q007 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R01 | C2 PROPOSED | AP-P047, AP-H192 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R02 | DIRECT | AP-P021, AP-P063, AP-S077, AP-R023, AP-F018, AP-F029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R03 | DIRECT | AP-P073, AP-S077, AP-F030, AP-F078, AP-H185 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R04 | DIRECT | AP-P020, AP-P024, AP-P035, AP-P072, AP-F010, AP-F062, AP-F085 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R05 | DIRECT | AP-P022, AP-P073, AP-S104, AP-F012, AP-Q009 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R06 | DIRECT | AP-P074 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.01-R07 | DIRECT | AP-P022, AP-P073, AP-S104, AP-Q009 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-C01 | DIRECT | AP-I058, AP-I198, AP-I218 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-C02 | DIRECT | AP-I058, AP-I154 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-C03 | DIRECT | AP-I208 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-C04 | DIRECT | AP-I060, AP-I198 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-C05 | C2 PROPOSED | AP-H034, AP-R122 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-C06 | DIRECT | AP-I220, AP-I221, AP-I225 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N01 | DIRECT | AP-I053, AP-I228, AP-I232 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N02 | DIRECT | AP-I060, AP-I198 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N03 | DIRECT | AP-I206 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N04 | DIRECT | AP-I023, AP-I196, AP-I228 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N05 | DIRECT | AP-I231 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N06 | DIRECT | AP-I226, AP-I227, AP-I230 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N07 | DIRECT | AP-I009, AP-I082, AP-I146, AP-I155, AP-I173, AP-I202, AP-I209 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N08 | C2 PROPOSED | AP-F031, AP-I146 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N09 | C2 PROPOSED | AP-R121 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N10 | C2 PROPOSED | AP-R128 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N11 | DIRECT | AP-I051, AP-I065, AP-I066 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N12 | DIRECT | AP-I081, AP-I087, AP-I091, AP-I092, AP-I170 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N13 | DIRECT | AP-I009, AP-I084, AP-I089, AP-I093, AP-I195, AP-I209, AP-Q071 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N14 | DIRECT | AP-I172, AP-I175, AP-I195 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N15 | DIRECT | AP-I056, AP-I091, AP-I189, AP-I196, AP-I200, AP-I203, AP-I207, AP-Q063, AP-Q145 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N16 | DIRECT | AP-I199, AP-I201, AP-I215 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N17 | DIRECT | AP-Q011 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-N18 | DIRECT | AP-P048, AP-I013, AP-I025 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-P01 | DIRECT | AP-I050, AP-I053, AP-I054, AP-I055, AP-I126, AP-I189, AP-I192, AP-I193, AP-I212 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-P02 | DIRECT | AP-I192, AP-I226 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-P03 | DIRECT | AP-Q012 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R01 | DIRECT | AP-I186, AP-I187, AP-I190 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R02 | DIRECT | AP-I190, AP-I204 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R03 | DIRECT | AP-I057, AP-I194 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R04 | DIRECT | AP-I052, AP-I060, AP-I191, AP-Q013 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R05 | DIRECT | AP-I205, AP-I207, AP-I211 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R06 | DIRECT | AP-I232 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R07 | C2 PROPOSED | AP-F033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R08 | C2 PROPOSED | AP-F033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R09 | DIRECT | AP-I001, AP-I010, AP-Q010 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R10 | DIRECT | AP-I037 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R11 | DIRECT | AP-I067 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R12 | DIRECT | AP-I204 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-007.02-R13 | DIRECT | AP-I217 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-C01 | DIRECT | AP-Q030 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-C02 | DIRECT | AP-F067, AP-Q029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-C03 | DIRECT | AP-F067, AP-Q029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-C04 | DIRECT | AP-H153, AP-H193 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-C05 | DIRECT | AP-H153, AP-H193 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-C06 | DIRECT | AP-H189 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N01 | DIRECT | AP-H191 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N02 | DIRECT | AP-Q031 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N03 | DIRECT | AP-H188, AP-H189 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N04 | DIRECT | AP-Q027 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N05 | DIRECT | AP-Q031 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N06 | DIRECT | AP-H045, AP-H199 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N07 | DIRECT | AP-Q002 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N08 | C2 PROPOSED | AP-R022 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N09 | DIRECT | AP-H074 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N10 | DIRECT | AP-H149, AP-H155 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N11 | DIRECT | AP-H156 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N12 | DIRECT | AP-H191, AP-I090 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-N13 | DIRECT | AP-H173, AP-I230, AP-Q033, AP-Q047, AP-Q052, AP-Q067 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-P01 | DIRECT | AP-H190 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-P02 | DIRECT | AP-Q030 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R01 | DIRECT | AP-H142, AP-Q006 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R02 | DIRECT | AP-H142, AP-Q006 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R03 | DIRECT | AP-H143, AP-Q001 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R04 | DIRECT | AP-H143, AP-Q003 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R05 | DIRECT | AP-H143, AP-Q001, AP-Q006, AP-Q058, AP-Q104 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R06 | DIRECT | AP-H143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R07 | DIRECT | AP-H143, AP-Q006 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R08 | DIRECT | AP-H153, AP-H188, AP-Q005, AP-Q032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R09 | DIRECT | AP-Q032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R10 | DIRECT | AP-H159, AP-H196, AP-H200 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R11 | C2 PROPOSED | AP-R065 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R12 | DIRECT | AP-R021, AP-R062, AP-I162 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R13 | C2 PROPOSED | AP-R020, AP-R021 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R14 | DIRECT | AP-R060, AP-R063, AP-R064, AP-H167, AP-H171 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R15 | DIRECT | AP-H177 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R16 | DIRECT | AP-I224 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R17 | DIRECT | AP-Q059 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R18 | DIRECT | AP-Q066 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R19 | DIRECT | AP-Q068, AP-Q073 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.01-R20 | C2 PROPOSED | AP-R060, AP-R063 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-C01 | DIRECT | AP-P050 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-C02 | DIRECT | AP-P050 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-C03 | DIRECT | AP-P051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-C04 | DIRECT | AP-P053 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-C05 | DIRECT | AP-P055, AP-R097, AP-Q017, AP-Q080 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-C06 | DIRECT | AP-P052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N01 | DIRECT | AP-P056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N02 | DIRECT | AP-P056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N03 | DIRECT | AP-P054 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N04 | DIRECT | AP-P054 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N05 | DIRECT | AP-P050 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N06 | DIRECT | AP-P050 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N07 | DIRECT | AP-P058, AP-S103 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N08 | DIRECT | AP-P030, AP-P055 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N09 | DIRECT | AP-Q075, AP-Q076, AP-Q149 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N10 | DIRECT | AP-P049, AP-Q075, AP-Q078, AP-Q149 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N11 | DIRECT | AP-P053 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N12 | DIRECT | AP-P056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N13 | DIRECT | AP-P060, AP-Q081 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N14 | DIRECT | AP-P056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N15 | DIRECT | AP-I064 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N16 | DIRECT | AP-P058, AP-Q014, AP-Q025, AP-Q077, AP-Q083, AP-Q148 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N17 | DIRECT | AP-Q033, AP-Q034 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N18 | DIRECT | AP-Q056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N19 | DIRECT | AP-P052, AP-Q017, AP-Q025, AP-Q077, AP-Q148 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N20 | DIRECT | AP-P030, AP-P057 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N21 | DIRECT | AP-P049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N22 | DIRECT | AP-P054 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-N23 | DIRECT | AP-P058 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-P01 | DIRECT | AP-P060 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-P02 | DIRECT | AP-P055 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R01 | C2 PROPOSED | AP-P053, AP-P055 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R02 | DIRECT | AP-P059 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R03 | DIRECT | AP-P059 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R04 | DIRECT | AP-P060, AP-Q082, AP-Q149 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R05 | DIRECT | AP-P057 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R06 | DIRECT | AP-Q083 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R07 | DIRECT | AP-P061 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R08 | DIRECT | AP-P059, AP-Q016, AP-Q018, AP-Q080 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R09 | DIRECT | AP-Q034, AP-Q039, AP-Q045, AP-Q053 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-008.02-R10 | DIRECT | AP-Q057, AP-Q079, AP-Q148 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C01 | DIRECT | AP-H083, AP-H118 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C02 | DIRECT | AP-E147, AP-E148, AP-H081, AP-Q113 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C03 | DIRECT | AP-H083, AP-H118, AP-Q087, AP-Q125 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C04 | DIRECT | AP-E148, AP-H082, AP-H091, AP-H120, AP-Q127 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C05 | DIRECT | AP-E143, AP-F087, AP-H081, AP-H119 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C06 | DIRECT | AP-H055, AP-H062, AP-H063, AP-H101 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C07 | DIRECT | AP-H066, AP-H068, AP-H087 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-C08 | DIRECT | AP-H067, AP-H068 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N01 | DIRECT | AP-H092 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N02 | DIRECT | AP-H091, AP-H092, AP-H122 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N03 | DIRECT | AP-H056, AP-H090, AP-H122, AP-H131, AP-Q088, AP-Q152 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N04 | DIRECT | AP-H054, AP-H064, AP-H067, AP-H134, AP-H170, AP-Q120 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N05 | DIRECT | AP-Q085, AP-Q120 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N06 | DIRECT | AP-E043, AP-H073 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N07 | DIRECT | AP-E146, AP-H092, AP-I187, AP-I212, AP-I216, AP-I217 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N08 | DIRECT | AP-I186, AP-I216 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-N09 | DIRECT | AP-E141, AP-E144, AP-H082, AP-H120, AP-H139 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-P01 | DIRECT | AP-H086, AP-H089 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-P02 | DIRECT | AP-H054, AP-H056, AP-H089, AP-H130, AP-H131, AP-I131, AP-Q087, AP-Q093, AP-Q099, AP-Q103, AP-Q151 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-P03 | DIRECT | AP-E044, AP-E048 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-P04 | DIRECT | AP-H071, AP-H072 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-P05 | DIRECT | AP-E145, AP-E146, AP-H087, AP-Q093, AP-Q113 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R01 | DIRECT | AP-H057, AP-H090, AP-H135, AP-Q088, AP-Q152 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R02 | DIRECT | AP-H057, AP-H090, AP-H135 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R03 | DIRECT | AP-H057, AP-H058, AP-H090, AP-H101, AP-H135 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R04 | DIRECT | AP-H057, AP-H090, AP-H135, AP-Q088, AP-Q152 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R05 | DIRECT | AP-H060, AP-H097 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R06 | DIRECT | AP-E142, AP-E147 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R07 | DIRECT | AP-H074 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.01-R08 | DIRECT | AP-H060, AP-H064 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-C01 | DIRECT | AP-H125, AP-Q095, AP-Q098, AP-Q126 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-C02 | DIRECT | AP-H055, AP-H063, AP-H069, AP-H076, AP-H093, AP-H095, AP-H099, AP-H108, AP-H115, AP-Q127, AP-Q151, AP-Q153 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N01 | DIRECT | AP-H069, AP-H076, AP-H105, AP-H115, AP-H135, AP-H177, AP-I132, AP-Q128, AP-Q134, AP-Q153 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N02 | DIRECT | AP-H107, AP-H111 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N03 | DIRECT | AP-H102, AP-H109, AP-Q035, AP-Q050, AP-Q121, AP-Q154 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N04 | DIRECT | AP-H124, AP-Q095 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N05 | DIRECT | AP-H058, AP-H096, AP-H103, AP-H176, AP-I227, AP-Q134 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N06 | DIRECT | AP-H126, AP-I127 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N07 | DIRECT | AP-H079, AP-H080, AP-H086, AP-H099, AP-H113, AP-I127, AP-Q103 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N08 | DIRECT | AP-H136, AP-H137 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N09 | DIRECT | AP-H073, AP-H138 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N10 | DIRECT | AP-H136, AP-H141 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N11 | DIRECT | AP-H100, AP-H112, AP-H127, AP-H145, AP-I131 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-N12 | DIRECT | AP-H176, AP-Q051 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-P01 | DIRECT | AP-H100, AP-H107, AP-H112, AP-H125 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-P02 | DIRECT | AP-H061, AP-H123 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R01 | DIRECT | AP-H097, AP-H103, AP-H106, AP-H111 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R02 | DIRECT | AP-H106 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R03 | DIRECT | AP-H124, AP-H128, AP-Q090, AP-Q122 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R04 | DIRECT | AP-H024, AP-H127, AP-H128, AP-H154, AP-H157 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R05 | DIRECT | AP-Q090, AP-Q122 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R06 | DIRECT | AP-H134, AP-Q090 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R07 | DIRECT | AP-H070, AP-H116, AP-H129, AP-H147, AP-I132 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-009.02-R08 | DIRECT | AP-H141 | D | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-C01 | C2 PROPOSED | AP-S027, AP-P033 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-C02 | DIRECT | AP-S023 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-C03 | DIRECT | AP-S027, AP-I029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-C04 | DIRECT | AP-S061 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-C05 | DIRECT | AP-S061 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N01 | DIRECT | AP-P002, AP-S018 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N02 | DIRECT | AP-S020 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N03 | DIRECT | AP-S021 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N04 | DIRECT | AP-S022 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N05 | DIRECT | AP-S019, AP-S026, AP-H029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N06 | DIRECT | AP-S018, AP-S026, AP-S055, AP-F073, AP-H077, AP-H164, AP-I022, AP-I068, AP-I128, AP-I176 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N07 | DIRECT | AP-S004, AP-S011, AP-I021, AP-Q055 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N08 | DIRECT | AP-S032, AP-S033, AP-F053, AP-F059, AP-I047, AP-I048, AP-Q144 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N09 | DIRECT | AP-S010, AP-F036, AP-I050 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N10 | DIRECT | AP-S033, AP-F011, AP-F035, AP-F051, AP-F053, AP-I038 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N11 | DIRECT | AP-S029, AP-S070, AP-F081 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N12 | DIRECT | AP-S035, AP-S098, AP-F055, AP-I046, AP-I074, AP-I124 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N13 | DIRECT | AP-S051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N14 | DIRECT | AP-S052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N15 | DIRECT | AP-S042, AP-S053, AP-F096 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N16 | DIRECT | AP-S042, AP-S053, AP-S064, AP-F096, AP-F117, AP-H179, AP-I095 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N17 | DIRECT | AP-S051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N18 | DIRECT | AP-S060 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N19 | DIRECT | AP-S060 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N20 | DIRECT | AP-S054, AP-S062, AP-F083 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N21 | DIRECT | AP-S059 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N22 | DIRECT | AP-H029, AP-H033, AP-H035 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N23 | DIRECT | AP-H031, AP-H035 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N24 | DIRECT | AP-H031, AP-H032 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N25 | DIRECT | AP-H137, AP-H140 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N26 | DIRECT | AP-S025, AP-F011, AP-F035, AP-F057, AP-I001, AP-I026, AP-I047 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N27 | DIRECT | AP-S007, AP-S008, AP-S034, AP-F011, AP-F025, AP-F045, AP-I008, AP-I020, AP-I021, AP-Q144 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N28 | DIRECT | AP-S007, AP-I022, AP-I049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N29 | DIRECT | AP-I004, AP-I035 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N30 | DIRECT | AP-I108 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N31 | DIRECT | AP-S001, AP-S019, AP-S040, AP-R126, AP-F073, AP-F092, AP-F117, AP-Q142 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N32 | DIRECT | AP-S028, AP-S039, AP-F043, AP-I020 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N33 | DIRECT | AP-S028, AP-I022, AP-I049, AP-Q035 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N34 | DIRECT | AP-S030, AP-F048 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N35 | DIRECT | AP-S006, AP-S032, AP-S069, AP-S070, AP-F025, AP-F044, AP-F049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N36 | DIRECT | AP-S034, AP-F052 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N37 | DIRECT | AP-S010 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N38 | DIRECT | AP-S024, AP-S036, AP-I023, AP-I051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-N39 | DIRECT | AP-S027, AP-S055, AP-I029 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-P01 | DIRECT | AP-S001, AP-S018, AP-S040 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-P02 | DIRECT | AP-S007, AP-F053, AP-I039, AP-Q147 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-R01 | DIRECT | AP-S038, AP-F047, AP-F082, AP-F088, AP-F095 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-R02 | DIRECT | AP-S023, AP-S029, AP-S037 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.01-R03 | DIRECT | AP-I052, AP-Q010, AP-Q013 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-C01 | DIRECT | AP-I157 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-C02 | DIRECT | AP-I143, AP-I149, AP-I151, AP-I152, AP-I157, AP-Q144 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-C03 | DIRECT | AP-I153, AP-I154 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N01 | DIRECT | AP-I134, AP-I152 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N02 | DIRECT | AP-I143 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N03 | DIRECT | AP-I148, AP-I149, AP-I151 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N04 | DIRECT | AP-I150 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N05 | DIRECT | AP-I136 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N06 | DIRECT | AP-I144, AP-Q063 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-N07 | DIRECT | AP-I145 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-P01 | DIRECT | AP-I134 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-P02 | DIRECT | AP-I138 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-R01 | DIRECT | AP-I147, AP-I153 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-R02 | DIRECT | AP-I139, AP-I158 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-010.02-R03 | DIRECT | AP-I139, AP-I158 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-C01 | DIRECT | AP-S090, AP-I129 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-C02 | DIRECT | AP-S090 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-C03 | DIRECT | AP-S083, AP-S091, AP-I185 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N01 | DIRECT | AP-S044, AP-S057, AP-F155 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N02 | DIRECT | AP-S081 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N03 | DIRECT | AP-S079 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N04 | DIRECT | AP-S078, AP-S080 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N05 | DIRECT | AP-S086 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N06 | DIRECT | AP-S030, AP-S086, AP-F077, AP-F103, AP-F152, AP-F153, AP-I168 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N07 | DIRECT | AP-S089, AP-F013, AP-H096, AP-I180, AP-Q163 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N08 | DIRECT | AP-S089, AP-F013, AP-I180, AP-Q163 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N09 | DIRECT | AP-S002, AP-S088, AP-F072, AP-F089, AP-F112, AP-F139 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N10 | DIRECT | AP-R153, AP-R156 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N11 | DIRECT | AP-S078, AP-R153, AP-R156 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N12 | DIRECT | AP-E100, AP-E154 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N13 | DIRECT | AP-H173, AP-H174 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N14 | DIRECT | AP-H175 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N15 | DIRECT | AP-H175 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N16 | DIRECT | AP-S078, AP-F155, AP-I179 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N17 | DIRECT | AP-S084, AP-I137, AP-I178, AP-I184 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N18 | DIRECT | AP-Q036, AP-Q037, AP-Q044, AP-Q053 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N19 | DIRECT | AP-Q042 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N20 | DIRECT | AP-Q051 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N21 | DIRECT | AP-Q049 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N22 | DIRECT | AP-S087 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N23 | DIRECT | AP-S056, AP-S082, AP-I137, AP-I165, AP-I178 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N24 | DIRECT | AP-S085, AP-I179 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-N25 | DIRECT | AP-S089, AP-E101 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-P01 | DIRECT | AP-F083 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-R01 | DIRECT | AP-S091, AP-I156 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.01-R02 | DIRECT | AP-S084, AP-S090 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C01 | DIRECT | AP-P016, AP-S093, AP-S095, AP-F080, AP-H148, AP-H182, AP-Q038 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C02 | DIRECT | AP-P016, AP-S093, AP-S095, AP-F080, AP-H148, AP-H182, AP-I181 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C03 | DIRECT | AP-S105, AP-I078 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C04 | DIRECT | AP-S106, AP-I072, AP-I078, AP-I158, AP-I183 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C05 | DIRECT | AP-S096 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C06 | DIRECT | AP-S094 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-C07 | DIRECT | AP-S094 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N01 | DIRECT | AP-S092, AP-I044 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N02 | DIRECT | AP-S099, AP-I045, AP-I073, AP-I182 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N03 | DIRECT | AP-S103, AP-F082, AP-I045, AP-I182, AP-Q072 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N04 | DIRECT | AP-S065, AP-S099, AP-I080, AP-I182 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N05 | DIRECT | AP-S092, AP-I044, AP-I072, AP-I078, AP-I183 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N06 | DIRECT | AP-S036, AP-Q146 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N07 | DIRECT | AP-I222 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N08 | DIRECT | AP-Q037, AP-Q046 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-N09 | DIRECT | AP-S100, AP-I045, AP-I073, AP-I080, AP-I159 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-P01 | DIRECT | AP-S099 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-P02 | DIRECT | AP-S098 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R01 | DIRECT | AP-S101, AP-I079, AP-I159, AP-Q038, AP-Q045, AP-Q072 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R02 | DIRECT | AP-Q082 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R03 | DIRECT | AP-S102 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R04 | DIRECT | AP-S016, AP-S017, AP-S097 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R05 | DIRECT | AP-I140, AP-I147 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R06 | DIRECT | AP-S101, AP-I135, AP-I156, AP-I181, AP-I184 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R07 | DIRECT | AP-S104, AP-I223, AP-I225 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-011.02-R08 | DIRECT | AP-S016, AP-Q074 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-C01 | C2 PROPOSED | AP-F041, AP-P031 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-C02 | DIRECT | AP-F002, AP-F056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-N01 | DIRECT | AP-F002, AP-F024, AP-F056 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-N02 | C2 PROPOSED | AP-P005, AP-H150 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-N03 | C2 PROPOSED | AP-I076, AP-H002 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-P01 | DIRECT | AP-F041, AP-I111 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-P02 | DIRECT | AP-F041, AP-I111 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-R01 | C2 PROPOSED | AP-H008, AP-R103 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.01-R02 | C2 PROPOSED | AP-H196, AP-H198 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-C01 | DIRECT | AP-R103, AP-I114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-C02 | C2 PROPOSED | AP-P015, AP-I117 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-C03 | DIRECT | AP-R109, AP-I115, AP-I120, AP-Q007, AP-Q026, AP-Q079 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N01 | DIRECT | AP-I113 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N02 | DIRECT | AP-R102, AP-R106, AP-I112 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N03 | DIRECT | AP-R102, AP-R104, AP-R106, AP-I112, AP-I114 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N04 | DIRECT | AP-I095, AP-I117 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N05 | DIRECT | AP-R110, AP-I122 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N06 | DIRECT | AP-R053, AP-R109, AP-F037, AP-I119 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N07 | DIRECT | AP-R108, AP-I114, AP-I115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N08 | DIRECT | AP-R106 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N09 | DIRECT | AP-R108, AP-I063 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N10 | DIRECT | AP-R105, AP-I122 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N11 | DIRECT | AP-R107 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-N12 | DIRECT | AP-R105, AP-R110, AP-R145, AP-H201 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-P01 | DIRECT | AP-R109, AP-I120, AP-Q008 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-P02 | DIRECT | AP-I046, AP-I074, AP-I118, AP-I124, AP-Q004 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-R01 | DIRECT | AP-I115 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-R02 | DIRECT | AP-I116, AP-I121 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-R03 | DIRECT | AP-R108 | E | OPEN — exact source/command/oracle adjudication |
+| FIX-AC-012.02-R04 | C2 PROPOSED | AP-P073, AP-I124 | E | OPEN — exact source/command/oracle adjudication |
+
+### Predicate forward reconciliation and residual variant index
+
+All original AP IDs remain unchanged. P/N/C/R denotes presence of a direct fixture reference of that category only, not satisfaction of that category. Absence is a review trigger only where logically applicable; no invented mandatory four-way coverage for static, documentary or impossible-order predicates. Supplemental references listed separately, never promoted. G retains its specific original binding requirement, D retains documentary review obligation, M retains candidate mapping without independent acceptance.
+
+| Predicate | Source | Class | Direct fixtures | Supplemental candidates | Direct categories present | Review disposition |
+|---|---|---|---|---|---|---|
+| AP-P001 | V11-06 | G | 001.01-N01 | — | N | OPEN — original discriminating variants required |
+| AP-P002 | V11-06 | G | 010.01-N01 | 001.03-N01, 001.03-C37, 001.03-C38, 001.03-C39, 001.03-C40, 001.03-C41, 001.03-C42, 001.03-C43, 001.03-C44, 001.03-C45, 001.03-C46 | N | OPEN — original discriminating variants required |
+| AP-P003 | V11-06 | G | 001.01-N05 | 001.03-C130 | N | OPEN — original discriminating variants required |
+| AP-P004 | V11-06 | G | 001.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-P005 | V11-06 | G | 001.03-C07, 001.03-C08 | 001.03-N03, 012.01-N02, 001.03-C55, 001.03-C56, 001.03-C57, 001.03-C58, 001.03-C59, 001.03-C60, 001.03-C61, 001.03-C62, 001.03-C63, 001.03-C64, 001.03-C124 | C | OPEN — original discriminating variants required |
+| AP-P006 | V11-06 | G | 001.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-P007 | V11-06 | G | 001.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-P008 | V11-06 | G | 001.03-C05, 001.03-C06 | 001.03-C47, 001.03-C48, 001.03-C49, 001.03-C50, 001.03-C51, 001.03-C52, 001.03-C53, 001.03-C54 | C | OPEN — original discriminating variants required |
+| AP-P009 | V11-06 | G | 001.03-C05, 001.03-C06 | 001.03-N02, 001.03-C47, 001.03-C48, 001.03-C49, 001.03-C50, 001.03-C51, 001.03-C52, 001.03-C53, 001.03-C54, 001.03-C123 | C | OPEN — original discriminating variants required |
+| AP-P010 | V11-06 | G | 001.03-C11, 001.03-C12 | 001.03-N04, 001.03-C71, 001.03-C72, 001.03-C73, 001.03-C74, 001.03-C75, 001.03-C76 | C | OPEN — original discriminating variants required |
+| AP-P011 | V11-06 | G | 001.03-C09, 001.03-C10 | 001.03-N06, 001.03-C65, 001.03-C66, 001.03-C67, 001.03-C68, 001.03-C69, 001.03-C70, 001.03-C125 | C | OPEN — original discriminating variants required |
+| AP-P012 | V11-06 | G | 001.03-C13, 001.03-C14 | 001.03-N05, 001.03-C77, 001.03-C78, 001.03-C79, 001.03-C80 | C | OPEN — original discriminating variants required |
+| AP-P013 | V11-06 | G | 001.01-N14, 003.01-C04, 003.01-C05 | 001.03-C15, 001.03-C16, 001.03-C81, 001.03-C82, 001.03-C83, 001.03-C84, 001.03-C85, 001.03-C86, 001.03-C87, 001.03-C88, 001.03-C127 | N/C | OPEN — original discriminating variants required |
+| AP-P014 | V11-06 | G | 001.01-N13, 002.02-C01, 002.02-C02 | 001.03-C19, 001.03-C20, 001.03-C99, 001.03-C100, 001.03-C130 | N/C | OPEN — original discriminating variants required |
+| AP-P015 | V11-06 | G | 001.03-C21, 001.03-C22 | 005.02-P01, 012.02-C02, 001.03-C105, 001.03-C106, 001.03-C107, 001.03-C108, 001.03-C109, 001.03-C110, 001.03-C131, 001.03-C132 | C | OPEN — original discriminating variants required |
+| AP-P016 | V11-06 | G | 011.02-C01, 011.02-C02 | 001.03-C29, 001.03-C30, 001.03-C33, 001.03-C34, 001.03-C35, 001.03-C36 | C | OPEN — original discriminating variants required |
+| AP-P017 | V11-06 | G | 001.01-N02, 001.01-N07 | — | N | OPEN — original discriminating variants required |
+| AP-P018 | V11-06 | G | 001.02-C01, 001.02-C02 | — | C | OPEN — original discriminating variants required |
+| AP-P019 | V11-06 | M | 001.01-N02, 001.01-N03, 001.02-N09 | 001.03-C19, 001.03-C20, 001.03-C103, 001.03-C104 | N | OPEN — candidate semantic and oracle review |
+| AP-P020 | V11-06 | M | 007.01-P01, 007.01-R04 | 001.03-C101, 001.03-C102 | P/R | OPEN — candidate semantic and oracle review |
+| AP-P021 | V11-06 | M | 001.02-R04, 007.01-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-P022 | V11-06 | M | 007.01-R05, 007.01-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-P023 | V11-06 | G | 001.02-R08 | — | R | OPEN — original discriminating variants required |
+| AP-P024 | V11-06 | M | 001.02-R09, 007.01-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-P025 | V11-06 | G | 001.02-N06, 001.02-N10 | 001.03-C101, 001.03-C102 | N | OPEN — original discriminating variants required |
+| AP-P026 | V15-04 | G | 001.03-C01, 001.03-C02 | 001.03-P01, 001.03-C29, 001.03-C30, 001.03-C33, 001.03-C34 | C | OPEN — original discriminating variants required |
+| AP-P027 | V15-04 | G | 001.03-C01, 001.03-C02 | 001.03-P01, 001.03-N01, 001.03-C29, 001.03-C30, 001.03-C33, 001.03-C34, 001.03-C117, 001.03-C120, 001.03-C121, 001.03-C123, 001.03-C136, 001.03-R05 | C | OPEN — original discriminating variants required |
+| AP-P028 | V15-04 | G | 001.03-C01, 001.03-C02 | — | C | OPEN — original discriminating variants required |
+| AP-P029 | V15-04 | G | 001.03-C01, 001.03-C02 | 001.03-P02 | C | OPEN — original discriminating variants required |
+| AP-P030 | V15-04 | M | 008.02-N08, 008.02-N20 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P031 | V15-04 | G | 002.01-N01, 002.01-N02 | 001.03-C17, 001.03-C18, 005.02-P01, 012.01-C01, 001.03-C89, 001.03-C90, 001.03-C91, 001.03-C92, 001.03-C93, 001.03-C94, 001.03-C95, 001.03-C96, 001.03-C97, 001.03-C98 | N | OPEN — original discriminating variants required |
+| AP-P032 | V15-04 | G | 001.02-C01 | 001.01-C03, 001.01-C04, 001.03-P01, 001.03-C15, 001.03-C16, 001.03-C81, 001.03-C82, 001.03-C83, 001.03-C84, 001.03-C85, 001.03-C86, 001.03-C87, 001.03-C88 | C | OPEN — original discriminating variants required |
+| AP-P033 | V15-04 | G | 001.03-C01, 001.03-C02 | 001.01-C03, 001.01-C04, 001.03-C23, 001.03-C24, 001.03-R01, 010.01-C01, 001.03-R03, 001.03-C37, 001.03-C38, 001.03-C39, 001.03-C40, 001.03-C41, 001.03-C42, 001.03-C43, 001.03-C44, 001.03-C45, 001.03-C46, 001.03-C47, 001.03-C48, 001.03-C49, 001.03-C50, 001.03-C51, 001.03-C52, 001.03-C53, 001.03-C54, 001.03-C55, 001.03-C56, 001.03-C57, 001.03-C58, 001.03-C59, 001.03-C60, 001.03-C61, 001.03-C62, 001.03-C63, 001.03-C64, 001.03-C65, 001.03-C66, 001.03-C67, 001.03-C68, 001.03-C69, 001.03-C70, 001.03-C71, 001.03-C72, 001.03-C73, 001.03-C74, 001.03-C75, 001.03-C76, 001.03-C77, 001.03-C78, 001.03-C79, 001.03-C80, 001.03-C103, 001.03-C104, 001.03-C111, 001.03-C112, 001.03-C113, 001.03-C114, 001.03-C115, 001.03-C116, 001.03-C126, 001.03-C133, 001.03-R04 | C | OPEN — original discriminating variants required |
+| AP-P034 | V15-04 | M | 002.02-C01, 002.02-C02 | 001.03-C19, 001.03-C20, 001.03-C99, 001.03-C100, 001.03-C105, 001.03-C106, 001.03-C109, 001.03-C110 | C | OPEN — candidate semantic and oracle review |
+| AP-P035 | V15-04 | M | 007.01-C01, 007.01-R04 | 001.03-C19, 001.03-C20, 001.03-C101, 001.03-C102 | C/R | OPEN — candidate semantic and oracle review |
+| AP-P036 | V15-04 | G | 001.03-C31, 001.03-C32 | 001.03-C121, 001.03-C132, 001.03-C136 | C | OPEN — original discriminating variants required |
+| AP-P037 | V15-04 | G | 005.02-C01, 005.02-C02 | — | C | OPEN — original discriminating variants required |
+| AP-P038 | V15-04 | G | 001.01-N16, 001.01-N17 | — | N | OPEN — original discriminating variants required |
+| AP-P039 | V15-04 | G | 001.01-P01, 001.01-N07 | — | P/N | OPEN — original discriminating variants required |
+| AP-P040 | V15-04 | M | 001.01-C01, 001.01-C02 | 001.03-N15 | C | OPEN — candidate semantic and oracle review |
+| AP-P041 | V15-04 | M | 001.01-N08, 001.01-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-P042 | V15-04 | M | 001.01-N06, 001.01-N09, 001.01-R02, 001.02-N08 | 001.01-R01, 001.03-C23, 001.03-C24, 001.03-C111, 001.03-C112, 001.03-C113, 001.03-C114, 001.03-C115, 001.03-C116, 001.03-N15 | N/R | OPEN — candidate semantic and oracle review |
+| AP-P043 | V15-04 | M | 001.01-C05, 001.02-R07 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-P044 | V15-04 | M | 001.02-P01, 001.02-N01, 001.02-N02, 001.02-N03, 001.02-R03 | — | P/N/R | OPEN — candidate semantic and oracle review |
+| AP-P045 | V15-04 | M | 001.02-N04, 001.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P046 | V15-04 | M | 001.02-C01, 001.02-C02, 001.02-N07, 001.02-R05 | — | N/C/R | OPEN — candidate semantic and oracle review |
+| AP-P047 | V15-04 | M | 001.02-R01, 001.02-R02 | 001.03-R01, 004.02-R02, 007.01-R01, 001.03-R04 | R | OPEN — candidate semantic and oracle review |
+| AP-P048 | V15-04 | G | 007.02-N18 | 001.03-R05 | N | OPEN — original discriminating variants required |
+| AP-P049 | V19-02 | M | 008.02-N10, 008.02-N21 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P050 | V19-02 | M | 008.02-N05, 008.02-N06, 008.02-C01, 008.02-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-P051 | V19-02 | M | 008.02-C03, 007.01-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-P052 | V19-02 | M | 008.02-N19, 008.02-C06 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-P053 | V19-02 | G | 008.02-C04, 008.02-N11 | 008.02-R01 | N/C | OPEN — original discriminating variants required |
+| AP-P054 | V19-02 | M | 008.02-N03, 008.02-N04, 008.02-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P055 | V19-02 | M | 008.02-P02, 008.02-C05, 008.02-N08 | 008.02-R01 | P/N/C | OPEN — candidate semantic and oracle review |
+| AP-P056 | V19-02 | G | 008.02-N01, 008.02-N02, 008.02-N12, 008.02-N14 | — | N | OPEN — original discriminating variants required |
+| AP-P057 | V19-02 | M | 008.02-N20, 008.02-R05 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-P058 | V19-02 | M | 008.02-N07, 008.02-N16, 008.02-N23 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P059 | V19-02 | M | 008.02-R02, 008.02-R03, 008.02-R08 | — | R | OPEN — candidate semantic and oracle review |
+| AP-P060 | V19-02 | M | 008.02-P01, 008.02-N13, 008.02-R04 | — | P/N/R | OPEN — candidate semantic and oracle review |
+| AP-P061 | V19-02 | G | 008.02-R07 | — | R | OPEN — original discriminating variants required |
+| AP-P062 | V19-05 | G | 007.01-P02, 002.02-C01 | — | P/C | OPEN — original discriminating variants required |
+| AP-P063 | V19-05 | M | 007.01-R02, 001.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-P064 | V19-05 | M | 007.01-P02, 007.01-C02 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-P065 | V19-05 | G | 007.01-P02, 007.01-C01 | — | P/C | OPEN — original discriminating variants required |
+| AP-P066 | V19-05 | M | 007.01-P01, 007.01-C01 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-P067 | V19-05 | M | 007.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P068 | V19-05 | M | 007.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-P069 | V19-05 | M | 007.01-N03, 007.01-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P070 | V19-05 | G | 007.01-N05, 007.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-P071 | V19-05 | M | 007.01-N01, 007.01-N02, 007.01-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-P072 | V19-05 | M | 007.01-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-P073 | V19-05 | M | 007.01-R03, 007.01-R05, 007.01-R07 | 012.02-R04 | R | OPEN — candidate semantic and oracle review |
+| AP-P074 | V19-05 | G | 007.01-R06, 007.01-N08 | — | N/R | OPEN — original discriminating variants required |
+| AP-S001 | V11-01 | G | 010.01-P01, 010.01-N31 | — | P/N | OPEN — original discriminating variants required |
+| AP-S002 | V11-01 | M | 011.01-N09, 006.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S003 | V11-01 | M | 006.02-N06, 006.02-N19 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S004 | V11-01 | G | 010.01-N07, 006.02-N02 | — | N | OPEN — original discriminating variants required |
+| AP-S005 | V11-01 | M | 006.02-N01, 006.02-N17 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S006 | V11-01 | G | 010.01-N35, 006.02-N17 | — | N | OPEN — original discriminating variants required |
+| AP-S007 | V11-01 | G | 010.01-P02, 010.01-N27, 010.01-N28 | — | P/N | OPEN — original discriminating variants required |
+| AP-S008 | V11-01 | M | 010.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S009 | V11-01 | M | 006.02-N18, 006.02-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-S010 | V11-01 | M | 010.01-N09, 010.01-N37 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S011 | V11-01 | G | 010.01-N07 | — | N | OPEN — original discriminating variants required |
+| AP-S012 | V11-01 | G | 006.02-N26, 006.02-N17 | — | N | OPEN — original discriminating variants required |
+| AP-S013 | V11-01 | M | 006.02-N27, 006.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S014 | V11-01 | G | 006.02-N04, 006.02-N28 | — | N | OPEN — original discriminating variants required |
+| AP-S015 | V11-01 | M | 006.02-N03, 006.02-P02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-S016 | V11-01 | G | 011.02-R04, 011.02-R08 | — | R | OPEN — original discriminating variants required |
+| AP-S017 | V11-01 | G | 011.02-R04 | — | R | OPEN — original discriminating variants required |
+| AP-S018 | V11-02 | G | 010.01-P01, 010.01-N01, 010.01-N06 | — | P/N | OPEN — original discriminating variants required |
+| AP-S019 | V11-02 | M | 010.01-N31, 010.01-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S020 | V11-02 | M | 010.01-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S021 | V11-02 | M | 010.01-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S022 | V11-02 | M | 010.01-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S023 | V11-02 | G | 010.01-C02, 010.01-R02 | 001.03-C122 | C/R | OPEN — original discriminating variants required |
+| AP-S024 | V11-02 | G | 001.01-N10, 010.01-N38 | 001.03-C37, 001.03-C38, 001.03-C39, 001.03-C40, 001.03-C41, 001.03-C42, 001.03-C43, 001.03-C44, 001.03-C45, 001.03-C46 | N | OPEN — original discriminating variants required |
+| AP-S025 | V11-02 | G | 010.01-N26, 001.02-N03, 001.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-S026 | V11-02 | G | 010.01-N05, 010.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-S027 | V11-02 | M | 010.01-C03, 010.01-N39 | 010.01-C01, 001.03-C37, 001.03-C38, 001.03-C39, 001.03-C40, 001.03-C41, 001.03-C42, 001.03-C43, 001.03-C44, 001.03-C45, 001.03-C46, 001.03-C120, 001.03-C125 | N/C | OPEN — candidate semantic and oracle review |
+| AP-S028 | V11-02 | M | 010.01-N32, 010.01-N33 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S029 | V11-02 | G | 010.01-N11, 010.01-R02 | — | N/R | OPEN — original discriminating variants required |
+| AP-S030 | V11-02 | M | 010.01-N34, 011.01-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S031 | V11-02 | G | 006.02-N01, 006.02-N02, 006.02-N06 | — | N | OPEN — original discriminating variants required |
+| AP-S032 | V11-02 | M | 010.01-N35, 010.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S033 | V11-02 | G | 010.01-N10, 010.01-N08 | — | N | OPEN — original discriminating variants required |
+| AP-S034 | V11-02 | M | 010.01-N36, 010.01-N27, 001.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S035 | V11-02 | M | 010.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S036 | V11-02 | M | 010.01-N38, 011.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S037 | V11-02 | M | 010.01-R02, 006.02-C03, 006.02-C04 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-S038 | V11-02 | M | 010.01-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-S039 | V11-02 | G | 010.01-N32 | — | N | OPEN — original discriminating variants required |
+| AP-S040 | V11-03 | G | 010.01-P01, 010.01-N31 | — | P/N | OPEN — original discriminating variants required |
+| AP-S041 | V11-03 | G | 001.03-C05, 001.03-C06 | — | C | OPEN — original discriminating variants required |
+| AP-S042 | V11-03 | M | 010.01-N15, 010.01-N16 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S043 | V11-03 | G | 001.01-N04, 004.02-C07 | — | N/C | OPEN — original discriminating variants required |
+| AP-S044 | V11-03 | G | 001.01-N13, 001.01-N14, 011.01-N01 | — | N | OPEN — original discriminating variants required |
+| AP-S045 | V11-03 | G | 001.01-N18 | — | N | OPEN — original discriminating variants required |
+| AP-S046 | V11-03 | M | 001.01-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S047 | V11-03 | M | 001.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S048 | V11-03 | M | 001.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S049 | V11-03 | G | 004.02-C07, 001.03-C05, 003.01-C04 | — | C | OPEN — original discriminating variants required |
+| AP-S050 | V11-03 | M | 006.02-N11, 001.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S051 | V11-04 | G | 010.01-N13, 010.01-N17 | — | N | OPEN — original discriminating variants required |
+| AP-S052 | V11-04 | G | 010.01-N14, 006.02-N09 | — | N | OPEN — original discriminating variants required |
+| AP-S053 | V11-04 | M | 010.01-N15, 010.01-N16 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S054 | V11-04 | G | 006.02-N13, 010.01-N20 | — | N | OPEN — original discriminating variants required |
+| AP-S055 | V11-04 | G | 010.01-N06, 010.01-N39 | — | N | OPEN — original discriminating variants required |
+| AP-S056 | V11-04 | G | 002.03-N01, 011.01-N23 | — | N | OPEN — original discriminating variants required |
+| AP-S057 | V11-04 | M | 006.02-N30, 011.01-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S058 | V11-04 | G | 006.02-R02, 006.02-R04 | — | R | OPEN — original discriminating variants required |
+| AP-S059 | V11-04 | M | 010.01-N21 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S060 | V11-04 | M | 010.01-N18, 010.01-N19 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S061 | V11-04 | G | 010.01-C04, 010.01-C05 | — | C | OPEN — original discriminating variants required |
+| AP-S062 | V11-04 | M | 010.01-N20 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S063 | V11-05 | M | 006.02-N21, 006.02-N08, 006.02-P01 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-S064 | V11-05 | G | 001.01-N04, 010.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-S065 | V11-05 | G | 001.01-N01, 001.01-N13, 001.01-N14, 011.02-N04 | — | N | OPEN — original discriminating variants required |
+| AP-S066 | V11-05 | G | 001.03-C09, 001.03-C11, 001.03-C21 | — | C | OPEN — original discriminating variants required |
+| AP-S067 | V11-05 | M | 001.02-P01, 001.02-R01, 001.02-N02 | — | P/N/R | OPEN — candidate semantic and oracle review |
+| AP-S068 | V11-05 | G | 006.02-N29 | — | N | OPEN — original discriminating variants required |
+| AP-S069 | V11-05 | M | 006.02-N19, 010.01-N35 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S070 | V11-05 | G | 006.02-N06, 010.01-N11, 010.01-N35 | — | N | OPEN — original discriminating variants required |
+| AP-S071 | V11-05 | G | 006.02-C03, 006.02-C04 | — | C | OPEN — original discriminating variants required |
+| AP-S072 | V11-05 | G | 006.02-N26, 006.02-N29 | — | N | OPEN — original discriminating variants required |
+| AP-S073 | V11-05 | M | 006.02-N30 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S074 | V11-05 | M | 006.02-R02, 006.02-N05 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-S075 | V11-05 | G | 006.02-N12, 006.02-N17, 006.02-N04 | — | N | OPEN — original discriminating variants required |
+| AP-S076 | V11-05 | M | 006.02-N18, 006.02-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-S077 | V11-05 | M | 007.01-R02, 007.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-S078 | V11-07 | G | 011.01-N16, 011.01-N04, 011.01-N11 | — | N | OPEN — original discriminating variants required |
+| AP-S079 | V11-07 | M | 011.01-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S080 | V11-07 | G | 011.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-S081 | V11-07 | G | 011.01-N02 | — | N | OPEN — original discriminating variants required |
+| AP-S082 | V11-07 | M | 011.01-N23 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S083 | V11-07 | G | 011.01-C03 | — | C | OPEN — original discriminating variants required |
+| AP-S084 | V11-07 | G | 011.01-R02, 011.01-N17 | — | N/R | OPEN — original discriminating variants required |
+| AP-S085 | V11-07 | M | 011.01-N24 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S086 | V11-07 | M | 011.01-N06, 011.01-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S087 | V11-07 | M | 011.01-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S088 | V11-07 | M | 011.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S089 | V11-07 | M | 011.01-N25, 011.01-N07, 011.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S090 | V11-07 | G | 011.01-C01, 011.01-C02, 011.01-R02 | — | C/R | OPEN — original discriminating variants required |
+| AP-S091 | V11-07 | M | 011.01-C03, 011.01-R01 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-S092 | V11-08 | M | 011.02-N01, 011.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S093 | V11-08 | G | 011.02-C01, 011.02-C02 | — | C | OPEN — original discriminating variants required |
+| AP-S094 | V11-08 | M | 011.02-C06, 011.02-C07 | 001.03-C118 | C | OPEN — candidate semantic and oracle review |
+| AP-S095 | V11-08 | M | 011.02-C01, 011.02-C02 | 001.03-C118 | C | OPEN — candidate semantic and oracle review |
+| AP-S096 | V11-08 | G | 011.02-C05 | 001.03-C29, 001.03-C30, 001.03-C33, 001.03-C34, 001.03-C117, 001.03-C118, 001.03-C122, 001.03-C127 | C | OPEN — original discriminating variants required |
+| AP-S097 | V11-08 | G | 011.02-R04, 006.02-N01 | — | N/R | OPEN — original discriminating variants required |
+| AP-S098 | V11-08 | M | 011.02-P02, 010.01-N12 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-S099 | V11-08 | M | 011.02-P01, 011.02-N02, 011.02-N04 | 001.03-C35, 001.03-C36 | P/N | OPEN — candidate semantic and oracle review |
+| AP-S100 | V11-08 | M | 011.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-S101 | V11-08 | M | 011.02-R01, 011.02-R06 | — | R | OPEN — candidate semantic and oracle review |
+| AP-S102 | V11-08 | M | 011.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-S103 | V11-08 | G | 011.02-N03, 008.02-N07 | — | N | OPEN — original discriminating variants required |
+| AP-S104 | V11-08 | G | 011.02-R07, 007.01-R05, 007.01-R07 | — | R | OPEN — original discriminating variants required |
+| AP-S105 | V11-08 | M | 011.02-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-S106 | V11-08 | M | 011.02-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R001 | V04-01 | G | 002.01-P01, 002.01-C04 | 001.03-C17, 001.03-C18, 001.03-C89, 001.03-C90, 001.03-C91, 001.03-C92, 001.03-C93, 001.03-C94, 001.03-C95, 001.03-C96, 001.03-C97, 001.03-C98, 001.03-C128 | P/C | OPEN — original discriminating variants required |
+| AP-R002 | V04-01 | M | 002.01-C01, 002.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R003 | V04-01 | G | 002.01-N03, 002.01-C02 | — | N/C | OPEN — original discriminating variants required |
+| AP-R004 | V04-01 | M | 002.01-C04, 002.01-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R005 | V04-01 | G | 002.01-C01 | — | C | OPEN — original discriminating variants required |
+| AP-R006 | V04-01 | M | 002.01-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R007 | V04-01 | M | 002.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R008 | V04-01 | M | 002.01-R01, 002.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R009 | V04-02 | G | 002.01-N03, 002.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-R010 | V04-02 | G | 002.01-C02, 002.01-C05 | — | C | OPEN — original discriminating variants required |
+| AP-R011 | V04-02 | G | 002.01-P01, 002.01-R02 | — | P/R | OPEN — original discriminating variants required |
+| AP-R012 | V04-02 | M | 002.01-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R013 | V04-02 | M | 002.01-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R014 | V04-02 | M | 002.01-N08, 002.01-C05 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R015 | V04-02 | M | 002.01-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R016 | V04-02 | G | 002.01-R02 | — | R | OPEN — original discriminating variants required |
+| AP-R017 | V04-03 | G | 002.01-C06, 002.01-N06 | 001.03-C128 | N/C | OPEN — original discriminating variants required |
+| AP-R018 | V04-03 | G | 002.03-N05, 002.01-C06 | — | N/C | OPEN — original discriminating variants required |
+| AP-R019 | V04-03 | M | 002.03-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R020 | V04-03 | G | 002.03-N08 | 008.01-R13 | N | OPEN — original discriminating variants required |
+| AP-R021 | V04-03 | G | 008.01-R12 | 008.01-R13 | R | OPEN — original discriminating variants required |
+| AP-R022 | V04-03 | G | 006.02-C03 | 008.01-N08 | C | OPEN — original discriminating variants required |
+| AP-R023 | V04-03 | G | 002.02-R01, 007.01-R02 | — | R | OPEN — original discriminating variants required |
+| AP-R024 | V04-04 | M | 002.03-P01, 002.03-N01, 002.03-N02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-R025 | V04-04 | M | 002.03-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R026 | V04-04 | G | 002.03-N08 | — | N | OPEN — original discriminating variants required |
+| AP-R027 | V04-04 | M | 002.03-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R028 | V04-04 | M | 002.03-N04, 002.03-C01, 002.03-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R029 | V04-04 | G | 002.02-C03, 002.02-C05 | — | C | OPEN — original discriminating variants required |
+| AP-R030 | V04-04 | M | 002.03-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R031 | V04-04 | M | 002.03-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R032 | V04-04 | G | 002.01-N02, 002.03-N08 | — | N | OPEN — original discriminating variants required |
+| AP-R033 | V04-05 | M | 002.03-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R034 | V04-05 | G | 002.03-C03, 002.03-N09 | — | N/C | OPEN — original discriminating variants required |
+| AP-R035 | V04-05 | G | 002.03-C03, 002.03-N09 | — | N/C | OPEN — original discriminating variants required |
+| AP-R036 | V04-05 | M | 002.03-N09, 002.03-R03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-R037 | V04-05 | G | 002.03-N10 | — | N | OPEN — original discriminating variants required |
+| AP-R038 | V04-05 | M | 002.03-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R039 | V04-05 | M | 002.03-R02, 002.03-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R040 | V04-06 | G | 002.01-N05, 002.02-N02 | — | N | OPEN — original discriminating variants required |
+| AP-R041 | V04-06 | M | 002.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R042 | V04-06 | M | 002.01-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R043 | V04-06 | G | 002.02-P02, 002.02-N09 | — | P/N | OPEN — original discriminating variants required |
+| AP-R044 | V04-06 | G | 002.01-C04 | — | C | OPEN — original discriminating variants required |
+| AP-R045 | V04-06 | M | 002.02-C01, 002.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R046 | V04-06 | M | 002.02-P01, 002.02-P02 | — | P | OPEN — candidate semantic and oracle review |
+| AP-R047 | V04-06 | M | 002.02-N04, 002.02-N01, 002.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R048 | V04-06 | G | 002.02-C05, 002.02-R01 | — | C/R | OPEN — original discriminating variants required |
+| AP-R049 | V04-06 | M | 002.02-R01, 002.02-C04, 002.02-N09 | — | N/C/R | OPEN — candidate semantic and oracle review |
+| AP-R050 | V04-06 | M | 002.02-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R051 | V04-06 | M | 002.02-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R052 | V04-06 | M | 002.03-N04, 002.03-C01, 002.03-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R053 | V04-06 | M | 012.02-N06, 007.01-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R054 | V04-07 | M | 005.01-N23, 005.01-N19 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R055 | V04-07 | M | 002.01-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R056 | V04-07 | G | 005.01-P03 | — | P | OPEN — original discriminating variants required |
+| AP-R057 | V04-07 | G | 005.01-C07 | — | C | OPEN — original discriminating variants required |
+| AP-R058 | V04-07 | M | 005.01-N18, 005.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R059 | V04-07 | M | 005.01-N24 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R060 | V04-07 | G | 002.01-N04, 008.01-R14 | 008.01-R20 | N/R | OPEN — original discriminating variants required |
+| AP-R061 | V04-08 | G | 002.01-N01, 002.01-N02 | — | N | OPEN — original discriminating variants required |
+| AP-R062 | V04-08 | G | 008.01-R12 | — | R | OPEN — original discriminating variants required |
+| AP-R063 | V04-08 | M | 008.01-R14 | 008.01-R20 | R | OPEN — candidate semantic and oracle review |
+| AP-R064 | V04-08 | G | 002.01-R02, 008.01-R14 | — | R | OPEN — original discriminating variants required |
+| AP-R065 | V04-08 | G | 002.01-R02 | 008.01-R11 | R | OPEN — original discriminating variants required |
+| AP-R066 | V05-01 | M | 003.01-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R067 | V05-01 | M | 003.01-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R068 | V05-01 | G | 003.01-N01, 003.01-N02, 003.01-N08 | — | N | OPEN — original discriminating variants required |
+| AP-R069 | V05-01 | G | 003.01-N12, 003.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-R070 | V05-01 | M | 003.01-N16, 001.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R071 | V05-01 | G | 003.01-C01 | — | C | OPEN — original discriminating variants required |
+| AP-R072 | V05-01 | M | 003.02-C01, 003.02-C02, 003.02-P01 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-R073 | V05-02 | G | 003.01-N09, 003.01-N12 | — | N | OPEN — original discriminating variants required |
+| AP-R074 | V05-02 | G | 003.01-N12, 003.01-N13, 003.01-N18 | — | N | OPEN — original discriminating variants required |
+| AP-R075 | V05-02 | G | 003.01-P01, 003.01-N09 | — | P/N | OPEN — original discriminating variants required |
+| AP-R076 | V05-02 | G | 003.01-R07, 003.02-N11 | — | N/R | OPEN — original discriminating variants required |
+| AP-R077 | V05-02 | M | 003.01-P03 | — | P | OPEN — candidate semantic and oracle review |
+| AP-R078 | V05-02 | M | 003.01-R06 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R079 | V05-02 | M | 003.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R080 | V05-02 | G | 003.02-N11 | — | N | OPEN — original discriminating variants required |
+| AP-R081 | V05-02 | M | 003.01-R07, 003.02-R11 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R082 | V05-03 | G | 003.01-N01 | — | N | OPEN — original discriminating variants required |
+| AP-R083 | V05-03 | M | 003.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R084 | V05-03 | G | 003.01-P01, 003.01-N05 | — | P/N | OPEN — original discriminating variants required |
+| AP-R085 | V05-03 | G | 003.01-C01 | — | C | OPEN — original discriminating variants required |
+| AP-R086 | V05-03 | M | 003.01-C06, 003.01-N16 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R087 | V05-03 | M | 003.01-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R088 | V05-03 | M | 003.01-R02, 003.01-C08 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-R089 | V05-04 | G | 003.01-N04, 003.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-R090 | V05-04 | M | 003.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R091 | V05-04 | G | 003.01-N02, 003.01-C03 | — | N/C | OPEN — original discriminating variants required |
+| AP-R092 | V05-04 | G | 003.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-R093 | V05-04 | M | 003.01-P02, 003.01-N17 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-R094 | V05-04 | M | 003.01-N05, 003.01-C09 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R095 | V05-04 | M | 003.01-C02, 003.01-C03, 003.01-R04 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-R096 | V05-04 | M | 003.01-R03, 002.02-N04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-R097 | V05-05 | G | 003.01-C01, 008.02-C05 | — | C | OPEN — original discriminating variants required |
+| AP-R098 | V05-05 | G | 003.01-N01, 003.01-N02 | — | N | OPEN — original discriminating variants required |
+| AP-R099 | V05-05 | M | 003.01-N03, 003.01-C04 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-R100 | V05-05 | M | 003.01-C04, 003.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R101 | V05-05 | M | 003.01-C05, 007.01-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R102 | V05-06 | G | 012.02-N02, 012.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-R103 | V05-06 | M | 012.02-C01 | 012.01-R01 | C | OPEN — candidate semantic and oracle review |
+| AP-R104 | V05-06 | M | 012.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R105 | V05-06 | G | 012.02-N10, 012.02-N12 | — | N | OPEN — original discriminating variants required |
+| AP-R106 | V05-06 | G | 012.02-N02, 012.02-N03, 012.02-N08 | — | N | OPEN — original discriminating variants required |
+| AP-R107 | V05-06 | M | 012.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R108 | V05-06 | M | 012.02-N09, 012.02-N07, 012.02-R03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-R109 | V05-06 | M | 012.02-N06, 012.02-C03, 012.02-P01 | — | P/N/C | OPEN — candidate semantic and oracle review |
+| AP-R110 | V05-06 | M | 012.02-N05, 012.02-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R111 | V05-07 | G | 003.01-N10, 003.01-N11 | — | N | OPEN — original discriminating variants required |
+| AP-R112 | V05-07 | M | 003.01-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R113 | V05-07 | M | 003.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R114 | V05-07 | G | 003.01-N12, 003.01-N18 | — | N | OPEN — original discriminating variants required |
+| AP-R115 | V05-07 | G | 003.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-R116 | V05-07 | M | 003.01-C07, 003.01-R05 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-R117 | V06-01 | M | 003.02-R03, 003.02-C04 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-R118 | V06-01 | M | 003.02-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R119 | V06-01 | G | 003.02-N07, 003.02-N09 | — | N | OPEN — original discriminating variants required |
+| AP-R120 | V06-01 | M | 003.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R121 | V06-01 | M | 003.02-N07 | 007.02-N09 | N | OPEN — candidate semantic and oracle review |
+| AP-R122 | V06-01 | G | 003.02-C04, 003.02-N09, 003.02-R13 | 007.02-C05 | N/C/R | OPEN — original discriminating variants required |
+| AP-R123 | V06-01 | M | 003.02-R03, 003.02-P01 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-R124 | V06-02 | G | 003.02-N09, 003.02-R13 | — | N/R | OPEN — original discriminating variants required |
+| AP-R125 | V06-02 | G | 003.02-N07, 003.02-R15 | — | N/R | OPEN — original discriminating variants required |
+| AP-R126 | V06-02 | G | 010.01-N31, 001.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-R127 | V06-02 | M | 003.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R128 | V06-02 | G | 003.02-N06, 003.02-R12 | 007.02-N10 | N/R | OPEN — original discriminating variants required |
+| AP-R129 | V06-03 | G | 003.02-N13 | — | N | OPEN — original discriminating variants required |
+| AP-R130 | V06-03 | G | 003.02-N13 | — | N | OPEN — original discriminating variants required |
+| AP-R131 | V06-03 | G | 003.02-N13 | — | N | OPEN — original discriminating variants required |
+| AP-R132 | V06-03 | M | 003.02-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R133 | V06-03 | M | 003.02-P02 | — | P | OPEN — candidate semantic and oracle review |
+| AP-R134 | V06-03 | G | 003.02-C04, 003.02-R13 | — | C/R | OPEN — original discriminating variants required |
+| AP-R135 | V06-03 | M | 003.02-R08 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R136 | V06-03 | M | 003.02-N09, 003.02-R03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-R137 | V06-04 | G | 003.02-P03 | — | P | OPEN — original discriminating variants required |
+| AP-R138 | V06-04 | M | 003.02-N14 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R139 | V06-04 | M | 003.02-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R140 | V06-04 | G | 003.02-R07, 003.02-N13 | — | N/R | OPEN — original discriminating variants required |
+| AP-R141 | V06-04 | M | 003.02-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R142 | V06-04 | M | 003.02-R14 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R143 | V06-05 | M | 003.02-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R144 | V06-05 | M | 003.02-C01, 003.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-R145 | V06-05 | G | 003.02-P01, 012.02-N12 | — | P/N | OPEN — original discriminating variants required |
+| AP-R146 | V06-05 | M | 003.02-N01, 003.02-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R147 | V06-05 | M | 003.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R148 | V06-05 | M | 003.02-P01, 003.02-N02, 003.02-C03 | — | P/N/C | OPEN — candidate semantic and oracle review |
+| AP-R149 | V06-06 | G | 003.02-R03, 003.02-R15 | — | R | OPEN — original discriminating variants required |
+| AP-R150 | V06-06 | G | 007.01-N02, 003.02-N01 | — | N | OPEN — original discriminating variants required |
+| AP-R151 | V06-06 | G | 003.02-N16 | — | N | OPEN — original discriminating variants required |
+| AP-R152 | V06-06 | G | 003.02-N16 | — | N | OPEN — original discriminating variants required |
+| AP-R153 | V06-06 | G | 011.01-N11, 011.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-R154 | V06-06 | G | 003.02-R15 | — | R | OPEN — original discriminating variants required |
+| AP-R155 | V06-06 | M | 003.02-R09 | — | R | OPEN — candidate semantic and oracle review |
+| AP-R156 | V06-06 | M | 011.01-N10, 011.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-R157 | V06-06 | M | 003.02-R10 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E001 | V07-01 | M | 004.01-N13, 004.01-C07 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-E002 | V07-01 | M | 004.01-N20 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E003 | V07-01 | G | 004.01-N16, 004.01-N26 | — | N | OPEN — original discriminating variants required |
+| AP-E004 | V07-01 | G | 004.01-N10, 004.01-N11, 004.01-N21, 004.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-E005 | V07-01 | G | 004.01-N09, 004.02-N02 | — | N | OPEN — original discriminating variants required |
+| AP-E006 | V07-01 | M | 004.01-P01, 004.02-P01 | — | P | OPEN — candidate semantic and oracle review |
+| AP-E007 | V07-01 | G | 004.01-N07, 004.02-R05 | — | N/R | OPEN — original discriminating variants required |
+| AP-E008 | V07-01 | G | 004.02-R05, 004.01-N12 | — | N/R | OPEN — original discriminating variants required |
+| AP-E009 | V07-01 | M | 004.01-N09, 004.02-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E010 | V07-02 | G | 004.01-N08 | — | N | OPEN — original discriminating variants required |
+| AP-E011 | V07-02 | G | 004.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-E012 | V07-02 | G | 004.01-N07, 004.01-N20 | — | N | OPEN — original discriminating variants required |
+| AP-E013 | V07-02 | G | 004.01-N10, 004.02-R01 | — | N/R | OPEN — original discriminating variants required |
+| AP-E014 | V07-02 | G | 004.01-N21 | — | N | OPEN — original discriminating variants required |
+| AP-E015 | V07-02 | M | 004.01-N11, 004.02-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E016 | V07-02 | G | 004.01-N21, 004.02-N01 | — | N | OPEN — original discriminating variants required |
+| AP-E017 | V07-02 | M | 004.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E018 | V07-02 | G | 004.01-N20, 004.01-N27 | — | N | OPEN — original discriminating variants required |
+| AP-E019 | V07-02 | G | 004.01-N24, 004.02-N05 | — | N | OPEN — original discriminating variants required |
+| AP-E020 | V07-02 | M | 004.01-N22, 004.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E021 | V07-03 | G | 004.01-N10, 004.01-N24 | — | N | OPEN — original discriminating variants required |
+| AP-E022 | V07-03 | G | 004.02-R01, 004.01-N21 | — | N/R | OPEN — original discriminating variants required |
+| AP-E023 | V07-03 | M | 004.01-N04, 004.01-N24 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E024 | V07-03 | M | 004.01-N23 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E025 | V07-03 | G | 004.01-N12, 004.01-N24 | — | N | OPEN — original discriminating variants required |
+| AP-E026 | V07-03 | M | 004.01-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E027 | V07-03 | M | 004.01-R02, 004.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E028 | V07-04 | G | 004.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-E029 | V07-04 | G | 004.01-N25 | — | N | OPEN — original discriminating variants required |
+| AP-E030 | V07-04 | M | 004.01-C07 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E031 | V07-04 | M | 004.01-N01, 004.01-N25 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E032 | V07-04 | M | 004.01-C05, 004.01-R01 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-E033 | V07-04 | M | 004.01-R01, 004.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E034 | V07-05 | G | 004.01-P02, 004.01-N14 | — | P/N | OPEN — original discriminating variants required |
+| AP-E035 | V07-05 | G | 004.01-N15, 004.01-P02 | — | P/N | OPEN — original discriminating variants required |
+| AP-E036 | V07-05 | G | 004.01-N14 | — | N | OPEN — original discriminating variants required |
+| AP-E037 | V07-05 | M | 004.01-N26, 004.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E038 | V07-05 | M | 004.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E039 | V07-05 | G | 004.01-N26 | — | N | OPEN — original discriminating variants required |
+| AP-E040 | V07-05 | G | 004.01-N05, 004.01-R03 | — | N/R | OPEN — original discriminating variants required |
+| AP-E041 | V07-05 | M | 004.01-N14 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E042 | V07-06 | M | 004.01-N16 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E043 | V07-06 | G | 004.01-N28, 009.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-E044 | V07-06 | G | 004.01-N28, 009.01-P03 | — | P/N | OPEN — original discriminating variants required |
+| AP-E045 | V07-06 | M | 004.01-N17 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E046 | V07-06 | M | 004.01-N16 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E047 | V07-06 | G | 004.02-R04 | — | R | OPEN — original discriminating variants required |
+| AP-E048 | V07-06 | M | 009.01-P03 | — | P | OPEN — candidate semantic and oracle review |
+| AP-E049 | V07-07 | G | 004.01-N10, 004.01-N11, 004.01-N21 | — | N | OPEN — original discriminating variants required |
+| AP-E050 | V07-07 | G | 004.01-N07 | — | N | OPEN — original discriminating variants required |
+| AP-E051 | V07-07 | M | 004.01-N24 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E052 | V07-07 | M | 004.02-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E053 | V07-07 | M | 004.02-N01, 004.02-C03 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-E054 | V07-07 | M | 004.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E055 | V07-07 | M | 004.01-N01, 004.01-N25 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E056 | V07-07 | M | 004.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E057 | V07-07 | G | 004.02-N05, 004.02-P01 | — | P/N | OPEN — original discriminating variants required |
+| AP-E058 | V07-07 | G | 004.02-N10, 004.02-N01 | — | N | OPEN — original discriminating variants required |
+| AP-E059 | V07-07 | M | 004.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E060 | V07-07 | G | 004.02-R01, 004.02-N10 | — | N/R | OPEN — original discriminating variants required |
+| AP-E061 | V07-07 | M | 004.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E062 | V07-07 | G | 004.02-P01, 004.02-C03 | — | P/C | OPEN — original discriminating variants required |
+| AP-E063 | V07-07 | M | 004.02-C01, 004.02-C02, 004.02-C08 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E064 | V08-01 | G | 005.01-N25 | — | N | OPEN — original discriminating variants required |
+| AP-E065 | V08-01 | G | 005.01-N25, 005.01-R08 | — | N/R | OPEN — original discriminating variants required |
+| AP-E066 | V08-01 | M | 005.01-N25 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E067 | V08-01 | M | 005.01-N26, 005.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E068 | V08-01 | M | 005.02-N01, 005.02-N02, 005.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E069 | V08-01 | M | 005.02-N07, 005.02-C01 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-E070 | V08-01 | M | 005.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E071 | V08-01 | G | 005.02-N03, 005.02-N04 | — | N | OPEN — original discriminating variants required |
+| AP-E072 | V08-01 | M | 005.02-C03, 005.02-C04, 005.02-R02 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-E073 | V08-01 | M | 005.02-R01, 002.02-N07 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-E074 | V08-01 | G | 005.01-R08 | — | R | OPEN — original discriminating variants required |
+| AP-E075 | V08-01 | M | 005.02-R03, 005.01-N26 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-E076 | V08-02 | G | 005.01-C02, 005.01-N11 | — | N/C | OPEN — original discriminating variants required |
+| AP-E077 | V08-02 | G | 005.01-N18, 005.01-N27 | — | N | OPEN — original discriminating variants required |
+| AP-E078 | V08-02 | G | 005.01-P01, 005.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-E079 | V08-02 | M | 005.01-P02, 005.01-C02 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-E080 | V08-02 | M | 005.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E081 | V08-02 | M | 005.01-N26 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E082 | V08-02 | M | 005.01-R08 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E083 | V08-02 | M | 005.01-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E084 | V08-03 | G | 005.02-P02, 005.02-N09 | — | P/N | OPEN — original discriminating variants required |
+| AP-E085 | V08-03 | G | 005.02-N09, 005.02-C07 | — | N/C | OPEN — original discriminating variants required |
+| AP-E086 | V08-03 | M | 005.02-P02, 005.02-N08 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-E087 | V08-03 | M | 005.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E088 | V08-03 | G | 005.02-N09 | — | N | OPEN — original discriminating variants required |
+| AP-E089 | V08-03 | M | 005.02-C05, 005.02-C06 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E090 | V08-03 | M | 005.02-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E091 | V08-03 | M | 005.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E092 | V08-04 | M | 005.01-N08, 005.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E093 | V08-04 | G | 005.01-N19, 005.01-N23 | — | N | OPEN — original discriminating variants required |
+| AP-E094 | V08-04 | G | 005.01-C07, 005.01-P03 | — | P/C | OPEN — original discriminating variants required |
+| AP-E095 | V08-04 | G | 005.01-N18, 005.01-N27 | — | N | OPEN — original discriminating variants required |
+| AP-E096 | V08-04 | G | 005.01-N27 | — | N | OPEN — original discriminating variants required |
+| AP-E097 | V08-04 | M | 005.01-N19 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E098 | V08-05 | G | 005.01-R06, 005.01-R09 | — | R | OPEN — original discriminating variants required |
+| AP-E099 | V08-05 | G | 005.01-R09, 003.02-N16 | — | N/R | OPEN — original discriminating variants required |
+| AP-E100 | V08-05 | M | 011.01-N12, 005.01-N21 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E101 | V08-05 | M | 005.01-N28, 011.01-N25 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E102 | V08-05 | M | 005.01-R06, 005.01-R09 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E103 | V08-05 | G | 003.02-R10, 005.01-N20 | — | N/R | OPEN — original discriminating variants required |
+| AP-E104 | V09-01 | G | 004.01-N08, 004.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-E105 | V09-01 | G | 004.01-N03, 004.01-N06, 004.01-C07 | — | N/C | OPEN — original discriminating variants required |
+| AP-E106 | V09-01 | M | 004.01-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E107 | V09-01 | M | 004.01-N29 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E108 | V09-01 | M | 004.01-N29, 004.01-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E109 | V09-01 | M | 004.01-P01, 004.02-N11 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-E110 | V09-01 | G | 004.02-R05, 004.02-N11 | — | N/R | OPEN — original discriminating variants required |
+| AP-E111 | V09-01 | M | 004.02-N01, 004.02-N07, 004.02-R03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-E112 | V09-01 | M | 004.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E113 | V09-02 | G | 004.01-N30 | — | N | OPEN — original discriminating variants required |
+| AP-E114 | V09-02 | G | 004.01-N30, 004.01-P01 | — | P/N | OPEN — original discriminating variants required |
+| AP-E115 | V09-02 | G | 004.01-N02, 004.01-N07 | — | N | OPEN — original discriminating variants required |
+| AP-E116 | V09-02 | M | 004.01-N03, 004.01-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E117 | V09-02 | M | 004.01-C02, 004.01-C03, 004.01-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E118 | V09-02 | M | 004.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E119 | V09-02 | M | 004.01-N06, 004.01-N31 | 004.01-C01 | N | OPEN — candidate semantic and oracle review |
+| AP-E120 | V09-02 | M | 004.01-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E121 | V09-02 | M | 004.02-N03, 004.02-C01, 004.02-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-E122 | V09-02 | G | 004.01-N02 | — | N | OPEN — original discriminating variants required |
+| AP-E123 | V09-02 | M | 004.01-C06 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E124 | V09-03 | G | 004.01-P02, 004.01-N15 | — | P/N | OPEN — original discriminating variants required |
+| AP-E125 | V09-03 | M | 004.01-N04, 004.01-N32 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E126 | V09-03 | G | 004.01-N14, 004.02-N01, 004.02-N02, 004.01-N25 | — | N | OPEN — original discriminating variants required |
+| AP-E127 | V09-03 | G | 004.01-N18 | 004.01-C01 | N | OPEN — original discriminating variants required |
+| AP-E128 | V09-03 | M | 004.01-N17, 004.01-N16 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E129 | V09-03 | G | 004.02-C08, 004.02-C01, 004.02-C02 | 004.02-R02, 001.03-C77, 001.03-C78, 001.03-C79, 001.03-C80, 001.03-C126 | C | OPEN — original discriminating variants required |
+| AP-E130 | V09-03 | M | 004.02-C03, 004.02-R05 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-E131 | V09-04 | G | 004.01-N33, 004.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-E132 | V09-04 | G | 004.01-N33, 004.01-N29 | — | N | OPEN — original discriminating variants required |
+| AP-E133 | V09-04 | G | 004.01-N33 | — | N | OPEN — original discriminating variants required |
+| AP-E134 | V09-04 | G | 004.01-P01, 004.01-N19 | — | P/N | OPEN — original discriminating variants required |
+| AP-E135 | V09-04 | M | 004.01-N19 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E136 | V09-04 | G | 004.02-N11, 005.01-N27 | — | N | OPEN — original discriminating variants required |
+| AP-E137 | V09-04 | M | 004.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E138 | V09-04 | M | 004.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E139 | V09-04 | M | 004.02-C08 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E140 | V09-04 | G | 004.02-C01, 004.02-C02, 004.02-N11 | — | N/C | OPEN — original discriminating variants required |
+| AP-E141 | V09-05 | G | 004.01-N25, 009.01-N09 | — | N | OPEN — original discriminating variants required |
+| AP-E142 | V09-05 | G | 004.01-N25, 009.01-R06 | — | N/R | OPEN — original discriminating variants required |
+| AP-E143 | V09-05 | M | 009.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E144 | V09-05 | M | 009.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E145 | V09-05 | M | 009.01-P05 | — | P | OPEN — candidate semantic and oracle review |
+| AP-E146 | V09-05 | G | 009.01-P05, 009.01-N07 | — | P/N | OPEN — original discriminating variants required |
+| AP-E147 | V09-05 | G | 009.01-R06, 009.01-C02 | — | C/R | OPEN — original discriminating variants required |
+| AP-E148 | V09-05 | M | 009.01-C02, 009.01-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-E149 | V09-06 | G | 004.01-N05, 004.01-R03 | — | N/R | OPEN — original discriminating variants required |
+| AP-E150 | V09-06 | G | 004.01-N33, 004.01-R04 | — | N/R | OPEN — original discriminating variants required |
+| AP-E151 | V09-06 | M | 004.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-E152 | V09-06 | M | 004.01-N05, 004.01-N34 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E153 | V09-06 | M | 004.01-N34 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E154 | V09-06 | M | 011.01-N12, 005.01-N21 | — | N | OPEN — candidate semantic and oracle review |
+| AP-E155 | V09-06 | G | 004.01-R05 | — | R | OPEN — original discriminating variants required |
+| AP-E156 | V09-06 | G | 004.01-R04 | — | R | OPEN — original discriminating variants required |
+| AP-F001 | V00-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F002 | V00-01 | M | 012.01-N01, 012.01-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-F003 | V00-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F004 | V00-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F005 | V00-02 | M | 004.01-N09, 004.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F006 | V00-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F007 | V00-02 | M | 001.01-N18, 001.02-R01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F008 | V00-03 | M | 005.01-C01, 002.01-C04, 003.01-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F009 | V00-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F010 | V00-03 | G | 001.02-R01, 007.01-R04 | — | R | OPEN — original discriminating variants required |
+| AP-F011 | V00-03 | M | 010.01-N26, 010.01-N27, 010.01-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F012 | V00-03 | M | 001.02-R05, 007.01-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F013 | V00-04 | M | 011.01-N07, 011.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F014 | V00-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F015 | V00-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F016 | V00-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F017 | V00-05 | M | 001.02-N09, 003.01-C05 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-F018 | V00-05 | M | 007.01-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F019 | V00-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F020 | V00-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F021 | V00-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F022 | V01-01 | G | 001.01-N05, 001.01-N13, 001.01-N14 | — | N | OPEN — original discriminating variants required |
+| AP-F023 | V01-01 | M | 006.01-N06, 006.02-N21 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F024 | V01-01 | M | 012.01-N01, 006.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F025 | V01-01 | M | 010.01-N27, 010.01-N35 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F026 | V01-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F027 | V01-01 | G | 002.01-R01, 001.01-N18 | — | N/R | OPEN — original discriminating variants required |
+| AP-F028 | V01-01 | M | 001.02-P01, 001.02-R01 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-F029 | V01-01 | G | 007.01-R02 | — | R | OPEN — original discriminating variants required |
+| AP-F030 | V01-01 | G | 001.02-R01, 007.01-R03 | — | R | OPEN — original discriminating variants required |
+| AP-F031 | V01-01 | G | 007.01-P01, 003.01-R07 | 007.02-N08 | P/R | OPEN — original discriminating variants required |
+| AP-F032 | V01-01 | G | 001.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-F033 | V01-01 | G | 003.01-P03, 002.02-P01 | 007.02-R07, 007.02-R08 | P | OPEN — original discriminating variants required |
+| AP-F034 | V01-01 | M | 001.01-N02, 001.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F035 | V01-01 | M | 010.01-N10, 010.01-N26 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F036 | V01-01 | G | 010.01-N09, 004.01-N22 | — | N | OPEN — original discriminating variants required |
+| AP-F037 | V01-01 | M | 007.01-N06, 012.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F038 | V01-01 | M | 007.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F039 | V01-02 | M | 006.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F040 | V01-02 | G | 005.01-C01 | — | C | OPEN — original discriminating variants required |
+| AP-F041 | V01-02 | M | 012.01-P01, 012.01-P02 | 012.01-C01 | P | OPEN — candidate semantic and oracle review |
+| AP-F042 | V01-02 | M | 006.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F043 | V01-03 | G | 010.01-N32 | — | N | OPEN — original discriminating variants required |
+| AP-F044 | V01-03 | M | 006.02-N17, 010.01-N35 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F045 | V01-03 | M | 010.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F046 | V01-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F047 | V01-03 | M | 010.01-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F048 | V01-04 | G | 010.01-N34, 006.02-N21 | — | N | OPEN — original discriminating variants required |
+| AP-F049 | V01-04 | G | 010.01-N35 | — | N | OPEN — original discriminating variants required |
+| AP-F050 | V01-04 | G | 003.01-N03, 003.02-N07 | — | N | OPEN — original discriminating variants required |
+| AP-F051 | V01-04 | G | 002.01-N07, 010.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-F052 | V01-04 | G | 010.01-N36 | — | N | OPEN — original discriminating variants required |
+| AP-F053 | V01-04 | M | 010.01-P02, 010.01-N10, 010.01-N08 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-F054 | V01-04 | M | 004.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F055 | V01-04 | M | 010.01-N12, 003.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F056 | V01-04 | M | 012.01-N01, 012.01-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-F057 | V01-04 | G | 006.01-N03, 006.01-C02, 010.01-N26 | — | N/C | OPEN — original discriminating variants required |
+| AP-F058 | V01-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F059 | V01-05 | G | 005.01-C01, 010.01-N08 | — | N/C | OPEN — original discriminating variants required |
+| AP-F060 | V01-05 | M | 006.02-N14 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F061 | V01-05 | M | 001.02-R05, 007.01-N06 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F062 | V01-05 | G | 006.01-N03, 007.01-R04 | — | N/R | OPEN — original discriminating variants required |
+| AP-F063 | V01-06 | M | 006.02-N08, 005.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F064 | V01-06 | M | 003.01-N02, 003.01-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F065 | V01-06 | M | 002.01-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F066 | V01-06 | M | 001.02-R04, 007.01-N06 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F067 | V01-06 | G | 008.01-C02, 008.01-C03 | 001.03-C133 | C | OPEN — original discriminating variants required |
+| AP-F068 | V01-06 | M | 005.01-C04, 004.02-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F069 | V01-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F070 | V01-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F071 | V01-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-F072 | V02-01 | M | 011.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F073 | V02-01 | M | 010.01-N31, 010.01-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F074 | V02-01 | M | 001.01-N01, 001.01-N02, 005.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F075 | V02-01 | M | 002.01-C01, 003.01-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F076 | V02-01 | M | 004.01-N20, 004.01-N34 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F077 | V02-01 | M | 003.02-N12, 011.01-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F078 | V02-01 | M | 001.02-P01, 007.01-R03 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-F079 | V02-01 | M | 005.01-N15, 005.01-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F080 | V02-01 | M | 011.02-C01, 011.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F081 | V02-01 | G | 004.01-N22, 010.01-N11 | — | N | OPEN — original discriminating variants required |
+| AP-F082 | V02-01 | M | 010.01-R01, 011.02-N03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F083 | V02-02 | M | 011.01-P01, 010.01-N20, 001.01-N02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-F084 | V02-02 | M | 002.01-C01, 003.01-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F085 | V02-02 | G | 004.01-N24, 007.01-R04 | — | N/R | OPEN — original discriminating variants required |
+| AP-F086 | V02-02 | M | 005.01-C03, 005.01-C06 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F087 | V02-02 | M | 009.01-C05, 003.02-N12 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-F088 | V02-02 | M | 007.01-N06, 010.01-R01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F089 | V02-03 | M | 005.01-N08, 011.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F090 | V02-03 | M | 005.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F091 | V02-03 | M | 001.01-N10, 001.01-N11, 001.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F092 | V02-03 | G | 010.01-N31, 005.01-N14 | — | N | OPEN — original discriminating variants required |
+| AP-F093 | V02-03 | G | 001.01-N18 | — | N | OPEN — original discriminating variants required |
+| AP-F094 | V02-03 | M | 001.03-C03, 001.03-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F095 | V02-03 | M | 006.02-N02, 010.01-R01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F096 | V02-04 | G | 010.01-N15, 010.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-F097 | V02-04 | G | 004.01-N34, 003.02-R03 | — | N/R | OPEN — original discriminating variants required |
+| AP-F098 | V02-04 | M | 002.01-N04, 003.01-R03, 003.02-N06 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F099 | V02-04 | M | 006.02-N06, 004.01-N24, 001.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F100 | V02-04 | G | 003.02-N09, 001.02-P01 | — | P/N | OPEN — original discriminating variants required |
+| AP-F101 | V02-04 | M | 003.01-C09, 003.02-C01, 003.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F102 | V02-05 | G | 005.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-F103 | V02-05 | G | 005.01-N15, 011.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-F104 | V02-05 | G | 005.01-C03, 005.01-N22 | — | N/C | OPEN — original discriminating variants required |
+| AP-F105 | V02-05 | M | 005.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F106 | V02-05 | M | 005.01-C04, 005.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F107 | V02-05 | G | 001.01-N10, 005.01-N14 | — | N | OPEN — original discriminating variants required |
+| AP-F108 | V02-05 | M | 005.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F109 | V02-05 | M | 005.01-R05, 005.01-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F110 | V02-06 | G | 005.01-N04, 005.01-N12 | — | N | OPEN — original discriminating variants required |
+| AP-F111 | V02-06 | M | 001.01-N10, 001.01-N11, 001.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F112 | V02-06 | M | 005.01-N08, 005.01-N07, 011.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F113 | V02-06 | M | 005.01-N14 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F114 | V02-06 | M | 005.01-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F115 | V02-06 | M | 005.01-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F116 | V02-06 | G | 005.01-C03, 005.01-N22 | — | N/C | OPEN — original discriminating variants required |
+| AP-F117 | V03-01 | G | 010.01-N31, 010.01-N16, 001.01-N05 | — | N | OPEN — original discriminating variants required |
+| AP-F118 | V03-01 | G | 005.01-N14, 004.02-C06, 001.01-N06 | 001.03-N16 | N/C | OPEN — original discriminating variants required |
+| AP-F119 | V03-01 | M | 005.01-N08, 005.01-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F120 | V03-01 | G | 005.01-P01 | — | P | OPEN — original discriminating variants required |
+| AP-F121 | V03-01 | M | 006.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F122 | V03-01 | M | 005.01-C03, 001.01-N18 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-F123 | V03-01 | M | 005.01-R01, 005.01-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F124 | V03-01 | M | 005.01-C04, 005.01-C05, 004.02-C06 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F125 | V03-02 | G | 005.01-N04, 005.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-F126 | V03-02 | G | 005.01-N01, 005.01-N02 | — | N | OPEN — original discriminating variants required |
+| AP-F127 | V03-02 | G | 005.01-N05, 005.01-N19 | — | N | OPEN — original discriminating variants required |
+| AP-F128 | V03-02 | G | 005.01-N16, 005.01-N15 | — | N | OPEN — original discriminating variants required |
+| AP-F129 | V03-02 | M | 005.01-N02, 005.01-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F130 | V03-02 | M | 005.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F131 | V03-02 | G | 006.01-N03, 005.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-F132 | V03-02 | M | 005.01-R02, 005.01-N17 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-F133 | V03-03 | G | 005.01-N22, 005.01-C06 | — | N/C | OPEN — original discriminating variants required |
+| AP-F134 | V03-03 | G | 005.01-C03 | — | C | OPEN — original discriminating variants required |
+| AP-F135 | V03-03 | G | 005.01-C04, 005.01-C05, 005.01-C06 | — | C | OPEN — original discriminating variants required |
+| AP-F136 | V03-03 | M | 005.01-C04, 005.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F137 | V03-03 | G | 005.01-N22 | — | N | OPEN — original discriminating variants required |
+| AP-F138 | V03-03 | M | 005.01-R01, 005.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F139 | V03-04 | M | 005.01-N08, 011.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F140 | V03-04 | M | 005.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F141 | V03-04 | G | 005.01-P01, 001.01-N10, 001.01-N12 | — | P/N | OPEN — original discriminating variants required |
+| AP-F142 | V03-04 | M | 005.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F143 | V03-04 | M | 005.01-N18, 005.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F144 | V03-04 | G | 005.01-N09 | — | N | OPEN — original discriminating variants required |
+| AP-F145 | V03-04 | M | 005.01-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-F146 | V03-05 | G | 005.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-F147 | V03-05 | G | 005.01-N07, 005.01-N08 | — | N | OPEN — original discriminating variants required |
+| AP-F148 | V03-05 | G | 001.01-N16, 005.01-N09 | — | N | OPEN — original discriminating variants required |
+| AP-F149 | V03-05 | G | 005.01-N08 | — | N | OPEN — original discriminating variants required |
+| AP-F150 | V03-05 | M | 005.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F151 | V03-05 | G | 005.01-N07 | — | N | OPEN — original discriminating variants required |
+| AP-F152 | V03-06 | G | 005.01-N16, 005.01-N17, 011.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-F153 | V03-06 | M | 011.01-N06, 005.01-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-F154 | V03-06 | G | 005.01-R07, 005.01-N16 | — | N/R | OPEN — original discriminating variants required |
+| AP-F155 | V03-06 | G | 011.01-N01, 011.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-F156 | V03-06 | G | 005.01-N17, 005.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-F157 | V03-07 | G | 005.01-N22 | — | N | OPEN — original discriminating variants required |
+| AP-F158 | V03-07 | G | 005.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-F159 | V03-07 | G | 005.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-F160 | V03-07 | G | 005.01-R03 | — | R | OPEN — original discriminating variants required |
+| AP-F161 | V03-07 | G | 005.01-C06, 005.01-C05 | — | C | OPEN — original discriminating variants required |
+| AP-F162 | V03-07 | M | 005.01-R01, 005.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-F163 | V03-07 | M | 005.01-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H001 | V10-01 | M | 006.01-N06, 006.01-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H002 | V10-01 | G | 006.01-N03, 006.01-N04 | 012.01-N03 | N | OPEN — original discriminating variants required |
+| AP-H003 | V10-01 | M | 006.01-N06, 001.02-C01 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H004 | V10-01 | M | 006.01-N07, 006.01-N08, 006.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H005 | V10-01 | M | 006.01-N02, 006.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H006 | V10-01 | M | 006.01-R01, 006.01-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H007 | V10-01 | M | 006.01-C04, 006.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H008 | V10-01 | M | 006.01-P01, 006.01-C01, 006.01-C02 | 012.01-R01 | P/C | OPEN — candidate semantic and oracle review |
+| AP-H009 | V10-02 | G | 006.01-N12, 006.01-N14 | — | N | OPEN — original discriminating variants required |
+| AP-H010 | V10-02 | M | 006.01-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H011 | V10-02 | G | 006.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-H012 | V10-02 | G | 006.01-N12, 006.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-H013 | V10-02 | G | 001.03-C03, 001.03-C04 | 001.03-R03 | C | OPEN — original discriminating variants required |
+| AP-H014 | V10-02 | G | 006.01-R04, 003.01-R04 | — | R | OPEN — original discriminating variants required |
+| AP-H015 | V10-03 | G | 006.01-N14, 006.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-H016 | V10-03 | G | 003.02-N13, 003.02-N12 | — | N | OPEN — original discriminating variants required |
+| AP-H017 | V10-03 | G | 006.01-N16, 003.02-P02 | — | P/N | OPEN — original discriminating variants required |
+| AP-H018 | V10-03 | M | 006.01-N06, 006.01-C01 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H019 | V10-03 | G | 006.01-N15 | — | N | OPEN — original discriminating variants required |
+| AP-H020 | V10-03 | M | 006.01-R04, 006.01-C03 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-H021 | V10-03 | G | 003.02-R14 | — | R | OPEN — original discriminating variants required |
+| AP-H022 | V10-04 | G | 006.01-N03, 006.01-N18 | — | N | OPEN — original discriminating variants required |
+| AP-H023 | V10-04 | M | 006.01-N17 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H024 | V10-04 | G | 006.01-N07, 006.01-N08, 009.02-R04 | — | N/R | OPEN — original discriminating variants required |
+| AP-H025 | V10-04 | M | 006.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H026 | V10-04 | G | 006.01-N17, 006.01-N03 | — | N | OPEN — original discriminating variants required |
+| AP-H027 | V10-04 | M | 006.01-R02, 006.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H028 | V10-04 | G | 006.01-R05 | — | R | OPEN — original discriminating variants required |
+| AP-H029 | V10-05 | G | 010.01-N05, 010.01-N22 | — | N | OPEN — original discriminating variants required |
+| AP-H030 | V10-05 | G | 006.01-N05, 006.01-C02 | — | N/C | OPEN — original discriminating variants required |
+| AP-H031 | V10-05 | G | 010.01-N23, 010.01-N24 | — | N | OPEN — original discriminating variants required |
+| AP-H032 | V10-05 | M | 010.01-N24, 006.01-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H033 | V10-05 | M | 010.01-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H034 | V10-05 | G | 006.01-C02, 003.01-C07 | 007.02-C05 | C | OPEN — original discriminating variants required |
+| AP-H035 | V10-05 | M | 010.01-N23, 010.01-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H036 | V10-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H037 | V10-06 | G | 006.01-P01, 006.02-N07 | — | P/N | OPEN — original discriminating variants required |
+| AP-H038 | V10-06 | G | 006.01-N15, 001.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-H039 | V10-06 | M | 006.02-N03, 006.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H040 | V10-06 | M | 006.01-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H041 | V10-06 | M | 006.01-R01, 006.02-N07 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H042 | V10-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H043 | V10-07 | G | 006.01-N01, 006.01-R03 | — | N/R | OPEN — original discriminating variants required |
+| AP-H044 | V10-07 | M | 006.01-N18, 006.01-C03 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H045 | V10-07 | G | 008.01-N06, 006.01-C03 | — | N/C | OPEN — original discriminating variants required |
+| AP-H046 | V10-07 | M | 006.01-R02, 006.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H047 | V10-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H048 | V10-08 | G | 006.02-N15, 002.03-N07 | — | N | OPEN — original discriminating variants required |
+| AP-H049 | V10-08 | M | 006.02-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H050 | V10-08 | G | 002.03-C03, 002.03-N09 | — | N/C | OPEN — original discriminating variants required |
+| AP-H051 | V10-08 | M | 006.02-N20, 006.02-N30 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H052 | V10-08 | M | 002.03-R01, 006.02-N16 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H053 | V10-08 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H054 | V12-01 | G | 009.01-P02, 009.01-N04 | — | P/N | OPEN — original discriminating variants required |
+| AP-H055 | V12-01 | G | 009.01-C06, 009.02-C02 | — | C | OPEN — original discriminating variants required |
+| AP-H056 | V12-01 | M | 009.01-N03, 009.01-P02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-H057 | V12-01 | M | 009.01-R01, 009.01-R02, 009.01-R03, 009.01-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H058 | V12-01 | G | 009.02-N05, 009.01-R03 | — | N/R | OPEN — original discriminating variants required |
+| AP-H059 | V12-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H060 | V12-01 | M | 009.01-R08, 009.01-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H061 | V12-02 | M | 005.01-C01, 009.02-P02 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-H062 | V12-02 | M | 009.01-C06 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H063 | V12-02 | G | 009.01-C06, 009.02-C02 | — | C | OPEN — original discriminating variants required |
+| AP-H064 | V12-02 | G | 009.01-N04, 009.01-R08 | — | N/R | OPEN — original discriminating variants required |
+| AP-H065 | V12-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H066 | V12-03 | G | 006.01-N03, 009.01-C07, 004.02-N01 | — | N/C | OPEN — original discriminating variants required |
+| AP-H067 | V12-03 | G | 009.01-C08, 004.02-N09, 009.01-N04 | — | N/C | OPEN — original discriminating variants required |
+| AP-H068 | V12-03 | M | 009.01-C07, 009.01-C08 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H069 | V12-03 | M | 009.02-N01, 009.02-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H070 | V12-03 | M | 009.02-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H071 | V12-04 | G | 009.01-P04 | — | P | OPEN — original discriminating variants required |
+| AP-H072 | V12-04 | M | 009.01-P04 | — | P | OPEN — candidate semantic and oracle review |
+| AP-H073 | V12-04 | M | 009.01-N06, 009.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H074 | V12-04 | M | 009.01-R07, 008.01-N09 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H075 | V12-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H076 | V12-05 | M | 009.02-N01, 009.02-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H077 | V12-05 | G | 006.02-N01, 010.01-N06, 006.02-N06, 003.01-N03, 001.02-C01, 002.01-C01 | — | N/C | OPEN — original discriminating variants required |
+| AP-H078 | V12-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H079 | V12-05 | G | 009.02-N07 | — | N | OPEN — original discriminating variants required |
+| AP-H080 | V12-05 | M | 009.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H081 | V12-06 | G | 009.01-C05, 009.01-C02 | — | C | OPEN — original discriminating variants required |
+| AP-H082 | V12-06 | M | 009.01-C04, 009.01-N09 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H083 | V12-06 | M | 009.01-C01, 009.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H084 | V12-06 | M | 004.02-C04, 004.02-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H085 | V12-06 | G | 004.02-N05, 004.02-R01 | — | N/R | OPEN — original discriminating variants required |
+| AP-H086 | V12-07 | G | 009.01-P01, 009.02-N07 | — | P/N | OPEN — original discriminating variants required |
+| AP-H087 | V12-07 | G | 009.01-C07, 009.01-P05 | — | P/C | OPEN — original discriminating variants required |
+| AP-H088 | V12-07 | G | 002.03-N04, 004.01-N24 | — | N | OPEN — original discriminating variants required |
+| AP-H089 | V12-07 | G | 009.01-P01, 009.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-H090 | V12-07 | M | 009.01-N03, 009.01-R01, 009.01-R02, 009.01-R03, 009.01-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H091 | V12-07 | M | 009.01-N02, 009.01-C04 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H092 | V12-07 | M | 009.01-N01, 009.01-N07, 009.01-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H093 | V12-07 | M | 009.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H094 | V12-08 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H095 | V12-08 | M | 009.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H096 | V12-08 | G | 011.01-N07, 009.02-N05 | — | N | OPEN — original discriminating variants required |
+| AP-H097 | V12-08 | M | 009.01-R05, 009.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H098 | V12-08 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H099 | V13-01 | M | 009.02-C02, 009.02-N07 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H100 | V13-01 | G | 009.02-P01, 009.02-N11 | — | P/N | OPEN — original discriminating variants required |
+| AP-H101 | V13-01 | G | 009.01-C06, 009.01-R03 | — | C/R | OPEN — original discriminating variants required |
+| AP-H102 | V13-01 | M | 009.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H103 | V13-01 | G | 009.02-N05, 009.02-R01 | — | N/R | OPEN — original discriminating variants required |
+| AP-H104 | V13-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H105 | V13-01 | M | 009.02-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H106 | V13-01 | M | 009.02-R01, 009.02-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H107 | V13-02 | G | 009.02-P01, 009.02-N02 | — | P/N | OPEN — original discriminating variants required |
+| AP-H108 | V13-02 | M | 009.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H109 | V13-02 | M | 009.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H110 | V13-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H111 | V13-02 | M | 009.02-R01, 009.02-N02 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H112 | V13-03 | G | 009.02-P01, 009.02-N11 | — | P/N | OPEN — original discriminating variants required |
+| AP-H113 | V13-03 | M | 009.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H114 | V13-03 | G | 005.02-C01, 002.02-C01, 001.02-R01, 004.02-C01 | — | C/R | OPEN — original discriminating variants required |
+| AP-H115 | V13-03 | G | 009.02-N01, 009.02-C02 | — | N/C | OPEN — original discriminating variants required |
+| AP-H116 | V13-03 | G | 009.02-R07 | — | R | OPEN — original discriminating variants required |
+| AP-H117 | V13-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H118 | V13-04 | M | 009.01-C01, 009.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H119 | V13-04 | G | 009.01-C05, 004.01-N34, 003.02-R03 | — | N/C/R | OPEN — original discriminating variants required |
+| AP-H120 | V13-04 | M | 009.01-C04, 009.01-N09 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-H121 | V13-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H122 | V13-04 | M | 009.01-N02, 009.01-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H123 | V13-05 | G | 009.02-P02 | — | P | OPEN — original discriminating variants required |
+| AP-H124 | V13-05 | M | 009.02-N04, 009.02-R03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H125 | V13-05 | G | 009.02-C01, 009.02-P01 | — | P/C | OPEN — original discriminating variants required |
+| AP-H126 | V13-05 | M | 009.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H127 | V13-05 | G | 009.02-N11, 009.02-R04 | — | N/R | OPEN — original discriminating variants required |
+| AP-H128 | V13-05 | G | 009.02-R04, 009.02-R03 | — | R | OPEN — original discriminating variants required |
+| AP-H129 | V13-05 | G | 009.02-R07 | — | R | OPEN — original discriminating variants required |
+| AP-H130 | V13-06 | G | 009.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-H131 | V13-06 | G | 009.01-P02, 009.01-N03 | — | P/N | OPEN — original discriminating variants required |
+| AP-H132 | V13-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H133 | V13-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H134 | V13-06 | M | 009.02-R06, 009.01-N04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H135 | V13-06 | M | 009.01-R01, 009.01-R02, 009.01-R03, 009.01-R04, 009.02-N01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H136 | V13-07 | M | 009.02-N08, 009.02-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H137 | V13-07 | G | 009.02-N08, 010.01-N25 | — | N | OPEN — original discriminating variants required |
+| AP-H138 | V13-07 | M | 009.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H139 | V13-07 | G | 004.01-N12, 009.01-N09 | — | N | OPEN — original discriminating variants required |
+| AP-H140 | V13-07 | M | 010.01-N25 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H141 | V13-07 | M | 009.02-R08, 009.02-N10 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H142 | V13-08 | G | 008.01-R01, 008.01-R02, 003.01-C02, 003.01-C03 | — | C/R | OPEN — original discriminating variants required |
+| AP-H143 | V13-08 | G | 008.01-R03, 008.01-R04, 008.01-R05, 008.01-R06, 008.01-R07 | — | R | OPEN — original discriminating variants required |
+| AP-H144 | V13-08 | G | 004.02-N01, 005.01-R04, 006.01-C02 | — | N/C/R | OPEN — original discriminating variants required |
+| AP-H145 | V13-08 | G | 009.02-N11 | — | N | OPEN — original discriminating variants required |
+| AP-H146 | V13-08 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H147 | V13-08 | M | 009.02-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H148 | V13-08 | M | 001.02-R01, 011.02-C01, 011.02-C02 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-H149 | V14-01 | G | 008.01-N10, 006.01-N03 | — | N | OPEN — original discriminating variants required |
+| AP-H150 | V14-01 | G | 006.01-C03, 006.01-N19 | 012.01-N02 | N/C | OPEN — original discriminating variants required |
+| AP-H151 | V14-01 | M | 001.01-N18, 006.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H152 | V14-01 | M | 006.01-N01, 006.01-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H153 | V14-01 | G | 008.01-C04, 008.01-C05, 008.01-R08 | — | C/R | OPEN — original discriminating variants required |
+| AP-H154 | V14-01 | G | 009.02-R04, 002.03-N08, 006.02-N08 | — | N/R | OPEN — original discriminating variants required |
+| AP-H155 | V14-02 | G | 003.01-N07, 008.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-H156 | V14-02 | M | 008.01-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H157 | V14-02 | M | 009.02-R04, 006.02-N20 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-H158 | V14-02 | G | 006.01-N02, 006.01-N01 | — | N | OPEN — original discriminating variants required |
+| AP-H159 | V14-02 | M | 008.01-R10, 006.01-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H160 | V14-03 | G | 004.02-N08, 004.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-H161 | V14-03 | G | 004.01-N24, 004.02-N01 | — | N | OPEN — original discriminating variants required |
+| AP-H162 | V14-03 | M | 004.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H163 | V14-03 | M | 004.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H164 | V14-03 | G | 004.01-N08, 010.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-H165 | V14-03 | M | 004.02-C06, 004.02-C07 | 001.03-N16 | C | OPEN — candidate semantic and oracle review |
+| AP-H166 | V14-03 | G | 004.02-N08, 004.02-R01 | — | N/R | OPEN — original discriminating variants required |
+| AP-H167 | V14-04 | G | 006.01-N03, 008.01-R14 | — | N/R | OPEN — original discriminating variants required |
+| AP-H168 | V14-04 | M | 006.02-N11, 001.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H169 | V14-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H170 | V14-04 | G | 009.01-N04, 006.01-N03 | — | N | OPEN — original discriminating variants required |
+| AP-H171 | V14-04 | M | 008.01-R14 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H172 | V14-04 | M | 006.02-N20, 004.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H173 | V14-05 | G | 008.01-N13, 011.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-H174 | V14-05 | M | 011.01-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H175 | V14-05 | G | 011.01-N14, 011.01-N15, 006.02-N17, 006.02-N06 | — | N | OPEN — original discriminating variants required |
+| AP-H176 | V14-05 | M | 009.02-N12, 009.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H177 | V14-05 | G | 008.01-R15, 009.02-N01 | — | N/R | OPEN — original discriminating variants required |
+| AP-H178 | V14-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-H179 | V14-06 | G | 001.01-N04, 010.01-N16, 001.01-N13, 001.01-N14 | — | N | OPEN — original discriminating variants required |
+| AP-H180 | V14-06 | M | 001.02-P01, 006.02-N21 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-H181 | V14-06 | G | 006.02-N20, 007.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-H182 | V14-06 | M | 011.02-C01, 011.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H183 | V14-06 | M | 001.02-N01, 001.02-N02, 001.02-P01 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-H184 | V14-06 | M | 001.02-N04, 001.02-N05, 001.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H185 | V14-06 | M | 001.02-R01, 007.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H186 | V14-06 | M | 007.01-P02, 007.01-C02, 007.01-N06 | — | P/N/C | OPEN — candidate semantic and oracle review |
+| AP-H187 | V14-06 | M | 007.01-P01, 007.01-C03 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-H188 | V14-07 | G | 008.01-N03, 008.01-R08 | — | N/R | OPEN — original discriminating variants required |
+| AP-H189 | V14-07 | G | 008.01-C06, 008.01-N03 | — | N/C | OPEN — original discriminating variants required |
+| AP-H190 | V14-07 | G | 008.01-P01, 007.01-N01 | — | P/N | OPEN — original discriminating variants required |
+| AP-H191 | V14-07 | M | 008.01-N12, 008.01-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-H192 | V14-07 | M | 001.02-R01, 007.01-N01 | 007.01-R01 | N/R | OPEN — candidate semantic and oracle review |
+| AP-H193 | V14-07 | M | 008.01-C04, 008.01-C05 | — | C | OPEN — candidate semantic and oracle review |
+| AP-H194 | V14-07 | M | 007.01-P02, 007.01-C02, 007.01-C03 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-H195 | V14-07 | M | 001.02-R07, 001.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H196 | V14-08 | G | 006.01-R03, 008.01-R10 | 012.01-R02 | R | OPEN — original discriminating variants required |
+| AP-H197 | V14-08 | G | 006.01-C02 | — | C | OPEN — original discriminating variants required |
+| AP-H198 | V14-08 | M | 006.01-N01, 006.01-N02 | 012.01-R02 | N | OPEN — candidate semantic and oracle review |
+| AP-H199 | V14-08 | G | 006.01-C03, 008.01-N06 | — | N/C | OPEN — original discriminating variants required |
+| AP-H200 | V14-08 | M | 008.01-R10, 006.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-H201 | V14-08 | M | 012.02-N12, 006.02-R01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I001 | V15-01 | G | 010.01-N26, 007.02-R09 | — | N/R | OPEN — original discriminating variants required |
+| AP-I002 | V15-01 | G | 001.03-C134, 001.03-C135 | — | C | OPEN — original discriminating variants required |
+| AP-I003 | V15-01 | G | 005.02-N04, 002.02-C04 | 001.03-C107, 001.03-C108, 001.03-C131 | N/C | OPEN — original discriminating variants required |
+| AP-I004 | V15-01 | G | 010.01-N29, 006.01-N05 | — | N | OPEN — original discriminating variants required |
+| AP-I005 | V15-01 | M | 005.02-N07, 002.01-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I006 | V15-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I007 | V15-01 | G | 001.03-N08, 001.03-N09, 001.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-I008 | V15-01 | M | 010.01-N27 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I009 | V15-01 | M | 007.02-N07, 007.02-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I010 | V15-01 | M | 007.02-R09 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I011 | V15-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I012 | V15-02 | M | 001.03-N11, 001.03-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I013 | V15-02 | G | 001.02-R06, 007.02-N18 | — | N/R | OPEN — original discriminating variants required |
+| AP-I014 | V15-02 | G | 001.02-R06, 001.02-R07 | — | R | OPEN — original discriminating variants required |
+| AP-I015 | V15-02 | M | 001.02-R06, 001.02-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I016 | V15-02 | M | 001.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I017 | V15-02 | M | 001.02-R01, 001.02-N02 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I018 | V15-02 | M | 001.01-N06, 001.01-N08, 001.01-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I019 | V15-02 | G | 001.01-N09, 001.01-R02, 001.01-R03 | — | N/R | OPEN — original discriminating variants required |
+| AP-I020 | V15-02 | G | 010.01-N27, 010.01-N32 | — | N | OPEN — original discriminating variants required |
+| AP-I021 | V15-02 | G | 010.01-N07, 010.01-N27 | — | N | OPEN — original discriminating variants required |
+| AP-I022 | V15-02 | G | 010.01-N28, 010.01-N33, 010.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-I023 | V15-02 | G | 010.01-N38, 007.02-N04 | — | N | OPEN — original discriminating variants required |
+| AP-I024 | V15-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I025 | V15-02 | M | 001.02-R06, 007.02-N18 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I026 | V15-03 | G | 010.01-N26, 006.01-N05 | — | N | OPEN — original discriminating variants required |
+| AP-I027 | V15-03 | M | 005.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I028 | V15-03 | G | 001.03-C119, 001.03-C134, 001.03-C129 | — | C | OPEN — original discriminating variants required |
+| AP-I029 | V15-03 | M | 010.01-C03, 010.01-N39 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I030 | V15-03 | M | 005.02-N07, 002.01-N06, 001.03-C135 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I031 | V15-03 | M | 001.03-C137, 001.03-C139 | 001.03-P02 | C | OPEN — candidate semantic and oracle review |
+| AP-I032 | V15-03 | M | 001.03-C138 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I033 | V15-03 | M | 005.02-C03, 005.02-C04, 005.02-R02 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-I034 | V15-03 | G | 006.01-N05, 002.02-N02 | — | N | OPEN — original discriminating variants required |
+| AP-I035 | V15-03 | G | 010.01-N29, 002.01-N03 | — | N | OPEN — original discriminating variants required |
+| AP-I036 | V15-03 | M | 002.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I037 | V15-03 | M | 007.02-R10 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I038 | V15-05 | M | 010.01-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I039 | V15-05 | G | 010.01-P02, 002.01-C04 | — | P/C | OPEN — original discriminating variants required |
+| AP-I040 | V15-05 | M | 006.02-N21, 001.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I041 | V15-05 | M | 001.03-N13, 001.03-N14 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I042 | V15-05 | M | 002.02-C01, 002.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I043 | V15-05 | M | 002.02-P02, 002.02-R01 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-I044 | V15-05 | M | 011.02-N01, 011.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I045 | V15-05 | M | 011.02-N02, 011.02-N03, 011.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I046 | V15-05 | M | 010.01-N12, 012.02-P02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I047 | V15-05 | G | 010.01-N08, 010.01-N26, 006.01-N05 | — | N | OPEN — original discriminating variants required |
+| AP-I048 | V15-05 | G | 010.01-N08 | — | N | OPEN — original discriminating variants required |
+| AP-I049 | V15-05 | G | 010.01-N28, 010.01-N33 | — | N | OPEN — original discriminating variants required |
+| AP-I050 | V15-05 | M | 007.02-P01, 010.01-N09 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I051 | V15-05 | G | 010.01-N38, 007.02-N11 | — | N | OPEN — original discriminating variants required |
+| AP-I052 | V15-05 | M | 010.01-R03, 007.02-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I053 | V15-06 | G | 007.02-P01, 007.02-N01 | — | P/N | OPEN — original discriminating variants required |
+| AP-I054 | V15-06 | M | 007.02-P01, 001.03-N14 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I055 | V15-06 | G | 007.02-P01, 002.03-N04 | — | P/N | OPEN — original discriminating variants required |
+| AP-I056 | V15-06 | G | 007.02-N15 | — | N | OPEN — original discriminating variants required |
+| AP-I057 | V15-06 | M | 007.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I058 | V15-06 | M | 007.02-C01, 007.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I059 | V15-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I060 | V15-06 | M | 007.02-R04, 007.02-C04, 007.02-N02 | — | N/C/R | OPEN — candidate semantic and oracle review |
+| AP-I061 | V15-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I062 | V15-07 | M | 002.02-N05, 002.02-N07, 007.01-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I063 | V15-07 | M | 007.01-N09, 012.02-N09 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I064 | V15-07 | M | 008.02-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I065 | V15-07 | M | 007.02-N11 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I066 | V15-07 | G | 004.01-N12, 007.02-N11 | — | N | OPEN — original discriminating variants required |
+| AP-I067 | V15-07 | G | 007.02-R11 | — | R | OPEN — original discriminating variants required |
+| AP-I068 | V16-01 | G | 006.01-N19, 006.01-N03, 010.01-N06 | — | N | OPEN — original discriminating variants required |
+| AP-I069 | V16-01 | M | 006.01-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I070 | V16-01 | M | 006.02-N21, 001.02-P01 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I071 | V16-01 | M | 001.02-R01, 001.02-N01, 001.02-N02 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I072 | V16-01 | M | 011.02-C04, 011.02-N05 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I073 | V16-01 | M | 011.02-N09, 011.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I074 | V16-01 | G | 010.01-N12, 012.02-P02 | — | P/N | OPEN — original discriminating variants required |
+| AP-I075 | V16-01 | M | 006.01-R06 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I076 | V16-02 | G | 006.01-N03, 006.01-N05, 002.02-N03 | 012.01-N03 | N | OPEN — original discriminating variants required |
+| AP-I077 | V16-02 | M | 006.01-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I078 | V16-02 | G | 011.02-C04, 011.02-N05, 011.02-C03 | — | N/C | OPEN — original discriminating variants required |
+| AP-I079 | V16-02 | M | 011.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I080 | V16-02 | M | 011.02-N09, 011.02-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I081 | V16-02 | G | 007.02-N12, 006.01-N03 | — | N | OPEN — original discriminating variants required |
+| AP-I082 | V16-02 | M | 007.02-N07, 001.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I083 | V16-02 | M | 005.02-N02, 001.03-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I084 | V16-02 | M | 007.02-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I085 | V16-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I086 | V16-02 | M | 006.01-C02, 006.01-N05 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I087 | V16-03 | G | 007.02-N12 | — | N | OPEN — original discriminating variants required |
+| AP-I088 | V16-03 | G | 005.02-N04, 001.02-N02 | — | N | OPEN — original discriminating variants required |
+| AP-I089 | V16-03 | M | 007.02-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I090 | V16-03 | M | 008.01-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I091 | V16-03 | G | 007.02-N12, 007.02-N15 | — | N | OPEN — original discriminating variants required |
+| AP-I092 | V16-03 | M | 007.02-N12 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I093 | V16-03 | G | 007.02-N13 | — | N | OPEN — original discriminating variants required |
+| AP-I094 | V16-04 | G | 006.02-N09, 006.02-N10, 006.02-N29 | — | N | OPEN — original discriminating variants required |
+| AP-I095 | V16-04 | G | 006.02-N13, 012.02-N04, 010.01-N16 | — | N | OPEN — original discriminating variants required |
+| AP-I096 | V16-04 | M | 006.02-N11, 005.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I097 | V16-04 | M | 006.02-N12, 006.02-N17 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I098 | V16-04 | M | 006.02-N03, 006.02-P02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I099 | V16-04 | G | 006.02-N13 | — | N | OPEN — original discriminating variants required |
+| AP-I100 | V16-04 | G | 006.02-N09, 006.02-N10, 006.02-N12, 006.02-N05 | — | N | OPEN — original discriminating variants required |
+| AP-I101 | V16-04 | G | 006.02-N04, 006.02-N07 | — | N | OPEN — original discriminating variants required |
+| AP-I102 | V16-04 | M | 006.02-C01, 006.02-C02, 006.02-R03 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-I103 | V16-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I104 | V16-05 | G | 006.02-N22, 006.02-N23 | — | N | OPEN — original discriminating variants required |
+| AP-I105 | V16-05 | G | 006.02-N25, 002.03-N02 | — | N | OPEN — original discriminating variants required |
+| AP-I106 | V16-05 | M | 006.02-N25 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I107 | V16-05 | M | 006.02-N24 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I108 | V16-05 | M | 010.01-N30 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I109 | V16-05 | M | 006.02-C05, 006.02-C06 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I110 | V16-05 | G | 006.02-R01, 006.02-N23 | — | N/R | OPEN — original discriminating variants required |
+| AP-I111 | V16-06 | G | 012.01-P01, 012.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-I112 | V16-06 | G | 012.02-N02, 012.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-I113 | V16-06 | G | 012.02-N01 | — | N | OPEN — original discriminating variants required |
+| AP-I114 | V16-06 | G | 012.02-C01, 012.02-N07, 012.02-N03 | — | N/C | OPEN — original discriminating variants required |
+| AP-I115 | V16-06 | M | 012.02-C03, 012.02-N07, 012.02-R01 | — | N/C/R | OPEN — candidate semantic and oracle review |
+| AP-I116 | V16-06 | G | 012.02-R02, 002.02-R04 | — | R | OPEN — original discriminating variants required |
+| AP-I117 | V16-06 | M | 012.02-N04, 005.02-N01 | 012.02-C02 | N | OPEN — candidate semantic and oracle review |
+| AP-I118 | V16-06 | G | 007.01-N10, 012.02-P02 | — | P/N | OPEN — original discriminating variants required |
+| AP-I119 | V16-06 | M | 012.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I120 | V16-06 | M | 012.02-P01, 012.02-C03 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-I121 | V16-06 | M | 007.01-P01, 012.02-R02 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-I122 | V16-06 | G | 012.02-N05, 012.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-I123 | V16-06 | G | 001.02-R05, 006.02-N05 | — | N/R | OPEN — original discriminating variants required |
+| AP-I124 | V16-06 | G | 012.02-P02, 010.01-N12 | 012.02-R04 | P/N | OPEN — original discriminating variants required |
+| AP-I125 | V16-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I126 | V16-07 | G | 006.01-P02, 007.02-P01 | — | P | OPEN — original discriminating variants required |
+| AP-I127 | V16-07 | M | 009.02-N07, 009.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I128 | V16-07 | G | 006.01-N03, 010.01-N06, 001.02-R01, 006.02-N08 | — | N/R | OPEN — original discriminating variants required |
+| AP-I129 | V16-07 | G | 001.03-C129, 005.02-C01, 002.02-C01, 004.02-C01, 011.01-C01 | — | C | OPEN — original discriminating variants required |
+| AP-I130 | V16-07 | G | 001.01-C01, 002.03-C01, 001.02-N01, 001.02-N02 | — | N/C | OPEN — original discriminating variants required |
+| AP-I131 | V16-07 | G | 009.02-N11, 009.01-P02 | — | P/N | OPEN — original discriminating variants required |
+| AP-I132 | V16-07 | G | 009.02-N01, 009.02-R07 | — | N/R | OPEN — original discriminating variants required |
+| AP-I133 | V16-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I134 | V17-01 | G | 010.02-P01, 010.02-N01 | — | P/N | OPEN — original discriminating variants required |
+| AP-I135 | V17-01 | G | 011.02-R06 | — | R | OPEN — original discriminating variants required |
+| AP-I136 | V17-01 | M | 010.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I137 | V17-01 | G | 011.01-N17, 011.01-N23 | — | N | OPEN — original discriminating variants required |
+| AP-I138 | V17-01 | G | 010.02-P02 | — | P | OPEN — original discriminating variants required |
+| AP-I139 | V17-01 | M | 010.02-R02, 010.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I140 | V17-01 | M | 011.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I141 | V17-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I142 | V17-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I143 | V17-02 | M | 010.02-N02, 010.02-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I144 | V17-02 | M | 010.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I145 | V17-02 | M | 010.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I146 | V17-02 | G | 007.02-N07 | 007.02-N08 | N | OPEN — original discriminating variants required |
+| AP-I147 | V17-02 | M | 011.02-R05, 010.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I148 | V17-03 | M | 010.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I149 | V17-03 | G | 010.02-N03, 010.02-C02 | — | N/C | OPEN — original discriminating variants required |
+| AP-I150 | V17-03 | M | 010.02-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I151 | V17-03 | M | 010.02-C02, 010.02-N03 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I152 | V17-04 | G | 010.02-N01, 010.02-C02 | — | N/C | OPEN — original discriminating variants required |
+| AP-I153 | V17-04 | M | 010.02-R01, 010.02-C03 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-I154 | V17-04 | G | 010.02-C03, 007.02-C02 | — | C | OPEN — original discriminating variants required |
+| AP-I155 | V17-04 | G | 007.02-N07, 001.02-N02 | — | N | OPEN — original discriminating variants required |
+| AP-I156 | V17-04 | G | 011.02-R06, 011.01-R01 | — | R | OPEN — original discriminating variants required |
+| AP-I157 | V17-04 | M | 010.02-C01, 010.02-C02 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I158 | V17-04 | M | 010.02-R02, 010.02-R03, 011.02-C04 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-I159 | V17-04 | M | 011.02-R01, 011.02-N09 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I160 | V17-05 | G | 002.02-P03, 002.02-N06 | — | P/N | OPEN — original discriminating variants required |
+| AP-I161 | V17-05 | M | 002.02-P03 | — | P | OPEN — candidate semantic and oracle review |
+| AP-I162 | V17-05 | G | 002.01-N01, 002.01-C06, 008.01-R12 | — | N/C/R | OPEN — original discriminating variants required |
+| AP-I163 | V17-05 | M | 002.03-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I164 | V17-05 | M | 002.02-N07, 002.02-R02 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I165 | V17-05 | G | 011.01-N23, 002.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-I166 | V17-05 | M | 002.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I167 | V17-06 | G | 005.01-R07, 005.01-N25 | — | N/R | OPEN — original discriminating variants required |
+| AP-I168 | V17-06 | G | 005.01-C03, 011.01-N06 | — | N/C | OPEN — original discriminating variants required |
+| AP-I169 | V17-06 | M | 005.01-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I170 | V17-06 | G | 005.01-N25, 007.02-N12 | — | N | OPEN — original discriminating variants required |
+| AP-I171 | V17-06 | M | 005.01-R07, 005.01-N17 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I172 | V17-07 | G | 003.01-N14, 007.02-N14 | — | N | OPEN — original discriminating variants required |
+| AP-I173 | V17-07 | M | 007.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I174 | V17-07 | M | 003.01-N14, 003.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I175 | V17-07 | M | 007.02-N14 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I176 | V17-07 | G | 010.01-N06, 004.01-N22 | — | N | OPEN — original discriminating variants required |
+| AP-I177 | V17-07 | M | 003.02-R12 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I178 | V17-08 | G | 011.01-N17, 011.01-N23 | — | N | OPEN — original discriminating variants required |
+| AP-I179 | V17-08 | G | 011.01-N16, 011.01-N24 | — | N | OPEN — original discriminating variants required |
+| AP-I180 | V17-08 | M | 011.01-N07, 011.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I181 | V17-08 | M | 011.02-C02, 011.02-R06 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-I182 | V17-08 | M | 011.02-N02, 011.02-N03, 011.02-N04 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I183 | V17-08 | M | 011.02-C04, 011.02-N05 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I184 | V17-08 | M | 011.02-R06, 011.01-N17 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I185 | V17-08 | M | 011.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I186 | V18-01 | M | 009.01-N08, 007.02-R01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I187 | V18-01 | G | 007.02-R01, 009.01-N07 | — | N/R | OPEN — original discriminating variants required |
+| AP-I188 | V18-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I189 | V18-01 | M | 007.02-P01, 007.02-N15 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I190 | V18-01 | M | 007.02-R01, 007.02-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I191 | V18-01 | M | 007.02-R04, 001.02-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I192 | V18-02 | G | 007.02-P01, 007.02-P02 | — | P | OPEN — original discriminating variants required |
+| AP-I193 | V18-02 | M | 007.02-P01, 001.03-N14 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-I194 | V18-02 | G | 007.02-R03, 002.03-N04 | — | N/R | OPEN — original discriminating variants required |
+| AP-I195 | V18-02 | G | 007.02-N14, 007.02-N13 | — | N | OPEN — original discriminating variants required |
+| AP-I196 | V18-02 | M | 007.02-N04, 007.02-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I197 | V18-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I198 | V18-02 | M | 007.02-N02, 007.02-C01, 007.02-C04 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-I199 | V18-03 | G | 007.02-N16 | — | N | OPEN — original discriminating variants required |
+| AP-I200 | V18-03 | G | 007.02-N15 | — | N | OPEN — original discriminating variants required |
+| AP-I201 | V18-03 | G | 007.02-N16 | — | N | OPEN — original discriminating variants required |
+| AP-I202 | V18-03 | M | 007.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I203 | V18-03 | G | 007.02-N15, 004.01-N22 | — | N | OPEN — original discriminating variants required |
+| AP-I204 | V18-03 | M | 007.02-R12, 007.02-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I205 | V18-04 | G | 007.02-R05 | — | R | OPEN — original discriminating variants required |
+| AP-I206 | V18-04 | M | 007.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I207 | V18-04 | G | 007.02-N15, 007.02-R05 | — | N/R | OPEN — original discriminating variants required |
+| AP-I208 | V18-04 | M | 007.02-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-I209 | V18-04 | M | 007.02-N07, 007.02-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I210 | V18-04 | G | 001.02-N02, 001.02-P01 | — | P/N | OPEN — original discriminating variants required |
+| AP-I211 | V18-04 | M | 007.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I212 | V18-05 | G | 007.02-P01, 009.01-N07 | — | P/N | OPEN — original discriminating variants required |
+| AP-I213 | V18-05 | G | 002.02-P03, 002.03-N06 | — | P/N | OPEN — original discriminating variants required |
+| AP-I214 | V18-05 | M | 002.02-P03 | — | P | OPEN — candidate semantic and oracle review |
+| AP-I215 | V18-05 | G | 007.02-N16, 002.02-N06 | — | N | OPEN — original discriminating variants required |
+| AP-I216 | V18-05 | M | 009.01-N07, 009.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I217 | V18-05 | M | 007.02-R13, 009.01-N07 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-I218 | V18-05 | G | 007.02-C01, 002.02-N06 | — | N/C | OPEN — original discriminating variants required |
+| AP-I219 | V18-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I220 | V18-06 | G | 007.02-C06 | — | C | OPEN — original discriminating variants required |
+| AP-I221 | V18-06 | G | 007.02-C06 | — | C | OPEN — original discriminating variants required |
+| AP-I222 | V18-06 | M | 011.02-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I223 | V18-06 | M | 011.02-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I224 | V18-06 | M | 008.01-R16 | — | R | OPEN — candidate semantic and oracle review |
+| AP-I225 | V18-06 | G | 011.02-R07, 007.02-C06 | — | C/R | OPEN — original discriminating variants required |
+| AP-I226 | V18-07 | G | 007.02-P02, 007.02-N06 | — | P/N | OPEN — original discriminating variants required |
+| AP-I227 | V18-07 | M | 009.02-N05, 007.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I228 | V18-07 | G | 007.02-N04, 007.02-N01 | — | N | OPEN — original discriminating variants required |
+| AP-I229 | V18-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-I230 | V18-07 | G | 008.01-N13, 007.02-N06 | — | N | OPEN — original discriminating variants required |
+| AP-I231 | V18-07 | M | 007.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-I232 | V18-07 | M | 007.02-R06, 007.02-N01 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q001 | V19-01 | G | 008.01-R03, 008.01-R05 | — | R | OPEN — original discriminating variants required |
+| AP-Q002 | V19-01 | M | 008.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q003 | V19-01 | M | 008.01-R04, 002.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q004 | V19-01 | M | 007.01-N08, 012.02-P02 | — | P/N | OPEN — candidate semantic and oracle review |
+| AP-Q005 | V19-01 | G | 008.01-R08 | — | R | OPEN — original discriminating variants required |
+| AP-Q006 | V19-01 | G | 008.01-R01, 008.01-R02, 008.01-R05, 008.01-R07 | — | R | OPEN — original discriminating variants required |
+| AP-Q007 | V19-01 | M | 007.01-P02, 012.02-C03 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-Q008 | V19-01 | M | 007.01-P01, 007.01-C03, 012.02-P01 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-Q009 | V19-01 | M | 007.01-R05, 007.01-R07 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q010 | V19-03 | G | 007.02-R09, 010.01-R03 | — | R | OPEN — original discriminating variants required |
+| AP-Q011 | V19-03 | M | 007.02-N17 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q012 | V19-03 | M | 007.02-P03 | — | P | OPEN — candidate semantic and oracle review |
+| AP-Q013 | V19-03 | M | 007.02-R04, 010.01-R03 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q014 | V19-03 | M | 008.02-N16 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q015 | V19-03 | G | 007.01-N03, 007.01-N05 | — | N | OPEN — original discriminating variants required |
+| AP-Q016 | V19-03 | G | 008.02-R08, 002.02-R01 | — | R | OPEN — original discriminating variants required |
+| AP-Q017 | V19-03 | G | 008.02-N19, 008.02-C05 | — | N/C | OPEN — original discriminating variants required |
+| AP-Q018 | V19-03 | M | 008.02-R08 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q019 | V19-04 | M | 003.02-N06 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q020 | V19-04 | M | 003.02-N03, 003.02-R02 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q021 | V19-04 | M | 003.02-R06, 003.02-P01 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-Q022 | V19-04 | M | 003.02-R01, 003.02-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q023 | V19-04 | M | 003.02-R04 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q024 | V19-04 | M | 003.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q025 | V19-04 | G | 008.02-N16, 008.02-N19 | — | N | OPEN — original discriminating variants required |
+| AP-Q026 | V19-04 | M | 012.02-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-Q027 | V19-06 | G | 008.01-N04 | — | N | OPEN — original discriminating variants required |
+| AP-Q028 | V19-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q029 | V19-06 | M | 008.01-C02, 008.01-C03 | — | C | OPEN — candidate semantic and oracle review |
+| AP-Q030 | V19-06 | M | 008.01-P02, 008.01-C01 | — | P/C | OPEN — candidate semantic and oracle review |
+| AP-Q031 | V19-06 | M | 008.01-N05, 008.01-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q032 | V19-06 | M | 008.01-R09, 008.01-R08 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q033 | V20-01 | G | 008.01-N13, 008.02-N17 | — | N | OPEN — original discriminating variants required |
+| AP-Q034 | V20-01 | G | 008.02-N17, 008.02-R09 | — | N/R | OPEN — original discriminating variants required |
+| AP-Q035 | V20-01 | G | 009.02-N03, 010.01-N33 | — | N | OPEN — original discriminating variants required |
+| AP-Q036 | V20-01 | M | 011.01-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q037 | V20-01 | G | 011.01-N18, 011.02-N08 | — | N | OPEN — original discriminating variants required |
+| AP-Q038 | V20-01 | M | 011.02-R01, 011.02-C01 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-Q039 | V20-01 | M | 008.02-R09 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q040 | V20-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q041 | V20-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q042 | V20-02 | M | 011.01-N19 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q043 | V20-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q044 | V20-02 | G | 011.01-N18 | — | N | OPEN — original discriminating variants required |
+| AP-Q045 | V20-02 | G | 011.02-R01, 008.02-R09 | — | R | OPEN — original discriminating variants required |
+| AP-Q046 | V20-02 | M | 011.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q047 | V20-03 | G | 008.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-Q048 | V20-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q049 | V20-03 | M | 011.01-N21 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q050 | V20-03 | G | 009.02-N03 | — | N | OPEN — original discriminating variants required |
+| AP-Q051 | V20-03 | M | 009.02-N12, 011.01-N20 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q052 | V20-03 | G | 008.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-Q053 | V20-03 | M | 008.02-R09, 011.01-N18 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q054 | V20-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q055 | V20-04 | M | 006.02-N17, 010.01-N07 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q056 | V20-04 | M | 008.02-N18 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q057 | V20-04 | M | 008.02-R10 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q058 | V20-04 | M | 008.01-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q059 | V20-04 | M | 008.01-R17 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q060 | V20-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q061 | V20-05 | G | 001.01-N15 | — | N | OPEN — original discriminating variants required |
+| AP-Q062 | V20-05 | M | 001.01-N15 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q063 | V20-05 | G | 010.02-N06, 007.02-N15 | — | N | OPEN — original discriminating variants required |
+| AP-Q064 | V20-05 | G | 001.03-N07, 001.03-C25, 001.03-C26 | 001.03-C124 | N/C | OPEN — original discriminating variants required |
+| AP-Q065 | V20-05 | M | 001.03-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q066 | V20-05 | M | 008.01-R18 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q067 | V20-05 | G | 008.01-N13 | — | N | OPEN — original discriminating variants required |
+| AP-Q068 | V20-06 | G | 008.01-R19 | — | R | OPEN — original discriminating variants required |
+| AP-Q069 | V20-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q070 | V20-06 | M | 002.02-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q071 | V20-06 | M | 007.02-N13, 001.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q072 | V20-06 | M | 011.02-R01, 011.02-N03 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q073 | V20-06 | M | 008.01-R19 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q074 | V20-06 | M | 011.02-R08 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q075 | V20-07 | G | 008.02-N09, 008.02-N10 | — | N | OPEN — original discriminating variants required |
+| AP-Q076 | V20-07 | G | 008.02-N09 | — | N | OPEN — original discriminating variants required |
+| AP-Q077 | V20-07 | G | 008.02-N16, 008.02-N19 | — | N | OPEN — original discriminating variants required |
+| AP-Q078 | V20-07 | M | 008.02-N10 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q079 | V20-07 | G | 008.02-R10, 012.02-C03 | — | C/R | OPEN — original discriminating variants required |
+| AP-Q080 | V20-07 | G | 008.02-C05, 008.02-R08 | — | C/R | OPEN — original discriminating variants required |
+| AP-Q081 | V20-07 | M | 008.02-N13 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q082 | V20-07 | M | 008.02-R04, 011.02-R02 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q083 | V20-07 | M | 008.02-R06, 008.02-N16 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q084 | V20-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q085 | V21-01 | M | 009.01-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q086 | V21-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q087 | V21-01 | G | 009.01-P02, 009.01-C03 | — | P/C | OPEN — original discriminating variants required |
+| AP-Q088 | V21-01 | M | 009.01-N03, 009.01-R01, 009.01-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q089 | V21-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q090 | V21-01 | G | 009.02-R05, 009.02-R03, 009.02-R06 | — | R | OPEN — original discriminating variants required |
+| AP-Q091 | V21-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q092 | V21-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q093 | V21-02 | G | 009.01-P05, 009.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-Q094 | V21-02 | M | 002.01-C01, 002.02-R01 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-Q095 | V21-02 | M | 009.02-C01, 009.02-N04 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-Q096 | V21-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q097 | V21-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q098 | V21-03 | M | 009.02-C01, 005.01-N08 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-Q099 | V21-03 | G | 009.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-Q100 | V21-03 | G | 005.01-N07, 005.01-N10 | — | N | OPEN — original discriminating variants required |
+| AP-Q101 | V21-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q102 | V21-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q103 | V21-04 | G | 009.01-P02, 009.02-N07 | — | P/N | OPEN — original discriminating variants required |
+| AP-Q104 | V21-04 | M | 003.01-C01, 003.01-N03, 001.02-R01, 008.01-R05 | — | N/C/R | OPEN — candidate semantic and oracle review |
+| AP-Q105 | V21-04 | M | 003.02-R01, 002.02-R01 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q106 | V21-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q107 | V21-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q108 | V21-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q109 | V21-05 | G | 003.02-R03, 003.02-N04 | — | N/R | OPEN — original discriminating variants required |
+| AP-Q110 | V21-05 | M | 003.02-R03, 003.02-P01 | — | P/R | OPEN — candidate semantic and oracle review |
+| AP-Q111 | V21-05 | M | 003.02-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-Q112 | V21-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q113 | V21-06 | G | 009.01-P05, 009.01-C02 | — | P/C | OPEN — original discriminating variants required |
+| AP-Q114 | V21-06 | M | 004.01-N24, 004.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q115 | V21-06 | M | 004.02-C08, 004.01-R03 | — | C/R | OPEN — candidate semantic and oracle review |
+| AP-Q116 | V21-06 | M | 004.01-N01 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q117 | V21-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q118 | V21-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q119 | V21-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q120 | V21-07 | G | 009.01-N04, 009.01-N05 | — | N | OPEN — original discriminating variants required |
+| AP-Q121 | V21-07 | M | 009.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q122 | V21-07 | M | 009.02-R03, 009.02-R05 | — | R | OPEN — candidate semantic and oracle review |
+| AP-Q123 | V21-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q124 | V21-08 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q125 | V21-08 | G | 009.01-C03 | — | C | OPEN — original discriminating variants required |
+| AP-Q126 | V21-08 | M | 009.02-C01 | — | C | OPEN — candidate semantic and oracle review |
+| AP-Q127 | V21-08 | M | 009.02-C02, 009.01-C04 | — | C | OPEN — candidate semantic and oracle review |
+| AP-Q128 | V21-08 | M | 009.02-N01, 005.01-N22 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q129 | V21-08 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q130 | V22-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q131 | V22-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q132 | V22-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q133 | V22-01 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q134 | V22-01 | M | 009.02-N01, 009.02-N05 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q135 | V22-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q136 | V22-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q137 | V22-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q138 | V22-02 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q139 | V22-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q140 | V22-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q141 | V22-03 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q142 | V22-04 | G | 010.01-N31, 001.03-C27, 001.03-C28 | — | N/C | OPEN — original discriminating variants required |
+| AP-Q143 | V22-04 | G | 006.02-N01, 006.02-N03, 006.02-N07, 006.02-N27 | — | N | OPEN — original discriminating variants required |
+| AP-Q144 | V22-04 | G | 010.01-N08, 010.01-N27, 010.02-C02 | — | N/C | OPEN — original discriminating variants required |
+| AP-Q145 | V22-04 | M | 007.02-N15, 001.02-R05 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q146 | V22-04 | M | 011.02-N06, 007.01-N08, 001.02-N02 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q147 | V22-04 | G | 010.01-P02 | — | P | OPEN — original discriminating variants required |
+| AP-Q148 | V22-04 | G | 008.02-N19, 008.02-N16, 008.02-R10 | — | N/R | OPEN — original discriminating variants required |
+| AP-Q149 | V22-04 | G | 008.02-N10, 008.02-N09, 008.02-R04 | — | N/R | OPEN — original discriminating variants required |
+| AP-Q150 | V22-04 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q151 | V22-05 | G | 009.02-C02, 009.01-P02 | — | P/C | OPEN — original discriminating variants required |
+| AP-Q152 | V22-05 | M | 009.01-N03, 009.01-R01, 009.01-R04 | — | N/R | OPEN — candidate semantic and oracle review |
+| AP-Q153 | V22-05 | M | 009.02-N01, 009.02-C02 | — | N/C | OPEN — candidate semantic and oracle review |
+| AP-Q154 | V22-05 | M | 009.02-N03 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q155 | V22-05 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q156 | V22-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q157 | V22-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q158 | V22-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q159 | V22-06 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q160 | V22-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q161 | V22-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q162 | V22-07 | D | — | — | — | OPEN — documentary evidence/decision |
+| AP-Q163 | V22-07 | M | 011.01-N07, 011.01-N08 | — | N | OPEN — candidate semantic and oracle review |
+| AP-Q164 | V22-07 | D | — | — | — | OPEN — documentary evidence/decision |
+
+### Bounded semantic exception and correction register
+
+These constraints govern review of the cited existing rows without changing original expected outcomes or AP classifications. They are proposed corrections/clarifications, not completed independent review.
+
+| Exception | Affected fixture / predicate | Finding and required correction |
+|---|---|---|
+| N-01 | 001.03-C35/C36; AP-P016 | C35 must start stopped with old epoch, qualified reconciled exposure and explicit owner rearm; C36 old claim denies while stopped before resume. Neither ordering permits old epoch. Generic revision change alone insufficient. |
+| N-02 | 001.03-C99/C100; AP-P034/AP-P035 | Inherited release wording permits other verified safe disposition ambiguously; RELEASE_UNUSED specifically requires no committed claim and no possible effect plus atomic fencing; terminal accounting uses SETTLE, not RELEASE_UNUSED. C99 prove release wins; C100 prior claim makes release-unused fail. |
+| N-03 | 001.03-C101/C102; AP-P020/AP-P024 | Existing overlay identical for two order IDs. Freeze already-claimed permit with authoritative terminal outcome. C101 settle first then deny reuse; C102 deny reuse first then settle once; absent terminal evidence retain exposure. No fresh claim in either schedule. |
+| N-04 | 001.03-C107/C108; AP-P015 | C107 competing eligible hold acquisition wins while affected request has no owned hold; C108 affected request owns hold and fresh claim precedes competitor. No fabricated free-hold or second-owner success. |
+| N-05 | 002.03-N05; 008.01-R12/R13 | Numeric quota reduction 10→4 is synthetic only if independently qualified; 429 alone does not establish remaining quota or reset time. Unknown usage and original outcome remain held. |
+| N-06 | 005.01-N04 | Original duplicate ID/version rejection is broader than conflicting duplicate content; test exact duplicate immutable policy insert and conflicting digest separately from compatible command-idempotency lookup. No silent overwrite. |
+| N-07 | 004.01-P01; AP-P012 | Recommendation qualification must observe explicit quorum, threshold, required role and source independence plus material dissent disposition. No permit or send from consensus. |
+| N-08 | 007.01-P02; 012.02-P01 | Terminal no-effect and delayed-send exclusion require independently qualified evidence, original local and settlement disposition resolved; measured usage may be nonzero. Fresh admission consideration only. |
+| N-09 | 008.02-C03; Q07-F | Retain exposure while delayed original may arrive; no affected rearm or replacement absent complete closure, history and independent generation proof. Narrow unaffected scope only with proven separation and explicit owner decision. |
+| N-10 | 009.01-P01 | Wilson interval example assumes independent Bernoulli sampling; no unqualified uncertainty claim for correlated trials. Actual statistical method preregistered and reviewed. |
+| N-11 | AP-P001–P018; existing RQ-01-C3.6-A1 | Preserve original distinct missing dimensions (unknown/absent ID, principal, tenant/project, task/attempt, argument/target digest, constitution/policy, approval/evidence/recommendation, hold owner and time/usage). RQ-03 examples do not close these G variants merely by inheritance. |
+| N-12 | All 219 H rows | Inherited candidate reason families are not fixture-specific primary/secondary reasons; require explicit command/failed predicate, applicability and precedence before qualification. |
+| N-13 | All 54 GOV-009 D-mode rows | Evaluation diagnostics differ from public API reason codes and AP documentary class D. Hard FAIL veto and independent oracle evidence mandatory; do not infer runtime qualification from simulation. |
+| N-14 | Q06-R5-E shared contract | Historical wording covers 800 IDs at its pinned baseline. Apply inherited logical schema to all current 908 only as proposed RQ-03 extension; qualify the 108 later IDs individually, no claim of executable schema or unchanged historical baseline. |
+
+Direct category counts: M 628 predicates (P 59, N 410, C 150, R 185); G 526 (P 71, N 387, C 122, R 118); D 99 (no original fixture links). Counts overlap within class. No claim that every missing category is a defect. 31 topology cells remain unresolved under RQ-01-C3.6-D. Next adjudicate exact discriminating variants and explicit reason fields, using pinned sources and independent oracle assertions. RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
