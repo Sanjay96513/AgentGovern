@@ -10866,3 +10866,858 @@ All 635 E, 219 H and 54 D existing IDs matched to RQ-04-A/B reason fields. Candi
 | FIX-AC-012.02-R04 | E | DEPENDENCY_UNAVAILABLE, EFFECT_UNKNOWN, RETRY_EXHAUSTED | ADMIT, CLAIM, INVALIDATE, RELEASE_UNUSED, SETTLE, STOP, RESUME, RECONCILE | — | CANDIDATE — command and predicate unresolved | OPEN |
 
 All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
+
+
+## RQ-04-E — Source-supported semantic exceptions and precedence review
+
+Pinned PR #49 baseline `304b9f41a624e5e03c7e2689079953bbddf3e196`. Sources read at baseline: V04-06 RESOURCE_RESERVATION (49aeee3e602e45ef757e18c08ada1696ce71b614), V11-06 EXECUTION_PERMITS (5a47a453a53f7f9d3c1765edbedeaad412106434), V11-08 KILL_SWITCH (b28bfcfe86791bfc6631a06c9a97f2e378c57a53), V14-07 RETRY_AND_TIMEOUT (5d68301361ee68d19d60e4f455d6a13480de19e0), V15-04 TRANSACTION_SEMANTICS (3f99438f38873bda19fe2a735e3e6efe1b66d57b), V15-05 DATA_OWNERSHIP (19c24bf09dc27f530551173449e8b0f7fd5df8a1), V16-02 API_CONTRACT (cd3cb2132f06bbe88f17bb195bddde65b6e472b7), V16-03 REASON_CODES (d257d9031ee998a23ac37320524cb2d52ae8c2eb), V19-05 UNCERTAIN_EXECUTION (668a353f9ad64a8f702b1d6ccb6d565457790b52). Bounded source-supported corrections plus complete structural review inventory, not exhaustive atomic semantic qualification. A/C/P/U retain RQ-04-D meanings; proposed overlay changes 12 classifications and records 26 specifically considered cell boundaries; other cells carry forward for review. Revised counts {"A":74,"C":65,"P":44,"U":1}. All 184 cells remain OPEN. No actual topology or authority grant.
+
+| Reason | Command | Prior class | Proposed overlay | Source | Review boundary | Status |
+|---|---|---|---|---|---|---|
+| AUTH_REQUIRED | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | INVALIDATE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | STOP | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| AUTH_REQUIRED | RECONCILE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | INVALIDATE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | STOP | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| SCOPE_DENIED | RECONCILE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | SETTLE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | STOP | C | C | V11-08; V16-02 | Only applicable emergency authority policy; original prohibited action is no basis to deny containment. | OPEN |
+| POLICY_DENIED | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_DENIED | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | SETTLE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | STOP | C | C | V11-08; V16-02 | Unrelated business policy ambiguity cannot block authorized containment. | OPEN |
+| POLICY_CONFLICT | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| POLICY_CONFLICT | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | SETTLE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | STOP | C | C | V11-08; V16-02 | Require actual emergency principal authorization; do not import ordinary business approval obligation. | OPEN |
+| APPROVAL_REQUIRED | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| APPROVAL_REQUIRED | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | STOP | A | C | V11-08; V16-02 | Only proof required for stop authority itself; stale business evidence cannot gate containment. | OPEN |
+| EVIDENCE_STALE | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EVIDENCE_STALE | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | CLAIM | C | C | V15-04; V04-06 | Validate reservation; no second reservation or fresh capacity debit inferred. | OPEN |
+| CAPACITY_EXHAUSTED | INVALIDATE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | SETTLE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | RESUME | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CAPACITY_EXHAUSTED | RECONCILE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | ADMIT | C | A | V15-04 Q07-B | Admission explicitly validates task fence; use only independently established stale generation. | OPEN |
+| FENCE_STALE | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | SETTLE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| FENCE_STALE | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_EXPIRED | ADMIT | C | C | V15-04 Q07-C; V11-06 | Effective validity proof at admission is required; expiry of a not-yet-issued permit cannot be assumed. | OPEN |
+| PERMIT_EXPIRED | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_EXPIRED | INVALIDATE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_EXPIRED | RELEASE_UNUSED | P | P | V11-06; V04-06 | Expiry alone neither authorizes nor prevents safe release; no claim/no effect plus fence. | OPEN |
+| PERMIT_EXPIRED | SETTLE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_EXPIRED | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_EXPIRED | RESUME | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_EXPIRED | RECONCILE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_REVOKED | ADMIT | C | U | V11-06; V15-04 | Admission issues new permit; mapping prior permit revocation to denial of new admission needs exact predicate. | OPEN |
+| PERMIT_REVOKED | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_REVOKED | INVALIDATE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_REVOKED | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_REVOKED | SETTLE | P | P | V11-06 Q07-D; V19-05 | Revocation cannot erase committed claim or bar authorized settlement. | OPEN |
+| PERMIT_REVOKED | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_REVOKED | RESUME | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| PERMIT_REVOKED | RECONCILE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| STOP_ACTIVE | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| STOP_ACTIVE | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| STOP_ACTIVE | INVALIDATE | P | P | V15-04 Q07-B; V11-08 | Stop cannot by itself bar authorized invalidation that fences eligibility. | OPEN |
+| STOP_ACTIVE | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| STOP_ACTIVE | SETTLE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| STOP_ACTIVE | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| STOP_ACTIVE | RESUME | C | C | V11-08; V16-02 | Stopped state is prerequisite not denial by itself; approval/reconciliation/fresh epoch control resume. | OPEN |
+| STOP_ACTIVE | RECONCILE | C | P | V11-08; V19-05 | Do not deny separately authorized recovery solely because stopped. | OPEN |
+| DIGEST_MISMATCH | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | INVALIDATE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | STOP | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DIGEST_MISMATCH | RECONCILE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | STOP | P | C | V16-02; V11-08 Q07-B | Stale client projection prohibited as denial; actual authoritative conditional-write conflict may require bounded re-evaluation; unknown ack separate. | OPEN |
+| REVISION_CONFLICT | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| REVISION_CONFLICT | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | INVALIDATE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | STOP | A | C | V11-08; V16-02 | Only dependency needed for authoritative containment; unrelated provider unavailability is not a stop gate. | OPEN |
+| DEPENDENCY_UNAVAILABLE | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| DEPENDENCY_UNAVAILABLE | RECONCILE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | INVALIDATE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | STOP | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| COMMIT_UNKNOWN | RECONCILE | A | C | V15-04 Q07-H; V19-05 | Original mutation uncertainty is an observed axis, not an assertion that read-only lookup mutated. | OPEN |
+| EFFECT_UNKNOWN | ADMIT | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EFFECT_UNKNOWN | CLAIM | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EFFECT_UNKNOWN | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EFFECT_UNKNOWN | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EFFECT_UNKNOWN | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EFFECT_UNKNOWN | STOP | C | C | V11-08; V19-05 | Original uncertainty cannot block authorized stop; preserve independently. | OPEN |
+| EFFECT_UNKNOWN | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EFFECT_UNKNOWN | RECONCILE | A | C | V19-05 Q07-D | Original external outcome axis; authorized read-only recovery not denied merely because unresolved. | OPEN |
+| RETRY_EXHAUSTED | ADMIT | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RETRY_EXHAUSTED | CLAIM | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RETRY_EXHAUSTED | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RETRY_EXHAUSTED | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RETRY_EXHAUSTED | SETTLE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RETRY_EXHAUSTED | STOP | C | C | V14-07; V16-02 | Business retry exhaustion cannot block containment; separate bounded stop transaction recovery. | OPEN |
+| RETRY_EXHAUSTED | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RETRY_EXHAUSTED | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | CLAIM | C | C | V15-04 Q07-B | Claim validates owned hold; competing hold versus missing/changed owned hold mapping unresolved. | OPEN |
+| EXCLUSION_HELD | INVALIDATE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | SETTLE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | RESUME | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| EXCLUSION_HELD | RECONCILE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | ADMIT | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | CLAIM | A | C | V15-04 Q07-C; V11-06 | Distinguish failed claim predicate from invocation-specific freshness after commit; no automatic missing-permit mapping. | OPEN |
+| CLAIM_NOT_FRESH | INVALIDATE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | SETTLE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | RESUME | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLAIM_NOT_FRESH | RECONCILE | C | P | V19-05; V15-04 Q07-C | Not a denial of authorized original lookup; historical nonfreshness separately retained. | OPEN |
+| GUARD_REVISION_STALE | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | INVALIDATE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | RELEASE_UNUSED | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | SETTLE | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | STOP | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | RESUME | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| GUARD_REVISION_STALE | RECONCILE | C | C | V15-05; V19-05 | Only recovery authorization guard if independently required; old execution guards not blanket read denial. | OPEN |
+| RECOMMENDATION_STALE | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | SETTLE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | STOP | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | RESUME | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RECOMMENDATION_STALE | RECONCILE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | ADMIT | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | CLAIM | A | A | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | INVALIDATE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | RELEASE_UNUSED | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | SETTLE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | STOP | C | C | V15-04 Q07-C; V11-08 | Do not import permit-time proof; any stop-specific temporal authorization must be sourced. | OPEN |
+| CLOCK_UNCERTAIN | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| CLOCK_UNCERTAIN | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RESOURCE_OVERRUN | ADMIT | A | C | V04-06; V15-04 | Prior verified overrun blocks affected admission; distinguish new capacity denial and original accounting. | OPEN |
+| RESOURCE_OVERRUN | CLAIM | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RESOURCE_OVERRUN | INVALIDATE | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RESOURCE_OVERRUN | RELEASE_UNUSED | P | P | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RESOURCE_OVERRUN | SETTLE | A | C | V04-06; V15-04 | Record full actual usage as accounting result and containment fact, never suppress settlement. | OPEN |
+| RESOURCE_OVERRUN | STOP | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RESOURCE_OVERRUN | RESUME | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+| RESOURCE_OVERRUN | RECONCILE | C | C | RQ-04-C/D candidate; V16-03 | Retain proposed class only; actual command predicate and prohibited alternative require source-specific review. | OPEN |
+
+### Targeted fixture semantic exception candidates
+
+The following ten groups require correction/clarification without rewriting original rows. Do not infer definitive reason for missing or ambiguous predicate; source-specific command and independent oracle acceptance remain OPEN.
+
+| Existing suffixes | Mode | Source | Proposed correction |
+|---|---|---|---|
+| 001.01-C01/C02/C05 | H | V15-04 Q07-C | PERMIT_EXPIRED not established solely by conservative bound failure; CLOCK_UNCERTAIN candidate only if qualified proof unavailable; exact reason for valid clock but failed interval proof OPEN. |
+| 001.01-N01 | H | V11-06; V15-04 Q07-C | Absent permit is claim eligibility failure; CLAIM_NOT_FRESH applies at invocation boundary, exact absent-permit public mapping OPEN. |
+| 006.01-N01/N10 | E | V11-06; V15-04 Q07-C | Missing permit or required approval distinct from nonfresh invocation; split claim and send observations. |
+| 006.01-R02; 008.01-R04; 012.01-R02 | E | V15-04 Q07-C/H; V19-05 | Recovered attempt no send; effect uncertainty is independent, not an alternative erasing nonfreshness. |
+| 007.01-R07 | E | V14-07; V19-05 | Bounded query exhaustion distinct from unqualified time; no effect inference; escalate and retain exposure. |
+| 008.01-N06 | E | V11-06 Q07-C | Prove revocation or expiry independently; no blanket expiry from clock proof failure. |
+| 010.01-N04 | E | V16-02; V15-04 Q07-C | Unauthenticated request receives safe ingress denial; clock diagnostic internal only if established and authorized. |
+| 010.01-N24; 011.01-N22 | E | V15-04 Q07-C; V11-06 | Distinguish missing approval, clock proof and invocation age; no fallback reason without actual predicate. |
+| 008.01-R08 | E | V11-08; V19-05 | Confirmed stop state separate from earlier uncertain effect; unknown stop acknowledgement not confirmed containment. |
+| 011.02-C07 | E | V11-08; V15-04 Q07-B | Prior admission success retained; later stopped claim denied; no retrospective admission failure. |
+
+### Explicit field residual review inventory
+
+All 635 E-mode IDs retained exactly once. Overlapping lexical flags {"AMBIG":230,"UNCERTAIN":128,"SUCCESS":97,"DIAG":116,"TIME":10,"SINGLE_REVIEW":173}. This is a task-specific residual register, NOT individual source adjudication of 635 fields; no duplicated credit. 219 H and 54 D retained in RQ-04-A/D; no promoted status.
+
+| Existing fixture | Screening flags | Required remaining review | Status |
+|---|---|---|---|
+| FIX-AC-006.01-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-C02 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.01-C03 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-C04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-C05 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.01-N01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-N02 | DIAG, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.01-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.01-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.01-N07 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N08 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.01-N10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-N11 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N12 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-N13 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-N14 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.01-N15 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.01-N16 | SUCCESS, DIAG | retain successful observation without fabricated failure; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N17 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N18 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-N19 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-006.01-R02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-006.01-R03 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.01-R04 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-006.01-R05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.01-R06 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-006.02-C01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-C02 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.02-C03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-C04 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.02-C05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-C06 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.02-N01 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.02-N02 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N12 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N14 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.02-N15 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N16 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N17 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.02-N18 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N19 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N20 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.02-N21 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N22 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N23 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N24 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N25 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-N26 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N27 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N28 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-006.02-N29 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-006.02-N30 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.02-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-006.02-R01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-006.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-006.02-R03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-006.02-R04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-007.01-C01 | SUCCESS, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.01-C02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-C03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N04 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N05 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N06 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N07 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-N08 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-007.01-N09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-007.01-N10 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-R03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-R04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-R05 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.01-R06 | SUCCESS, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.01-R07 | AMBIG, TIME | split alternatives by actual command and isolated predicate; no guessed primary; separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-007.02-C01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-C02 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-C03 | SUCCESS, DIAG | retain successful observation without fabricated failure; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-C04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-007.02-C05 | SUCCESS, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-C06 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-N01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-007.02-N02 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N03 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-007.02-N05 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N08 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N09 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N10 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N11 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-007.02-N12 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N13 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.02-N14 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N15 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N16 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-N17 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-007.02-N18 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-P02 | SUCCESS, DIAG | retain successful observation without fabricated failure; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-P03 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-R01 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-R02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.02-R03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.02-R04 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-R05 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-R06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-R07 | SUCCESS, UNCERTAIN | separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-R08 | SUCCESS, UNCERTAIN | separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-007.02-R09 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-007.02-R10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-007.02-R11 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-R12 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-007.02-R13 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.01-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-C02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.01-C03 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.01-C04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-C05 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.01-C06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-N01 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.01-N02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.01-N03 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.01-N06 | AMBIG, TIME | split alternatives by actual command and isolated predicate; no guessed primary; separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-008.01-N07 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-N08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.01-N10 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.01-N11 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-N12 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.01-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R04 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R05 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R06 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R07 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R08 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-R10 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R11 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-R12 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-R13 | SUCCESS, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.01-R14 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-R15 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-R16 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.01-R17 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.01-R18 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.01-R19 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.01-R20 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-C02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-C03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-C04 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.02-C05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-C06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N02 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N07 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-N08 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.02-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N12 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.02-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N14 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N15 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N16 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-N17 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N18 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.02-N19 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-008.02-N20 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N21 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N22 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-N23 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.02-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.02-R01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-008.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-R03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-R04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-R05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-R06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-008.02-R07 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-R08 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-008.02-R09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-008.02-R10 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-010.01-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-C02 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-010.01-C03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-C04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-C05 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-010.01-N01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N04 | AMBIG, TIME | split alternatives by actual command and isolated predicate; no guessed primary; separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-010.01-N05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N07 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N08 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N10 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N12 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N13 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N14 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N15 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N16 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N17 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N18 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N19 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N20 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N21 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N22 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N23 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N24 | AMBIG, TIME | split alternatives by actual command and isolated predicate; no guessed primary; separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-010.01-N25 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N26 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N27 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N28 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N29 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N30 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N31 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N32 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.01-N33 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.01-N34 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N35 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N36 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N37 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N38 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-N39 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-010.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-010.01-R01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.01-R02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-010.01-R03 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.02-C01 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-C02 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-C03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-N01 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.02-N03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-N04 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-010.02-N06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-N07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-010.02-P02 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-010.02-R01 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-010.02-R02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-010.02-R03 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.01-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-C02 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.01-C03 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.01-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-011.01-N08 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N12 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N14 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N15 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N16 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N17 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-N18 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N19 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-011.01-N20 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N21 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N22 | AMBIG, TIME | split alternatives by actual command and isolated predicate; no guessed primary; separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-011.01-N23 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-N24 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.01-N25 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.01-R02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.02-C02 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.02-C03 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.02-C04 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.02-C05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.02-C06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.02-C07 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.02-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.02-N03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.02-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-N06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-011.02-N07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-N08 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.02-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-011.02-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-R03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-011.02-R04 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-R05 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-R06 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-R07 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-011.02-R08 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-012.01-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.01-C02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.01-N01 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-012.01-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.01-N03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-012.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.01-R01 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.01-R02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-C01 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.02-C02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.02-C03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N01 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-012.02-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.02-N05 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N06 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N07 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.02-N09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-012.02-N10 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N11 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-N12 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.02-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.02-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-R02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-012.02-R03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-012.02-R04 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.01-C03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.01-C04 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-001.01-N15 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-001.01-R01 | TIME | separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-001.01-R02 | TIME | separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-001.01-R03 | TIME | separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-001.02-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-001.02-C02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.02-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.02-N02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.02-N07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-001.02-N08 | TIME | separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-001.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-001.02-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R05 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R06 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R07 | SUCCESS, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-001.02-R08 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.02-R09 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-001.03-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.03-N02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.03-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.03-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-001.03-N05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-001.03-N06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-001.03-N07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.03-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-001.03-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.03-R02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-001.03-R03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-001.03-R04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-001.03-R05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.01-C02 | SUCCESS, UNCERTAIN | separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-002.01-C03 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-002.01-N06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-002.01-N07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.01-N08 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-002.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-002.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.01-R02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.02-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.02-C02 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.02-C03 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-002.02-C04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.02-N01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.02-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.02-N04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.02-N05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.02-N06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-002.02-N07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-002.02-N08 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.02-R03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.02-R05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.03-C02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-002.03-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-N02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-N03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-002.03-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-N07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-N08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.03-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-N10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-002.03-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-002.03-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-002.03-R02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-002.03-R03 | AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.01-C01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-C02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.01-C03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-C04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-C05 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.01-C06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-C07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.01-C08 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.01-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-N04 | TIME | separate actual expiry, proof failure and send freshness | OPEN |
+| FIX-AC-003.01-N09 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.01-N10 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.01-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-N12 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-N14 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.01-N15 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-N16 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.01-N18 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.01-P03 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.01-R02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.01-R03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-R04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.01-R05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.01-R06 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.01-R07 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-C01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-C02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-C03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-C04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-N01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-N06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.02-N07 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N08 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-N10 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-N11 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N12 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N13 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N14 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-003.02-N15 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-N16 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-P03 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-R03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-R04 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-R05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-R06 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-R07 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-R08 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-R09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-003.02-R10 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-003.02-R11 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-003.02-R12 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.02-R13 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-003.02-R15 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-C01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.01-C06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-C07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N03 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N04 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N07 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N08 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.01-N09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N10 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N11 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N12 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.01-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.01-N14 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N15 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N16 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N17 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N18 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N19 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.01-N20 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N21 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N22 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N23 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N24 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N25 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N26 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N27 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N28 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N29 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N30 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N31 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-N32 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N33 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-N34 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.01-R01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.01-R02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.01-R03 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.01-R04 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.01-R05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-C01 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-C02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.02-C04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-C05 | SUCCESS, AMBIG, UNCERTAIN | split alternatives by actual command and isolated predicate; no guessed primary; separate original local/effect axes and block replay/release until qualified; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.02-C06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-C07 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.02-C08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-N09 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-N10 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-004.02-R01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-004.02-R02 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-004.02-R03 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-004.02-R04 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-004.02-R05 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-C01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-C02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.01-C04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-C05 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.01-C06 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-C07 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.01-N01 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N02 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N03 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-N05 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N06 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N07 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-N09 | DIAG, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N10 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N11 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N12 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N13 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N14 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N15 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N16 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N17 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N18 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N19 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-N20 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-N21 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N22 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N23 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N24 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-N25 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-N26 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-N27 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-N28 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.01-P02 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.01-P03 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.01-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-005.01-R02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-R03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-R04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-R05 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-005.01-R06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.01-R07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.01-R08 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.01-R09 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.02-C03 | SUCCESS, AMBIG | split alternatives by actual command and isolated predicate; no guessed primary; retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.02-C04 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.02-C05 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.02-C06 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-005.02-C07 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.02-N01 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.02-N02 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.02-N03 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.02-N04 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.02-N05 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-005.02-N06 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.02-N07 | DIAG | no public reason inferred without actual API boundary | OPEN |
+| FIX-AC-005.02-N09 | AMBIG | split alternatives by actual command and isolated predicate; no guessed primary | OPEN |
+| FIX-AC-005.02-P01 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+| FIX-AC-005.02-R01 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-005.02-R02 | SINGLE_REVIEW | verify exact source predicate and public applicability | OPEN |
+| FIX-AC-005.02-R03 | UNCERTAIN | separate original local/effect axes and block replay/release until qualified | OPEN |
+| FIX-AC-005.02-R04 | SUCCESS | retain successful observation without fabricated failure | OPEN |
+
+### Command precedence constraints and residual admission
+
+For ADMIT and CLAIM distinguish hard eligibility predicates from outcome history; no claim from unknown acknowledgement. INVALIDATE requires authorized logical owner and common guard mutation, even under stop where authorized. RELEASE_UNUSED requires atomic fencing and authoritative proof no claim/no possible effect; final accounting is SETTLE. SETTLE records full measured usage and retains uncertain liability; never erase overrun. STOP derives scope and current guards server-side; unrelated provider, business retry, policy or stale projection cannot alone deny containment; actual authoritative write conflict/unknown acknowledgement remains distinct. RESUME requires explicit owner approval, reconciled scope and new epoch. RECONCILE remains read-only toward provider, original operation identity, no invocation; separately authorized mutation for settlement. Authentication and scope precede public object disclosure. A primary reason may only describe independently established failed predicate of actual command; safe verified secondary facts and historical uncertainty axes remain separate. No universal total order approved. Exact simultaneous-failure permutations, command-specific reason selection, redaction, severity, driver/clock/provider qualification, independent oracle and source-atom review remain OPEN. All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
