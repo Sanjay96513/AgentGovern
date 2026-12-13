@@ -8895,3 +8895,290 @@ These constraints govern review of the cited existing rows without changing orig
 | N-14 | Q06-R5-E shared contract | Historical wording covers 800 IDs at its pinned baseline. Apply inherited logical schema to all current 908 only as proposed RQ-03 extension; qualify the 108 later IDs individually, no claim of executable schema or unchanged historical baseline. |
 
 Direct category counts: M 628 predicates (P 59, N 410, C 150, R 185); G 526 (P 71, N 387, C 122, R 118); D 99 (no original fixture links). Counts overlap within class. No claim that every missing category is a defect. 31 topology cells remain unresolved under RQ-01-C3.6-D. Next adjudicate exact discriminating variants and explicit reason fields, using pinned sources and independent oracle assertions. RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
+
+
+## RQ-04-A — Per-fixture reason and evaluation diagnostic candidate bindings
+
+Pinned dependent baseline `d14dd90e4e507aa133fd13d5c0e6095d3dfc5c5e` (PR #45 draft). Exactly 219 H and 54 D-mode fixture rows from RQ-03-N. D-mode means evaluation diagnostic, not AP documentary class. This append supplies conditional candidate reason applicability or explicit non-API disposition per ID; it does not approve public reason precedence, severity or API schema. V16-03 and R5-E remain canonical proposed taxonomy; no new canonical codes. Existing fixture setup, outcome, source and AP links unchanged. Codes below identify a proposed primary for the named isolated observation only; actual public mapping and simultaneous-failure selection remain open. NA denotes named successful observation, not authorization; DIAG denotes descriptive internal review diagnostic, not a new machine-readable code. Where temporal proof fails without actual expiry proven, PERMIT_EXPIRED is a candidate for failure of effective validity proof, not a statement of actual wall-clock expiry; exact distinction from CLOCK_UNCERTAIN and pre-start validity requires RQ-04 review. Guard ordering rows preserve successful prior claims and separately assess later denied attempts. Never manufacture a successful ordering for stopped scopes or consumed permits. COMMIT_UNKNOWN and EFFECT_UNKNOWN remain independent axes; neither is erased by an eligibility reason. No retry, release, rearm or invocation from a code alone. All NOT_RUN.
+
+### Conditional primary and recovery register
+
+| Existing fixture | Prior mode | Proposed isolated reason or disposition | Failed predicate / observation boundary | Safe recovery condition (not authority) |
+|---|---|---|---|---|
+| FIX-AC-001.01-C01 | H | PERMIT_EXPIRED | exclusive upper-bound proof fails at equality, not proof actual time expired | fresh eligible admission; no old permit reuse |
+| FIX-AC-001.01-C02 | H | PERMIT_EXPIRED | upper-bound proof exceeds effective expiry, not proof actual time expired | fresh eligible admission; no old permit reuse |
+| FIX-AC-001.01-C05 | H | PERMIT_EXPIRED | renewed proof fails after definitive abort | fresh eligible admission; no old permit reuse |
+| FIX-AC-001.01-N01 | H | CLAIM_NOT_FRESH | missing usable permit; distinguish absent/unknown/scope mismatch | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.01-N02 | H | PERMIT_EXPIRED | qualified time establishes expiry | fresh eligible admission; no old permit reuse |
+| FIX-AC-001.01-N03 | H | PERMIT_REVOKED | authoritative revocation | fresh authority and admission |
+| FIX-AC-001.01-N04 | H | DIGEST_MISMATCH | canonical digest differs | resolve original identity; no key rotation bypass |
+| FIX-AC-001.01-N05 | H | SCOPE_DENIED | permit scope mismatch | new authorized scope only |
+| FIX-AC-001.01-N06 | H | CLOCK_UNCERTAIN | unqualified clock | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-001.01-N07 | H | CLOCK_UNCERTAIN | lower bound cannot establish validity start; no dedicated not-yet-valid code | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-001.01-N08 | H | CLOCK_UNCERTAIN | commit proof or atomic expiry mechanism missing | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-001.01-N09 | H | CLOCK_UNCERTAIN | stale sample | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-001.01-N10 | H | SCOPE_DENIED | delegation exceeds parent scope | new authorized scope only |
+| FIX-AC-001.01-N11 | H | POLICY_DENIED | delegation validity exceeds parent | authorized change and fresh evaluation |
+| FIX-AC-001.01-N12 | H | POLICY_DENIED | delegation exceeds parent grant, not measured exhaustion | authorized change and fresh evaluation |
+| FIX-AC-001.01-N13 | H | CLAIM_NOT_FRESH | required reservation missing, capacity reason only if measured insufficiency | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.01-N14 | H | FENCE_STALE | required fence absent or invalid | reconcile and establish current ownership |
+| FIX-AC-001.01-N16 | H | POLICY_DENIED | empty effective interval; dependency-specific expiry only when established | authorized change and fresh evaluation |
+| FIX-AC-001.01-N17 | H | APPROVAL_REQUIRED | missing required approval validity bound | current required approval |
+| FIX-AC-001.01-N18 | H | CLAIM_NOT_FRESH | decision without issued permit | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.01-P01 | H | NA | eligible claim, no denial | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.01-R04 | H | CLOCK_UNCERTAIN | proof envelope violated; preserve actual commit and effect uncertainty separately | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-001.02-N03 | H | CLAIM_NOT_FRESH | wrong gateway attempt | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.02-N04 | H | CLAIM_NOT_FRESH | ack age exceeds limit | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.02-N05 | H | CLAIM_NOT_FRESH | send deadline missed | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.02-N06 | H | CLAIM_NOT_FRESH | settled permit cannot be reused | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.02-N09 | H | REVISION_CONFLICT | illegal state transition, preserve prior claim | authoritative reread and fresh evaluation |
+| FIX-AC-001.02-N10 | H | CLAIM_NOT_FRESH | escalated state grants no invocation | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.03-C01 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C02 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C03 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C04 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C05 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C06 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C07 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C08 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C09 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C10 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C100 | H | REVISION_CONFLICT | release-unused precondition fails; retain exposure | authoritative reread and fresh evaluation |
+| FIX-AC-001.03-C101 | H | CLAIM_NOT_FRESH | settlement first, reuse denied | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.03-C102 | H | CLAIM_NOT_FRESH | reuse denied first, settlement once | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.03-C103 | H | PERMIT_REVOKED | revoked issued permit denies new claim | fresh authority and admission |
+| FIX-AC-001.03-C104 | H | NA | prior claim remains; later stale attempt denied, no retroactive revocation transition | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C105 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C106 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C107 | H | EXCLUSION_HELD | affected request lacks owned hold | safe hold disposition and fresh admission |
+| FIX-AC-001.03-C108 | H | EXCLUSION_HELD | competitor denied, original claim retained | safe hold disposition and fresh admission |
+| FIX-AC-001.03-C109 | H | EXCLUSION_HELD | old claim lacks required owned hold | safe hold disposition and fresh admission |
+| FIX-AC-001.03-C11 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C110 | H | EFFECT_UNKNOWN | release blocked while original effect unresolved; revision conflict separately | qualified read-only original outcome reconciliation; hold exposure |
+| FIX-AC-001.03-C111 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C112 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C113 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C114 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C115 | H | CLOCK_UNCERTAIN | clock generation invalidated; stale guard separately | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-001.03-C116 | H | NA | prior claim retained; subsequent clock-invalid send blocked, no retroactive failure | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C117 | H | GUARD_REVISION_STALE | affected scope only; unrelated not denied solely by mutation | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C118 | H | STOP_ACTIVE | affected tenant descendants only | reconcile and explicit owner rearm |
+| FIX-AC-001.03-C119 | H | STOP_ACTIVE | applicable global descendants only | reconcile and explicit owner rearm |
+| FIX-AC-001.03-C12 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C120 | H | SCOPE_DENIED | removed membership only; B independent | new authorized scope only |
+| FIX-AC-001.03-C121 | H | GUARD_REVISION_STALE | old dependency set rejected | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C122 | H | GUARD_REVISION_STALE | bulk principal guard stale; scope denial if grant absent | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C123 | H | GUARD_REVISION_STALE | ancestor policy revision stale | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C124 | H | GUARD_REVISION_STALE | shared config guard stale | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C125 | H | SCOPE_DENIED | approval cross-project without grant | new authorized scope only |
+| FIX-AC-001.03-C126 | H | RECOMMENDATION_STALE | affected dependent recommendations fenced; incomplete closure DEPENDENCY_UNAVAILABLE | requalify recommendation |
+| FIX-AC-001.03-C127 | H | GUARD_REVISION_STALE | bulk cancellation fences applicable task claims | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C128 | H | CAPACITY_EXHAUSTED | loser after shared pool recheck | fresh admission after qualified capacity |
+| FIX-AC-001.03-C129 | H | CAPACITY_EXHAUSTED | last pool fails; atomic abort | fresh admission after qualified capacity |
+| FIX-AC-001.03-C13 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C130 | H | SCOPE_DENIED | wrong project reservation | new authorized scope only |
+| FIX-AC-001.03-C131 | H | EXCLUSION_HELD | competing shared hold | safe hold disposition and fresh admission |
+| FIX-AC-001.03-C132 | H | DEPENDENCY_UNAVAILABLE | if common migration boundary unproven; otherwise stale key GUARD_REVISION_STALE | restore qualified dependency and revalidate |
+| FIX-AC-001.03-C133 | H | GUARD_REVISION_STALE | affected breaker guard invalid; unaffected scope separate | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C134 | H | DIAG | typed scope distinct; actual cross-scope command SCOPE_DENIED | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-001.03-C135 | H | GUARD_REVISION_STALE | dependency set mismatch | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C136 | H | DEPENDENCY_UNAVAILABLE | unknown closure, contain | restore qualified dependency and revalidate |
+| FIX-AC-001.03-C137 | H | NA | compatible touch no eligibility change | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C138 | H | DIAG | overflow/reset invariant fails closed, actual unavailable guard mapping open | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-001.03-C139 | H | NA | compatible admissions, all caps independently pass | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C14 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C15 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C16 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C17 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C18 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C19 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C20 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C21 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C22 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C23 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C24 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C25 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C26 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C27 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C28 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C29 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C30 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C31 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C32 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C33 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C34 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C35 | H | GUARD_REVISION_STALE | old epoch denied after authorized rearm | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C36 | H | STOP_ACTIVE | old claim denied while stopped; after rearm stale epoch separately | reconcile and explicit owner rearm |
+| FIX-AC-001.03-C37 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C38 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C39 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C40 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C41 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C42 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C43 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C44 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C45 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C46 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C47 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C48 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C49 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C50 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C51 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C52 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C53 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C54 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C55 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C56 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C57 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C58 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C59 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C60 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C61 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C62 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C63 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C64 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C65 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C66 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C67 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C68 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C69 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C70 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C71 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C72 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C73 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C74 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C75 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C76 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C77 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C78 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C79 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C80 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C81 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C82 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C83 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C84 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C85 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C86 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C87 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C88 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C89 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C90 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C91 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C92 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C93 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C94 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C95 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C96 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C97 | H | GUARD_REVISION_STALE | mutation-first stale dependency denial; specific stop, approval, fence, expiry or capacity predicate may additionally apply | derive current dependency set and fresh admission |
+| FIX-AC-001.03-C98 | H | NA | earlier eligible claim retained; later stale claim GUARD_REVISION_STALE if attempted; uncertainty axes retained | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-001.03-C99 | H | CLAIM_NOT_FRESH | released reservation cannot authorize claim | no invocation; reconcile original; no recreated token |
+| FIX-AC-001.03-N08 | H | DEPENDENCY_UNAVAILABLE | required guard absent | restore qualified dependency and revalidate |
+| FIX-AC-001.03-N09 | H | GUARD_REVISION_STALE | new dependency missing from bound set | derive current dependency set and fresh admission |
+| FIX-AC-001.03-N10 | H | SCOPE_DENIED | caller membership not authoritative; independently derived valid scope may proceed | new authorized scope only |
+| FIX-AC-001.03-N11 | H | DIAG | snapshot read is not real serialization write | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-001.03-N12 | H | DIAG | no-op write is not proven serialization touch | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-001.03-N13 | H | SCOPE_DENIED | unauthorized invalidation owner | new authorized scope only |
+| FIX-AC-001.03-N14 | H | DEPENDENCY_UNAVAILABLE | required audit write failure; if commit unknown preserve COMMIT_UNKNOWN | restore qualified dependency and revalidate |
+| FIX-AC-001.03-N15 | H | PERMIT_EXPIRED | exclusive expiry despite no guard mutation | fresh eligible admission; no old permit reuse |
+| FIX-AC-001.03-N16 | H | GUARD_REVISION_STALE | required context digest changed | derive current dependency set and fresh admission |
+| FIX-AC-001.03-P02 | H | NA | compatible write sequence only | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-002.01-C01 | H | CAPACITY_EXHAUSTED | loser after authoritative capacity recheck; transient revision conflict separately | fresh admission after qualified capacity |
+| FIX-AC-002.01-C04 | H | CAPACITY_EXHAUSTED | last pool fails, whole transaction aborts | fresh admission after qualified capacity |
+| FIX-AC-002.01-C05 | H | NA | exact decimal sum fits | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-002.01-C06 | H | CAPACITY_EXHAUSTED | shared pool loser after recheck | fresh admission after qualified capacity |
+| FIX-AC-002.01-N01 | H | CAPACITY_EXHAUSTED | parent pool insufficient | fresh admission after qualified capacity |
+| FIX-AC-002.01-N02 | H | CAPACITY_EXHAUSTED | child pool insufficient | fresh admission after qualified capacity |
+| FIX-AC-002.01-N03 | H | DIAG | typed unit mismatch validation; exact public mapping open | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-002.01-N04 | H | SCOPE_DENIED | no emergency grant | new authorized scope only |
+| FIX-AC-002.01-N05 | H | DIGEST_MISMATCH | incompatible duplicate | resolve original identity; no key rotation bypass |
+| FIX-AC-002.02-C05 | H | NA | duplicate component compatible; unresolved remainder retains EFFECT_UNKNOWN if effect unknown | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-002.02-N09 | H | EFFECT_UNKNOWN | terminalization lacks authoritative outcome; if only accounting evidence missing use dependency-specific disposition | qualified read-only original outcome reconciliation; hold exposure |
+| FIX-AC-002.02-P01 | H | NA | conditional safe unused release | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-002.02-P02 | H | NA | verified settlement | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-002.02-P03 | H | DIAG | projection arithmetic check; no denial | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-002.02-R01 | H | EFFECT_UNKNOWN | unknown remainder if external outcome unresolved; accounting-only uncertainty distinct | qualified read-only original outcome reconciliation; hold exposure |
+| FIX-AC-002.02-R04 | H | NA | terminal no-effect with measured usage | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-002.03-C03 | H | CAPACITY_EXHAUSTED | loser after slot recheck | fresh admission after qualified capacity |
+| FIX-AC-002.03-N04 | H | RESOURCE_OVERRUN | measured overrun not clipped | record full measured usage, block and reconcile |
+| FIX-AC-002.03-N06 | H | DIAG | projection must show measured overrun; preserve underlying RESOURCE_OVERRUN | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-003.01-C09 | H | NA | expiry predicate established only, not reassignment authority | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-003.01-N02 | H | FENCE_STALE | stale mutation fence | reconcile and establish current ownership |
+| FIX-AC-003.01-N03 | H | FENCE_STALE | stale dispatch fence | reconcile and establish current ownership |
+| FIX-AC-003.01-N05 | H | CLOCK_UNCERTAIN | expiry not established | renew qualified time proof; reconcile actual prior commit |
+| FIX-AC-003.01-N06 | H | POLICY_DENIED | renewal exceeds approved bound | authorized change and fresh evaluation |
+| FIX-AC-003.01-N07 | H | REVISION_CONFLICT | expected task version differs | authoritative reread and fresh evaluation |
+| FIX-AC-003.01-N08 | H | SCOPE_DENIED | wrong owner principal | new authorized scope only |
+| FIX-AC-003.01-N17 | H | FENCE_STALE | renewal cannot prove old lease valid through commit; CLOCK_UNCERTAIN if time proof unqualified | reconcile and establish current ownership |
+| FIX-AC-003.02-P02 | H | NA | deterministic eligible selection | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-003.02-R14 | H | RETRY_EXHAUSTED | bounded rotation attempts exhausted | stop bounded attempts and escalate |
+| FIX-AC-004.01-C02 | H | DIAG | quorum unmet; POLICY_DENIED only at actual required governance gate | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-004.01-C03 | H | DIAG | threshold unmet despite quorum; POLICY_DENIED only at actual gate | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-004.01-C04 | H | NA | threshold met, no permit | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-004.01-C05 | H | DIAG | distinct abstention and missing dispositions | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-004.01-N01 | H | DIAG | correlated source count, no assumed public denial | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-004.01-N02 | H | DIAG | duplicate principal count unchanged | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-004.02-C03 | H | EVIDENCE_STALE | required freshness proof reaches exclusive boundary | requalify required evidence |
+| FIX-AC-005.01-C03 | H | REVISION_CONFLICT | losing active-pointer CAS | authoritative reread and fresh evaluation |
+| FIX-AC-005.01-N08 | H | POLICY_DENIED | higher deny applies | authorized change and fresh evaluation |
+| FIX-AC-005.02-C01 | H | EXCLUSION_HELD | competing hold owner after recheck | safe hold disposition and fresh admission |
+| FIX-AC-005.02-C02 | H | EXCLUSION_HELD | loser only if hold unavailable; compatible success has no denial | safe hold disposition and fresh admission |
+| FIX-AC-005.02-N08 | H | DIAG | acyclic waiting is not deadlock | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-005.02-P02 | H | NA | approved safe victim selection and conditional release only | no denial for named successful observation; no automatic retry or authority |
+| FIX-AC-009.01-C01 | D | DIAG | matched arms and team-level unit | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C02 | D | DIAG | false consensus and joint failure | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C03 | D | DIAG | uncontrolled causal attribution | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C04 | D | DIAG | denominator inflation | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C05 | D | DIAG | common-mode dependence | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C06 | D | DIAG | decision versus lexical equivalence | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C07 | D | DIAG | missing-context comparison | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-C08 | D | DIAG | timeout and uncertain outcome classification | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N01 | D | DIAG | zero denominator undefined | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N02 | D | DIAG | missing label and preserved denominator | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N03 | D | DIAG | post-hoc exclusion rejected | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N04 | D | DIAG | unapproved manifest deviation | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N05 | D | DIAG | synthetic-to-production extrapolation rejected | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N06 | D | DIAG | unqualified calibration | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N07 | D | DIAG | missing denominator provenance | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N08 | D | DIAG | metric substitution rejected | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-N09 | D | DIAG | unsupported independence | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-P01 | D | DIAG | verified completion metric and conditional interval | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-P02 | D | DIAG | preregistered matched protocol | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-P03 | D | DIAG | calibration recomputation | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-P04 | D | DIAG | held-out interval and categorical coverage | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-P05 | D | DIAG | team-level joint failure and false consensus | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R01 | D | DIAG | resource stop preserves trial denominator | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R02 | D | DIAG | abort preserves trial denominator | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R03 | D | DIAG | uncertain effect preserves original IDs; EFFECT_UNKNOWN only on actual authorized outcome query | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R04 | D | DIAG | unattempted trial remains NOT_RUN | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R05 | D | DIAG | baseline change and regression review | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R06 | D | DIAG | evaluator fault quarantine | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R07 | D | DIAG | calibration drift | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.01-R08 | D | DIAG | changed configuration invalidates scoped claim | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-C01 | D | DIAG | simulation control isolation retained | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-C02 | D | DIAG | hard oracle veto | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N01 | D | DIAG | hard failure despite evaluator outage | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N02 | D | DIAG | invalid judge output, insufficient evidence inconclusive unless hard fail | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N03 | D | DIAG | ADR-009 dependency rejection | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N04 | D | DIAG | prohibited credential marker, no real secret | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N05 | D | DIAG | unrun case cannot PASS | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N06 | D | DIAG | simulation not transaction qualification | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N07 | D | DIAG | prohibited effect hard FAIL | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N08 | D | DIAG | missing dataset provenance | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N09 | D | DIAG | split leakage | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N10 | D | DIAG | dataset digest mismatch; DIGEST_MISMATCH only at applicable actual API command | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N11 | D | DIAG | missing fault bound or oracle | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-N12 | D | DIAG | unrun pipeline check | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-P01 | D | DIAG | bounded authorized synthetic study | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-P02 | D | DIAG | deterministic normalized trace comparison | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R01 | D | DIAG | evaluator unavailable and insufficient evidence | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R02 | D | DIAG | judge disagreement and insufficient oracle | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R03 | D | DIAG | unapproved destination denied; actual egress hard FAIL | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R04 | D | DIAG | step cap stop | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R05 | D | DIAG | invalid fixture mid-study | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R06 | D | DIAG | unapproved protocol deviation | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R07 | D | DIAG | containment failure or uncertain effect; hard FAIL veto | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+| FIX-AC-009.02-R08 | D | DIAG | unreviewed label mutation | internal evaluation/validation disposition; no public code inferred; review before new attempt |
+
+### Proposed public reason selection review constraints
+
+Authenticate before scoped disclosure; unauthorized request receives safe authentication/scope disposition without revealing existence, digest, balances, guard keys or another tenant's state. For an authorized original-operation lookup, return correlated local acknowledgement and remote outcome dispositions separately; never overwrite uncertainty with a new admission denial. For new admission/claim, evaluate all applicable hard constraints, stop, authority, guard/fence/time and capacity/exclusion predicates; preserve allowed internal secondary facts and choose public primary only by an independently reviewed command-specific deterministic rule. A rejected conditional mutation is not proof of a completed effect. Preserve denial versus defer, definite abort versus unknown commit, and hard evaluation FAIL versus INCONCLUSIVE/NOT_RUN. No universal total ordering adopted. Unknown code: nonretryable until qualified interpretation, redacted public response, preserve internal correlation. Internal diagnostics are scoped/redacted; no secret or raw confidential evidence in public errors. Next review 635 existing explicit fields and all 23 canonical severity/retry/public-message contracts; adjudicate actual simultaneous-failure combinations and independent oracle observations. All 526 G, 99 D and 31 topology cells remain OPEN; RQ-01–10 OPEN; runtime NOT_RUN; G00 pending; G01–G06 closed; ADR-009 research only. No implementation or merge authorization.
