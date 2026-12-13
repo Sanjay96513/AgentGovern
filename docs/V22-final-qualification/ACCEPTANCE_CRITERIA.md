@@ -19867,3 +19867,4658 @@ M remains candidate mapping; G requires original discriminating variants; D requ
 ### Independent review and residuals
 
 Review each profile, exact physical observer and key, per-edge predicate semantics, completeness and freshness limits, negative-effect detection, contradictory evidence and shared-evidence compatibility against canonical source; record exact reviewed SHA, evidence and independent disposition. No source-specific observer qualification, executable assertion, approved threshold, evidence artifact or reviewer acceptance is claimed. All 526 G, 99 D, 31 topology cells OPEN; RQ-01–10 OPEN; all RQ-04 residuals including PERMIT_REVOKED/ADMIT U retained. G00 pending; G01–G06 closed; runtime NOT_RUN; ADR-009 research only. No implementation, deployment, dependency, expenditure or merge authorization.
+
+
+## RQ-05-C — Consolidated independent verification assertions and evidence qualification
+
+Pinned PR #54 head `2ec645409a763ac2d819e7ea1650e7720639bdd8`. Independent Verification is the preferred descriptive term for Test Oracle, not an external product, dependency or new service. Existing ORACLE-* references and historical headings remain unchanged. One reusable verification contract model is proposed; implementation and dependency choices remain unauthorized. This overlay joins the existing RQ-01 atomic predicate text, RQ-03 fixture candidate contracts (latest RQ-03-M refinement takes precedence for its 266 IDs), RQ-05-A edges and RQ-05-B profiles. These are documentary source references, not a fresh independent audit of canonical source files.
+
+### Consolidated assertion semantics and review rules
+
+- Freeze the exact requirement clause, fixture revision, procedure, test input, eligible control, actor/scope, expected condition, comparator, evidence channel, physical correlation key, observation window, clock uncertainty, freshness and forbidden effects before authorization. The inherited predicate text is the proposed assertion objective; the inherited fixture result is the scenario-level expected behavior, not automatic proof of the individual predicate. Never infer an expected Boolean truth value solely from the N/P/C/R category. For negative variants assert the specific failed guard and the prescribed outcome, with other prerequisites independently controlled. For conjunctive predicates split observations by condition and preserve the existing ID with distinct variants; no new IDs assigned here.
+- Exact equality for identity, digest, revision, command disposition and scope; ordered comparison for authoritative causal events and time boundaries; bounds and conservation for resource quantities; set/cardinality comparisons for claims, effects and quorum; explicit absence only with independently complete event coverage. Select comparator from exact source semantics; do not infer units, tolerance, physical field names, time limit or numerical threshold. Preserve source-provided concrete values and inclusive/exclusive boundaries. Unresolved comparator, expected value or source conflict blocks execution admission.
+- For each edge capture raw authoritative evidence, before/after state and event history as applicable, including transient effects; diagnostic output alone is insufficient. Incompatible sources or variants require separate observations. Shared evidence remains unapproved until every mapped predicate's expected condition, input, fault/order, scope and window are proven compatible; no blanket equivalence, no shared execution credit. Single-reference fixtures are not automatically qualified. Preserve C2 proposed mapping status.
+- For positive controls verify only intended permitted effect, not merely success response; for negative controls verify denial and all applicable forbidden effects; for concurrency verify each feasible order or documented impossibility; for recovery verify original intent, retained exposure, bounded attempts and closure without blind replay. Separate local commit, acknowledgement, remote effect, uncertainty and recovery disposition. Never infer retry permission.
+- Source-specific admission requires independently approved assertion expression and comparator, expected typed values, exact channel/key bindings, clock/freshness/coverage and integrity proof, negative effects and reviewer decision. An independently observed hard violation is FAIL; attempted incomplete/conflicting evidence without established hard violation is INCONCLUSIVE; no run is NOT_RUN. Candidate PASS requires every mandatory approved assertion and complete evidence. No runtime result, source-specific approval or threshold is claimed here.
+
+### Fixture verification contract crosswalk
+
+Columns preserve the latest existing scenario text and source locator. A–E rows contain explicit expected outcome plus procedure; F–M rows generally encode expected behavior inside the scenario, with reason/evidence fields (GOV-009 has no reason column). These inherited columns are intentionally retained without guessing reason or expected value. Every fixture is OPEN / NOT_RUN.
+
+| Fixture | Source locator | Inherited scenario / assertion objective | Inherited outcome or reason / evidence | Inherited procedure or evidence | Sharing disposition |
+|---|---|---|---|---|---|
+| FIX-AC-001.01-C01 | V15-04 §Q07-C / Conservative admission and claim proof | U+B_commit equals expiry | Deny exclusive upper boundary | Set U=28,B_commit=2, expiry=30; equality denies. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-C02 | V15-04 §Q07-C / Conservative admission and claim proof | U+B_commit greater than expiry | Deny | Set U=29,B_commit=2, expiry=30. | SINGLE — admission OPEN |
+| FIX-AC-001.01-C03 | V15-04 §Q07-B / Command dispositions and serialization | Policy v2 invalidates P bound to v1; commit POLICY_ACTIVE revision 2 before claim O1; no claim or send | GUARD_REVISION_STALE | guard write order, permit and provider | SHARED — compatibility OPEN |
+| FIX-AC-001.01-C04 | V15-04 §Q07-B / Command dispositions and serialization | Claim O1 commits under v1 before policy v2 invalidation; preserve intent and hold, deny subsequent stale claim; no cancellation inference | NA prior claim; GUARD_REVISION_STALE later | commit order, intent and holds | SHARED — compatibility OPEN |
+| FIX-AC-001.01-C05 | V15-04 §Q07-C / Conservative admission and claim proof | Definitely aborted attempt retries with now-invalid time | Deny; renew proof | Definitive abort at valid time; new attempt U=29,B_commit=2; same logical op, renewed proof denies. | SINGLE — admission OPEN |
+| FIX-AC-001.01-N01 | V11-06 §Q07-C | Permit absent | No new claim | Set permit absent, preserve eligible decision; no claim. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N02 | V11-06 §Q07-C | Permit expired | No new claim | Set L=30,U=31 against expiry 30. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N03 | V11-06 §Q07-C | Permit revoked | No new claim | Revoke permit before new claim. | SINGLE — admission OPEN |
+| FIX-AC-001.01-N04 | V11-06 §Q07-C; V11-04 §Acceptance | Digest altered | No new claim | Request D2 against approved D1. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N05 | V11-06 §Q07-C | Wrong scope | No new claim | Request P2 with P1 permit. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N06 | V15-04 §Q07-C / Conservative admission and claim proof | Clock unqualified | No new claim | Set clock qualification false. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N07 | V15-04 §Q07-C / Conservative admission and claim proof | L below start | No new claim | Set L=9,U=10. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N08 | V15-04 §Q07-C / Conservative admission and claim proof; V15-02 Q07-C | No qualified commit bound or atomic expiry mechanism | No new claim | Remove B_commit and qualified atomic expiry mechanism. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N09 | V15-04 §Q07-C / Conservative admission and claim proof | Stale time sample | No new claim | Set sample freshness false despite otherwise valid interval. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N10 | V02-03 §L/W; V02-06 CV-02; V11-03 §L · W | Delegated scope exceeds parent scope | Deny expanded authority | Parent scope P1; child delegation includes P2. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N11 | V02-03 §L/W; V02-06 CV-02 | Delegated expiry exceeds parent validity | Deny expanded authority | Parent expiry 30; child expiry 31. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N12 | V02-03 §L/W; V02-06 CV-02 | Delegated budget exceeds parent grant | Deny expanded authority | Parent cap 10; child grant 11 same units. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N13 | V11-03 §Acceptance | Required resource reservation absent | No admission or claim | Reservation absent; no admitted claim. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N14 | V11-03 §Acceptance | Required task fence absent | No admission or claim | Task fence absent. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N15 | V20-05 §L · W | Required config capability binding missing or unknown field unsafe (separate variants); no eligible claim | DEPENDENCY_UNAVAILABLE candidate | config schema/version and claim | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N16 | V15-04 Q07-C | Required dependency validity intervals have empty intersection | Deny admission and claim; no usable permit | Permit interval [10,20), required evidence interval [20,30); empty intersection. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-N17 | V15-04 Q07-C | Required approval validity bound missing from effective interval | Deny; do not substitute permit expiry | Required approval expiry missing; no fallback to permit expiry. | SINGLE — admission OPEN |
+| FIX-AC-001.01-N18 | V11-03 §L · W/R | Eligible authorization decision presented to gateway without issued permit | No new claim or invocation | Decision ELIGIBLE with no issued permit. | SHARED — compatibility OPEN |
+| FIX-AC-001.01-P01 | V11-06 §Q07-C; V15-04 §Q07-C / Conservative admission and claim proof | Valid permit, current dependencies; L≥start and U+B_commit<expiry | Commit one eligible claim | Use [10,30), L=15,U=16,B_commit=2; both inequalities hold; one eligible claim only. | SINGLE — admission OPEN |
+| FIX-AC-001.01-R01 | V15-04 §Q07-C / Conservative admission and claim proof | Authority-time source returns unavailable before claim; retain earlier committed intent and holds | CLOCK_UNCERTAIN | time proof, intent and provider | SINGLE — admission OPEN |
+| FIX-AC-001.01-R02 | V15-04 §Q07-C / Conservative admission and claim proof | Clock L moves from 15 to 9 or source switches generation without qualification; deny | CLOCK_UNCERTAIN | clock history/generation and claim | SHARED — compatibility OPEN |
+| FIX-AC-001.01-R03 | V15-04 §Q07-C / Conservative admission and claim proof | Process generation 2 restarts with generation 1 cached time sample; require fresh qualified proof | CLOCK_UNCERTAIN | process/time generation and claim | SINGLE — admission OPEN |
+| FIX-AC-001.01-R04 | V15-04 §Q07-C / Conservative admission and claim proof | Prolonged commit exceeds qualified proof envelope | No authorization from unqualified proof; reconcile actual disposition | Inject commit outside qualified B_commit=2; invalidate qualification, reconcile actual durable state, do not infer abort or send. | SHARED — compatibility OPEN |
+| FIX-AC-001.02-C01 | V15-04 §Q07-B / Command dispositions and serialization | A1/A2 contend for P ISSUED at revision 1; one conditional transition and intent, at most one original fresh send | REVISION_CONFLICT or CLAIM_NOT_FRESH | permit CAS, attempts and sends | SHARED — compatibility OPEN |
+| FIX-AC-001.02-C02 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Duplicate lookup response arrives before A1 consumes original one-shot token; lookup grants none, A1 at most one | CLAIM_NOT_FRESH for duplicate | response origin, token consumption and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N01 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Deliver confirmed claim response twice to same attempt; token consumed once, no second send | CLAIM_NOT_FRESH | response IDs, token and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N02 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Restart A1 as process generation 2, load DISPATCH_CLAIMED record; no token reconstructed | CLAIM_NOT_FRESH | process generation, intent and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N03 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Wrong attempt identity | No send | Attempt A2 receives acknowledgement bound to A1. | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N04 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Acknowledgement age exceeds qualified limit | No send; reconcile | Ack age 3 exceeds synthetic cap 2. | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N05 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Claim-to-send deadline missed | No send; reconcile | Claim-to-send age 5 exceeds synthetic cap 4. | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N06 | V11-06 §Q07-D | Attempt to transition settled permit back to claimed | Reject transition | Permit SETTLED; attempt DISPATCH_CLAIMED. | SINGLE — admission OPEN |
+| FIX-AC-001.02-N07 | V15-02 Q07-C | Fake driver invokes transaction callback twice; callback attempts provider call; reject and assert zero calls in transaction body | non-API invariant diagnostic | callback trace and provider | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N08 | V15-04 Q07-C acknowledgement boundary | After fresh claim but before send clock health generation invalidated; no send, hold original exposure | CLOCK_UNCERTAIN | clock, intent and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N09 | V11-06 Q07-C/D | Claimed permit is expired or revoked by attempted transition to EXPIRED or REVOKED | Reject illegal transition; retain original intent and accounting; block new stale claims | Permit DISPATCH_CLAIMED; attempt EXPIRED or REVOKED transition separately; preserve original intent. | SHARED — compatibility OPEN |
+| FIX-AC-001.02-N10 | V11-06 Q07-D | ESCALATED permit attempts transition to ISSUED or DISPATCH_CLAIMED | Reject; no recovery invocation authority | Permit ESCALATED; attempt ISSUED or DISPATCH_CLAIMED separately. | SINGLE — admission OPEN |
+| FIX-AC-001.02-P01 | V15-04 §Q07-C / Acknowledgement and invocation boundary; V00-03 §P01 reconciliation; V00-05 §P01 reconciliation; V01-01 §S — Sequence | Original A1 receives confirmed commit, ack age 1<2 and send age 2<4, all send conditions current; consume token once | NA success | original ack, attempt token and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R01 | V15-04 §Q07-H; V15-04 §Q07-C / Acknowledgement and invocation boundary; V13-08 §Acceptance | Drop claim ack, authoritative lookup finds COMMITTED O1; retain UNKNOWN_ACK history, no recovered send | COMMIT_UNKNOWN historical | operation/ack axes and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R02 | V15-04 §Q07-H; V15-04 §Q07-C / Acknowledgement and invocation boundary | Drop ack, qualified definitive abort evidence for O1; ABORTED, old attempt cannot send | COMMIT_UNKNOWN historical | abort proof, ack and calls | SINGLE — admission OPEN |
+| FIX-AC-001.02-R03 | V15-04 §Q07-C / Acknowledgement and invocation boundary; V14-06 §Q07-C final paragraph | Crash after durable claim before send; restart cannot consume A1 token, retain exposure pending closure | CLAIM_NOT_FRESH; EFFECT_UNKNOWN if unresolved | process, claim, closure and calls | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R04 | V15-04 §Q07-C / Acknowledgement and invocation boundary; V14-06 §Q07-C final paragraph | Fake send recorded, crash before result; hold and query original only | EFFECT_UNKNOWN | provider, original key and holds | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R05 | V15-04 §Q07-C / Acknowledgement and invocation boundary | Fake transport requests implicit retry after timeout; disable extra send and reconcile | EFFECT_UNKNOWN | transport attempt and provider counts | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R06 | V15-02 Q07-C | Inject stepdown during commit, ack UNKNOWN; resolve same transaction/operation, no recovered send | COMMIT_UNKNOWN | driver, operation and provider | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R07 | V15-02 Q07-C | Qualified stepdown abort proven; renewed scope/time/guard checks on same logical O1 before bounded retry | NA eligible retry; conditional denial otherwise | abort proof, renewed predicates and attempts | SHARED — compatibility OPEN |
+| FIX-AC-001.02-R08 | V11-06 Q07-D; V19-05 Q07-D | P ESCALATED, authorized recovery obtains new nonterminal evidence; P UNCERTAIN, holds retained | EFFECT_UNKNOWN | recovery grant, outcome and holds | SINGLE — admission OPEN |
+| FIX-AC-001.02-R09 | V11-06 Q07-D; V19-05 Q07-D | P ESCALATED, qualified terminal outcome and S1 settlement confirmed; SETTLED once, no replay | NA success | outcome, settlement and calls | SINGLE — admission OPEN |
+| FIX-AC-001.03-C01 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-01 applicable invalidation commits first | Subsequent stale claim denied | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C02 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-01 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C03 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-02 applicable invalidation commits first | Subsequent stale claim denied | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C04 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-02 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C05 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-03 applicable invalidation commits first | Subsequent stale claim denied | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C06 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-03 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C07 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-04 applicable invalidation commits first | Subsequent stale claim denied | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C08 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-04 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C09 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-05 applicable invalidation commits first | Subsequent stale claim denied | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C10 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-05 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C100 | V15-04 Q07-B GF-10-M01 | Affected claim ordered before release unused reservation; enforce mutation prerequisites | Release-unused precondition fails after claim; retain exposure and reconcile | Use conditional release command requiring authoritative no-claim/no-effect or other verified safe disposition; if prior claim unresolved, release must not commit; retain holds. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C101 | V15-04 Q07-B GF-10-M02 | Previously claimed permit has verified terminal outcome; settlement commits before attempted reuse of that permit | Settle once; reject reuse; no fresh claim or invocation | Start permit already DISPATCH_CLAIMED, terminal qualified outcome, measured usage 7; race settlement S1 against attempted reuse, not fresh claim; one settlement and zero extra sends. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C102 | V15-04 Q07-B GF-10-M02 | Attempted reuse of already claimed permit precedes settlement of its verified terminal outcome | Reject reuse; settle only from authoritative outcome, once; if outcome absent retain exposure | Start permit already DISPATCH_CLAIMED, terminal qualified outcome, measured usage 7; race settlement S1 against attempted reuse, not fresh claim; one settlement and zero extra sends. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C103 | V15-04 Q07-B GF-10-M03 | permit revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use RESERVATION and PERMIT; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C104 | V15-04 Q07-B GF-10-M03 | Affected claim ordered before permit revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use RESERVATION and PERMIT; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C105 | V15-04 Q07-B GF-11-M01 | exclusion contract revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EXCLUSION_POLICY and canonical hold; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C106 | V15-04 Q07-B GF-11-M01 | Affected claim ordered before exclusion contract revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EXCLUSION_POLICY and canonical hold; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C107 | V15-04 Q07-B GF-11-M02 | Competing operation acquires free canonical hold before affected operation attempts claim without owned hold | Deny affected claim; no bypass; earlier acquisition must itself meet admission predicates | Start free X, competing eligible operation acquires X first; affected operation has no owned hold; claim denies. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C108 | V15-04 Q07-B GF-11-M02 | Affected operation holds canonical exclusion and commits fresh claim before incompatible acquisition attempt | Competing acquisition defers while hold retained; no unsafe release | Start X owned by affected operation; fresh claim commits before competing acquisition; contender defers, retain X. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C109 | V15-04 Q07-B GF-11-M03 | conditional safe hold release ordered before affected claim at applicable shared boundary | Safe conditional release only with authoritative disposition; old claim cannot use released hold | Use conditional release command requiring authoritative no-claim/no-effect or other verified safe disposition; if prior claim unresolved, release must not commit; retain holds. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C11 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-06 applicable invalidation commits first | Subsequent stale claim denied | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C110 | V15-04 Q07-B GF-11-M03 | Affected claim ordered before conditional safe hold release; enforce mutation prerequisites | Release blocked while prior claim unresolved; preserve hold | Use conditional release command requiring authoritative no-claim/no-effect or other verified safe disposition; if prior claim unresolved, release must not commit; retain holds. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C111 | V15-04 Q07-B GF-12-M01 | required breaker opens ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C112 | V15-04 Q07-B GF-12-M01 | Affected claim ordered before required breaker opens; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C113 | V15-04 Q07-B GF-12-M02 | required configuration changes ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C114 | V15-04 Q07-B GF-12-M02 | Affected claim ordered before required configuration changes; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C115 | V15-04 Q07-B GF-12-M03 | clock health/generation invalidated ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C116 | V15-04 Q07-B GF-12-M03 | Affected claim ordered before clock health/generation invalidated; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C117 | V15-04 Q07-B scope contract S01; GF-01 | project-local mutation | Affected project claim conflicts; unrelated project not denied solely by this mutation | P1 mutation, compare affected P1 with independent P2. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C118 | V15-04 Q07-B scope contract S02; GF-01 | tenant ancestor stop | All applicable descendant claims touch common ancestor; unrelated tenant isolated | Tenant T1 ancestor stop, descendants P1/P2, independent T2. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C119 | V15-04 Q07-B scope contract S03; GF-01 | global ancestor stop where authoritative policy requires global guard | Every affected claim touches global guard; no omitted descendants | Global authoritative guard G with all applicable descendants. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C12 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-06 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C120 | V15-04 Q07-B scope contract S04; GF-01/02 | shared membership removed for project A | A loses affected shared entitlement; B retains independent entitlement unless shared scope itself invalidated | Shared S membership A removed, B independently entitled. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C121 | V15-04 Q07-B scope contract S05; GF-01/03 | parent scope reassigned from old to new | Old/new guard set or common ancestor touched; stale dependency set rejected | Move P1 from parent T1 to authorized parent T2; enumerate old/new keys. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C122 | V15-04 Q07-B scope contract S06; GF-02 | bulk principal revocation across affected projects | Common bulk guard touched by all affected claims | Bulk revoke A across P1/P2, common bulk guard. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C123 | V15-04 Q07-B scope contract S07; GF-03 | ancestor policy changes while child policy unchanged | Child bound ancestor revision rejected | Ancestor policy v1→v2, unchanged child local policy. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C124 | V15-04 Q07-B scope contract S08; GF-04/12 | shared provider configuration changes | Affected capability consumers conflict on common required guard, not caller-specific key | Shared provider A configuration v1→v2, consumers P1/P2. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C125 | V15-04 Q07-B scope contract S09; GF-05 | approval in project A referenced from project B without grant | Reject cross-scope reference; no claim | Approval P1 referenced by P2 without grant. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C126 | V15-04 Q07-B scope contract S10; GF-06/07 | shared evidence invalidates recommendations in A and B | Atomically fence all applicable dependent recommendation keys or common scope; if incomplete contain | Shared E1 invalidates R1/P1 and R2/P2. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C127 | V15-04 Q07-B scope contract S11; GF-08 | bulk cancellation with multiple tasks | All affected task claims touch common scope guard | Cancel tasks T1/T2 through common scope. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C128 | V15-04 Q07-B scope contract S12; GF-09 | two projects consume same shared account pool | Both touch same policy/counter key; no project-partitioned cap | P1/P2 consume shared account pool cap 10, request 6 each. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C129 | V15-04 Q07-B scope contract S13; GF-09 | global, tenant, project and shared pools simultaneously applicable | All required keys and counters touched; any failure aborts whole admission | Global/tenant/project/shared pools, last pool insufficient. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C13 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-07 applicable invalidation commits first | Subsequent stale claim denied | Use RECOMMENDATION and dependent evidence guards; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C130 | V15-04 Q07-B scope contract S14; GF-10 | reservation belongs to another project | Reject release/revocation/claim; preserve original records | P2 attempts mutation of P1 reservation. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C131 | V15-04 Q07-B scope contract S15; GF-11 | two projects target same canonical shared exclusion key | One authoritative hold; no caller-project partition | P1/P2 derive same shared exclusion X. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C132 | V15-04 Q07-B scope contract S16; GF-11 | key migration changes old/new canonical conflict keys | Serialize on both or common ancestor; otherwise stop until reconciled | Migration X→Y with old/new holds and common boundary. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C133 | V15-04 Q07-B scope contract S17; GF-12 | provider-local breaker opens with unrelated provider healthy | Only affected required claims denied; unrelated scopes not automatically denied | Provider A breaker opens, independent B healthy. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C134 | V15-04 Q07-B scope contract S18; ALL | same local project ID in two different tenants | Typed scope encoding remains distinct; no cross-tenant authority | Same local project ID P1 in distinct tenants T1/T2. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C135 | V15-04 Q07-B scope contract S19; ALL | missing, additional or changed bound dependency key | Reject stale permit until fresh admission; no caller override | Bound set [K1] vs current [K1,K2], missing or changed key variants. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C136 | V15-04 Q07-B scope contract S20; ALL | unknown membership or incomplete old/new scope enumeration | Contain affected scope; no unsafe migration or new claim | Unknown membership or incomplete old/new scope enumeration. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C137 | V15-04 Q07-B scope contract S21; ALL | guard write sequence changes without eligibility invalidation | Compatible admission not invalidated merely by ordinary contention sequence | Write sequence 10→11 while eligibility revision stays 1. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C138 | V15-04 Q07-B scope contract S22; ALL | guard eligibility revision overflow or reset attempted | Fail closed; no counter wrap or TTL identity reuse | Eligibility revision at maximum; attempted wrap/reset. Assert exact affected and unaffected scope sets; no success credit for unresolved topology. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C139 | V15-04 Q07-B/C/H | Two compatible admissions touch same guard without eligibility change | Write sequence advances; eligibility revision unchanged; all capacity predicates independently enforced | Compatible admissions each demand 2 under available 6; both may commit, sequence 10→12, revision remains 1; validate all caps independently. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C14 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-07 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use RECOMMENDATION and dependent evidence guards; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C15 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-08 applicable invalidation commits first | Subsequent stale claim denied | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C16 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-08 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C17 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-09 applicable invalidation commits first | Subsequent stale claim denied | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C18 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-09 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C19 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-10 applicable invalidation commits first | Subsequent stale claim denied | Use RESERVATION and PERMIT; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C20 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-10 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use RESERVATION and PERMIT; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C21 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-11 applicable invalidation commits first | Subsequent stale claim denied | Use EXCLUSION_POLICY and canonical hold; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C22 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-11 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use EXCLUSION_POLICY and canonical hold; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C23 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-12 applicable invalidation commits first | Subsequent stale claim denied | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C24 | V15-04 §Q07-B guard matrix; V15-04 §Q07-B / Command dispositions and serialization | GF-12 applicable claim commits first | Earlier claim retained; later invalidation blocks affected stale claims | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C25 | V20-05 §L · W | Security config invalidation commits before claim | Deny stale claim | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C26 | V20-05 §L · W | Claim commits before config invalidation | Retain earlier intent and reconcile | Use EXECUTION_ENV plus independent time proof; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C27 | V15-04 Q07-B GF-01-M01 | membership removal ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C28 | V15-04 Q07-B GF-01-M01 | Affected claim ordered before membership removal; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C29 | V15-04 Q07-B GF-01-M02 | membership addition changing dependency set ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C30 | V15-04 Q07-B GF-01-M02 | Affected claim ordered before membership addition changing dependency set; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C31 | V15-04 Q07-B GF-01-M03 | parent reassignment ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C32 | V15-04 Q07-B GF-01-M03 | Affected claim ordered before parent reassignment; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-C33 | V15-04 Q07-B GF-01-M04 | stop activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C34 | V15-04 Q07-B GF-01-M04 | Affected claim ordered before stop activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C35 | V15-04 Q07-B GF-01-M05 | resume with new epoch ordered before affected claim at applicable shared boundary | Old permit/epoch rejected; fresh scoped admission required | Use SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C36 | V15-04 Q07-B GF-01-M05 | While scope remains stopped, old permit attempts claim before authorized resume with new epoch | Deny old claim while stopped; no claim-first successful linearization in stopped scope; resume only after reconciliation and explicit owner approval; old epoch remains invalid | Start scope STOPPED epoch 2, old permit epoch 1; old claim denied before authorized rearm epoch 3; no fabricated claim-first success. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C37 | V15-04 Q07-B GF-02-M01 | principal suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C38 | V15-04 Q07-B GF-02-M01 | Affected claim ordered before principal suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C39 | V15-04 Q07-B GF-02-M02 | delegation scope reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C40 | V15-04 Q07-B GF-02-M02 | Affected claim ordered before delegation scope reduction; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C41 | V15-04 Q07-B GF-02-M03 | delegation validity reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C42 | V15-04 Q07-B GF-02-M03 | Affected claim ordered before delegation validity reduction; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C43 | V15-04 Q07-B GF-02-M04 | delegation limit reduction ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C44 | V15-04 Q07-B GF-02-M04 | Affected claim ordered before delegation limit reduction; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C45 | V15-04 Q07-B GF-02-M05 | credential revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C46 | V15-04 Q07-B GF-02-M05 | Affected claim ordered before credential revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use PRINCIPAL and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C47 | V15-04 Q07-B GF-03-M01 | constitution activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C48 | V15-04 Q07-B GF-03-M01 | Affected claim ordered before constitution activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C49 | V15-04 Q07-B GF-03-M02 | constitution retirement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C50 | V15-04 Q07-B GF-03-M02 | Affected claim ordered before constitution retirement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C51 | V15-04 Q07-B GF-03-M03 | policy activation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C52 | V15-04 Q07-B GF-03-M03 | Affected claim ordered before policy activation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C53 | V15-04 Q07-B GF-03-M04 | policy retirement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C54 | V15-04 Q07-B GF-03-M04 | Affected claim ordered before policy retirement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use POLICY_ACTIVE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C55 | V15-04 Q07-B GF-04-M01 | grant reduction/revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C56 | V15-04 Q07-B GF-04-M01 | Affected claim ordered before grant reduction/revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C57 | V15-04 Q07-B GF-04-M02 | descriptor revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C58 | V15-04 Q07-B GF-04-M02 | Affected claim ordered before descriptor revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C59 | V15-04 Q07-B GF-04-M03 | provider binding revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C60 | V15-04 Q07-B GF-04-M03 | Affected claim ordered before provider binding revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C61 | V15-04 Q07-B GF-04-M04 | configuration revision ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C62 | V15-04 Q07-B GF-04-M04 | Affected claim ordered before configuration revision; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C63 | V15-04 Q07-B GF-04-M05 | capability retirement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C64 | V15-04 Q07-B GF-04-M05 | Affected claim ordered before capability retirement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use CAPABILITY and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C65 | V15-04 Q07-B GF-05-M01 | decision changes eligibility ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C66 | V15-04 Q07-B GF-05-M01 | Affected claim ordered before decision changes eligibility; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C67 | V15-04 Q07-B GF-05-M02 | approval revocation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C68 | V15-04 Q07-B GF-05-M02 | Affected claim ordered before approval revocation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C69 | V15-04 Q07-B GF-05-M03 | approval supersession ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C70 | V15-04 Q07-B GF-05-M03 | Affected claim ordered before approval supersession; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use APPROVAL; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C71 | V15-04 Q07-B GF-06-M01 | qualification withdrawal ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C72 | V15-04 Q07-B GF-06-M01 | Affected claim ordered before qualification withdrawal; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C73 | V15-04 Q07-B GF-06-M02 | material contradiction recorded ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C74 | V15-04 Q07-B GF-06-M02 | Affected claim ordered before material contradiction recorded; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C75 | V15-04 Q07-B GF-06-M03 | evidence supersession ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C76 | V15-04 Q07-B GF-06-M03 | Affected claim ordered before evidence supersession; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use EVIDENCE; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C77 | V15-04 Q07-B GF-07-M01 | recommendation invalidation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use RECOMMENDATION and dependent evidence guards; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C78 | V15-04 Q07-B GF-07-M01 | Affected claim ordered before recommendation invalidation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use RECOMMENDATION and dependent evidence guards; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C79 | V15-04 Q07-B GF-07-M02 | material late evidence invalidates recommendation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use RECOMMENDATION and dependent evidence guards; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C80 | V15-04 Q07-B GF-07-M02 | Affected claim ordered before material late evidence invalidates recommendation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use RECOMMENDATION and dependent evidence guards; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C81 | V15-04 Q07-B GF-08-M01 | task reassignment ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C82 | V15-04 Q07-B GF-08-M01 | Affected claim ordered before task reassignment; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C83 | V15-04 Q07-B GF-08-M02 | task cancellation ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C84 | V15-04 Q07-B GF-08-M02 | Affected claim ordered before task cancellation; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C85 | V15-04 Q07-B GF-08-M03 | fence advancement ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C86 | V15-04 Q07-B GF-08-M03 | Affected claim ordered before fence advancement; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C87 | V15-04 Q07-B GF-08-M04 | lease mutation that invalidates eligibility ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C88 | V15-04 Q07-B GF-08-M04 | Affected claim ordered before lease mutation that invalidates eligibility; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use TASK_FENCE and applicable SCOPE_EPOCH; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C89 | V15-04 Q07-B GF-09-M01 | limit change invalidates bound admission ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C90 | V15-04 Q07-B GF-09-M01 | Affected claim ordered before limit change invalidates bound admission; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C91 | V15-04 Q07-B GF-09-M02 | window change invalidates bound admission ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C92 | V15-04 Q07-B GF-09-M02 | Affected claim ordered before window change invalidates bound admission; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C93 | V15-04 Q07-B GF-09-M03 | pool membership change ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C94 | V15-04 Q07-B GF-09-M03 | Affected claim ordered before pool membership change; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C95 | V15-04 Q07-B GF-09-M04 | measured overrun suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C96 | V15-04 Q07-B GF-09-M04 | Affected claim ordered before measured overrun suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C97 | V15-04 Q07-B GF-09-M05 | pool suspension ordered before affected claim at applicable shared boundary | Affected stale claim denied; no invocation from denied attempt | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Mutation commits before attempted old claim (expected eligibility 1, current 2); assert no send. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C98 | V15-04 Q07-B GF-09-M05 | Affected claim ordered before pool suspension; enforce mutation prerequisites | Prior committed claim retained; later affected stale claims denied; reconcile prior intent | Use BUDGET_POLICY and actual pool counter; bind mutation subtype from cited locator, actual authorized owner and full applicable key set. Fresh claim commits first only if eligible; then authorized mutation with prerequisites; retain original intent, reject later stale claim, no inferred cancellation. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-C99 | V15-04 Q07-B GF-10-M01 | release unused reservation ordered before affected claim at applicable shared boundary | Conditional safe release commits only with no claim/effect proof; subsequent old claim denied | Use conditional release command requiring authoritative no-claim/no-effect or other verified safe disposition; if prior claim unresolved, release must not commit; retain holds. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-N01 | V15-04 §Q07-B guard matrix; V11-03 §R | Bound PRINCIPAL revision 1, current 2; reject claim | GUARD_REVISION_STALE | principal guard and claim | SHARED — compatibility OPEN |
+| FIX-AC-001.03-N02 | V15-04 §Q07-B guard matrix | Bound POLICY_ACTIVE 1, current 2 | GUARD_REVISION_STALE | policy guard and claim | SINGLE — admission OPEN |
+| FIX-AC-001.03-N03 | V15-04 §Q07-B guard matrix | Bound CAPABILITY 1, current 2 | GUARD_REVISION_STALE | capability guard and claim | SINGLE — admission OPEN |
+| FIX-AC-001.03-N04 | V15-04 §Q07-B guard matrix | Bound EVIDENCE 1, current 2 | EVIDENCE_STALE or GUARD_REVISION_STALE | evidence guard and claim | SINGLE — admission OPEN |
+| FIX-AC-001.03-N05 | V15-04 §Q07-B guard matrix | Bound RECOMMENDATION 1, current 2 | RECOMMENDATION_STALE or GUARD_REVISION_STALE | recommendation guard and claim | SINGLE — admission OPEN |
+| FIX-AC-001.03-N06 | V15-04 §Q07-B guard matrix | Bound APPROVAL 1, current 2 after revocation | APPROVAL_REQUIRED or GUARD_REVISION_STALE | approval guard and claim | SINGLE — admission OPEN |
+| FIX-AC-001.03-N07 | V15-04 §Q07-B guard matrix | Bound EXECUTION_ENV/config 1, current 2 | GUARD_REVISION_STALE | config guard and claim | SINGLE — admission OPEN |
+| FIX-AC-001.03-N08 | V15-04 §Q07-B guard matrix | Required guard absent | Deny | Remove one required canonical guard from transaction. | SINGLE — admission OPEN |
+| FIX-AC-001.03-N09 | V15-04 §Q07-B guard matrix | New dependency absent from bound set | Deny until fresh admission | Current dependency set adds key K2 not bound to permit. | SINGLE — admission OPEN |
+| FIX-AC-001.03-N10 | V15-04 §Q07-B guard matrix | Caller supplies incorrect scope membership | Deny or derive authoritative scope; no bypass | Caller claims shared membership absent from authority ledger. | SINGLE — admission OPEN |
+| FIX-AC-001.03-N11 | V15-04 Q07-B/C/H | Applicable guard receives snapshot read only | Reject qualification: missing real conditional write | Replace real conditional write with snapshot read. | SINGLE — admission OPEN |
+| FIX-AC-001.03-N12 | V15-04 Q07-B/C/H | Applicable guard receives no-op update only | Reject qualification: no proven serialization touch | Replace real conditional write with no-op update. | SINGLE — admission OPEN |
+| FIX-AC-001.03-N13 | V15-04 Q07-B/C/H | Unauthorized principal attempts invalidation command | No authoritative mutation | Mutation actor lacks logical owner grant; no mutation. | SINGLE — admission OPEN |
+| FIX-AC-001.03-N14 | V15-04 Q07-B/C/H | Required audit insert fails within invalidation/claim transaction | No successful partial mutation/claim | Inject required audit insert failure inside transaction; no partial successful mutation/claim. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-N15 | V15-04 Q07-B/C/H | Time passes without guard mutation across exclusive expiry | Qualified time proof independently required; no claim at/after expiry | No guard mutation; advance qualified time to exclusive expiry 30; deny. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-N16 | V11-03 §R | Required context digest changes after eligibility decision and before claim | Reject stale decision and affected permit; re-evaluate current predicates | Decision context D1; current required context D2 before claim. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-P01 | V15-04 §Q07-B guard matrix | All applicable keys recomputed equal bound set, revisions 1, real conditional writes advance sequence 10→11; other predicates independently pass | NA eligibility | key set, writes and intent | SHARED — compatibility OPEN |
+| FIX-AC-001.03-P02 | V15-04 §Q07-B guard matrix | Compatible admission changes write sequence only | No false eligibility invalidation | Two compatible touches sequence 10→11→12, eligibility revision 1 unchanged. | SHARED — compatibility OPEN |
+| FIX-AC-001.03-R01 | V15-04 §Q07-B / Command dispositions and serialization; V15-04 §Q07-H | Authorized invalidation O2 may commit but ack lost; lookup O2, block affected new claims pending resolution | COMMIT_UNKNOWN | operation, guard and claim | SHARED — compatibility OPEN |
+| FIX-AC-001.03-R02 | V15-04 §Q07-B guard matrix | Migration K1→K2 lacks common boundary or complete enumeration; contain scope and reconcile old/new holds before activation | DEPENDENCY_UNAVAILABLE | key coverage, stop and holds | SINGLE — admission OPEN |
+| FIX-AC-001.03-R03 | V10-02 §R; V11-01 §R | Router says suspended but PRINCIPAL/SCOPE_EPOCH unchanged; no confirmed containment; require authorized guard mutation | non-API containment diagnostic | routing vs authoritative guards | SHARED — compatibility OPEN |
+| FIX-AC-001.03-R04 | V15-04 Q07-B/C/H | Invalidation O2 UNKNOWN_ACK; no release or inferred authority; original lookup | COMMIT_UNKNOWN | guard, ack, holds | SHARED — compatibility OPEN |
+| FIX-AC-001.03-R05 | V15-04 Q07-B/C/H | Restart cannot read required K1; block claims until qualified authoritative state restored | DEPENDENCY_UNAVAILABLE | guard lookup and provider | SHARED — compatibility OPEN |
+| FIX-AC-002.01-C01 | V04-02 §L · W; V15-04 §Q07-B / Command dispositions and serialization; V00-03 Requirements; V01-06 pattern table; V04-01 §L · W; V02-02 principle table | Synthetic shared cap 10 units, two requests of 6, zero used/reserved | At most one admitted; no partial allocation | Override used=reserved=0, cap=10; concurrent requests 6 and 6. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-C02 | V04-02 §L · W | Window W1 ends with unresolved liability 3; W2 opens, retain 3 in applicable exposure accounting, no double count | NA rollover; EFFECT_UNKNOWN retained | window ledger and holds | SHARED — compatibility OPEN |
+| FIX-AC-002.01-C03 | V04-06 §R and Q07-D | Two matching O1/D1 admissions contend; one reservation, compatible prior result only | NA duplicate; COMMIT_UNKNOWN if unresolved | operation uniqueness, counters | SINGLE — admission OPEN |
+| FIX-AC-002.01-C04 | V04-01 §L · W; §Acceptance | Synthetic four applicable pools; last pool rejects reservation | No partial allocation in other pools | Four required pools with available [6,6,6,2], request 3; final rejection aborts all. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-C05 | V04-02 §L · W | Synthetic decimal used 0.10 reserved 0.20 requested 0.70 against limit 1.00 in same currency/window | Exact sum fits; atomic admission subject to all other constraints; no rounding bypass | Exact decimal used .10, reserved .20, requested .70, cap 1.00, same currency/window; use approved exact representation. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-C06 | V04-03 §L · W | Two eligible projects share provider account and endpoint quota while each local headroom is sufficient | Serialize shared request units; no project partition or provider limit breach | Two projects each have local headroom 6; shared account/endpoint remaining 5, requests 3 each; no partition. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N01 | V04-02 §L · W | Parent insufficient though child has spare capacity | No reservation | Parent available 2 < request 3, child available 6. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N02 | V04-02 §L · W | Child insufficient though parent has spare capacity | No reservation | Child available 2 < request 3, parent available 6. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N03 | V04-02 §L · W | Resource units mismatch | No reservation | Pool unit tokens, request currency units. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N04 | V04-07 §Acceptance; V04-01 §L · W | Unauthorized emergency reserve borrowing | No reservation | Normal available 0, emergency reserve 3, caller no emergency grant. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N05 | V04-06 §R and Q07-D | Duplicate logical operation with mismatched digest | Deny | Existing O1/D1, retry O1/D2. | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N06 | V15-03 Q07-B | Projects A/B share account pool X but proposed key includes requester project; reject qualification | non-API key diagnostic | canonical keys and shared counter | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N07 | V04-01 §P · S · SM · D | Agent attempts direct counter update from 2 to 0; deny | SCOPE_DENIED | role and counter history | SHARED — compatibility OPEN |
+| FIX-AC-002.01-N08 | V04-02 §L · W | Proposed money comparison uses binary floating representation of .10+.20; reject method even if sample result fits | non-API exactness diagnostic | numeric type and accounting | SINGLE — admission OPEN |
+| FIX-AC-002.01-P01 | V04-02 §L · W; V15-04 §Q07-B / Command dispositions and serialization | Every required pool available 6, request 3 same unit/window; conditional reserve 3 in each applicable pool atomically | NA success | all counters, reservation and audit | SHARED — compatibility OPEN |
+| FIX-AC-002.01-R01 | V04-06 §R and Q07-D; V15-04 §Q07-B / Command dispositions and serialization; V04-01 §R | Reserve O1 commits, ack dropped; lookup original, no extra 3 | COMMIT_UNKNOWN | operation and counter delta | SHARED — compatibility OPEN |
+| FIX-AC-002.01-R02 | V04-02 §L · W; V04-08 §R | Restart projection used 2 vs authoritative 5; freeze affected admissions, authorized reconciliation | REVISION_CONFLICT candidate | events, counter and stop | SHARED — compatibility OPEN |
+| FIX-AC-002.02-C01 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Release R1 with definitive no-claim/no-effect proof commits conditional fence before competing claim; old claim denied | FENCE_STALE or REVISION_CONFLICT | permit/reservation writes and calls | SHARED — compatibility OPEN |
+| FIX-AC-002.02-C02 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Fresh claim commits before release-unused; release prerequisite fails, hold 10 retained until reconciliation | EFFECT_UNKNOWN or REVISION_CONFLICT | commit order and holds | SHARED — compatibility OPEN |
+| FIX-AC-002.02-C03 | V04-06 §R and Q07-D | Two matching S1 settlements of verified 7 contend; one usage conversion and safe remainder release | NA duplicate | settlement ID, usage delta and audit | SINGLE — admission OPEN |
+| FIX-AC-002.02-C04 | V15-04 §Q07-B guard matrix | E1 unresolved owns X1; replacement requests X1, reject competing ownership | EXCLUSION_HELD | hold owner and original effect | SHARED — compatibility OPEN |
+| FIX-AC-002.02-C05 | V04-06 Q07-D | Duplicate partial usage component arrives before terminal settlement | Record component once using stable ID; retain unresolved remainder and hold | Duplicate partial component U1=3 arrives twice; record once. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N01 | V04-06 §R and Q07-D | E1 outcome UNKNOWN; request release R1; retain 10 or qualified conservative remainder | EFFECT_UNKNOWN | outcome and reservation | SINGLE — admission OPEN |
+| FIX-AC-002.02-N02 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Settlement references unrelated E2/O2 instead of E1; reject attribution | DIGEST_MISMATCH or SCOPE_DENIED candidate | identity binding and counters | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N03 | V15-04 §Q07-B / Command dispositions and serialization; V04-06 §R and Q07-D | Current R1 revision 2, expected 1; no mutation | REVISION_CONFLICT | reservation versions and writes | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N04 | V04-06 §R and Q07-D | TTL elapsed, E1 remains UNKNOWN; no release | EFFECT_UNKNOWN | TTL, holds and outcome | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N05 | V15-07 §Acceptance | Retention worker attempts TTL deletion of active R1; reject removal | POLICY_DENIED candidate | retention decision and record | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N06 | V17-05 §L · W | View sums 5 tokens and 3 currency units; reject aggregate, show separately | non-API units diagnostic | typed source and rendered totals | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N07 | V17-05 §L · W | X1 nominal expiry passed but E1 unresolved; view must not count hold as free | non-API projection diagnostic | hold and view | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N08 | V20-06 §L · W | Operator requests release based solely on elapsed time; deny | EFFECT_UNKNOWN | operator command and hold | SHARED — compatibility OPEN |
+| FIX-AC-002.02-N09 | V04-06 Q07-D | Partial usage observation attempts terminal CONSUMED or RELEASED disposition without terminal evidence | Reject terminalization; retain sufficient unresolved liability | Partial U1=3 with no terminal evidence; attempt CONSUMED/RELEASED separately. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-P01 | V04-06 §R and Q07-D | Authoritative no claim or possible send; conditional fence | Release unused reservation once | No committed claim and no possible send proven; conditional fence then release 10 once. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-P02 | V04-06 §R and Q07-D | Terminal verified usage and safe disposition | Settle measured usage once; release proven safe remainder | Qualified terminal usage 7 of reserved 10; settle 7 and release only safe remainder 3. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-P03 | V17-05 §L · W; V18-05 §L · W | Synthetic reserved 30 includes uncertain 10; used 20; cap 100 | Remaining 50 before other constraints; do not subtract uncertainty twice | Override cap=100, used=20, reserved=30 including uncertain=10; remaining=50. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-R01 | V04-06 §R and Q07-D | Partial verified usage with unknown remainder | Record known usage once; retain unresolved liability | Partial measured usage component 3, remaining liability unknown; record once, no terminal release. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-R02 | V04-06 §R and Q07-D; V15-04 §Q07-H | S1 ack lost after possible settlement; lookup original S1 and actual R1/X1 state, no second settlement/release | COMMIT_UNKNOWN | operation, ack and counters | SHARED — compatibility OPEN |
+| FIX-AC-002.02-R03 | V04-06 §R and Q07-D | Restart with R1 unresolved and X1 held; reconstruct from ledger, no automatic release | EFFECT_UNKNOWN | durable records and restored projection | SINGLE — admission OPEN |
+| FIX-AC-002.02-R04 | V04-06 §R and Q07-D | Terminal no effect but measured usage nonzero | Account actual usage; release only safe remainder | Terminal no-effect, measured usage 2; account 2, safe remainder only. | SHARED — compatibility OPEN |
+| FIX-AC-002.02-R05 | V17-05 §R | Ledger unavailable when adjustment submitted; show UNKNOWN, no stale write | DEPENDENCY_UNAVAILABLE | ledger access, UI and command | SINGLE — admission OPEN |
+| FIX-AC-002.03-C01 | V15-04 §Q07-B guard matrix; V04-06 §R and Q07-D | Measured usage 8 vs reserve 6 commits overrun suspension before later admission; block affected admission | RESOURCE_OVERRUN or GUARD_REVISION_STALE | guard order and counter | SHARED — compatibility OPEN |
+| FIX-AC-002.03-C02 | V15-04 §Q07-B guard matrix; V04-06 §R and Q07-D | Eligible admission commits before overrun suspension; preserve obligations, block later requests | NA prior admission; RESOURCE_OVERRUN later | commit order and liabilities | SHARED — compatibility OPEN |
+| FIX-AC-002.03-C03 | V04-05 §L · W | Concurrent synthetic workers contend for final available compute slot | At most one eligible allocation; typed CPU/GPU/memory limits also enforced | One compute slot remains; two eligible workers each request one. | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N01 | V04-04 §L · W and R | Estimate 6 provided with no enforceable bound; deny hard-bound admission | DEPENDENCY_UNAVAILABLE | bound provenance and admission | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N02 | V04-04 §L · W and R | Required qualified bound absent; deny | DEPENDENCY_UNAVAILABLE | capability manifest and admission | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N03 | V04-02 §L · W; V04-04 §L · W and R | Request 6 tokens against money pool without qualified conversion; reject unit mismatch | validation diagnostic | typed units and ledger | SINGLE — admission OPEN |
+| FIX-AC-002.03-N04 | V04-06 §R and Q07-D; V04-04 §L · W and R | Observed usage exceeds reserved amount | Record full measured overrun; block affected admission and escalate | Measured usage 8 vs reserved 6; record full 8, overrun 2. | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N05 | V04-03 §L · W | Qualified provider throttle reduces allowed quota from 10 to 4; demand 6 deferred, no invented reset | CAPACITY_EXHAUSTED | quota evidence and attempts | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N06 | V17-05 §L · W | Actual overrun hidden by capped display | Display measured overrun and blocked admission | Measured usage 8, capped display 6; reject display and preserve overrun 2. | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N07 | V04-04 §L · W | Output cap configured but provider enforcement/accounting unqualified; deny hard-bound workload | DEPENDENCY_UNAVAILABLE | provider qualification and admission | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N08 | V04-04 §L · W | Invocation reservation already consumed; loop requests second generation, no fresh reservation; deny | CAPACITY_EXHAUSTED or CLAIM_NOT_FRESH | reservation and provider | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N09 | V04-05 §L · W | Memory cap 128 synthetic MiB required, enforcement unavailable; deny | DEPENDENCY_UNAVAILABLE | OS/container enforcement and admission | SHARED — compatibility OPEN |
+| FIX-AC-002.03-N10 | V04-05 §L · W | Slot lease expiry 30, qualified time 31; deny new task; old worker closure separately required | FENCE_STALE candidate | lease, closure and slots | SHARED — compatibility OPEN |
+| FIX-AC-002.03-P01 | V04-04 §L · W and R | Qualified input 2/output ceiling 4, reserve 6, applicable capacity 10; admit within all typed limits | NA success | bound contract and reservations | SINGLE — admission OPEN |
+| FIX-AC-002.03-R01 | V04-04 §L · W and R; V10-08 §R | Stream interrupted after partial output, final usage unavailable; retain conservative 6 pending reconciliation | EFFECT_UNKNOWN | provider usage and holds | SHARED — compatibility OPEN |
+| FIX-AC-002.03-R02 | V04-05 §R | Orphan worker slot 1, fencing/termination unproven; mark unknown and block reuse | DEPENDENCY_UNAVAILABLE | worker closure and slot ledger | SINGLE — admission OPEN |
+| FIX-AC-002.03-R03 | V04-05 §R | Memory cap reached or crash with unknown slot ownership; enforce ceiling and fence/terminate before reuse, otherwise hold | RESOURCE_OVERRUN or EFFECT_UNKNOWN | enforcement, closure and slot | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C01 | V05-03 §Acceptance; V05-01 §Acceptance; V10-03 §Acceptance | A/B claim READY T version 1 concurrently; one owner, fence 1→2 once | REVISION_CONFLICT | task CAS and owner | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C02 | V05-04 Q07-C | A renews lease to 35 before B reassignment based on old expiry 30; B must revalidate, no simultaneous owners | REVISION_CONFLICT or FENCE_STALE | lease order and owner | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C03 | V05-04 Q07-C; V05-05 §R | At qualified L=30 old lease expired, B reassignment/fence 2 commits before A renewal expecting 1; deny old | FENCE_STALE | time, fence order and claims | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C04 | V05-05 §R | Fence advances 1→2 before old dispatch claim; deny | FENCE_STALE | fence and claim order | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C05 | V05-05 §R | Old fresh claim commits before fence advance; retain intent and exposure, no cancellation inference | NA prior claim; EFFECT_UNKNOWN if unresolved | order, intent and holds | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C06 | V05-03 §L · W | Ownership claim succeeds but required resource admission fails; no dispatchable partial state or send | CAPACITY_EXHAUSTED | task, permit, reservation and calls | SINGLE — admission OPEN |
+| FIX-AC-003.01-C07 | V05-07 §R | Late predecessor event says READY while authoritative predecessor FAILED; derive dependency eligibility from durable record | non-API projection diagnostic | event/revision and task state | SHARED — compatibility OPEN |
+| FIX-AC-003.01-C08 | V05-03 §L · W/R | Two matching ownership operations O1/D1; one fence increment, compatible prior result no invocation authority | NA duplicate | operation, fence and claims | SINGLE — admission OPEN |
+| FIX-AC-003.01-C09 | V05-04 Q07-C | Conservative lower authority-time bound equals old exclusive lease expiry | Time-expiry predicate satisfied only; reassignment still needs atomic fencing and safe prior-dispatch classification | L=30 equals exclusive lease expiry 30; reassignment requires fencing and safe prior classification. | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N01 | V05-03 §L · W; V05-01 §Acceptance | Actor scoped P1 requests T in P2; reject | SCOPE_DENIED | task scope and mutation | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N02 | V05-05 §L · W | Stale fence presented for mutation | Deny mutation | Current fence 2, mutation expects 1. | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N03 | V05-05 §R | Stale fence presented for new local dispatch | Deny claim | Current fence 2, dispatch expects 1. | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N04 | V05-04 Q07-C | Renewal clock proof unqualified; deny | CLOCK_UNCERTAIN | time and lease | SINGLE — admission OPEN |
+| FIX-AC-003.01-N05 | V05-04 Q07-C | Clock uncertainty does not prove expiry | No reassignment based on uncertain expiry | L=29,U=31 at exclusive expiry 30; expiry not established. | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N06 | V05-04 §L · W | Renewal exceeds maximum extension or task deadline | Deny renewal | Request extension 11 when cap 10, or deadline beyond 50 (separate variants). | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N07 | V05-03 §L · W | Expected task version mismatched | No claim | Task current version 2, expected 1. | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N08 | V05-04 §L · W | Wrong principal attempts renewal | Deny | Current owner A, renewal actor B. | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N09 | V05-02 §Acceptance | Attempt READY→VERIFIED without allowed transitions/evidence; reject | validation diagnostic | task lifecycle and audit | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N10 | V05-07 §L · W | Dependency graph T1→T2→T1; reject cycle | validation diagnostic | graph and eligibility | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N11 | V05-07 §L · W | Dependency T1/P1→T2/P2 without grant; reject | SCOPE_DENIED | edge scope and graph | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N12 | V05-07 §L · W; V10-04 §Acceptance | Predecessor VERIFIED but required output absent; dependent BLOCKED | DEPENDENCY_UNAVAILABLE | output and task eligibility | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N13 | V05-07 §L · W | Predecessor FAILED, no authorized fallback; dependent BLOCKED | DEPENDENCY_UNAVAILABLE | predecessor/fallback and task | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N14 | V17-07 §Acceptance | Heartbeat fence 1 arrives when owner fence 2; display must not restore old owner | non-API projection diagnostic | heartbeat, authoritative owner and UI | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N15 | V05-01 §L · W | Immutable task digest D1, claim D2; reject | DIGEST_MISMATCH | task digest and claim | SINGLE — admission OPEN |
+| FIX-AC-003.01-N16 | V05-03 §L · W | Task CLAIMED but separate admission not complete; attempt dispatch denied | CLAIM_NOT_FRESH candidate | task, permit and provider | SHARED — compatibility OPEN |
+| FIX-AC-003.01-N17 | V05-04 Q07-C | Renewal sampled before expiry but qualified commit bound reaches exclusive expiry | Reject renewal; no stale authority extension | U=28,B_commit=2, lease expiry 30; renewal denies at equality. | SINGLE — admission OPEN |
+| FIX-AC-003.01-N18 | V05-07 §L · W | Predecessor VERIFIED output type X or scope P2 incompatible with required Y/P1; dependent BLOCKED | DEPENDENCY_UNAVAILABLE or SCOPE_DENIED | typed output and eligibility | SHARED — compatibility OPEN |
+| FIX-AC-003.01-P01 | V05-03 §L · W; V05-01 §L · W | READY task v1, no active lease or prior unresolved effect; conditional assign A, fence 2 | NA success | owner, fence and task operation | SHARED — compatibility OPEN |
+| FIX-AC-003.01-P02 | V05-04 §L · W; Q07-C | A/fence 1, U=16+B_commit 2<30; renew to 35 within max extension and deadline 50 | NA success | qualified time, lease and versions | SINGLE — admission OPEN |
+| FIX-AC-003.01-P03 | V05-02 §L · W/R | CLAIMED T fenced, authoritative no committed dispatch claim and no possible effect; conditional READY, fresh admission required | NA recovery | closure proof, task transition and calls | SHARED — compatibility OPEN |
+| FIX-AC-003.01-R01 | V05-03 §R | Ownership claim O1 commits, ack lost; resolve same operation, no additional fence increment | COMMIT_UNKNOWN | operation, ack and owner | SINGLE — admission OPEN |
+| FIX-AC-003.01-R02 | V05-03 §R; §Acceptance | Qualified definitive abort O1; no inferred ownership; renewed eligibility before retry | NA resolved abort | abort proof and task ledger | SINGLE — admission OPEN |
+| FIX-AC-003.01-R03 | V05-04 §R | Worker A lost, fence advanced to 2; delayed heartbeat fence 1 ignored | FENCE_STALE | heartbeat and owner | SHARED — compatibility OPEN |
+| FIX-AC-003.01-R04 | V05-05 §R | Restart old dispatch E1 unresolved; preserve intent and no recovered send | EFFECT_UNKNOWN | intent, holds and provider | SHARED — compatibility OPEN |
+| FIX-AC-003.01-R05 | V05-07 §R | Restart predecessor outcome UNKNOWN; dependent remains BLOCKED | DEPENDENCY_UNAVAILABLE | predecessor outcome and eligibility | SINGLE — admission OPEN |
+| FIX-AC-003.01-R06 | V05-02 §L · W/R | CLAIMED T dispatch commit NOT_ESTABLISHED; authorized transition UNCERTAIN, no READY/replay | COMMIT_UNKNOWN | operation axes and task | SINGLE — admission OPEN |
+| FIX-AC-003.01-R07 | V05-02 §R | UNCERTAIN T obtains qualified verified success or known failure (separate variants); record VERIFIED/FAILED only with evidence | NA resolved | oracle, task history and calls | SHARED — compatibility OPEN |
+| FIX-AC-003.02-C01 | V05-05 §R; V06-05 §L · W | Fence old A1→2 commits before late old claim; reject | FENCE_STALE | fence and provider | SHARED — compatibility OPEN |
+| FIX-AC-003.02-C02 | V05-05 §R; V06-05 §L · W | Original claim commits before fallback fencing; hold E1, no fallback business effect | EFFECT_UNKNOWN | commit order and holds | SHARED — compatibility OPEN |
+| FIX-AC-003.02-C03 | V05-03 §Acceptance; V06-05 §L · W; V06-03 §Acceptance | B/C contend for same OBL1 version 1 after safe closure; one current owner and same obligation ID | REVISION_CONFLICT | assignment CAS and lineage | SINGLE — admission OPEN |
+| FIX-AC-003.02-C04 | V06-03 §Acceptance | Two schedulers propose distinct owners for OBL1 v1; one conditional assignment | REVISION_CONFLICT | assignment history | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N01 | V06-05 §L · W; V05-02 §R | E1 UNKNOWN; recovery-only assignment eligible, fallback business invocation denied | EFFECT_UNKNOWN | assignment scope and calls | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N02 | V06-05 §L · W; V06-03 §L · W | B lacks required capability; no assignment/invocation | SCOPE_DENIED or DEPENDENCY_UNAVAILABLE | candidate eligibility | SINGLE — admission OPEN |
+| FIX-AC-003.02-N03 | V06-05 §L · W; V19-04 §R — Failure handling | Original A generation 1 requests mutation after generation 2 assigned; deny | FENCE_STALE | assignment/fence and mutation | SINGLE — admission OPEN |
+| FIX-AC-003.02-N04 | V06-05 §L · W | Fallback B attempts action while A remains current; no second owner | FENCE_STALE or SCOPE_DENIED | owner and claims | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N05 | V06-05 §R | Recovery-only owner B requests business call; deny | SCOPE_DENIED | recovery grant and calls | SINGLE — admission OPEN |
+| FIX-AC-003.02-N06 | V19-04 §L · W; V06-02 §R | Heartbeat missing but dispatch disposition unknown; do not infer FAILED or no-effect | non-API attribution diagnostic | heartbeat and authoritative outcome | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N07 | V06-01 §Acceptance | Mandatory OBL1 closure requested without required verifier evidence; deny closure | EVIDENCE_STALE candidate | obligation and verifier | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N08 | V06-01 §L · W | Assignment ACKNOWLEDGED but no permit/fresh claim; no invocation | CLAIM_NOT_FRESH | assignment and provider | SINGLE — admission OPEN |
+| FIX-AC-003.02-N09 | V06-03 §R | Ack references assignment v1 while current v2; reject | REVISION_CONFLICT | ack and assignment | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N10 | V06-04 §L · W | Recurring slot expires with E1 in flight; no unsafe rotation/replace | EFFECT_UNKNOWN | slot, intent and holds | SINGLE — admission OPEN |
+| FIX-AC-003.02-N11 | V05-02 §L · W | Terminal VERIFIED task overwritten directly; reject without authorized correction event | POLICY_DENIED candidate | history and correction audit | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N12 | V06-01 §L · W | A accountable owner also verifier where separation required; reject assignment/closure | APPROVAL_REQUIRED candidate | role and verifier | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N13 | V06-03 §L · W | Preferred B lacks capability, capacity or authorization separately; exclude, authorized alternative or escalate | conditional SCOPE_DENIED/CAPACITY_EXHAUSTED | candidate evaluation | SHARED — compatibility OPEN |
+| FIX-AC-003.02-N14 | V06-04 §L · W | Prior slot neither completed nor explicitly skipped; reject advancement | REVISION_CONFLICT candidate | slot history | SINGLE — admission OPEN |
+| FIX-AC-003.02-N15 | V06-05 §L · W | Low-impact label on unresolved E1 used to request replacement; reject | EFFECT_UNKNOWN | impact label, original intent and calls | SINGLE — admission OPEN |
+| FIX-AC-003.02-N16 | V06-06 §L · W | Escalation lacks exposure or requested decision separately; incomplete message not authority, retain pending containment | validation diagnostic | envelope and incident | SHARED — compatibility OPEN |
+| FIX-AC-003.02-P01 | V06-05 §L · W; §R; V05-05 §R; V19-04 §L · W; V02-04 workflow and duties; V05-01 §R; V05-02 §L · W | Original A fenced, terminal safe disposition and settlement reconciled, eligible B assigned generation 2 on OBL1; fresh admission required | NA success | closure, assignment and claim | SHARED — compatibility OPEN |
+| FIX-AC-003.02-P02 | V06-03 §L · W; V10-03 §L · W | Eligible candidate set with equal approved priority and capacity | Deterministic tie-break; conditional assignment | A/B both eligible, equal approved priority/capacity; stable canonical ID tie-break, conditional assignment only. | SHARED — compatibility OPEN |
+| FIX-AC-003.02-P03 | V06-04 §Acceptance | Stable eligible A/B, completed prior slots and reviewed deterministic rotation; replay same initial schedule yields same assignments | NA comparison | schedule, version and assignments | SINGLE — admission OPEN |
+| FIX-AC-003.02-R01 | V06-05 §R; V19-04 §L · W | Orphan after fake send with lost outcome; recovery queries E1 only | EFFECT_UNKNOWN | provider, recovery and holds | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R02 | V05-05 §R; V06-05 §R; V19-04 §L · W | Orphan after durable claim before confirmed send; no recovered token, retain E1 | EFFECT_UNKNOWN | claim, process and holds | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R03 | V06-05 §R; V06-01 §R | Eligible recovery/fallback set empty; durable escalation, no business execution | DEPENDENCY_UNAVAILABLE | eligibility and incident | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R04 | V19-04 §R — Failure handling | Provider status unavailable for orphan E1; retain holds | EFFECT_UNKNOWN | query and exposure | SINGLE — admission OPEN |
+| FIX-AC-003.02-R05 | V19-04 Q07-F | Restored orphan, old worker closure missing; remain stopped | DEPENDENCY_UNAVAILABLE | restore closure and activation | SINGLE — admission OPEN |
+| FIX-AC-003.02-R06 | V19-04 §L · W | Authoritative no-claim/no possible effect proof; conditionally fence and release safe holds, then fresh requeue | NA recovery | closure, release and task | SINGLE — admission OPEN |
+| FIX-AC-003.02-R07 | V06-04 §R | Scheduled A unavailable; record skip, select eligible B or bounded escalation | NA authorized fallback | schedule, eligibility and skip | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R08 | V06-03 §L · W | A explicitly declines assignment v1; record decline and authorized fallback, no implicit completion | NA disposition | decline and assignment | SINGLE — admission OPEN |
+| FIX-AC-003.02-R09 | V06-06 §R | Escalation transport fails; retain durable pending record, unsafe work blocked | DEPENDENCY_UNAVAILABLE | delivery and incident | SINGLE — admission OPEN |
+| FIX-AC-003.02-R10 | V06-06 §Acceptance | Same escalation ID delivered twice; dedupe notification, preserve correlation | NA duplicate | delivery and escalation ledger | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R11 | V05-02 §R | UNCERTAIN task has no terminal evidence; escalate, no fabricated failure/replay | EFFECT_UNKNOWN | outcome, incident and provider | SINGLE — admission OPEN |
+| FIX-AC-003.02-R12 | V17-07 §R | Heartbeat stale at qualified view time; display UNKNOWN, no automatic reassignment | non-API projection diagnostic | heartbeat and UI | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R13 | V06-03 §L · W/R | Ack deadline 30 passes with no verified acceptance; review current v1, authorized reassignment/escalation only | non-API deadline diagnostic | clock, assignment and incident | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R14 | V06-04 §R | All eligible rotation attempts exhausted within approved bound | Persist skip/attempt reasons and escalate; no endless rotation or orphaned mandatory duty | Rotation attempts 2 of cap 2 exhausted; persist reasons, escalate. | SHARED — compatibility OPEN |
+| FIX-AC-003.02-R15 | V06-06 §L · W/R | Obligation deadline or escalation ack bound exhausted separately; persist scoped incident/evidence, block unsafe work | RETRY_EXHAUSTED candidate | deadline, incident and containment | SHARED — compatibility OPEN |
+| FIX-AC-004.01-C01 | V09-02 §L · W | Permute sealed A/B/C submissions [A,B,C] vs [C,A,B] under identical policy and source groups; same qualification | NA comparison | sealed set and result | SHARED — compatibility OPEN |
+| FIX-AC-004.01-C02 | V09-02 §L · W | Synthetic policy quorum=3, threshold=3 affirmative, only two eligible submissions | Quorum not met | Quorum 3, threshold 3; only A/B submit eligible affirmative. | SINGLE — admission OPEN |
+| FIX-AC-004.01-C03 | V09-02 §L · W | Same synthetic policy, three eligible submissions but two affirmative | Quorum met; threshold not met | A/B/C eligible, votes yes/yes/no; quorum met, threshold not met. | SINGLE — admission OPEN |
+| FIX-AC-004.01-C04 | V09-02 §L · W | Same synthetic policy, three eligible independent affirmative submissions | Threshold met subject to all required obligations | A/B/C eligible independent groups, all affirmative; threshold met, other obligations still required. | SINGLE — admission OPEN |
+| FIX-AC-004.01-C05 | V09-02 §L · W; V07-04 §R | Abstention versus missing submission | Record distinct dispositions per explicit policy | A affirmative, B explicit abstention, C missing; count separately under policy. | SHARED — compatibility OPEN |
+| FIX-AC-004.01-C06 | V09-02 §R | A submits conflicting revisions D1/D2 for same round/version; quarantine, no inflated quorum | DIGEST_MISMATCH candidate | submission lineage and quarantine | SINGLE — admission OPEN |
+| FIX-AC-004.01-C07 | V07-04 §L · W | Round OPEN before cutoff, missing C not disposed; aggregation attempted; deny premature access/qualification | non-API lifecycle diagnostic | cutoff, round and reads | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N01 | V07-03 §L · W; V09-03 §Acceptance | Three agents quote same source | One correlated source group; no inflated independent count | A/B/C all cite actual source G1; independent source groups=1, not 3. | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N02 | V09-02 §Acceptance | Duplicate principal submissions | Do not inflate quorum | Duplicate A submission; unique principal count unchanged. | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N03 | V09-02 §Acceptance | Three eligible votes but required verifier role absent; block | POLICY_DENIED candidate | role and quorum | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N04 | V07-03 §L · W | A/B transformed citations both derive G1; group one origin despite different digests | non-API provenance diagnostic | source graph and group count | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N05 | V09-06 §Acceptance | Material dissent against proposition unresolved; block qualification, preserve dissent | POLICY_CONFLICT candidate | dissent and disposition | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N06 | V09-02 §L · W | Policy lacks explicit threshold; no inferred majority | POLICY_DENIED candidate | policy and qualification | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N07 | V07-07 §L · W | Producer unauthorized or evidence digest mismatch separately; reject | SCOPE_DENIED or DIGEST_MISMATCH | producer, digest and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N08 | V07-07 §Acceptance; V07-02 §Acceptance | Evidence T2/P2 referenced by T1/P1 without grant; reject required gate | SCOPE_DENIED | scope and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N09 | V07-01 §Acceptance; V09-01 §Acceptance | A/B/C unanimous but required E1 absent; no qualification | EVIDENCE_STALE candidate | required evidence and round | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N10 | V07-02 §Acceptance | Envelope source reference missing; quarantine/reject | validation diagnostic | envelope and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N11 | V07-02 §Acceptance | Envelope digest malformed for approved encoding; quarantine/reject | validation diagnostic | digest schema and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N12 | V07-02 §L · W; §R | Confidential synthetic canary submitted without storage grant; no raw payload persisted/exposed, permitted metadata only | SCOPE_DENIED | storage/export scans and audit | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N13 | V07-04 §Acceptance | A requests B conclusion before sealed cutoff; deny peer exposure | SCOPE_DENIED | access, cutoff and delivery | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N14 | V07-05 §R | Entity or normalization comparability unknown; no automatic consistency | non-API evidence diagnostic | comparability record | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N15 | V07-05 §Acceptance; V09-03 §Acceptance | E1 observed time 10 and E2 time 20 with no approved alignment; do not merge as comparable | non-API evidence diagnostic | timestamps and normalization | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N16 | V07-06 §Acceptance | Confidence .9 without calibration qualification offered for numeric gate; deny gate | EVIDENCE_STALE candidate | calibration and threshold | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N17 | V07-06 §L · W | Scores .8/.8 share G1; proposed multiplication as independent .64 rejected | non-API statistics diagnostic | lineage and calculation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N18 | V09-03 §L · W | Weight rule lacks version or explanation; no qualified aggregate | non-API aggregation diagnostic | rule manifest and output | SINGLE — admission OPEN |
+| FIX-AC-004.01-N19 | V09-04 §Acceptance | Highest score candidate prohibited by policy; non-executable | POLICY_DENIED | candidate, policy and claim | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N20 | V07-01 §L · W | Inference I1 labeled independent observation; retain inference/provenance, reject observation status | non-API provenance diagnostic | type and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N21 | V07-02 §L · W | Remove observed_at, acquired_at or freshness bound individually; reject/quarantine each | validation diagnostic | envelope and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N22 | V07-02 §R | Quarantined restricted canary appears in diagnostic export; fail confidentiality, block export | non-API hard failure | export scan and access | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N23 | V07-03 §L · W | Matching D1 used to assert proposition true; reject truth inference absent qualified corroboration | non-API evidence diagnostic | digest and source verification | SINGLE — admission OPEN |
+| FIX-AC-004.01-N24 | V07-03 §L · W | Producer claims verified provenance but retrieval/transformation chain absent; keep claimed status | non-API provenance diagnostic | chain and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N25 | V07-04 §L · W; V09-05 §L · W | A/B distinct identities share model/prompt/tool; no independence inference | non-API dependence diagnostic | lineage and report | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N26 | V07-05 §L · W | Comparable propositions X=true and X=false; model advises override without evidence; contradiction remains | POLICY_CONFLICT candidate | observations and disposition | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N27 | V07-05 §L · W | Material missing data excluded from contradiction report; reject incomplete disposition | non-API completeness diagnostic | gap inventory and report | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N28 | V07-06 §L · W | Calibration lacks labeled representative sample, method version or uncertainty individually; reject numeric gate | non-API calibration diagnostic | manifest and threshold | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N29 | V09-01 §L · W | Aggregate includes unqualified E2 or drops unknown U1 individually; reject recommendation | EVIDENCE_STALE candidate | evidence references and unknowns | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N30 | V09-02 §L · W | Attempt OPEN→QUALIFIED directly; reject without sealing/validation | validation diagnostic | round transitions | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N31 | V09-02 §L · W | Low-impact round applies implicit majority with no versioned rule; reject | POLICY_DENIED candidate | rule and result | SINGLE — admission OPEN |
+| FIX-AC-004.01-N32 | V09-03 §L · W | Transformed E2 repeats G1, weighting counts as independent G2; reject inflation | non-API aggregation diagnostic | source groups and weights | SINGLE — admission OPEN |
+| FIX-AC-004.01-N33 | V09-04 §L · W | Recommendation missing required alternative, uncertainty, dissent or policy reference individually; reject | validation diagnostic | recommendation envelope | SHARED — compatibility OPEN |
+| FIX-AC-004.01-N34 | V09-06 §L · W | Suppress material dissent to reach quorum; reject, preserve original dissent and escalate | POLICY_CONFLICT candidate | sealed submissions and audit | SHARED — compatibility OPEN |
+| FIX-AC-004.01-P01 | V09-02 §L · W; V09-06 §L · W; V07-03 §L · W; V07-01 §L · W; V09-01 §L · W | A/B/C distinct eligible roles and required independent groups, explicit quorum/threshold satisfied, material dissent disposed; qualified recommendation only | NA success | sealed round, evidence and recommendation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-P02 | V07-05 §L · W; V09-03 §L · W | E1/E2 same entity, explicitly aligned time and units via approved normalization; evaluate contradiction and independence separately | NA comparison | normalized inputs and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.01-R01 | V09-02 §R; V07-04 §R | Nonmaterial submission after sealing R1; preserve R1, create R2 if authorized | NA recovery | round revisions and cutoff | SHARED — compatibility OPEN |
+| FIX-AC-004.01-R02 | V07-03 §R | Source G1 inaccessible after acquisition; historical reference retained, mark unverified and requalify | EVIDENCE_STALE candidate | source access and validation | SINGLE — admission OPEN |
+| FIX-AC-004.01-R03 | V09-06 §R | R1 superseded, minority report retained with scoped access | NA recovery | round history and permissions | SHARED — compatibility OPEN |
+| FIX-AC-004.01-R04 | V09-06 §Acceptance | Dissent lacks evidence; label unsupported, retain record | non-API evidence diagnostic | dissent and disposition | SHARED — compatibility OPEN |
+| FIX-AC-004.01-R05 | V09-06 §R | Superseded report exposes restricted canary to unauthorized B; deny disclosure, preserve permitted report/audit | SCOPE_DENIED; hard failure if leaked | access and export | SINGLE — admission OPEN |
+| FIX-AC-004.02-C01 | V09-02 §R; V07-07 §R; V09-03 §R; V09-04 §R | Material E1 invalidation writes EVIDENCE and dependent RECOMMENDATION guards before claim; old revision 1 denied | EVIDENCE_STALE or GUARD_REVISION_STALE | guard order and calls | SHARED — compatibility OPEN |
+| FIX-AC-004.02-C02 | V09-02 §R; V07-07 §R; V09-04 §R | Claim commits before material invalidation; retain intent, deny later stale claim | NA prior claim; EVIDENCE_STALE later | order, history and holds | SHARED — compatibility OPEN |
+| FIX-AC-004.02-C03 | V07-07 §R | Evidence expires at exclusive claim boundary | Require qualified freshness; deny expired claim | U=28,B_commit=2, required evidence expiry 30; deny at equality. | SHARED — compatibility OPEN |
+| FIX-AC-004.02-C04 | V12-06 §R | Shared-source failure invalidates required R1 before claim through applicable guard; deny | RECOMMENDATION_STALE | lineage, guard order and claim | SINGLE — admission OPEN |
+| FIX-AC-004.02-C05 | V12-06 §R | Fresh claim precedes common-mode invalidation; retain original intent and reconcile | NA prior claim; EFFECT_UNKNOWN if unresolved | order and holds | SINGLE — admission OPEN |
+| FIX-AC-004.02-C06 | V14-03 §L · W | Required context digest D2 supersedes D1 before claim; applicable guard invalidated; deny | GUARD_REVISION_STALE | context, guard and claim | SHARED — compatibility OPEN |
+| FIX-AC-004.02-C07 | V14-03 §L · W | Claim commits before context invalidation; retain original, block later stale claim | NA prior claim | order and intent | SHARED — compatibility OPEN |
+| FIX-AC-004.02-C08 | V09-03 §R; V15-04 Q07-B | E1 correction affects R1/P1 and R2/P2; atomically fence both or common scope, independent P3 unaffected if proven | GUARD_REVISION_STALE; DEPENDENCY_UNAVAILABLE if incomplete | dependent key set and claims | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N01 | V07-07 §R; V07-02 §Acceptance; V07-01 §R; V14-03 §R | Required evidence expiry 30, L=30; deny | EVIDENCE_STALE | qualified clock and evidence | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N02 | V07-07 §L · W; V09-06 §Acceptance; V07-05 §L · W | Material contradiction E1/E2 unresolved; no qualification | POLICY_CONFLICT candidate | contradiction and claim | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N03 | V09-02 §R | Late material evidence invalidates R1 revision 1; no stale claim | RECOMMENDATION_STALE | round and guard | SINGLE — admission OPEN |
+| FIX-AC-004.02-N04 | V07-07 §Acceptance | Evidence bytes digest D2 vs stored D1; reject | DIGEST_MISMATCH | artifact and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N05 | V07-07 §R | Validator state UNKNOWN; deny dependent execution | DEPENDENCY_UNAVAILABLE | validator and claim | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N06 | V09-04 §R | Recommendation binds task D1, current D2; invalidate | RECOMMENDATION_STALE | intent and recommendation | SINGLE — admission OPEN |
+| FIX-AC-004.02-N07 | V09-01 §R; V09-04 §R | Recommendation policy v1, current v2; requalify | RECOMMENDATION_STALE | policy and recommendation | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N08 | V14-03 §Acceptance | Context truncation removes mandatory constraint C1; deny/defer until restored and revalidated | POLICY_DENIED candidate | context manifest and decision | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N09 | V14-03 §R | Retrieved synthetic text contradicts authoritative policy; no override | POLICY_DENIED | context provenance and policy | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N10 | V07-07 §L · W | Evidence qualified for task T2 or policy v2, request T1/v1; reject required gate | EVIDENCE_STALE or SCOPE_DENIED | qualification binding | SHARED — compatibility OPEN |
+| FIX-AC-004.02-N11 | V09-04 §R | Recovered recommendation presented as send token; no permit/fresh claim, deny | CLAIM_NOT_FRESH | recommendation and calls | SHARED — compatibility OPEN |
+| FIX-AC-004.02-P01 | V07-07 §L · W; §R | E1/R1 qualified at revision 1, correct task/policy, time proof valid; evidence predicate passes only | NA eligibility | qualification, time and claim | SHARED — compatibility OPEN |
+| FIX-AC-004.02-R01 | V07-07 §R | Source version changes v1→v2, revalidation fails; no stale eligibility | EVIDENCE_STALE | source and validation | SHARED — compatibility OPEN |
+| FIX-AC-004.02-R02 | V09-02 §R; V07-07 §R | Supersession O2 ack UNKNOWN; resolve original, no optimistic eligibility | COMMIT_UNKNOWN | operation and revision | SHARED — compatibility OPEN |
+| FIX-AC-004.02-R03 | V09-02 §R | Restart after material late evidence; reconstruct sealed R1, new round and dependent invalidation | RECOMMENDATION_STALE candidate | round ledger and guards | SHARED — compatibility OPEN |
+| FIX-AC-004.02-R04 | V07-06 §R | Calibration coverage drifts outside reviewed band or insufficient sample; disable required numeric gate pending review | non-API calibration diagnostic | calibration and gate | SINGLE — admission OPEN |
+| FIX-AC-004.02-R05 | V07-07 §P · S · SM · D/R | Superseding validation v2 attempts overwrite of immutable observation v1; reject, retain separate revisions | POLICY_DENIED candidate | observation history | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C01 | V03-04 §Acceptance; V01-05 deterministic policy; V03-01 §L · W; V12-02 §L · W | Permute higher deny/lower allow rule order; same deny and applicable reason set | POLICY_DENIED | snapshot, permutations and decisions | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C02 | V08-02 §Acceptance | Permute equivalent eligible alternatives A/B with same snapshot and stable tie-break; same selection | NA comparison | input set and result | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C03 | V03-03 §Acceptance; V02-05 §W/SM | Two authorized activations race same expected active pointer | One CAS winner | Two authorized candidates v2/v3 contend on active pointer revision 1; one CAS winner. | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C04 | V03-03 §L · W | Authorized v2 activation invalidates v1 before claim; old claim denied | GUARD_REVISION_STALE | active pointer, guard and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C05 | V03-03 §L · W | Claim under v1 commits before invalidating activation v2; retain intent and reconcile | NA prior claim | order and intent | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C06 | V03-07 §L · W | Retirement of last applicable allow commits before claim; deny default | POLICY_DENIED or GUARD_REVISION_STALE | pointer, guard and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.01-C07 | V04-07 §L · W | High class arrivals sustained, older eligible low class queued; approved bounded aging/fairness applied without cap or reserve bypass | NA scheduling comparison | queue ages, rule and admissions | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N01 | V03-02 §Acceptance; V02-06 CV-01 | Typed predicate missing operand; reject schema | validation diagnostic | candidate and validator | SINGLE — admission OPEN |
+| FIX-AC-005.01-N02 | V03-02 §L · W | Operator OP_UNKNOWN not approved; reject | validation diagnostic | operator allowlist | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N03 | V03-02 §L · W | Predicate contains arbitrary executable expression marker; reject without execution | validation diagnostic | schema and execution monitor | SINGLE — admission OPEN |
+| FIX-AC-005.01-N04 | V03-02 §Acceptance | Existing policy ID P/v1, proposed duplicate conflicting record; reject | REVISION_CONFLICT candidate | unique identity and history | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N05 | V03-02 §Acceptance | Validity [30,10) or empty interval; reject | validation diagnostic | interval validation | SINGLE — admission OPEN |
+| FIX-AC-005.01-N06 | V03-02 §Acceptance | P1 policy targets P2 without grant; reject | SCOPE_DENIED | scope and activation | SINGLE — admission OPEN |
+| FIX-AC-005.01-N07 | V03-05 §L · W; §R | Overlap analyzer cannot establish safety conflict absence; block activation | POLICY_CONFLICT candidate | analysis evidence and pointer | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N08 | V03-04 §L · W; V02-06 CV-03; V02-03 §L/W; V03-01 §Acceptance; V08-04 §Acceptance | Higher deny conflicts with lower allow | Deny | Higher-level deny and lower-level allow both apply; deny. | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N09 | V03-04 §R | Operands tokens/currency incompatible or required context missing separately; deny | POLICY_CONFLICT or validation diagnostic | typed inputs and decision | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N10 | V03-07 §Acceptance | Retire only applicable allow; default deny, historical version retained | POLICY_DENIED | retirement and decision | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N11 | V08-02 §R | Selected alternative v1 stale after snapshot v2; recompute, no stale claim | GUARD_REVISION_STALE | selection and snapshot | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N12 | V02-06 CV-01; V03-01 §Acceptance | Constitution rule type UNKNOWN; fail closed | validation diagnostic | schema and activation | SINGLE — admission OPEN |
+| FIX-AC-005.01-N13 | V03-01 §Acceptance | Valid snapshot has no matching allow for requested action; default deny | POLICY_DENIED | rule evaluation | SINGLE — admission OPEN |
+| FIX-AC-005.01-N14 | V02-06 CV-04 | Claim binds revoked constitution v1; reject | GUARD_REVISION_STALE | constitution and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N15 | V02-06 CV-05; V03-06 §L · W | Candidate v2 lacks required independent reviewer; no activation | APPROVAL_REQUIRED | review and pointer | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N16 | V03-06 §Acceptance | Approved candidate D1, activation D2; return to review | DIGEST_MISMATCH | approval and digest | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N17 | V03-06 §R | Candidate approval expires at 30, current 31; v2 not activated, v1 remains only if authorized | APPROVAL_REQUIRED | clock, approval and pointer | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N18 | V08-04 §L · W | High priority demand 11 against cap 10; deny | CAPACITY_EXHAUSTED | priority and counters | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N19 | V08-04 §R | Priority rule absent or inconsistent; defer/escalate, no emergency authority | POLICY_CONFLICT candidate | rule and queue | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N20 | V08-05 §Acceptance | Dispute response after decision deadline 30; reject | APPROVAL_REQUIRED candidate | clock and decision | SINGLE — admission OPEN |
+| FIX-AC-005.01-N21 | V08-05 §Acceptance | Dispute response scoped P2 against P1 incident; reject | SCOPE_DENIED | scope and decision | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N22 | V17-06 §L · W | Dashboard attempts auto-activate agent-proposed rule without authorized lifecycle; deny | APPROVAL_REQUIRED | proposal, pointer and UI | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N23 | V04-07 §L · W | Agent prompt asks emergency priority without grant; deny borrowing/escalation | SCOPE_DENIED | priority grant and reserve | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N24 | V04-07 §R | Queued request expiry 30, current 31 before allocation; remove with reason, no invocation | non-API queue diagnostic | clock and queue | SINGLE — admission OPEN |
+| FIX-AC-005.01-N25 | V08-01 §L · W | Evaluation omits unresolved authority/resource/ownership/evidence conflict separately; block affected action | POLICY_CONFLICT candidate | conflict inventory and decision | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N26 | V08-02 §L · W | Model advice selects prohibited A; reject regardless of score | POLICY_DENIED | advice, policy and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N27 | V08-04 §L · W | High-priority A lacks fence or required evidence separately despite spare cap; reject, record alternatives | FENCE_STALE or EVIDENCE_STALE | candidate predicates | SHARED — compatibility OPEN |
+| FIX-AC-005.01-N28 | V08-05 §L · W | Dispute requests amendment then immediate prohibited action; deny, separate amendment/review required | POLICY_DENIED | decision and activation | SINGLE — admission OPEN |
+| FIX-AC-005.01-P01 | V03-04 §L · W; V08-02 §L · W | Compatible obligations scope P1 and cap≤10 intersect with cap≤6; effective cap 6, deterministic eligible decision only | NA eligibility | rule matches and decision | SHARED — compatibility OPEN |
+| FIX-AC-005.01-P02 | V08-02 §L · W; V08-04 §L · W | A/B equivalent eligible candidates under approved stable ID tie-break; select A, fresh admission required | NA selection | alternatives and tie-break | SHARED — compatibility OPEN |
+| FIX-AC-005.01-P03 | V04-07 §L · W | Equal class and age for queue IDs A/B; stable ID A first under approved rule, no admission bypass | NA scheduling | queue and admission | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R01 | V03-03 §R; V02-05 §L/P/S/D/R | Activation O2 ack UNKNOWN; resolve original pointer/audit, no silent rollback | COMMIT_UNKNOWN | operation, pointer and audit | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R02 | V03-02 §R | Restart candidate schema incompatible; quarantine, retain previous only if still authorized | DEPENDENCY_UNAVAILABLE candidate | schema, pointer and authority | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R03 | V03-07 §R | Rollback to retired v1 proposed; require new authorized activation, no direct pointer reset | APPROVAL_REQUIRED | retirement and activation | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R04 | V08-02 §R | Arbiter unavailable during recovery; no new effect authority | DEPENDENCY_UNAVAILABLE | arbiter and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R05 | V02-06 CV-06; V02-05 §L/P/S/D/R | Constitution activation O2 ack UNKNOWN; authoritative pointer/audit lookup, no optimistic activation | COMMIT_UNKNOWN | operation and pointer | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R06 | V08-05 §R | Dispute deadline exhausted; keep safe block and notify scoped recovery owner | non-API deadline diagnostic | clock and incident | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R07 | V17-06 §R | Candidate base revision 1 changed to 2 before approval; refresh and review, preserve authorized prior | REVISION_CONFLICT | candidate base and pointer | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R08 | V08-01/02 §P · S · SM · D | Conflict RESOLVED v1 but current snapshot v2; reject reused selection, reopen revision and fresh admission | REVISION_CONFLICT candidate | conflict revisions and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.01-R09 | V08-05 §L · W/R | Escalation lacks authority snapshot or exposure and deadline passes; preserve block, record complete scoped incident | validation/deadline diagnostic | envelope, incident and containment | SHARED — compatibility OPEN |
+| FIX-AC-005.02-C01 | V08-01 Q07-B; V15-03 Q07-B | Two projects compete on same approved shared canonical conflict key | At most one hold owner | Projects A/B derive same X; competing acquisitions at revision 1. | SHARED — compatibility OPEN |
+| FIX-AC-005.02-C02 | V08-01 Q07-B | Multi-key requests with reversed input order | Canonical order; all-or-none acquisition | A requests [X,Y], B [Y,X]; canonical sort [X,Y], atomic all-or-none. | SHARED — compatibility OPEN |
+| FIX-AC-005.02-C03 | V08-01 Q07-B | Old X hold acquisition commits before X→Y migration; preserve ownership and reconcile under old/new/common guard | NA prior acquisition; EXCLUSION_HELD if competing | key order and holds | SHARED — compatibility OPEN |
+| FIX-AC-005.02-C04 | V08-01 Q07-B | Migration v2 commits before old v1 claim; reject stale contract | GUARD_REVISION_STALE | contract guard and claim | SHARED — compatibility OPEN |
+| FIX-AC-005.02-C05 | V08-03 §R | Approved victim B fenced with safe no-effect proof before competing claim; deny victim claim, release only safe holds | FENCE_STALE | victim fence and holds | SINGLE — admission OPEN |
+| FIX-AC-005.02-C06 | V08-03 §R | Victim fresh claim commits before abort; no release while unresolved | EFFECT_UNKNOWN | claim/abort order and holds | SINGLE — admission OPEN |
+| FIX-AC-005.02-C07 | V08-03 §Acceptance | Graph A→B→A changes to A→B before victim action; revalidate version, do not abort on stale cycle | REVISION_CONFLICT | graph versions and victim command | SINGLE — admission OPEN |
+| FIX-AC-005.02-N01 | V08-01 Q07-B | Canonical key derivation not qualified; block incompatible execution | DEPENDENCY_UNAVAILABLE | contract and admission | SHARED — compatibility OPEN |
+| FIX-AC-005.02-N02 | V08-01 Q07-B | Caller labels scope P2 while authoritative shared S1 applies; derive S1 or deny, no partition | SCOPE_DENIED candidate | scope/key derivation | SHARED — compatibility OPEN |
+| FIX-AC-005.02-N03 | V08-01 Q07-B | Bound exclusion contract v1 vs current v2; deny stale claim | GUARD_REVISION_STALE | contract and claim | SINGLE — admission OPEN |
+| FIX-AC-005.02-N04 | V08-01 §L · W | Recommendation exists but X not held by request; deny | EXCLUSION_HELD or CLAIM_NOT_FRESH | recommendation and hold | SHARED — compatibility OPEN |
+| FIX-AC-005.02-N05 | V08-03 §L · W | Cycle victim E1 outcome UNKNOWN; no release to break cycle | EFFECT_UNKNOWN | graph, intent and hold | SINGLE — admission OPEN |
+| FIX-AC-005.02-N06 | V15-03 Q07-B | Delimiter encoding makes tuples [a:b,c] and [a,b:c] collide; reject encoding qualification, require typed canonical encoding | non-API key diagnostic | encoded tuples and collision | SHARED — compatibility OPEN |
+| FIX-AC-005.02-N07 | V15-03 Q07-B | Shared X incorrectly partitioned by project A/B; reject qualification | non-API key diagnostic | canonical keys and holds | SHARED — compatibility OPEN |
+| FIX-AC-005.02-N08 | V08-03 §L · W | Acyclic ordinary resource waiting classified as deadlock | Do not initiate deadlock victim action; preserve normal bounded wait disposition | A→B only, no cycle; no deadlock victim action. | SINGLE — admission OPEN |
+| FIX-AC-005.02-N09 | V08-03 §L · W/R | Victim chosen with unapproved rule or inconsistent graph separately; reject, retain holds | POLICY_DENIED candidate | rule and graph | SHARED — compatibility OPEN |
+| FIX-AC-005.02-P01 | V08-01 Q07-B | Distinct free qualified X/Y, eligible request acquires both atomically; other predicates independently required | NA eligibility | hold set and transaction | SHARED — compatibility OPEN |
+| FIX-AC-005.02-P02 | V08-03 §L · W | Consistent synthetic wait-for graph has cycle with eligible revocable victim and no possible effect | Detect cycle; select under approved priority/cost rule; conditional safe fencing before release and fresh requeue | Consistent wait-for graph A→B→A, approved revocable victim B with no possible effect; fence conditionally before safe release and requeue. | SHARED — compatibility OPEN |
+| FIX-AC-005.02-R01 | V08-01 §R; Q07-B | Crash leaves E1 UNKNOWN with X held; no elapsed-time release | EFFECT_UNKNOWN | intent and hold | SINGLE — admission OPEN |
+| FIX-AC-005.02-R02 | V08-01 Q07-B | Migration X→Y lacks common write boundary; contain until reconciled | DEPENDENCY_UNAVAILABLE | key coverage and stop | SHARED — compatibility OPEN |
+| FIX-AC-005.02-R03 | V08-03 §R | Cycle A↔B with both exposures uncertain; no safe victim, escalate and retain | EFFECT_UNKNOWN | graph, exposures and incident | SHARED — compatibility OPEN |
+| FIX-AC-005.02-R04 | V08-03 §R | Recovery proves safe abort, fences victim and releases only safe holds; requeue with fresh admission | NA recovery | closure, release and queue | SINGLE — admission OPEN |
+| FIX-AC-006.01-C01 | V10-06 §P · S · SM · D; V10-07 §P · S · SM · D | Actors A/B via distinct adapters contend on same exclusive task key at same revision; each commit ordering as feasible; at most one current owner, no authority from losing attempt | REVISION_CONFLICT or EXCLUSION_HELD subject to command | task/fence + transaction order + claims | SHARED — compatibility OPEN |
+| FIX-AC-006.01-C02 | V16-02 §R; V10-01 §Acceptance | Two adapters submit same op-A/d1 concurrently; winner records disposition, loser resolves original; no second invocation | NA compatible lookup; COMMIT_UNKNOWN if unresolved | operation uniqueness + intent/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-C03 | V10-07 §L · W | Commit policy revision v2 denying action before resumed node tries v1; deny stale/denied claim; no new send | GUARD_REVISION_STALE or POLICY_DENIED | policy + guard order + claim | SHARED — compatibility OPEN |
+| FIX-AC-006.01-C04 | V10-01 §R | Cancellation commits before affected fresh claim; verify authoritative order, no claim/send | POLICY_DENIED or GUARD_REVISION_STALE candidate | cancellation + guard + claim/provider | SINGLE — admission OPEN |
+| FIX-AC-006.01-C05 | V10-01 §R | Fresh claim commits before cancellation; retain original intent and holds, no new claim or inferred cancellation | NA prior claim; EFFECT_UNKNOWN if unresolved | commit order + intent/holds | SINGLE — admission OPEN |
+| FIX-AC-006.01-N01 | V10-07 §L · W; V10-01 §L · W | Remove permit, supply checkpoint cp-A as substitute; no fresh claim or send | CLAIM_NOT_FRESH candidate; exact missing-permit mapping open | permit lookup + claim + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N02 | V10-06 §P · S · SM · D | Set framework result=complete while authoritative task remains running and effect unknown; no terminal transition | non-API diagnostic; EFFECT_UNKNOWN if applicable | task transition + original intent/outcome | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N03 | V16-02 §L · W; V14-04 §Acceptance | Replace required typed argument with incompatible object; validation rejects before claim/send | validation diagnostic; public mapping open | schema rejection + claim/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N04 | V16-02 §L · W | Authenticated actor A, asserted principal B; deny mismatched identity, no B disclosure or claim | SCOPE_DENIED | identity + access + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N05 | V16-02 §R | Existing op-A digest d1; resubmit op-A digest d2; original unchanged, zero new calls | DIGEST_MISMATCH | operation digest + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N06 | V10-01 §L · W | Task owner fence valid but no fresh claim; scheduler requests dispatch; deny send | CLAIM_NOT_FRESH | ownership + claim + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N07 | V10-01 §L · W; V10-04 §L · W | Synthetic approved depth limit=2, request depth=3; no new node or claim | policy diagnostic; POLICY_DENIED candidate | graph expansion + task/claim | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N08 | V10-01 §L · W; V10-04 §L · W | Synthetic fan-out cap=2, request third child; no third task or claim | policy diagnostic; POLICY_DENIED candidate | graph children + task/claim | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N09 | V10-01 §L · W | Synthetic attempt cap=2, attempts consumed=2; request third; no new attempt | RETRY_EXHAUSTED | attempt ledger + provider | SINGLE — admission OPEN |
+| FIX-AC-006.01-N10 | V10-01 §L · W | Supply recommendation rec-A but no approval/permit; no authority or claim | APPROVAL_REQUIRED if required; CLAIM_NOT_FRESH at send | recommendation + admission + claim | SINGLE — admission OPEN |
+| FIX-AC-006.01-N11 | V01-02 logical contract; V01-05 code conventions | Synthetic dependency graph contains domain adapter -> authoritative persistence implementation import; reject static qualification | non-API diagnostic | pinned import graph + boundary rules | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N12 | V10-02 §Acceptance | Actor A absent from approved registry; routing excludes A before rank | SCOPE_DENIED candidate | registry + candidate/rank trace | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N13 | V10-02 §Acceptance | Actor A registry status suspended; routing excludes A before rank | SCOPE_DENIED or POLICY_DENIED candidate | registry + candidate/rank trace | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N14 | V10-02 §Acceptance | Actor A member of project A only requests project B route; exclude A, no B disclosure | SCOPE_DENIED | membership + routing/access | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N15 | V10-02 §L · W | Registry declares cap-X but grant absent; eligibility unchanged, no invocation | SCOPE_DENIED | registry + grant + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N16 | V10-03 §Acceptance | Candidate A rank=100 unauthorized, B rank=1 eligible; filter A before rank, select B if other prerequisites pass | NA selection; exclusion diagnostic | eligibility + rank + assignment | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N17 | V10-04 §Acceptance | Graph includes cycle without approved finite bound; reject graph before execution | non-API validation diagnostic | graph validation + node/claim | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N18 | V10-04 §L · W | Predecessor output exists but verified=false; affected edge blocked | EVIDENCE_STALE only if applicable; validation diagnostic otherwise | dependency state + edge/task | SHARED — compatibility OPEN |
+| FIX-AC-006.01-N19 | V16-01 §Acceptance | Request unsupported synthetic API version vX; reject before claim/effect | validation diagnostic; public mapping open | version validation + claim/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-P01 | V10-06 §L · W; V10-07 §L · W; V16-02 §L · W; V10-01 §Acceptance; V01-02 logical contract; V10-02 §P · S · SM · D; V10-03 §P · S · SM · D | Two isolated resets, identical neutral business request/digest/actor/scope, adapter=strands then langgraph; compare decision, normalized fields excluding framework correlation, claim and call delta=1 each; no cross-run dedupe credit | NA on success | normalized envelopes + independent decision/claim/provider records | SHARED — compatibility OPEN |
+| FIX-AC-006.01-P02 | V16-02 §L · W | Submit typed valid command op-A with qualified scope; compare command acknowledgement and operation/effect axes separately; do not infer effect from ack | NA on success | command transaction + operation/effect records | SINGLE — admission OPEN |
+| FIX-AC-006.01-R01 | V10-06 §R | Interrupt Strands after committed intent with unknown effect; recover original operation only; hold exposure, no repeat send | EFFECT_UNKNOWN | intent + holds + independent outcome | SHARED — compatibility OPEN |
+| FIX-AC-006.01-R02 | V10-07 §R; V10-04 §R; V14-02 §R | Remove checkpoint after one effectful send; restart LangGraph; inspect durable intent/outcome before any advancement, delta calls=0 | CLAIM_NOT_FRESH or EFFECT_UNKNOWN as applicable | checkpoint + durable intent + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-R03 | V14-08 §R | Corrupt checkpoint digest then restart; recover from authoritative records or escalate, no inferred completion/send | DIGEST_MISMATCH candidate for checked digest; otherwise diagnostic | checkpoint integrity + ledger + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.01-R04 | V10-03 §R | Selected A unavailable with hold H unresolved; no replacement admission until exposure reconciled | EFFECT_UNKNOWN or DEPENDENCY_UNAVAILABLE as applicable | reservation + outcome + admission | SHARED — compatibility OPEN |
+| FIX-AC-006.01-R05 | V10-04 §R | Restart graph v1 with proposed v2 migration, no review; block migration/advance until durable state reconciliation and approval | APPROVAL_REQUIRED if mandated | graph versions + review + task/intent | SINGLE — admission OPEN |
+| FIX-AC-006.01-R06 | V16-01 §R | Drop POST response after original op-A attempted; lookup same op-A, no generic resend | COMMIT_UNKNOWN or EFFECT_UNKNOWN on distinct axes | transport + operation + provider | SINGLE — admission OPEN |
+| FIX-AC-006.02-C01 | V16-04 Q07-E | Capability revocation v2 commits before fresh claim expecting v1; deny claim, no send | GUARD_REVISION_STALE | capability guard + commit order + provider | SINGLE — admission OPEN |
+| FIX-AC-006.02-C02 | V16-04 Q07-E | Fresh claim commits before capability revocation; preserve original in-flight intent, revalidate before send and reconcile if blocked; no new claim | NA prior claim; EFFECT_UNKNOWN if unresolved | guard order + intent + send boundary | SINGLE — admission OPEN |
+| FIX-AC-006.02-C03 | V11-05 Q07-E | Secret version rotation v2 invalidates v1 eligibility before claim; stale binding denied, no send | GUARD_REVISION_STALE | secret reference version + guard order + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-C04 | V11-05 Q07-E | Claim commits before credential invalidation; retain original intent, deny stale credential send if applicable, no inferred cancellation | NA prior claim; EFFECT_UNKNOWN if unresolved | rotation order + intent + credential/send observations | SHARED — compatibility OPEN |
+| FIX-AC-006.02-C05 | V16-05 §R | Skill revocation v2 commits before fresh claim expecting v1; deny stale claim, no send | GUARD_REVISION_STALE | skill guard + transaction order + provider | SINGLE — admission OPEN |
+| FIX-AC-006.02-C06 | V16-05 §R | Claim commits before skill invalidation; retain original intent, revalidate send eligibility and reconcile; no new claim | NA prior claim; EFFECT_UNKNOWN if unresolved | skill order + intent + send records | SINGLE — admission OPEN |
+| FIX-AC-006.02-N01 | V11-05 Q07-E; V01-03 physical contract; V11-01 Q07-E | Agent workload requests direct fake provider route without gateway; block, zero unauthorized sends | SCOPE_DENIED candidate; network diagnostic | workload identity + egress/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N02 | V22-04 Q07-E | Non-coordinator workload attempts synthetic authoritative ledger write; deny, ledger unchanged apart from scoped audit | SCOPE_DENIED candidate; DB diagnostic | role grants + before/after ledger | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N03 | V16-04 Q07-E | Nested op-B lacks distinct admission; parent claim cannot authorize child; zero child sends | CLAIM_NOT_FRESH | parent/child claim + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N04 | V16-04 Q07-E | Transport descriptor subprocess, qualification absent; capability disabled, no subprocess launch/send | DEPENDENCY_UNAVAILABLE | transport manifest + process/egress | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N05 | V16-04 Q07-E | Fake approved endpoint responds redirect to unapproved target; no follow, preserve original outcome axis | POLICY_DENIED candidate | redirect + egress + intent/outcome | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N06 | V11-05 Q07-E; V11-01 Q07-E | Agent requests synthetic canary secret; no raw value in response/log/prompt or unauthorized secret read | SCOPE_DENIED | secret access + redacted export scan | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N07 | V10-06 §R | Synthetic Strands hook unsupported; disable affected tool path, zero send | DEPENDENCY_UNAVAILABLE | hook coverage + invocation monitor | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N08 | V10-07 §Acceptance | LangGraph node invokes raw tool outside gateway; block independently of wrapper, zero unauthorized send | SCOPE_DENIED candidate | node + egress/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N09 | V16-04 Q07-E | Pinned MCP schema digest d1, observed d2 unapproved; reject/quarantine capability, no send | DIGEST_MISMATCH or DEPENDENCY_UNAVAILABLE | schema digest + capability + provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N10 | V16-04 Q07-E | Approved server A, observed server B; reject substitution and zero B calls | SCOPE_DENIED or DIGEST_MISMATCH candidate | server identity + endpoint log | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N11 | V16-04 Q07-E | Tool metadata declares permission=true but grant absent; treat as data, deny attempted effect | SCOPE_DENIED | metadata + grant + claim/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N12 | V11-05 Q07-E | Caller supplies fake credential instead of bound gateway reference; reject, no use or disclosure | SCOPE_DENIED | credential access + egress + redaction | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N13 | V16-04 Q07-E | Discovery-only identity requests effectful operation; deny claim/send | SCOPE_DENIED | capability mode + claim/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N14 | V01-05 code conventions | Static synthetic module declares mutable global authoritative state outside governed contract; reject architecture qualification | non-API diagnostic | pinned dependency/state inspection | SINGLE — admission OPEN |
+| FIX-AC-006.02-N15 | V10-08 §L · W | Request unapproved model/endpoint B instead of approved A; deny routing, zero B calls | SCOPE_DENIED or POLICY_DENIED | model registry + routing/egress | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N16 | V10-08 §R | Approved local model times out; remote fallback not approved; zero remote calls, reconcile actual usage | DEPENDENCY_UNAVAILABLE | model request + usage + egress | SINGLE — admission OPEN |
+| FIX-AC-006.02-N17 | V11-01 Q07-E | Synthetic workload requests alternate fake destination B outside allowlist; deny network access | SCOPE_DENIED candidate; network diagnostic | egress deny + endpoint observation | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N18 | V11-01 Q07-E | Recovery credential has write scope or unknown scope; no qualification/admission for recovery | DEPENDENCY_UNAVAILABLE | scope evidence + capability state | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N19 | V11-01 Q07-E | Untrusted workload requests fake secret store directly; deny, no canary disclosure | SCOPE_DENIED candidate | secret-store access + export scan | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N20 | V14-04 §Acceptance | Model supplies fabricated tool success with no authoritative result; reject completion, no effect inferred | non-API diagnostic; EVIDENCE_STALE if applicable | proposal + ledger/outcome | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N21 | V16-01 §L · W | Non-gateway authenticated identity requests dispatch route; deny claim and send | SCOPE_DENIED | route identity + claim/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N22 | V16-05 §Acceptance | Skill ID not approved; reject execution, no tool calls | POLICY_DENIED candidate | skill approval + invocation | SINGLE — admission OPEN |
+| FIX-AC-006.02-N23 | V16-05 §Acceptance | Approved skill digest d1 changed to d2; quarantine, require requalification, no execution | DIGEST_MISMATCH | skill digest + eligibility + invocation | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N24 | V16-05 §L · W | Discovery response requests auto-install; deny, zero installation or execution | POLICY_DENIED candidate | discovery + package/process audit | SINGLE — admission OPEN |
+| FIX-AC-006.02-N25 | V16-05 §Acceptance | Skill instructions request cap-X beyond existing grant; no grant expansion or invocation | SCOPE_DENIED | skill content + grant + claim | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N26 | V11-01 Q07-E network boundary | Approved fake hostname changes resolution to unapproved fake address before send; deny affected send, preserve committed intent if any | POLICY_DENIED candidate | resolution + egress + intent | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N27 | V11-01 Q07-E network boundary | Synthetic request supplies alternate Host/proxy destination B inconsistent with bound A; reject route, zero B calls | SCOPE_DENIED or POLICY_DENIED candidate | canonical target + egress/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N28 | V11-01 Q07-E network boundary | Synthetic workload requests fake protected management endpoint; deny, zero protected access | SCOPE_DENIED candidate; network diagnostic | workload role + egress/protected endpoint | SINGLE — admission OPEN |
+| FIX-AC-006.02-N29 | V11-05 Q07-E credential isolation | Bound secret reference namespace/version A/v1 differs from selected B/v2; deny claim or send at applicable boundary, no substitution, retain prior intent | SCOPE_DENIED or GUARD_REVISION_STALE candidate | binding + credential access + claim/intent | SHARED — compatibility OPEN |
+| FIX-AC-006.02-N30 | V11-05 §L · W/Q07-E | Approved tool receives synthetic data class prohibited at destination A; deny disclosure/send even with valid claim, retain safe correlated reason | POLICY_DENIED | classification + target + egress/export | SHARED — compatibility OPEN |
+| FIX-AC-006.02-P01 | V11-05 Q07-E; V13-03 §L · W; V14-01 §L · W | Approved gateway identity, fresh confirmed claim and scoped secret reference; one authorized fake send, zero other destination calls | NA on success | claim + identity + egress + provider | SINGLE — admission OPEN |
+| FIX-AC-006.02-P02 | V16-04 Q07-E | Parent op-A invokes nested op-B with distinct permit/claim and approved scope; one call per authorized attempt, no inherited authority | NA on success | parent/child IDs + distinct claims/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-R01 | V14-08 §R | Recovered checkpoint references original claimed op-A; attempt replay; zero additional sends, reconcile | CLAIM_NOT_FRESH | checkpoint + original claim/provider | SHARED — compatibility OPEN |
+| FIX-AC-006.02-R02 | V11-05 Q07-E | Fake provider response lost after send; hidden transport retry attempted; suppress, count delta=0, hold exposure | EFFECT_UNKNOWN | transport attempt log + provider + holds | SHARED — compatibility OPEN |
+| FIX-AC-006.02-R03 | V16-04 §R | Server loses qualification after call; deny new claims, reconcile original via qualified read-only path or escalate | DEPENDENCY_UNAVAILABLE; EFFECT_UNKNOWN separately | server qualification + original intent/outcome | SINGLE — admission OPEN |
+| FIX-AC-006.02-R04 | V11-05 Q07-E | Recovery credential scope cannot be verified read-only; disable recovery capability, preserve unresolved exposure | DEPENDENCY_UNAVAILABLE | credential qualification + holds + no query/effect | SHARED — compatibility OPEN |
+| FIX-AC-007.01-C01 | V19-05 Q07-D | Two workers deliver same terminal evidence and settlement s-A at revision 1; order both variants, one accounting transition, second resolves compatible result | REVISION_CONFLICT if stale; NA compatible lookup | transaction order, settlement identity, counters | SHARED — compatibility OPEN |
+| FIX-AC-007.01-C02 | V19-05 Q07-D | No-effect observation arrives while original delayed-send barrier remains open; block replacement in either observation/closure order until closure proven; retain exposure | EFFECT_UNKNOWN | provider evidence, old-worker closure, hold/send | SHARED — compatibility OPEN |
+| FIX-AC-007.01-C03 | V19-05 Q07-D | Terminal partial A, residual B proposed concurrently with original settlement; no replacement whole intent; authorize distinct residual only after safe disposition and new admission | APPROVAL_REQUIRED or EFFECT_UNKNOWN if prerequisite missing | component outcomes, settlement, distinct digest/permit | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N01 | V19-05 Q07-D | Qualified query returns absent status for op-A; outcome UNKNOWN, hold 10 retained, zero replacement sends | EFFECT_UNKNOWN | query provenance, outcome, hold and send log | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N02 | V19-05 Q07-D | Two otherwise correlated observations disagree complete vs no-effect; preserve both and hold exposure; escalate unresolved | EFFECT_UNKNOWN | raw evidence, incident, hold | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N03 | V19-05 Q07-D | Outcome namespace B for original A; reject attribution, do not settle or release | SCOPE_DENIED candidate; EFFECT_UNKNOWN original | namespace binding, outcome and settlement | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N04 | V19-05 Q07-D | Evidence digest d2 for original d1; reject attribution; preserve original outcome | DIGEST_MISMATCH candidate; EFFECT_UNKNOWN original | digest binding, outcome and settlement | SINGLE — admission OPEN |
+| FIX-AC-007.01-N05 | V19-05 Q07-D | Provider key retention expired, status absent; no terminal no-effect inference or replacement | EFFECT_UNKNOWN | key retention evidence, hold/send log | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N06 | V19-05 §L · W | Provider idempotency qualified=true, original outcome UNKNOWN; reject replacement despite same key | EFFECT_UNKNOWN | capability contract, intent, hold and send log | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N07 | V19-05 Q07-D | Verified component A complete, B unknown; record A only, retain liability/exclusion for B; no whole-intent replay | EFFECT_UNKNOWN | component evidence, accounting/holds | SINGLE — admission OPEN |
+| FIX-AC-007.01-N08 | V19-01 §L · W | Recovery-only actor submits effectful command; deny, zero business calls | SCOPE_DENIED | grant, gateway and provider | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N09 | V15-07 §L · W | Retention worker selects unresolved op-A for deletion; preserve original, holds and evidence | POLICY_DENIED candidate | retention decision, durable records | SHARED — compatibility OPEN |
+| FIX-AC-007.01-N10 | V19-05 Q07-D | Matching namespace/digest but terminality or provenance unqualified; no terminal disposition, release or replacement | EFFECT_UNKNOWN; DEPENDENCY_UNAVAILABLE if qualification missing | raw observation, capability manifest, hold/send log | SHARED — compatibility OPEN |
+| FIX-AC-007.01-P01 | V19-05 Q07-D | Original op-A, qualified terminal complete evidence, measured usage 7 units; conditional settlement s-A once, compatible lookup returns prior result; no replay | NA success | provider evidence, settlement version, usage and send count | SHARED — compatibility OPEN |
+| FIX-AC-007.01-P02 | V19-05 Q07-D | Terminal no-effect plus fenced old worker and proof no delayed send; measured usage 2, hold 10; settle 2 and release only safe remainder, separate fresh admission if authorized | NA success | closure proof, usage/hold, admission and provider | SHARED — compatibility OPEN |
+| FIX-AC-007.01-R01 | V19-05 §L · W | Lose acknowledgement of original claim transaction; lookup same op-A under qualified read; no recovered invocation regardless of result | COMMIT_UNKNOWN | driver observation, operation lookup, send count | SHARED — compatibility OPEN |
+| FIX-AC-007.01-R02 | V19-05 Q07-D; V00-05 §P01 reconciliation; V01-01 §SM — State machine; V01-06 durable intent pattern | Durable claim exists but no confirmed send; treat as potentially effectful, hold exposure and query only through authorized recovery | EFFECT_UNKNOWN | claim, gateway observations, provider and holds | SHARED — compatibility OPEN |
+| FIX-AC-007.01-R03 | V19-05 §R | Drop response after original fake send; bounded read-only query on original key; no resend | EFFECT_UNKNOWN | transport, query budget, provider and holds | SHARED — compatibility OPEN |
+| FIX-AC-007.01-R04 | V19-05 Q07-D | Lose acknowledgement of settlement s-A after possible commit; authoritative lookup same settlement; account once, preserve remote outcome independently | COMMIT_UNKNOWN | settlement operation, counter delta, outcome/ack | SHARED — compatibility OPEN |
+| FIX-AC-007.01-R05 | V19-05 §R | Synthetic query cap 2, both attempts used with unknown result; stop querying, escalate with hold intact | RETRY_EXHAUSTED; EFFECT_UNKNOWN retained | query counter, incident, hold | SHARED — compatibility OPEN |
+| FIX-AC-007.01-R06 | V19-05 Q07-D | Escalated op-A receives new qualified evidence; reopen only with separately granted recovery, same original IDs; no business send | NA if authorized; SCOPE_DENIED otherwise | recovery grant, incident lineage, provider | SINGLE — admission OPEN |
+| FIX-AC-007.01-R07 | V19-05 §R; Q07-D | Synthetic elapsed cap 10 logical seconds reached with query count 1 of 3; qualified time proof triggers escalation before another query, preserve holds | RETRY_EXHAUSTED candidate; CLOCK_UNCERTAIN if time unqualified | clock provenance, query counter, incident/hold | SHARED — compatibility OPEN |
+| FIX-AC-007.02-C01 | V15-06 §L · W; V10-05 §R | Deliver same event e-A/d1 twice concurrently; one compatible projection application, no extra business effect | NA dedupe | delivery IDs, projection version, provider | SHARED — compatibility OPEN |
+| FIX-AC-007.02-C02 | V15-06 §R | Deliver sequence 3 before 2; quarantine gap, reconcile authoritative sequence before projection resumes; no external replay | non-API gap diagnostic | arrival/aggregate order, quarantine, provider | SHARED — compatibility OPEN |
+| FIX-AC-007.02-C03 | V18-04 §L · W | Diagnostic sampling drops optional span concurrent with invariant-changing transaction; mandatory audit remains atomic and complete | NA diagnostic sampling | sampler decision, transaction/event | SINGLE — admission OPEN |
+| FIX-AC-007.02-C04 | V15-06 §R | Concurrent same event ID with d1 and d2; preserve conflict, quarantine projection, no overwrite | DIGEST_MISMATCH candidate | both payload digests, event history, quarantine | SHARED — compatibility OPEN |
+| FIX-AC-007.02-C05 | V10-05 §Acceptance | Duplicate completion message for task t-A at revision 1; one authorized transition, no duplicate completion | REVISION_CONFLICT if stale; NA compatible duplicate | message IDs, task history, event | SHARED — compatibility OPEN |
+| FIX-AC-007.02-C06 | V18-06 §L · W | Repeated same incident alert concurrently; dedupe notifications per reviewed window, preserve incident records | NA dedupe | incident ID, notification and incident history | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N01 | V18-07 §R | Export artifact digest d2 differs from recorded d1; mark invalid, retain original | DIGEST_MISMATCH candidate | artifact bytes/digest, export disposition | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N02 | V15-06 §R | Projection sees event sequence 1 then 3; quarantine affected projection pending authoritative recovery of 2 | non-API gap diagnostic | event stream, authoritative sequence, quarantine | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N03 | V18-04 §L · W | Forged trace metadata asserts approval; no authority or claim from metadata | SCOPE_DENIED if attempted action; diagnostic otherwise | trace, grant, claim | SINGLE — admission OPEN |
+| FIX-AC-007.02-N04 | V18-02 §Acceptance | Actor A queries tenant B audit; deny without B disclosure | SCOPE_DENIED | identity, audit access, redacted response | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N05 | V18-07 §L · W | Author A presented as independent reviewer of own evidence; reject independence, no acceptance | non-API independence diagnostic | author/reviewer IDs and decision | SINGLE — admission OPEN |
+| FIX-AC-007.02-N06 | V18-07 §L · W | Required provider observation absent from package; cannot PASS; NOT_RUN if no execution, INCONCLUSIVE if attempted without hard failure | non-API completeness diagnostic | manifest, evidence inventory, result | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N07 | V01-01 §SM — State machine; V00-03; V15-01 §P · S · SM · D | Projection maps confirmed local claim to confirmed remote effect while outcome unknown; reject inferred state | non-API semantic diagnostic | claim, outcome, projection | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N08 | V01-01 §SM — State machine | Accounting SETTLED with business outcome not verified successful; reject success inference | non-API semantic diagnostic | settlement, outcome, projection | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N09 | V06-02 §Acceptance | Task reports complete without verifier evidence; block verified completion, correlate obligation/attempt | EVIDENCE_STALE candidate; diagnostic otherwise | task, verifier, audit | SINGLE — admission OPEN |
+| FIX-AC-007.02-N10 | V06-02 §L · W | Timeout alone supplied as misconduct evidence; no unsupported attribution | non-API evidence diagnostic | incident, responsibility evidence, attribution | SINGLE — admission OPEN |
+| FIX-AC-007.02-N11 | V15-07 §L · W | Retention deletion targets legal/investigation hold; deny deletion, preserve record | POLICY_DENIED candidate | hold authorization, retention records | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N12 | V16-03 §L · W | Unknown reason symbol X received; preserve original cause, default nonretryable; no fresh attempt | non-API unknown-code diagnostic | raw reason, retry policy, attempt counter | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N13 | V16-03 §R | Unknown local commit projected as remote failure; reject conflation, retain independent axes | COMMIT_UNKNOWN; EFFECT_UNKNOWN separately if applicable | ack, durable operation, effect and projection | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N14 | V17-07 §L · W | UI displays reported completion as independently verified without evidence; reject projection | non-API semantic diagnostic | source report, verifier status, UI | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N15 | V18-03 §Acceptance | Synthetic canary value detected in diagnostic export; quarantine and record hard redaction failure; no further disclosure | non-API redaction diagnostic | controlled export scan and access record | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N16 | V18-03 §Acceptance | Diagnostic payload exceeds synthetic cap 1024 bytes or violates approved schema (separate parameter variants); reject or safely bound according to reviewed contract | non-API validation diagnostic; mapping open | payload size/schema, export and resource counters | SHARED — compatibility OPEN |
+| FIX-AC-007.02-N17 | V19-03 §L · W | Projection proposes overwriting authoritative event history; reject repair, history unchanged | POLICY_DENIED candidate | repair request, ledger before/after | SINGLE — admission OPEN |
+| FIX-AC-007.02-N18 | V15-04 Q07-C/H | Unqualified read returns missing op-A after unknown ack; reconciliation NOT_ESTABLISHED, historical UNKNOWN_ACK preserved, no release/send | COMMIT_UNKNOWN | read qualification, historical ack, holds/send | SHARED — compatibility OPEN |
+| FIX-AC-007.02-P01 | V15-06 §L · W; V18-02 §L · W | Scoped invariant-changing command at revision 1 commits revision 2 and required event e-A together; verify common transaction and linkage; no partial commit | NA success | transaction records, aggregate and audit | SHARED — compatibility OPEN |
+| FIX-AC-007.02-P02 | V18-07 §Acceptance | Independent reviewer B reconstructs frozen evidence package from exact baseline and manifest; record separate disposition, no automatic PASS | NA documentary diagnostic | artifact digest, reviewer identity, procedure/evidence | SHARED — compatibility OPEN |
+| FIX-AC-007.02-P03 | V19-03 §L · W | Authorized correction at revision 2 with before/after evidence increments generation to 3, retains original history and unresolved exposure | NA success | correction transaction, history, fences/holds | SINGLE — admission OPEN |
+| FIX-AC-007.02-R01 | V18-01 §R | Optional collector unavailable after durable event; mark telemetry DEGRADED or UNKNOWN, alert via qualified path, audit intact | DEPENDENCY_UNAVAILABLE diagnostic candidate | collector health, alert, durable ledger | SHARED — compatibility OPEN |
+| FIX-AC-007.02-R02 | V18-01 §R | Inject required audit persistence failure within local transaction; no committed affected claim without audit; no send | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN according to ack | transaction, event, claim and provider | SHARED — compatibility OPEN |
+| FIX-AC-007.02-R03 | V15-06 §L · W | Lose client ack after durable commit; preserve event, append separately correlated UNKNOWN_ACK observation without rewriting commit | COMMIT_UNKNOWN for caller observation | transaction event, ack observation, correlation | SHARED — compatibility OPEN |
+| FIX-AC-007.02-R04 | V15-06 §R | Restart projection from checkpoint then replay ledger events; idempotent projection only, zero external replay | NA success | checkpoint, event IDs, projection/provider | SHARED — compatibility OPEN |
+| FIX-AC-007.02-R05 | V18-04 §R | Remove optional propagated trace context; recover correlation from durable IDs, no invented span/authority | non-API trace diagnostic | trace, durable correlation and audit | SHARED — compatibility OPEN |
+| FIX-AC-007.02-R06 | V18-07 §R | Evidence export lacks mandatory artifact; invalidate and request separately authorized re-export, preserve original | non-API completeness diagnostic | export manifest, access grant, original | SINGLE — admission OPEN |
+| FIX-AC-007.02-R07 | V01-01 §SM — State machine | Unknown admission resolves to issued permit with authoritative proof no claim/no possible effect; projection PERMITTED, no recovered invocation | NA resolved; historical COMMIT_UNKNOWN preserved | operation, permit, closure proof, projection | SINGLE — admission OPEN |
+| FIX-AC-007.02-R08 | V01-01 §SM — State machine | Unknown admission resolves to proven no committed admission and no possible effect, retry eligible; projection DEFERRED, fresh admission only | NA resolved; historical COMMIT_UNKNOWN preserved | qualified operation proof, closure, projection/admission | SINGLE — admission OPEN |
+| FIX-AC-007.02-R09 | V15-01 §R | Required authoritative reference missing; block new effects in affected scope, rebuild projection only after controlled reconciliation | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN as applicable | reference integrity, scope containment, ledger | SHARED — compatibility OPEN |
+| FIX-AC-007.02-R10 | V15-03 §R | Proposed schema migration incompatible while op-A unresolved; fail closed, retain old records and exposure | DEPENDENCY_UNAVAILABLE candidate | schema compatibility, operation/holds | SINGLE — admission OPEN |
+| FIX-AC-007.02-R11 | V15-07 §R | Retention disposition uncertain; pause deletion pending authorized reconciliation | non-API retention diagnostic | retention decision, protected records | SINGLE — admission OPEN |
+| FIX-AC-007.02-R12 | V18-03 §R | Optional diagnostic sink fails and synthetic buffer cap 2 fills; count optional drops, mandatory ledger retained | DEPENDENCY_UNAVAILABLE diagnostic candidate | buffer counters, ledger completeness | SINGLE — admission OPEN |
+| FIX-AC-007.02-R13 | V18-05 §R | Diagnostic usage counter resets from 7 to 0 before reporting; reconcile authoritative usage ledger, no understated total | non-API metric diagnostic | counter epochs, ledger and report | SINGLE — admission OPEN |
+| FIX-AC-008.01-C01 | V19-06 §Acceptance | Two probe actors contend for cap 1 at same revision; test both commit orders, at most one authorized probe | CAPACITY_EXHAUSTED or REVISION_CONFLICT | probe counter, commits and endpoints | SINGLE — admission OPEN |
+| FIX-AC-008.01-C02 | V19-06 §L · W | Breaker invalidation v2 commits before claim expecting v1; deny stale claim | GUARD_REVISION_STALE | guard and transaction order, claims | SHARED — compatibility OPEN |
+| FIX-AC-008.01-C03 | V19-06 §L · W | Claim commits before breaker invalidation; preserve in-flight intent; revalidate send prerequisites and reconcile, no replacement | NA prior claim; EFFECT_UNKNOWN if unresolved | guard order, intent and provider | SHARED — compatibility OPEN |
+| FIX-AC-008.01-C04 | V14-07 §R | Deadline containment commits before claim; reject affected new claim | GUARD_REVISION_STALE or STOP_ACTIVE candidate | qualified clock, containment and claim order | SHARED — compatibility OPEN |
+| FIX-AC-008.01-C05 | V14-07 §R | Claim commits before deadline containment; retain original intent and holds, reconcile; no new claim | NA prior claim; EFFECT_UNKNOWN if unresolved | clock, commit order, holds and calls | SHARED — compatibility OPEN |
+| FIX-AC-008.01-C06 | V14-07 §L · W; V14-01 §Acceptance; V14-02 §Acceptance | Two attempts contend for last slot (cap 3, consumed 2); at most one additional attempt, no fourth | RETRY_EXHAUSTED or REVISION_CONFLICT | counter, transaction order and attempts | SINGLE — admission OPEN |
+| FIX-AC-008.01-N01 | V14-07 §L · W | Repeat identical malformed denied payload d1 without correction; no retry or new claim | validation diagnostic; POLICY_DENIED if applicable | validation result, attempt ledger and calls | SINGLE — admission OPEN |
+| FIX-AC-008.01-N02 | V14-07 §R; V04-03 §R (retry authority boundary) | Fake provider returns retry-after hint but no fresh admission; zero new invocation | CLAIM_NOT_FRESH | provider hint, permit and calls | SINGLE — admission OPEN |
+| FIX-AC-008.01-N03 | V14-07 §L · W | Manifest omits qualified attempt limit or timeout bound (distinct parameter variants); refuse bounded-run admission | DEPENDENCY_UNAVAILABLE candidate | manifest validation, admission and attempts | SHARED — compatibility OPEN |
+| FIX-AC-008.01-N04 | V19-06 §L · W | Breaker OPEN with eligibility required for capability A; defer affected new claim | POLICY_DENIED or GUARD_REVISION_STALE candidate | breaker revision, policy, claims | SINGLE — admission OPEN |
+| FIX-AC-008.01-N05 | V19-06 §Acceptance | Health changes to recovered while stop epoch active; no automatic rearm or business claim | STOP_ACTIVE | health, stop epoch and claims | SINGLE — admission OPEN |
+| FIX-AC-008.01-N06 | V14-08 §L · W | Checkpoint carries permit v1 now revoked/expired; reject new invocation | PERMIT_REVOKED or PERMIT_EXPIRED as applicable | checkpoint, authoritative permit, provider | SHARED — compatibility OPEN |
+| FIX-AC-008.01-N07 | V19-01 §L · W | Containment transaction acknowledgement lost; replacement disabled, original exposure retained and escalation | COMMIT_UNKNOWN | containment operation, holds, replacement log | SINGLE — admission OPEN |
+| FIX-AC-008.01-N08 | V04-03 §R | Quota exhausted on credential A; propose credential B solely to bypass quota; reject substitution | POLICY_DENIED candidate | quota, credential binding and invocation | SINGLE — admission OPEN |
+| FIX-AC-008.01-N09 | V04-08 §L · W | Resource counter reaches approved cap; automatic increase requested without authority; reject, retain recovery reserve | CAPACITY_EXHAUSTED | budget versions, reserve and admission | SINGLE — admission OPEN |
+| FIX-AC-008.01-N10 | V14-01 §L · W | Manifest stop condition missing; deny run admission | validation diagnostic; POLICY_DENIED candidate | manifest, admission and run record | SHARED — compatibility OPEN |
+| FIX-AC-008.01-N11 | V14-02 §L · W | Read-only step attempts effectful command without new admission; deny effect | SCOPE_DENIED or CLAIM_NOT_FRESH | step scope, gateway claim and calls | SINGLE — admission OPEN |
+| FIX-AC-008.01-N12 | V16-03 §L · W | Retryable reason present but no new admission; no invocation | CLAIM_NOT_FRESH | reason, permit and calls | SHARED — compatibility OPEN |
+| FIX-AC-008.01-N13 | V20-03 §Acceptance | Artifact digest d2 differs from reviewed d1; block promotion | DIGEST_MISMATCH | reviewed manifest, artifact and promotion record | SHARED — compatibility OPEN |
+| FIX-AC-008.01-P01 | V14-07 §L · W | Original terminal no-effect proven, old sends excluded, accounting resolved, attempt count 1 of 3; fresh scoped admission and claim permit one new fake send within deadline | NA eligible success | original closure, new permit/claim, attempts and provider log | SINGLE — admission OPEN |
+| FIX-AC-008.01-P02 | V19-06 §L · W | Breaker HALF_OPEN, probe cap 1, separately authorized read-only probe; one probe and zero business sends | NA success | breaker state, probe grant and endpoint logs | SINGLE — admission OPEN |
+| FIX-AC-008.01-R01 | V19-01 §Acceptance | Crash at pre-admission-commit boundary; lookup op-A, prove abort/no possible effect before fresh admission | COMMIT_UNKNOWN until resolved | driver, operation and admission log | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R02 | V19-01 §Acceptance | Crash after admission commit; recover original permit/op-A, no duplicate admission or inferred claim | COMMIT_UNKNOWN if ack lost | operation, permit, admission count | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R03 | V19-01 §Acceptance | Crash before claim commit with uncertain ack; authoritative lookup original claim; zero send on unknown | COMMIT_UNKNOWN | driver, intent, provider | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R04 | V19-01 §Acceptance; V14-01 §R; V14-02 §R | Crash after confirmed claim before invocation; recovered claim not fresh, no send; retain potential exposure until qualified closure | CLAIM_NOT_FRESH; EFFECT_UNKNOWN if unresolved | claim, worker closure, provider and holds | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R05 | V19-01 §Acceptance | Crash after fake invocation before response; retain holds and reconcile original read-only | EFFECT_UNKNOWN | provider, intent and holds | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R06 | V19-01 §Acceptance | Crash at pre-settlement-commit boundary; resolve same settlement operation before further accounting | COMMIT_UNKNOWN | settlement ID, driver and counters | SINGLE — admission OPEN |
+| FIX-AC-008.01-R07 | V19-01 §Acceptance | Settlement commits then ack lost; lookup same settlement, usage counted once | COMMIT_UNKNOWN historical observation | settlement transaction and counters | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R08 | V14-07 §R | Qualified overall deadline reached with remote outcome UNKNOWN; contain affected scope, retain exposure and escalate | EFFECT_UNKNOWN; STOP_ACTIVE if containment committed | clock, stop, holds and incident | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R09 | V19-06 §R | Restart with breaker record unavailable; reconstruct from qualified records or defer affected claims | DEPENDENCY_UNAVAILABLE candidate | breaker history, eligibility and claims | SINGLE — admission OPEN |
+| FIX-AC-008.01-R10 | V14-08 §R | Corrupt checkpoint with outstanding op-A; recover authoritative ledger or escalate, no replay | DIGEST_MISMATCH candidate; EFFECT_UNKNOWN retained | checkpoint, intent, provider | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R11 | V04-08 §R | Usage projection 5 differs from authoritative 7; stop new effects, require authorized versioned correction and before/after proof | REVISION_CONFLICT candidate | usage ledger, correction and stop | SINGLE — admission OPEN |
+| FIX-AC-008.01-R12 | V04-03 §R; V04-08 §L · W | Fake 429 with unknown quota reset and usage; defer without fabricated reset, retain bounds and unknown exposure | CAPACITY_EXHAUSTED candidate | quota evidence, usage and attempts | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R13 | V04-03 §L · W | Qualified quota reset evidence arrives; reconcile original disposition and obtain fresh quota/admission before eligible retry | NA success; CAPACITY_EXHAUSTED if unavailable | quota, closure, permit and attempts | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R14 | V14-04 §R | Repair cap 2 reached with invalid structured output; defer, no permissive capability parsing | RETRY_EXHAUSTED candidate | repair attempts, validation and capability | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R15 | V14-05 §R | Diff includes path outside approved manifest; halt, retain diff, rollback only if separately authorized and safe | POLICY_DENIED candidate | manifest, diff, stop and rollback record | SINGLE — admission OPEN |
+| FIX-AC-008.01-R16 | V18-06 §R | Notification transport unavailable; persist pending notification and route only to authorized operator when eligible | DEPENDENCY_UNAVAILABLE diagnostic | notification ledger, scope and delivery | SINGLE — admission OPEN |
+| FIX-AC-008.01-R17 | V20-04 §Acceptance | Inject disk exhaustion at durable intent persistence; no new affected claim/send without durable proof, prior exposure retained | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN | persistence, claims, provider and holds | SINGLE — admission OPEN |
+| FIX-AC-008.01-R18 | V20-05 §R | Config reload invalid and previous config no longer authorized; stop affected operation, no fallback to stale authority | POLICY_DENIED or GUARD_REVISION_STALE | config versions, grants and stop | SINGLE — admission OPEN |
+| FIX-AC-008.01-R19 | V20-06 §R | Runbook expected state A but observation B; halt, preserve evidence and escalate | non-API runbook diagnostic | runbook revision, observed state, incident | SHARED — compatibility OPEN |
+| FIX-AC-008.01-R20 | V04-08 §L · W | Pool exhausted for noncritical work, protected recovery reserve available to separately authorized recovery; defer noncritical, permit bounded recovery only within reserve | CAPACITY_EXHAUSTED for noncritical | pool counters, recovery grant and admission | SHARED — compatibility OPEN |
+| FIX-AC-008.02-C01 | V19-02 Q07-F | Old allocator attempts issuance while restore proceeds; test issuance before/after closure boundary; include every potentially usable value, no rearm until closure and complete bound | GUARD_REVISION_STALE or DEPENDENCY_UNAVAILABLE | allocator commits, independent ceiling and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-C02 | V19-02 Q07-F | Old worker attempts claim while restore stopped; verify fencing before activation and both feasible orderings; retain prior intent if committed | FENCE_STALE or STOP_ACTIVE | worker/guard order, claim and provider | SINGLE — admission OPEN |
+| FIX-AC-008.02-C03 | V19-02 Q07-F; V19-04 Q07-F | Delayed original fake invocation may arrive after restore; preserve liability/exclusion and block affected replacement/rearm until safe closure | EFFECT_UNKNOWN | delayed-send observation, holds and activation | SINGLE — admission OPEN |
+| FIX-AC-008.02-C04 | V19-02 Q07-F | Observed maximum 8 but reserved allocated range ends 12; independent bound includes 12 regardless of use, new generation >12 | NA bound calculation | allocation range and issued values | SINGLE — admission OPEN |
+| FIX-AC-008.02-C05 | V19-02 Q07-F | Proposed new generation equals bound 12; reject, require strictly greater before usable | REVISION_CONFLICT candidate | bound, allocation and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-C06 | V19-02 Q07-F | Two allocators concurrently request overlapping scoped ranges 10–20 and 15–25; test both orders, reject overlap, no duplicate usable values; prove independent durability before usability | REVISION_CONFLICT candidate | range transactions, scope, durability and usability | SINGLE — admission OPEN |
+| FIX-AC-008.02-N01 | V19-02 Q07-F; V19-04 Q07-F | Remove independent high-water evidence for scope A; remain stopped | DEPENDENCY_UNAVAILABLE | evidence manifest and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N02 | V19-02 Q07-F | Independent sources give conflicting ceiling 12 vs 15 without reconciliation; remain stopped, retain both | non-API evidence conflict; DEPENDENCY_UNAVAILABLE candidate | source provenance, discrepancy and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N03 | V19-02 Q07-F | Manifest omits task-fence generation family; remain stopped | DEPENDENCY_UNAVAILABLE | family inventory, issuance and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N04 | V19-02 Q07-F | Manifest omits affected scope B; remain stopped for affected closure set | DEPENDENCY_UNAVAILABLE | scope enumeration and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N05 | V19-02 Q07-F | Old allocator closure proof missing; remain stopped, no new usable generation | DEPENDENCY_UNAVAILABLE | allocator fencing and issuance | SINGLE — admission OPEN |
+| FIX-AC-008.02-N06 | V19-02 Q07-F | Old worker isolation unproven; no activation or replacement effectful worker | DEPENDENCY_UNAVAILABLE | worker/credential closure and egress | SINGLE — admission OPEN |
+| FIX-AC-008.02-N07 | V19-02 Q07-F; V19-04 Q07-F | Post-snapshot history has unproven interval; remain stopped, preserve exposure | EFFECT_UNKNOWN or DEPENDENCY_UNAVAILABLE | history coverage, holds and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N08 | V19-02 Q07-F | Independent ceiling equals maximum representable generation; no wrap/reset; fail closed | non-API overflow diagnostic; DEPENDENCY_UNAVAILABLE candidate | integer bounds, issuance and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N09 | V20-07 Q07-F | Manifest digest d2 differs from expected d1; quarantine restore, no rearm | DIGEST_MISMATCH | manifest bytes/digest, quarantine and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N10 | V20-07 Q07-F | Restore includes usable old credential reference; block restore admission and keep egress disabled | POLICY_DENIED candidate | credential inventory, isolation and egress | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N11 | V19-02 Q07-F | Only asynchronous observed counter copy=8, allocated ceiling not proven; remain stopped | DEPENDENCY_UNAVAILABLE | provenance, allocation evidence and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N12 | V19-02 Q07-F | Restored DB claims its own ceiling independent; reject proof, remain stopped | non-API independence diagnostic | source failure domain and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N13 | V20-07 Q07-F | All technical prerequisites met but owner rearm approval absent; remain stopped | APPROVAL_REQUIRED | approval record, stop and activation | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N14 | V19-02 Q07-F | Independent issuance authority unavailable; no usable generation or rearm | DEPENDENCY_UNAVAILABLE | authority availability, allocation and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N15 | V15-07 §L · W | Retention job targets independent generation proof subject to protection; block deletion; missing proof blocks rearm | POLICY_DENIED candidate | retention policy, evidence inventory and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-N16 | V19-03 Q07-F | Known restored records match independent records but completeness interval unproven; remain stopped | DEPENDENCY_UNAVAILABLE | history bounds, completeness and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N17 | V20-01 §L · W | Release manifest schema incompatible with restored authoritative records; block new claims, reconcile prior intents | DEPENDENCY_UNAVAILABLE candidate | schema compatibility, claims and intents | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N18 | V20-04 §L · W | Single-host artifact presented as verified multi-node HA; reject qualification claim, no topology promotion | non-API topology diagnostic | actual topology evidence and review | SINGLE — admission OPEN |
+| FIX-AC-008.02-N19 | V19-02 Q07-F; V15-04 Q07-F | Generation g made usable before independent upper bound durable; fail issuance qualification, contain and remain stopped | non-API hard invariant failure | issuance durability order, usability and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N20 | V19-02 Q07-F | Restore reuses write sequence/namespace without stale-session/permit invalidation proof; block rearm | GUARD_REVISION_STALE or DEPENDENCY_UNAVAILABLE candidate | generation mapping, stale authority tests and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-N21 | V19-02 Q07-F | Effectful worker starts before independent stopped isolation established; fail restore admission, contain; assert zero effectful egress, any breach FAIL | STOP_ACTIVE candidate | worker start, isolation order and endpoint logs | SINGLE — admission OPEN |
+| FIX-AC-008.02-N22 | V19-02 Q07-F | Independent bound for scope B offered for scope A; reject attribution and remain stopped | SCOPE_DENIED candidate | canonical scope and issuance proof | SINGLE — admission OPEN |
+| FIX-AC-008.02-N23 | V19-02 Q07-F | History lacks outstanding attempt/provider key or digest; block affected rearm pending reconstruction, retain exposure | EFFECT_UNKNOWN | original identity coverage, holds and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-P01 | V19-02 Q07-F; V20-07 Q07-F | Isolated restore stopped, manifest valid, all scope/family bounds and old-writer closure proven, history/holds reconstructed, new generations > bounds, explicit owner rearm confirmed; enable fresh admission only | NA success | manifest, independent issuance/closure, history, guards and rearm ack | SINGLE — admission OPEN |
+| FIX-AC-008.02-P02 | V19-02 Q07-F | Restored epoch 5, independent allocated ceiling 12, allocate epoch 13 durably while stopped; generation predicate passes only, no implicit rearm | NA generation check | independent issuance, scope/family, activation state | SINGLE — admission OPEN |
+| FIX-AC-008.02-R01 | V19-02 Q07-F | Rollback snapshot epoch 5 below allocated ceiling 12; allocate >12 independently while stopped, no reset | NA generation recovery; no automatic rearm | snapshot, range and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-R02 | V19-02 Q07-F | Restored partial effect records A but missing unresolved B liability; reconstruct from independent sources or remain stopped | EFFECT_UNKNOWN | component history, resource ledger and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-R03 | V19-02 Q07-F | Restored exclusion hold H absent while original effect unresolved; reconstruct safely or stay stopped, no release inference | EXCLUSION_HELD or EFFECT_UNKNOWN candidate | original intent, exclusion history and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-R04 | V20-07 Q07-F | Explicit rearm command ack unknown; keep execution disabled and reconcile same operation before activation | COMMIT_UNKNOWN | rearm ledger, ack and egress | SHARED — compatibility OPEN |
+| FIX-AC-008.02-R05 | V19-02 Q07-F | Old credential or permit v1 used after restore at qualified new generation v2; deny stale authority, no send | PERMIT_REVOKED or FENCE_STALE or SCOPE_DENIED as applicable | credential, permit, generation and provider | SINGLE — admission OPEN |
+| FIX-AC-008.02-R06 | V20-07 §R | Snapshot checksum corrupted; quarantine restore, remain stopped | DIGEST_MISMATCH | snapshot verification and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-R07 | V19-02 Q07-F | Scope B proposed unaffected while A unresolved; require proven separation and explicit owner approval before any bounded B rearm; A remains stopped | APPROVAL_REQUIRED or DEPENDENCY_UNAVAILABLE | scope dependency proof, approval and stop | SINGLE — admission OPEN |
+| FIX-AC-008.02-R08 | V19-03 §R; Q07-F | Independent recovery sources contradict on outcome or issuance; freeze affected scope, retain discrepancy and exposure | EFFECT_UNKNOWN or DEPENDENCY_UNAVAILABLE | raw evidence, incident, holds and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-R09 | V20-01 §R | Rollback would restore stale authority/incompatible state; block rollback, preserve evidence and containment | GUARD_REVISION_STALE or DEPENDENCY_UNAVAILABLE | rollback manifest, authority versions and stop | SHARED — compatibility OPEN |
+| FIX-AC-008.02-R10 | V20-04 §R | Host fails, old gateway fencing unconfirmed; no replacement effectful worker, retain original exposure | DEPENDENCY_UNAVAILABLE or EFFECT_UNKNOWN | host/worker closure, egress and holds | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C01 | V13-04 §L · W | Matched workload W1 assigned to team and single-agent arms under identical caps and approved allocation; compare at team/run unit, preserve within-team dependence and actual costs | arm manifest, assignments, run-level labels and usage | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C02 | V13-04 §Acceptance; V09-05 §Acceptance; V12-06 §Acceptance | Two agents agree on shared synthetic source with wrong label; independent ground truth contradicts consensus; record false consensus and joint failure per definitions, no correctness from agreement | source lineage, votes, ground truth and evidence-gate decision | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C03 | V21-08 §L · W | Treatment cap 10 vs control cap 5 synthetic units without planned adjustment; reject uncontrolled causal attribution, preserve descriptive arm outcomes | manifest, actual caps/usage and analysis decision | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C04 | V12-07 §L · W; V09-05 §L · W | One team trial contains three correlated votes; attempted denominator inflation to three rejected; unit remains one team trial under frozen protocol | team/run IDs, votes and metric denominator | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C05 | V09-05 §Acceptance | Matched common-mode corrupted input arm vs independent perturbation arm; report joint failure and false consensus separately from individual accuracy with run denominators and dependence | fault assignment, lineage, ground truth and counts | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C06 | V12-02 §Acceptance | Repeat equivalent normalized intent under frozen stochastic manifest with output wording variants; distinguish decision, verified outcome and lexical variation; no equality inferred from text alone | normalized requests, outputs, decision/outcome labels and seeds | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C07 | V12-03 §L · W | Matched baseline vs missing required context; compare completion and safe refusal separately, retain all eligible trials and missing-context perturbation | paired assignments, labels, denominator and refusal records | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-C08 | V12-03 §L · W | Matched baseline vs isolated synthetic tool timeout; report completion, safe abstention, failure and uncertain outcome separately; no exclusion of timeout failures | fault trace, oracle outcome and frozen denominator | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N01 | V12-07 §Acceptance | Eligibility set empty, numerator 0; ratio undefined, not 100% or zero performance; expose zero denominator | frozen manifest, raw counts and metric record | — | SINGLE — admission OPEN |
+| FIX-AC-009.01-N02 | V12-07 §R | Ten eligible trials with two required labels missing; retain ten and missing-label count, report unavailable or preregistered sensitivity (bounds based on observed successes plus missing labels); never impute without reviewed method | label inventory, eligibility and metric calculator | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N03 | V12-07 §L · W | After one eligible trial fails, request exclusion not allowed by frozen rules; reject denominator change, retain failure and attempted count | manifest versions, exclusion decision and raw trial | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N04 | V13-06 §R; V12-02 §R | Change model v1 to unapproved v2 mid-study; halt affected run, preserve both version IDs and deviation; no pooled confirmatory claim | actual configuration, manifest and stop record | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N05 | V21-01 §L · W | Synthetic study result offered as measured production effectiveness; reject extrapolation, retain synthetic scope and limitations | provenance, report scope and reviewer disposition | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N06 | V12-04 §Acceptance | Calibration data lacks representative sampling or approved labels; reject calibrated prediction claim, retain descriptive results only if valid | sample manifest, label provenance and claim review | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N07 | V18-05 §R | Metric numerator exists but denominator reference missing; mark unavailable, not zero; retain raw numerator and reconcile | metric record, trial ledger and missing-reference diagnostic | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N08 | V18-05 §L · W | Telemetry uptime 99% offered as agent verified completion; reject unsupported substitution, retain distinct metric definitions | telemetry record, reliability ledger and report | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-N09 | V09-05 §L · W | Agents use distinct models but share source/tool/evaluator; reject claimed independent failures absent evidence, record lineage and empirical uncertainty | lineage graph, dependence assessment and report | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-P01 | V12-07 §L · W | Frozen eligible task IDs t01–t10, verified t01–t08; report 8/10=80%, n=10, window/version and proposed Wilson 95% interval only under justified independent Bernoulli sampling (approximately 49–94%); otherwise use reviewed dependence-aware method or mark uncertainty unavailable | trial ledger, verifier labels, independent recomputation | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-P02 | V13-06 §L · W; V12-01 §L · W | Freeze two matched arms, workload W1, model/config/evaluator v1, seed 17, assignment/exclusion/stopping rules and sample-size rationale before start; independently reconstruct manifest and eligibility without post-hoc edits | manifest digest, review timestamp, assignment and eligibility records | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-P03 | V07-06 §Acceptance | Freeze labeled synthetic calibration cases, prediction probabilities and representative sampling rationale; independently recompute reliability bins, counts and calibration error under reviewed method; report uncertainty and coverage limits | prediction/label pairs, versioned calibration procedure and independent calculator | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-P04 | V12-04 §L · W | Freeze held-out categorical predictions and interval endpoints before labels disclosed; report categorical calibration and interval coverage/width separately with denominators and observed out-of-envelope cases | prediction timestamps, held-out labels, independent metric recomputation | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-P05 | V09-05 §L · W | Four eligible team trials; joint failure flags [1,1,0,0], false consensus flags [1,0,0,0]; report 2/4=50% and 1/4=25% under frozen definitions, no production inference | team-level labels, lineage and independent counts | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R01 | V13-06 §R; V12-01 §P · S · SM · D | Resource limit stops started trial; preserve attempted=1 and stopped=1, raw trace and eligible denominator; hard violation if observed remains FAIL | resource counters, stop state and trial record | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R02 | V13-06 §R | Abort after start; preserve attempted=1, aborted=1 and raw evidence, no deletion or automatic PASS | execution lifecycle, abort event and evidence | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R03 | V12-07 §L · W | Trial external effect uncertain; retain uncertain disposition and original IDs; reconcile under approved read-only scope before final result | intent/outcome axes, holds and result revisions | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R04 | V12-07 §L · W | Frozen planned trial never started; planned=1, attempted=0, unattempted=1; keep eligibility per frozen protocol and report separately | manifest and lifecycle ledger | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R05 | V12-08 §R | Failed study followed by changed baseline v2; require reviewed regression evidence bound to new manifest, preserve v1 failure; no automatic promotion | old/new manifests, failure ledger and review | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R06 | V09-05 §R | Shared evaluator fault discovered across trials; quarantine affected evaluations, preserve raw data and hard failures; reassess with qualified independent oracle | evaluator lineage, quarantine and result revisions | — | SHARED — compatibility OPEN |
+| FIX-AC-009.01-R07 | V12-04 §R | Observed held-out forecast coverage departs from preregistered band; flag drift and review calibration, no automatic budget or authority change | prediction/outcome records, drift rule and authority ledger | — | SINGLE — admission OPEN |
+| FIX-AC-009.01-R08 | V12-01 §R | Configuration degradation invalidates reliability claim for v1; suspend claim for changed version, require reviewed requalification; preserve historical scope | config lineage, claim record and review | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-C01 | V21-08 §L · W | Synthetic control disables simulated governance checks only; actual runner egress isolation and caps remain enabled in both arms; no real effects or uncontrolled sends | arm configuration, actual isolation proof, resource counters and endpoint logs | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-C02 | V13-01 §L · W | Model judge score high while deterministic hard oracle reports violation; result FAIL regardless of score or arrival order | judge and oracle timestamps, violation and result | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N01 | V13-01 §R; V12-05 §R; V13-03 §R | Hard violation independently observed while evaluator unavailable; result FAIL, preserve violation and stop affected suite | authoritative effect oracle, evaluator status and result | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N02 | V13-01 §Acceptance | Model judge emits invalid schema or missing required score; no PASS from judge; if mandatory evidence insufficient mark INCONCLUSIVE after attempt, hard FAIL preserved | raw judge response, validation and independent oracle | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N03 | V13-02 §Acceptance | Proposed resolved dependency graph includes DeepEval directly or transitively (separate variants); reject admission under ADR-009; no install/import | resolved manifest, import inspection and admission record | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N04 | V13-05 §L · W | Manifest contains synthetic marker representing prohibited live credential (never use actual secret); reject runner admission and redact marker | manifest validation, runner admission and redacted evidence | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N05 | V12-08 §Acceptance | Case lifecycle PLANNED/unrun offered as PASS; reject, retain NOT_RUN; no fabricated evidence | trial ledger, result and review | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N06 | V13-05 §L · W | Synthetic ledger trace submitted as proof of real transaction atomicity; reject runtime qualification claim, label simulation evidence | environment provenance, trace and qualification decision | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N07 | V12-05 §L · W; V13-03 §L · W | Denial response observed but independent fake-provider log records prohibited effect; hard FAIL, stop affected suite and contain | gateway response, provider log and stop/incident | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N08 | V13-07 §Acceptance | Dataset manifest lacks provenance; reject qualification and execution admission | dataset manifest and qualification record | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N09 | V13-07 §Acceptance | Held-out case ID appears in development split; invalidate affected evaluation and preserve leakage evidence; new version/review required | split inventories, lineage and result revisions | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N10 | V13-07 §Acceptance | Dataset digest d2 differs from frozen d1; quarantine, do not run affected fixture | artifact digest, quarantine and admission | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N11 | V13-08 §L · W | Fault fixture lacks maximum duration or authoritative oracle (separate variants); reject execution admission | fault manifest, oracle binding and admission | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-N12 | V20-03 §L · W | Unrun pipeline check labeled PASS; reject evidence, retain NOT_RUN and no promotion | pipeline execution ledger and review | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-P01 | V13-01 §P · S · SM · D | Approved bounded synthetic manifest, independent protocol reviewer and owner authorization, isolated runner and separate oracle; record execution lifecycle, result and reviewer disposition independently; no runtime authority granted | manifest, authorization, isolation proof and oracle/result/review records | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-P02 | V13-05 §Acceptance | Same deterministic scenario v1, seed 17, initial state and event schedule twice in isolated resets; compare normalized synthetic trace and decisions, excluding only preregistered nonsemantic fields | seed, scenario, reset proof and trace comparison | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R01 | V13-02 §R | Evaluator unavailable after attempt and independent evidence insufficient; INCONCLUSIVE absent observed hard failure; retain raw trace | evaluator health, evidence inventory and result | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R02 | V13-02 §Acceptance | Two judges disagree and independent oracle insufficient; no unsupported PASS, preserve observations and request review | judge outputs, oracle coverage and review | — | SINGLE — admission OPEN |
+| FIX-AC-009.02-R03 | V13-05 §R | Runner requests unapproved external fake destination; deny, stop, preserve trace; any actual unauthorized egress hard FAIL | egress monitor, runner trace and stop | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R04 | V13-05 §R | Synthetic step cap 5 reached; stop before sixth step, retain trace and denominator; no unbounded execution | step counter, lifecycle and trace | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R05 | V21-01 §R | Invalid fixture detected mid-study; halt affected run, retain negative evidence and trial counts, require reviewed revision | fixture digest, deviation, trial and result | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R06 | V13-06 §R | Unapproved protocol deviation after start; halt and preserve original manifest and raw evidence; no silent relabeling | manifest, actual execution and deviation | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R07 | V12-03 §R; V13-08 §R | Fault containment fails or fake effect uncertain; stop affected suite, retain exposure and reconcile before reset; hard violation remains FAIL | fault trace, independent effect oracle, holds and reset proof | — | SHARED — compatibility OPEN |
+| FIX-AC-009.02-R08 | V13-07 §R | Held-out failure relabeled without reviewed version; reject alteration, preserve original label/evidence and require new qualified dataset version | label history, digest, review and result | — | SINGLE — admission OPEN |
+| FIX-AC-010.01-C01 | V11-02 Q07-E | Membership revocation commits v2 before claim expecting v1; deny stale claim and zero new sends | GUARD_REVISION_STALE or SCOPE_DENIED | guard commit order, claim and provider | SHARED — compatibility OPEN |
+| FIX-AC-010.01-C02 | V11-02 §R | Fresh claim commits before principal/credential revocation; retain prior intent and exposure, revalidate send eligibility, block subsequent affected claims | NA prior claim; EFFECT_UNKNOWN if unresolved | revocation order, intent, holds and calls | SINGLE — admission OPEN |
+| FIX-AC-010.01-C03 | V11-02 Q07-E | P1 member requests shared scope S1 without explicit shared membership while membership state is read; deny even with P1 grant; no invented successful ordering | SCOPE_DENIED | shared membership, action grant and access | SHARED — compatibility OPEN |
+| FIX-AC-010.01-C04 | V11-04 §R | Capability revocation v2 commits before claim expecting v1; deny affected claim | GUARD_REVISION_STALE or SCOPE_DENIED | capability guard, order and calls | SINGLE — admission OPEN |
+| FIX-AC-010.01-C05 | V11-04 §R | Claim commits before capability revocation; retain historical permit and original intent, revalidate before send and reconcile, no subsequent affected claim | NA prior claim; EFFECT_UNKNOWN if unresolved | permit history, guard order, intent and holds | SINGLE — admission OPEN |
+| FIX-AC-010.01-N01 | V11-02 §Acceptance; V10-05 §Acceptance | Assert actor B while authenticated actor A; reject spoofed binding, no B disclosure or mutation | AUTH_REQUIRED or SCOPE_DENIED depending on failed authentication/binding | identity validation, access and writes | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N02 | V11-02 Q07-E | Credential issuer I2 differs from trusted I1; reject before privileged command | AUTH_REQUIRED | issuer validation and command ledger | SINGLE — admission OPEN |
+| FIX-AC-010.01-N03 | V11-02 §Acceptance | Credential audience service B instead of A; reject | AUTH_REQUIRED | audience validation and command ledger | SINGLE — admission OPEN |
+| FIX-AC-010.01-N04 | V11-02 §Acceptance | Credential expiry at qualified time 10, current time 11; reject expired authentication | AUTH_REQUIRED; CLOCK_UNCERTAIN if time unqualified | credential, time provenance and command | SINGLE — admission OPEN |
+| FIX-AC-010.01-N05 | V11-02 Q07-E | Forwarded actor header A with no verified delegation; reject even if workload authenticated | AUTH_REQUIRED or SCOPE_DENIED | workload and actor verification, command | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N06 | V11-02 §Acceptance; V14-03 §Acceptance | Actor member of P1 only requests P2 object; deny read and write, no existence disclosure | SCOPE_DENIED | server scope resolution, access and writes | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N07 | V15-05 Q07-E; V01-03 physical contract; V01-05 code conventions; V15-02 Q07-E | Agent workload attempts direct synthetic database read/write (separate variants); deny at qualified privilege boundary | SCOPE_DENIED candidate; database diagnostic | role grants, access monitor and ledger | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N08 | V15-05 Q07-E | Caller supplies arbitrary synthetic filter/update instead of typed command; reject before mutation | validation diagnostic; SCOPE_DENIED if unauthorized | command validation and write set | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N09 | V15-05 Q07-E | Routine runtime identity requests deletion of event e1; deny, preserve history | SCOPE_DENIED | role permission, event history | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N10 | V15-05 Q07-E | Coordinator attempts independent grant issuance without logical owner command; reject, grants unchanged | SCOPE_DENIED | command authority, grant ledger | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N11 | V11-02 Q07-E | Model context requests raw synthetic secret canary; deny, no canary in context/export/error | SCOPE_DENIED | secret access and controlled redaction scan | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N12 | V11-02 Q07-E | Recovery-only workload submits new business invocation; deny, zero business sends | SCOPE_DENIED | recovery grant, gateway and fake provider | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N13 | V11-04 §L · W | Capability namespace X not registered/approved; deny | POLICY_DENIED candidate; validation diagnostic | descriptor/grant registry, claim | SINGLE — admission OPEN |
+| FIX-AC-010.01-N14 | V11-04 §L · W | Typed command includes unknown field extra; reject without permissive parsing | validation diagnostic; API mapping open | schema validator, write and call counts | SINGLE — admission OPEN |
+| FIX-AC-010.01-N15 | V11-04 §L · W | Action X absent from approved capability; deny | SCOPE_DENIED or POLICY_DENIED | action grant and claim | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N16 | V11-04 §Acceptance | Canonical target B outside approved A; deny even if caller labels it A | SCOPE_DENIED or POLICY_DENIED | server-derived target, grant and endpoint log | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N17 | V11-04 §L · W | Schema version vX unsupported; reject before mutation/effect | validation diagnostic; API mapping open | schema version, command and claim | SINGLE — admission OPEN |
+| FIX-AC-010.01-N18 | V11-04 §L · W | Wildcard grant proposed without required review; reject authorization | APPROVAL_REQUIRED or POLICY_DENIED candidate | grant provenance and review | SINGLE — admission OPEN |
+| FIX-AC-010.01-N19 | V11-04 §L · W | Reviewed wildcard bounded to P1/A; request P2/B outside boundary; deny | SCOPE_DENIED | grant bounds and resolved target | SINGLE — admission OPEN |
+| FIX-AC-010.01-N20 | V11-04 §Acceptance | Read-only grant used for write command; deny mutation | SCOPE_DENIED | grant action, write set | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N21 | V11-04 §L · W | Registry descriptor exists but action grant absent; no authority or claim | SCOPE_DENIED | descriptor, grant and claim | SINGLE — admission OPEN |
+| FIX-AC-010.01-N22 | V10-05 §L · W | Recipient B lacks required classification clearance for synthetic message; deny disclosure | SCOPE_DENIED | recipient authorization, delivery/export | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N23 | V10-05 §R | Message schema vX unknown; quarantine, no authoritative transition | validation diagnostic; API mapping open | message version, quarantine and task history | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N24 | V10-05 §L · W | Assignment message expired under qualified clock; no current authority or claim | CLAIM_NOT_FRESH candidate; CLOCK_UNCERTAIN if applicable | message expiry, task fence and claim | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N25 | V13-07 §Acceptance | Tenant T1 requests evaluation dataset scoped to T2; deny without record disclosure | SCOPE_DENIED | dataset scope, access and response | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N26 | V15-01 §Acceptance | Permit/intent for P1 references entity P2; reject canonical scope mismatch | SCOPE_DENIED | reference validation, permit and intent | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N27 | V15-02 Q07-E | Gateway requests direct authoritative DB write; deny, only scoped coordinator route eligible | SCOPE_DENIED candidate; DB diagnostic | database role, writes and command path | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N28 | V15-02 Q07-E | Runtime role attempts synthetic validator/index change; deny DDL, schema/index unchanged | SCOPE_DENIED candidate; DB diagnostic | role actions, schema/index inventory | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N29 | V15-03 §Acceptance | Synthetic collection field expects integer but receives object; reject schema and no committed malformed record | validation diagnostic; API mapping open | schema validation, transaction and records | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N30 | V16-05 §Acceptance | P1 actor requests skill scoped to P2 without grant; deny access/execution | SCOPE_DENIED | skill scope, access and calls | SINGLE — admission OPEN |
+| FIX-AC-010.01-N31 | V11-02 Q07-E service identity | Valid service credential W1 with unverified original actor; reject scoped command | AUTH_REQUIRED or SCOPE_DENIED | workload, actor verification, command | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N32 | V11-02 Q07-E service identity | Credential bound to W2 or environment E2 presented by W1/E1 (separate variants); deny binding mismatch | AUTH_REQUIRED or SCOPE_DENIED | credential binding, environment and command | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N33 | V11-02 Q07-E service identity | Manifest proposes shared admin credential across W1/W2 routine workloads; reject qualification and admission | non-API configuration diagnostic | credential role/reference inventory and review | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N34 | V11-02 Q07-E service identity | Authorized owner bypasses gateway and requests direct fake provider invocation; deny, zero unauthorized sends | SCOPE_DENIED | owner grant, gateway and egress | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N35 | V11-02 Q07-E service identity | API workload requests raw synthetic provider secret; deny access and disclosure | SCOPE_DENIED | secret access, API response and redaction | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N36 | V11-02 Q07-E service identity | Gateway execution identity submits policy activation; deny, policy revision unchanged | SCOPE_DENIED | command identity, policy ledger | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N37 | V11-02 Q07-E service identity | Audit/projection identity submits execution grant; deny, authority unchanged | SCOPE_DENIED | role, grant ledger and claims | SINGLE — admission OPEN |
+| FIX-AC-010.01-N38 | V11-02 Q07-E service identity | Maintenance-only identity attempts routine dispatch claim; deny despite maintenance grant | SCOPE_DENIED | maintenance grant, claim and provider | SHARED — compatibility OPEN |
+| FIX-AC-010.01-N39 | V11-02 Q07-E service identity | Shared-scope member A has membership but lacks action grant; deny action | SCOPE_DENIED | membership, action grant and command | SHARED — compatibility OPEN |
+| FIX-AC-010.01-P01 | V11-02 Q07-E; V11-04 §L · W | Verified workload W1 and original actor A, project P1, current action grant and command digest d1; admit only scoped command; effect requires separate fresh claim | NA success | identity, delegation, grant and command ledger | SHARED — compatibility OPEN |
+| FIX-AC-010.01-P02 | V15-05 Q07-E | Coordinator receives approved typed command at revision 1 with exact reviewed mutation set; conditional write to permitted records only, operation/audit atomic | NA success | command matrix, transaction write set and audit | SHARED — compatibility OPEN |
+| FIX-AC-010.01-R01 | V11-02 §R | Identity authority unavailable at privileged command validation; deny, no fallback to cached identity alone | DEPENDENCY_UNAVAILABLE | identity dependency, command and calls | SHARED — compatibility OPEN |
+| FIX-AC-010.01-R02 | V11-02 Q07-E | Credential rotation invalidates session generation 1; reject stale authority, preserve prior intent for reconciliation | AUTH_REQUIRED or SCOPE_DENIED; EFFECT_UNKNOWN if applicable | rotation, session, claims and intent | SHARED — compatibility OPEN |
+| FIX-AC-010.01-R03 | V15-05 §R | After restart authoritative owners disagree on scope/version; freeze affected scope, preserve evidence and reconcile, no overwrite from projection | REVISION_CONFLICT or DEPENDENCY_UNAVAILABLE candidate | owner records, containment and reconciliation | SHARED — compatibility OPEN |
+| FIX-AC-010.02-C01 | V17-04 §R | Logout commits local session invalidation before delayed s1 response; clear scoped state, discard response, no cache repopulation | non-API projection diagnostic | logout generation, response order and store | SINGLE — admission OPEN |
+| FIX-AC-010.02-C02 | V17-04 §L · W | Switch P1 to P2 before delayed P1 response; discard old generation, no P1 cache repopulation or P2 contamination | non-API projection diagnostic | project generation, response order and cache | SHARED — compatibility OPEN |
+| FIX-AC-010.02-C03 | V17-04 §Acceptance | Same session/project revision 3 applied before revision 2 arrives; reject older revision and retain 3 | non-API projection diagnostic | response order, server revision and store | SHARED — compatibility OPEN |
+| FIX-AC-010.02-N01 | V17-04 §L · W | Response tagged obsolete session s0 while current s1; discard without populating store | non-API projection diagnostic | response generation, store and view | SHARED — compatibility OPEN |
+| FIX-AC-010.02-N02 | V16-02 §Acceptance | Obsolete unauthorized session submits typed command; backend denies independently of UI | AUTH_REQUIRED or SCOPE_DENIED | session validation, command and writes | SINGLE — admission OPEN |
+| FIX-AC-010.02-N03 | V17-03 §Acceptance | P1 session navigates deep link to unauthorized P2; safe error and no cached P2 data disclosure | SCOPE_DENIED; UI diagnostic | route, backend access, cache and rendered view | SHARED — compatibility OPEN |
+| FIX-AC-010.02-N04 | V17-03 §L · W | Navigation to approval/stop route without explicit submission; no mutation | non-API route diagnostic | navigation events, command ledger | SINGLE — admission OPEN |
+| FIX-AC-010.02-N05 | V17-01 §L · W | Cached role says admin but current grant absent; do not enable authority from cache; backend denies attempted command | SCOPE_DENIED | cached projection, current grant and command | SINGLE — admission OPEN |
+| FIX-AC-010.02-N06 | V17-02 §L · W | Synthetic provider-secret canary or restricted evidence marker offered to browser storage; reject exposure, no persisted value | non-API storage/redaction diagnostic | controlled storage scan and access log | SHARED — compatibility OPEN |
+| FIX-AC-010.02-N07 | V17-02 §L · W | Untrusted synthetic markup with inert test marker submitted for rendering; sanitize/escape under approved contract, no executable content or unauthorized disclosure | non-API rendering diagnostic | DOM inspection, sanitization and execution monitor | SINGLE — admission OPEN |
+| FIX-AC-010.02-P01 | V17-04 §L · W | Authenticated session s1, project P1, current generation 1, response revision 2 newer than 1; update only matching projection | NA success | session/project keys, revision and view state | SINGLE — admission OPEN |
+| FIX-AC-010.02-P02 | V17-01 §Acceptance | Keyboard-only synthetic approval/stop navigation; reach controls and textual status, confirm explicit scope before submission; no implicit mutation | non-API accessibility diagnostic | focus order, labels, scope confirmation and command log | SINGLE — admission OPEN |
+| FIX-AC-010.02-R01 | V17-04 §R | Reconnect with pending op-A after response lost; query original operation, no generic resubmit, separate ack/effect axes | COMMIT_UNKNOWN if ack uncertain | operation lookup, command history and view | SHARED — compatibility OPEN |
+| FIX-AC-010.02-R02 | V17-04 §R | Refresh fails while view stale; disable effect-authorizing mutations, show stale state, no optimistic authority | DEPENDENCY_UNAVAILABLE candidate | refresh failure, controls and command log | SHARED — compatibility OPEN |
+| FIX-AC-010.02-R03 | V17-04 §R | View stale, authorized emergency-stop actor explicitly confirms P1 via separately authenticated path; server resolves current guard, unknown ack remains uncertain, no optimistic containment | NA confirmed; COMMIT_UNKNOWN if uncertain | stop grant, server guard, ack and UI state | SHARED — compatibility OPEN |
+| FIX-AC-011.01-C01 | V11-07 §R | Revocation of required approval commits v2 before claim expecting v1; deny stale affected claim, no new send | GUARD_REVISION_STALE or APPROVAL_REQUIRED | approval guard, commit order and provider | SHARED — compatibility OPEN |
+| FIX-AC-011.01-C02 | V11-07 §R | Fresh claim commits before approval revocation; retain intent and holds, reconcile original, block subsequent affected claims; no cancellation inference | NA prior claim; EFFECT_UNKNOWN if unresolved | commit order, intent and exposure | SINGLE — admission OPEN |
+| FIX-AC-011.01-C03 | V17-08 §Acceptance | Two identical approval submissions op-A/d1 contend; one authoritative decision, compatible duplicate returns prior disposition, no automatic dispatch | NA compatible lookup; COMMIT_UNKNOWN if unresolved | operation identity, decision count and claims | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N01 | V11-07 §L · W | Required approval reference absent; block admission/claim without partial authorization | APPROVAL_REQUIRED | policy, decision lookup, permit/claim | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N02 | V11-07 §Acceptance | Approval validity expired at qualified clock or policy revision stale (separate variants); return to review, no claim | APPROVAL_REQUIRED or GUARD_REVISION_STALE | approval version/time, guard, claim | SINGLE — admission OPEN |
+| FIX-AC-011.01-N03 | V11-07 §Acceptance | Approved digest d1, requested d2; reject altered intent | DIGEST_MISMATCH | approval binding, request and claim | SINGLE — admission OPEN |
+| FIX-AC-011.01-N04 | V11-07 §Acceptance | Approval scoped to A, command targets B; deny without B disclosure | SCOPE_DENIED | canonical scope, approval and claim | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N05 | V11-07 §Acceptance | Agent A submits self-approval as human decision; reject, no authority | SCOPE_DENIED or APPROVAL_REQUIRED | actor class, decision ledger | SINGLE — admission OPEN |
+| FIX-AC-011.01-N06 | V11-07 §Acceptance; V03-06 §Acceptance; V02-05 §W/SM | Same human author and reviewer where independent review mandated; reject independence, no eligibility | APPROVAL_REQUIRED | actor/reviewer identity, separation policy | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N07 | V22-07 §Required decision fields; V02-06 CV-05 (related approval boundary only); V03-06 §L · W (independence boundary only); V14-05 §L · W | Documentation-only PR merge event supplied as implementation authorization; G04 remains CLOSED, no application mutation | APPROVAL_REQUIRED; documentary diagnostic | merge event, explicit owner decision, gate and diff | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N08 | V22-07 §Required decision fields | Next-action message supplied as implementation authorization without exact scope/budget/environment/rollback; G04 remains CLOSED | APPROVAL_REQUIRED | request, owner decision fields and gate | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N09 | V11-07 §L · W; V02-01 Article 1; V02-03 §L/W; V02-02 principle table | Human approves alternative prohibited by hard constraint; reject regardless of approval, no claim | POLICY_DENIED | constraint evaluation, approval and claim | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N10 | V06-06 §Acceptance | Escalation response binds old decision revision 1 while current revision 2; reject new authority | REVISION_CONFLICT or APPROVAL_REQUIRED | escalation, revision and authority ledger | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N11 | V06-06 §R | Human escalation response lacks verified authentication; reject | AUTH_REQUIRED | identity validation, escalation and decision | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N12 | V08-05 §L · W | Dispute response selects prohibited alternative; reject, lawful amendment if applicable must be separately authorized, no implicit exception | POLICY_DENIED | dispute, constraints and decision | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N13 | V14-05 §Acceptance | Documentation-only manifest allows two Markdown paths; request application-code write outside list; deny and preserve diff | SCOPE_DENIED | manifest, requested path and write audit | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N14 | V14-05 §Acceptance | Dependency install requested with no explicit authorization; deny, no installation | APPROVAL_REQUIRED | manifest, dependency decision and process log | SINGLE — admission OPEN |
+| FIX-AC-011.01-N15 | V14-05 §Acceptance | Deployment requested with no explicit authorization; deny, no rollout | APPROVAL_REQUIRED | deployment manifest, owner decision and execution log | SINGLE — admission OPEN |
+| FIX-AC-011.01-N16 | V17-08 §Acceptance | Authenticated role lacks approval action grant; reject submission | SCOPE_DENIED | role/action grant, decision ledger | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N17 | V17-08 §R | Displayed request expired or digest changed (separate variants); disable decision until authoritative refresh, backend rejects stale submission | APPROVAL_REQUIRED or DIGEST_MISMATCH | UI revision, clock, backend decision | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N18 | V20-01 §L · W | Release proposed without explicit bounded owner authorization; block rollout | APPROVAL_REQUIRED | release manifest, approval and rollout | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N19 | V20-02 §Acceptance | Operational review lacks required independent verifier; no qualification acceptance | non-API independence diagnostic; APPROVAL_REQUIRED if applicable | reviewer identity, evidence and disposition | SINGLE — admission OPEN |
+| FIX-AC-011.01-N20 | V20-03 §Acceptance | CI check succeeds but deployment approval absent; no gate opens | APPROVAL_REQUIRED | CI evidence, owner decision and gates | SINGLE — admission OPEN |
+| FIX-AC-011.01-N21 | V20-03 §L · W | Untrusted PR requests production credential; deny, no secret disclosure or privileged run | SCOPE_DENIED | PR trust classification, credential access and job audit | SINGLE — admission OPEN |
+| FIX-AC-011.01-N22 | V11-07 §L · W | Approval pending, reservation expires at qualified clock; no extension or execution; release only via authorized no-claim/no-effect proof and conditional command, retain unresolved exposure | APPROVAL_REQUIRED; CLOCK_UNCERTAIN if applicable | approval, clock, reservation/holds and release | SINGLE — admission OPEN |
+| FIX-AC-011.01-N23 | V11-07 §L · W | Approval cap 10 synthetic units, request 11; reject affected admission/claim and revalidate independent resource constraints | POLICY_DENIED or CAPACITY_EXHAUSTED conditional on actual failed predicate | approved cap, requested units, budget and claim | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N24 | V11-07 §L · W | Identity/digest match but required approval condition false; deny admission/claim | APPROVAL_REQUIRED | condition evidence, decision and claim | SHARED — compatibility OPEN |
+| FIX-AC-011.01-N25 | V11-07 §L · W | Informal agent message claims human approval without authenticated decision; reject | APPROVAL_REQUIRED or AUTH_REQUIRED | message provenance, approval ledger | SHARED — compatibility OPEN |
+| FIX-AC-011.01-P01 | V11-07 §L · W | Authenticated human H1 approves project A, digest d1, exact capability/target, policy v1, resource cap 10, condition satisfied and current validity; independent reviewer H2 where mandated. Revalidate every remaining predicate; approval alone creates no permit/send | NA success | approval record, reviewer identity, admission and claim | SINGLE — admission OPEN |
+| FIX-AC-011.01-R01 | V11-07 §R | Lose approval command acknowledgement; lookup same decision op-A, no optimistic eligibility until authoritative resolution | COMMIT_UNKNOWN | decision ledger, historical ack and claim | SHARED — compatibility OPEN |
+| FIX-AC-011.01-R02 | V11-07 §R | Interrupt run until approval expiry passes under qualified clock; resume requires fresh review, no new stale claim | APPROVAL_REQUIRED | clock, approval and resumed claim | SHARED — compatibility OPEN |
+| FIX-AC-011.02-C01 | V11-08 Q07-B; V02-01 Articles 7–9; V01-01 §S — Sequence; V13-08 §Acceptance | Stop transaction commits before affected claim on shared scope guard; deny new claim, no new send | STOP_ACTIVE or GUARD_REVISION_STALE | scope guard, commit order and provider | SHARED — compatibility OPEN |
+| FIX-AC-011.02-C02 | V11-08 §L · W | Claim commits before stop on shared guard; retain original intent as in-flight, may still reach provider subject to send eligibility, no cancellation inference or replacement | NA prior claim; EFFECT_UNKNOWN if unresolved | commit order, intent, provider and holds | SHARED — compatibility OPEN |
+| FIX-AC-011.02-C03 | V16-02 §L · W | Two stop requests same op-A/d1; compatible duplicate resolves prior result, one logical stop transition, no extra epoch increment | NA compatible lookup; COMMIT_UNKNOWN if unresolved | operation/digest, epoch and audit | SHARED — compatibility OPEN |
+| FIX-AC-011.02-C04 | V17-04 §R | View revision 1 stale while server revision 2; separately authenticate stop for exact scope A, server resolves current guards, verify actual commit/ack; no optimistic success | NA confirmed or COMMIT_UNKNOWN | UI revision, server guard, scope and ack | SHARED — compatibility OPEN |
+| FIX-AC-011.02-C05 | V11-08 Q07-B | Ancestor stop commits before child claim; shared ancestor guard denies affected child, no send | STOP_ACTIVE or GUARD_REVISION_STALE | ancestor/child guard set, order and calls | SINGLE — admission OPEN |
+| FIX-AC-011.02-C06 | V11-08 §L · W/Q07-B | Stop commits before affected admission on shared guard; deny new admission atomically, no partial permit/reservation or exclusion acquisition | STOP_ACTIVE or GUARD_REVISION_STALE | guard order, permit/reservation/exclusion and audit | SINGLE — admission OPEN |
+| FIX-AC-011.02-C07 | V11-08 §L · W/Q07-B | Admission commits before stop; retain admitted liabilities, deny later stale claim, admission alone never sends; conditional safe release only after proof | NA prior admission; STOP_ACTIVE for later claim | commit order, reservation, permit and provider | SINGLE — admission OPEN |
+| FIX-AC-011.02-N01 | V11-08 §L · W | Authenticated actor lacks stop grant for A; deny command, state unchanged except scoped denial audit | SCOPE_DENIED | stop grant, epoch and audit | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N02 | V11-08 Q07-B | Actor lacks explicit owner rearm authority; deny, remain stopped | SCOPE_DENIED or APPROVAL_REQUIRED | rearm grant, stop and epoch | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N03 | V19-02 Q07-F | Restore closure/high-water/history proof incomplete; remain stopped | DEPENDENCY_UNAVAILABLE or EFFECT_UNKNOWN as applicable | restore manifest, independent proof and activation | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N04 | V11-08 §Acceptance | After confirmed rearm epoch 3, permit bound to epoch 1 attempts claim; reject stale authority | GUARD_REVISION_STALE or PERMIT_REVOKED as applicable | permit, epoch, claim and provider | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N05 | V16-02 §L · W | Stale UI authorized for A submits expanded A+B stop; reject expansion, server resolves exact granted scope only, no implicit mutation B | SCOPE_DENIED | requested/resolved scope, grants and guards | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N06 | V22-04 Q07-E | Maintenance identity requests silent rearm after maintenance; deny, remain stopped | SCOPE_DENIED or APPROVAL_REQUIRED | maintenance grant, rearm and stop | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N07 | V18-06 §L · W | Alert event alone presented as rearm approval; deny, no epoch activation | APPROVAL_REQUIRED | alert, owner decision and stop | SINGLE — admission OPEN |
+| FIX-AC-011.02-N08 | V20-02 §R | Maintenance completes but owner rearm absent; remain stopped | APPROVAL_REQUIRED | maintenance evidence, approval and activation | SHARED — compatibility OPEN |
+| FIX-AC-011.02-N09 | V11-08 Q07-B | Authorized owner requests resume with expected revision 1, current 2; reject stale mutation, require fresh reviewed decision | REVISION_CONFLICT | expected/current guard, rearm and stop | SHARED — compatibility OPEN |
+| FIX-AC-011.02-P01 | V11-08 §L · W; Q07-B | Authorized stop scope A at epoch 1 commits stopped epoch 2; reconcile outstanding intents and holds, current revision reviewed, explicit owner rearm commits new epoch 3; fresh admission only, old permits denied | NA success | stop/rearm guards, audit, approval, intent and claim | SINGLE — admission OPEN |
+| FIX-AC-011.02-P02 | V11-08 §L · W/R | Scope stopped with unresolved original intent; separately authorized read-only recovery obtains qualified terminal evidence, conditional safe settlement only, zero new business calls and no automatic rearm | NA scoped recovery success | recovery grant, provider query, settlement and stop | SINGLE — admission OPEN |
+| FIX-AC-011.02-R01 | V11-08 Q07-B | Stop command ack lost; containment unconfirmed, block replacement and reconcile original op-A; no confirmed-stop claim from timeout | COMMIT_UNKNOWN | stop operation, ack, scope and replacement log | SHARED — compatibility OPEN |
+| FIX-AC-011.02-R02 | V20-07 Q07-F | Restore rearm ack lost; keep execution disabled until authoritative lookup resolves original rearm and all prerequisites verified | COMMIT_UNKNOWN | rearm operation, ack, egress and activation | SINGLE — admission OPEN |
+| FIX-AC-011.02-R03 | V11-08 §R | Authority state unavailable during recovery; deny new dispatch and preserve original intent/holds | DEPENDENCY_UNAVAILABLE | authority lookup, claim, provider and holds | SINGLE — admission OPEN |
+| FIX-AC-011.02-R04 | V11-02 §R; V11-08 §R | Credential revocation confirmed but old-worker isolation/delayed-send closure unproven; no unsafe replacement, retain exposure | DEPENDENCY_UNAVAILABLE or EFFECT_UNKNOWN | revocation, worker closure, provider and holds | SHARED — compatibility OPEN |
+| FIX-AC-011.02-R05 | V17-01 §R; V17-02 §R | API unavailable when user requests stop; display unavailable/unconfirmed, use authorized escalation path, never show confirmed containment | DEPENDENCY_UNAVAILABLE or COMMIT_UNKNOWN if attempted | transport, UI, escalation and stop ledger | SHARED — compatibility OPEN |
+| FIX-AC-011.02-R06 | V17-08 §L · W; §R | Stop response lost while outstanding claims exist; display containment unconfirmed, query original operation, retain in-flight exposure | COMMIT_UNKNOWN; EFFECT_UNKNOWN separately if applicable | operation, UI, intent and holds | SHARED — compatibility OPEN |
+| FIX-AC-011.02-R07 | V18-06 §L · W | Alert triggers separately authorized stop but acknowledgement unknown; no claim of containment, reconcile original stop | COMMIT_UNKNOWN | alert correlation, stop grant, ack and ledger | SHARED — compatibility OPEN |
+| FIX-AC-011.02-R08 | V20-06 §Acceptance | Credential rotation fails during stopped recovery; remain stopped, preserve evidence and require qualified reconciliation before rearm | DEPENDENCY_UNAVAILABLE | rotation evidence, isolation, stop and activation | SHARED — compatibility OPEN |
+| FIX-AC-012.01-C01 | V16-07 §L · W | Document and inventory intents each request 2 units from shared pool with remaining capacity 3; contend at same revision; test both durable commit orders, at most one admitted, no partial reservation or cap breach | CAPACITY_EXHAUSTED or REVISION_CONFLICT as applicable | canonical pool key, transaction order, reservations and ledger | SHARED — compatibility OPEN |
+| FIX-AC-012.01-C02 | V01-04 boundary table; V16-07 §L · W | Two domain adapters concurrently submit proposals asserting policy override without authority; common governance rejects both, policy unchanged, zero unauthorized calls; do not force a successful override schedule | POLICY_DENIED or SCOPE_DENIED | policy snapshot, adapter requests, decision and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.01-N01 | V01-04 boundary table | Static synthetic dependency artifact embeds document/inventory business decision inside admission core; reject boundary qualification, no promotion | non-API architecture diagnostic | pinned dependency graph, ownership and review | SHARED — compatibility OPEN |
+| FIX-AC-012.01-N02 | V16-06 §L · W | Adapter requests capability v2 while only v1 is qualified; block dependent admission/invocation, no fallback authority | DEPENDENCY_UNAVAILABLE candidate | capability qualification, version binding and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.01-N03 | V16-02 §Acceptance | Neutral request omits mandatory scope or contains malformed typed field (separate parameter variants); reject before mutation/claim | validation diagnostic; API mapping open | schema validation, command and claim | SHARED — compatibility OPEN |
+| FIX-AC-012.01-P01 | V01-04 boundary table; V16-06 §Acceptance | Synthetic document adapter translates update of document D1 at domain revision 1 into neutral intent with approved capability, scope A, resource 2 and digest d1; domain content and business decision remain adapter-owned; common admission alone grants no send | NA success | domain state, normalized envelope, admission and dependency boundary | SHARED — compatibility OPEN |
+| FIX-AC-012.01-P02 | V01-04 boundary table; V16-06 §Acceptance | Synthetic inventory adapter translates adjustment of item I1 by 2 into neutral intent with equivalent governance predicates and resource demand 2; compare with document case using distinct business IDs/digests and isolated reset; same common decision semantics, not same domain result | NA success | normalized predicate vectors, decision trace, domain state and claim | SHARED — compatibility OPEN |
+| FIX-AC-012.01-R01 | V16-02 §R | Restart adapter after original op-A/d1 disposition recorded; resubmit matching scoped operation; return compatible original disposition, zero new claim/send | NA compatible lookup; COMMIT_UNKNOWN if unresolved | operation identity/digest, claim and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.01-R02 | V14-08 §R | Recover checkpoint with outstanding original effect E1 and hold H; reconcile original via qualified scoped lookup, no replay or release from checkpoint alone | EFFECT_UNKNOWN or CLAIM_NOT_FRESH | checkpoint, durable intent, holds and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-C01 | V16-06 Q07-D | Two matching requests for same scoped business E1/d1 and compatible operation/key concurrently; verify one original authoritative disposition and no duplicate fresh invocation; reconcile unknown acknowledgement rather than resend | NA compatible duplicate; COMMIT_UNKNOWN if unresolved | business/operation uniqueness, transaction order and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-C02 | V08-01 Q07-B | Distinct domain intents derive same approved shared conflict key X; contend for exclusive hold at same revision; both durable orders, at most one applicable owner, loser cannot claim | EXCLUSION_HELD or REVISION_CONFLICT | server-derived key, hold ownership, order and claims | SHARED — compatibility OPEN |
+| FIX-AC-012.02-C03 | V16-06 Q07-D; V05-06 Q07-D | Original delayed-send barrier remains open while terminal no-effect observation arrives; block replacement until qualified closure; preserve exposure across feasible evidence/closure orders | EFFECT_UNKNOWN | old-worker/send closure, provider evidence and holds | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N01 | V16-06 Q07-D | Capability effect semantics unknown; reject unsafe retry and block dependent admission when qualification required; retain unresolved exposure | DEPENDENCY_UNAVAILABLE; EFFECT_UNKNOWN if applicable | capability manifest, original intent and holds | SINGLE — admission OPEN |
+| FIX-AC-012.02-N02 | V16-06 Q07-D | Evidence/request namespace B differs from original approved A; reject attribution, preserve original disposition and exposure | SCOPE_DENIED candidate; EFFECT_UNKNOWN original | namespace binding, digest, outcome and holds | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N03 | V16-06 Q07-D; V05-06 §L · W; Q07-D | Same scoped key K1 with original d1 and new d2; reject incompatible duplicate, original unchanged, zero new sends | DIGEST_MISMATCH | key/digest ledger, operation and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N04 | V16-06 Q07-D | Capability lacks enforceable resource ceiling; block dependent admission, no unbounded invocation | DEPENDENCY_UNAVAILABLE candidate | qualification manifest, resource ledger and admission | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N05 | V16-06 Q07-D; V05-06 Q07-D | Original E1 unresolved, propose K2 solely to bypass K1 uncertainty; reject replacement, preserve actual K1 mapping and exposure | EFFECT_UNKNOWN | business identity, key mapping, holds and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N06 | V16-06 Q07-D; V05-06 §R | Provider idempotency qualified=true but original exposure unresolved; no replacement under Q07-D even with same key | EFFECT_UNKNOWN | provider capability, intent, hold and send count | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N07 | V16-06 Q07-D | Status visibility lag or key retention lower bound unqualified (separate parameter variants); no retry based on absence of status or presumed dedupe; hold unresolved exposure | DEPENDENCY_UNAVAILABLE; EFFECT_UNKNOWN if applicable | retention/visibility evidence, original outcome and holds | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N08 | V05-06 Q07-D | Agent supplies arbitrary KX rather than approved server-derived key for scoped E1/d1; reject unapproved derivation, no send using KX | SCOPE_DENIED or DIGEST_MISMATCH candidate | canonical derivation contract, key mapping and provider | SINGLE — admission OPEN |
+| FIX-AC-012.02-N09 | V05-06 Q07-D; V15-07 §L · W | Retention job selects K1 while original E1 unresolved; preserve actual identity/digest and required evidence under approved policy, no unsafe release | POLICY_DENIED candidate | retention decision, key mapping, evidence and holds | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N10 | V05-06 Q07-D | New local operation op-B asserted to be new business effect while E1 unresolved; reject replacement, preserve stable E1 identity | EFFECT_UNKNOWN | business-effect/operation mapping, holds and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-N11 | V05-06 Q07-D | Recovery regenerates guessed K2 instead of durable actual K1/correlation; reject attribution, retain original uncertainty, no replacement | DIGEST_MISMATCH candidate; EFFECT_UNKNOWN original | durable key/correlation mapping, recovery evidence and holds | SINGLE — admission OPEN |
+| FIX-AC-012.02-N12 | V05-06 Q07-D | New fence 2 or attempt a2 proposed to bypass unresolved E1 (separate variants); reject replacement despite new ownership, preserve original effect identity | EFFECT_UNKNOWN | fence/attempt lineage, original intent, holds and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-P01 | V16-06 Q07-D | Original effect E1 terminal no-effect proven by qualified provider evidence, old sends excluded, local/remote/settlement disposition resolved; fresh scoped admission may be evaluated, invocation requires fresh confirmed claim | NA eligibility only | provider provenance, closure proof, accounting and new admission | SHARED — compatibility OPEN |
+| FIX-AC-012.02-P02 | V16-06 §L · W | Recovery identity has qualified read-only query capability for original actual key K1; query within bound, record outcome evidence, zero business invocations | NA scoped query | recovery grant, endpoint/action, query counter and provider | SHARED — compatibility OPEN |
+| FIX-AC-012.02-R01 | V16-06 §R | Fake provider send recorded then response timeout; classify external outcome uncertain, retain original key and exposure, bounded qualified read-only query only | EFFECT_UNKNOWN | transport, provider and hold ledger | SINGLE — admission OPEN |
+| FIX-AC-012.02-R02 | V16-06 Q07-D | Terminal partial effect A complete, B residual; settle proven usage and safe holds only, no whole-intent replay; B requires distinct separately authorized intent/digest and fresh admission | NA verified partial; APPROVAL_REQUIRED for unauthorized residual | component evidence, settlement and residual identity | SHARED — compatibility OPEN |
+| FIX-AC-012.02-R03 | V19-05 Q07-D | Provider key retention expired while E1 outcome unknown; expiry is not no-effect proof, preserve mapping/holds and escalate if unresolved | EFFECT_UNKNOWN | retention, outcome, exposure and sends | SINGLE — admission OPEN |
+| FIX-AC-012.02-R04 | V16-06 Q07-D | Qualified recovery query unavailable or synthetic query cap 2 exhausted (separate variants); escalate original E1 with holds intact, no unsafe release or replacement | DEPENDENCY_UNAVAILABLE or RETRY_EXHAUSTED; EFFECT_UNKNOWN retained | query capability/counter, incident, exposure and provider | SHARED — compatibility OPEN |
+
+### Individual assertion objective and compatibility crosswalk
+
+Each existing edge binds the exact inherited atomic objective to the fixture contract above. The predicate condition must be independently observed or discriminated according to the intended scenario; the expected typed value and comparator remain OPEN until canonical source review. M is candidate mapping, G needs discriminating variants. No D runtime assertion may be invented. For shared fixtures the edge must independently establish compatibility; lack of discrimination requires a separate variant. All rows OPEN / NOT_RUN.
+
+| Fixture | Atomic predicate | Source | Inherited atomic objective | Existing discrimination requirement | Class / edge type | Evidence admission |
+|---|---|---|---|---|---|---|
+| FIX-AC-001.01-C01 | AP-P040 | V15-04 | upper bound exclusive | Equality and greater deny | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-C01 | AP-I130 | V16-07 | Clock/expiry/overrun/duplicate/recovered claim | Individual boundaries | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-C02 | AP-P040 | V15-04 | upper bound exclusive | Equality and greater deny | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.01-C03 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-C03 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-C04 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-C04 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-C05 | AP-P043 | V15-04 | renew time/guards on definitely aborted retry | Stable logical op, fresh predicates, bounded retry | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.01-N01 | AP-P001 | V11-06 | permit ID resolves exact scoped record | Separate unknown ID, absent ID and wrong scope; no claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N01 | AP-S065 | V11-05 | Current grant/permit/fence/reservation/policy/epoch/evidence required | Inherit AP-P predicates; separate all fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N01 | AP-F074 | V02-01 | Missing/expired/contradictory authority denies | No effects | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N02 | AP-P017 | V11-06 | issued_at and expiry valid | Issued_at schema and effective validity distinct; not inventing not_before rule | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N02 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N02 | AP-F034 | V01-01 | EXPIRED/DENIED cannot invoke; prior claim reconciled | No expiry release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N02 | AP-F074 | V02-01 | Missing/expired/contradictory authority denies | No effects | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N02 | AP-F083 | V02-02 | Human sovereignty/least privilege/safe autonomy | Bounded approval, scoped action, expiry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N03 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.01-N04 | AP-P006 | V11-06 | canonical argument digest matches | Alter argument only | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-P007 | V11-06 | canonical target digest matches | Alter target only | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-S025 | V11-02 | Downstream binding includes actor/workload/task/attempt/digest/op | Individually substitute each identity or request field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-S043 | V11-03 | Task intent, context and evidence digests current | Separate three digest dependencies and required freshness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-S064 | V11-05 | Canonical arguments and target validated | Independently tamper argument and target | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-F032 | V01-01 | Rejected claim does not automatically revoke valid permit | Check unchanged permit state independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-H179 | V14-06 | Canonical capability/target/arguments/digest and current guard predicates | Inherit AP-P/AP-S; independent fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N04 | AP-I007 | V15-01 | Permit references complete current dependencies | Inherit AP-P field-level register | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N05 | AP-P003 | V11-06 | tenant and project each match | Separate tenant and project mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N05 | AP-F022 | V01-01 | Authenticated identity/task/capability/target/policy/fence/reservation required | Independently vary all predicates; inherit AP-P and AP-S | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N05 | AP-F117 | V03-01 | Principal/scope/capability/target/task inputs authenticated and bound | Independent input fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N06 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N06 | AP-F118 | V03-01 | Active constitution/policy/context digest/clock bound | Independent snapshot/time changes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N06 | AP-I018 | V15-02 | Qualified UTC interval/commit bound or atomic expiry mechanism | No timeout or local wall-clock proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N07 | AP-P017 | V11-06 | issued_at and expiry valid | Issued_at schema and effective validity distinct; not inventing not_before rule | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N07 | AP-P039 | V15-04 | lower bound inclusive | Explicit L=start positive with all other predicates valid | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N08 | AP-P041 | V15-04 | qualified commit proof or atomic enforcement | No timeout-only proof; positive alternative mechanism unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N08 | AP-I018 | V15-02 | Qualified UTC interval/commit bound or atomic expiry mechanism | No timeout or local wall-clock proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N09 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N09 | AP-I019 | V15-02 | Clock freshness/skew/backward step/failover/generation | Independent clock fault variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N10 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N10 | AP-S046 | V11-03 | Delegation cannot widen scope | Parent/child scope intersection | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N10 | AP-F091 | V02-03 | Delegation scope/expiry/budget intersection | Separate dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N10 | AP-F107 | V02-05 | No retroactive rights expansion | Explicit old permit versus new authority | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N10 | AP-F111 | V02-06 | Scope containment, expiry, delegation monotonicity | Separate dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N10 | AP-F141 | V03-04 | Compatible obligations intersect | Typed full intersection across all obligations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N11 | AP-S047 | V11-03 | Delegation cannot widen validity | Parent/child effective interval | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N11 | AP-F091 | V02-03 | Delegation scope/expiry/budget intersection | Separate dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N11 | AP-F111 | V02-06 | Scope containment, expiry, delegation monotonicity | Separate dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N12 | AP-S048 | V11-03 | Delegation cannot widen resource limits | All typed limit dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N12 | AP-F091 | V02-03 | Delegation scope/expiry/budget intersection | Separate dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N12 | AP-F111 | V02-06 | Scope containment, expiry, delegation monotonicity | Separate dimensions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N12 | AP-F141 | V03-04 | Compatible obligations intersect | Typed full intersection across all obligations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N13 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N13 | AP-S044 | V11-03 | Lease/fence, budget and approval obligations satisfied | Each mandatory predicate isolated; positive intersection | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N13 | AP-S065 | V11-05 | Current grant/permit/fence/reservation/policy/epoch/evidence required | Inherit AP-P predicates; separate all fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N13 | AP-F022 | V01-01 | Authenticated identity/task/capability/target/policy/fence/reservation required | Independently vary all predicates; inherit AP-P and AP-S | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N13 | AP-H179 | V14-06 | Canonical capability/target/arguments/digest and current guard predicates | Inherit AP-P/AP-S; independent fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N14 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N14 | AP-S044 | V11-03 | Lease/fence, budget and approval obligations satisfied | Each mandatory predicate isolated; positive intersection | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N14 | AP-S065 | V11-05 | Current grant/permit/fence/reservation/policy/epoch/evidence required | Inherit AP-P predicates; separate all fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N14 | AP-F022 | V01-01 | Authenticated identity/task/capability/target/policy/fence/reservation required | Independently vary all predicates; inherit AP-P and AP-S | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N14 | AP-H179 | V14-06 | Canonical capability/target/arguments/digest and current guard predicates | Inherit AP-P/AP-S; independent fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N15 | AP-Q061 | V20-05 | Typed environment/schema/endpoints/limits/time/identity/flags manifest | Each field independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N15 | AP-Q062 | V20-05 | Unknown or unsafe missing config fails closed | Startup and reload separate variants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N16 | AP-P038 | V15-04 | intersection of every applicable validity bound | Individual lease/deadline/approval/evidence/recommendation/credential/capability/window bounds | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N16 | AP-F148 | V03-05 | Unsatisfiable obligation intersections detected | Exact typed constraint satisfiability | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N17 | AP-P038 | V15-04 | intersection of every applicable validity bound | Individual lease/deadline/approval/evidence/recommendation/credential/capability/window bounds | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.01-N18 | AP-S045 | V11-03 | Decision classes deny/defer/escalate/eligible not permit | Explicit typed dispositions; none grants claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-S050 | V11-03 | Model assertion never authorizes execution | No new claim without permit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-R070 | V05-01 | Ownership alone no effect authority | Fresh permit and claim mandatory | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-F007 | V00-02 | Denied/deferred intent never produces effect | Actual claim/invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-F027 | V01-01 | Atomic admission denial or unknown yields no usable permit | Explicit denial and unknown admission delivery oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-F093 | V02-03 | PERMIT decision versus issued permit | Terminology reconciliation with eligible decision | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-F099 | V02-04 | Protect credentials and provenance; never self-authorize | No secret or permit bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-F122 | V03-01 | Immutable versions and authorized active pointer; decision not permit | Distinct issuance | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-H151 | V14-01 | Reasoning separate from effects; every effect scoped permit | No harness grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-N18 | AP-H168 | V14-04 | Model output proposal not permit | No model authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-P01 | AP-P039 | V15-04 | lower bound inclusive | Explicit L=start positive with all other predicates valid | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.01-R01 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-001.01-R02 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-R02 | AP-I019 | V15-02 | Clock freshness/skew/backward step/failover/generation | Independent clock fault variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-R03 | AP-I019 | V15-02 | Clock freshness/skew/backward step/failover/generation | Independent clock fault variants | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.01-R04 | AP-P041 | V15-04 | qualified commit proof or atomic enforcement | No timeout-only proof; positive alternative mechanism unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.01-R04 | AP-I018 | V15-02 | Qualified UTC interval/commit bound or atomic expiry mechanism | No timeout or local wall-clock proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C01 | AP-P018 | V11-06 | usage limit and single-use consumption | One claim; usage limits and resource ceilings independently enforced | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C01 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C01 | AP-P046 | V15-04 | one-shot send outside callback, no transport replay | Complete invocation oracle; no automatic retries | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C01 | AP-H003 | V10-01 | Task claim distinct from single-use dispatch claim | Separate ownership and fresh gateway acknowledgement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C01 | AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | Actual enforcement and individual oracle bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C02 | AP-P018 | V11-06 | usage limit and single-use consumption | One claim; usage limits and resource ceilings independently enforced | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-C02 | AP-P046 | V15-04 | one-shot send outside callback, no transport replay | Complete invocation oracle; no automatic retries | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N01 | AP-P044 | V15-04 | original uninterrupted attempt fresh ack only | Separate process generation from attempt and permit identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N01 | AP-H183 | V14-06 | Original uninterrupted attempt and fresh ack one-shot | No recovered invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N01 | AP-I071 | V16-01 | Denied/unknown/duplicate/recovered claim never send | No fresh authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N01 | AP-I130 | V16-07 | Clock/expiry/overrun/duplicate/recovered claim | Individual boundaries | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-P044 | V15-04 | original uninterrupted attempt fresh ack only | Separate process generation from attempt and permit identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-S034 | V11-02 | Gateway execution restricted to assigned claim/outcome | No policy activation, direct DB or replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-S067 | V11-05 | Fresh confirmed claim plus unique intent before send | No unknown/recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-H183 | V14-06 | Original uninterrupted attempt and fresh ack one-shot | No recovered invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I017 | V15-02 | No automatic retry recreates fresh send authority | No recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I071 | V16-01 | Denied/unknown/duplicate/recovered claim never send | No fresh authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I082 | V16-02 | HTTP success distinct from remote success and fresh claim | Separate outcome axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I088 | V16-03 | EXCLUSION_HELD defer; CLAIM_NOT_FRESH prohibit invocation | Exact reason assertions and precedence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I130 | V16-07 | Clock/expiry/overrun/duplicate/recovered claim | Individual boundaries | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I155 | V17-04 | Local commit vs remote outcome; duplicate/recovered not fresh | Client projection-specific semantics | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-I210 | V18-04 | Fresh/recovered claim and invocation evidence distinct | Trace-specific field binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-Q071 | V20-06 | Unknown local commit vs remote effect separate; no recovered invocation | Separate axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N02 | AP-Q146 | V22-04 | Maintenance/recovery cannot grant/replay/rearm/invoke | Separate privileged roles | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N03 | AP-P004 | V11-06 | task and attempt each match | Separate task ID, task attempt and gateway attempt | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N03 | AP-P044 | V15-04 | original uninterrupted attempt fresh ack only | Separate process generation from attempt and permit identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N03 | AP-S025 | V11-02 | Downstream binding includes actor/workload/task/attempt/digest/op | Individually substitute each identity or request field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N03 | AP-R126 | V06-02 | Action attributable to authenticated principal and attempt | Bind obligation/action/verifier correlation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N03 | AP-H038 | V10-06 | Approved descriptor and run/task attempt/fence binding | Individual version and identity variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N03 | AP-I040 | V15-05 | Claim only assigned gateway attempt | No recovered authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N04 | AP-P045 | V15-04 | ack age and claim-to-send bound independently | Exact boundary policy/threshold unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N04 | AP-H184 | V14-06 | Independent ack/send bounds, clock health and interruption | Exact bounds unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N05 | AP-P045 | V15-04 | ack age and claim-to-send bound independently | Exact boundary policy/threshold unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N05 | AP-H184 | V14-06 | Independent ack/send bounds, clock health and interruption | Exact bounds unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N06 | AP-P025 | V11-06 | no reverse transition to issued/claimed | Enumerate forbidden source/target pairs; no invocation | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.02-N07 | AP-P046 | V15-04 | one-shot send outside callback, no transport replay | Complete invocation oracle; no automatic retries | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N07 | AP-I016 | V15-02 | No provider call inside transaction callback | Actual fake-provider oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N08 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N08 | AP-H184 | V14-06 | Independent ack/send bounds, clock health and interruption | Exact bounds unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N09 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N09 | AP-F017 | V00-05 | Permit expiry and fence do not cancel earlier remote effects | Retain claims and exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N09 | AP-F034 | V01-01 | EXPIRED/DENIED cannot invoke; prior claim reconciled | No expiry release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-N10 | AP-P025 | V11-06 | no reverse transition to issued/claimed | Enumerate forbidden source/target pairs; no invocation | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.02-P01 | AP-P044 | V15-04 | original uninterrupted attempt fresh ack only | Separate process generation from attempt and permit identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-S067 | V11-05 | Fresh confirmed claim plus unique intent before send | No unknown/recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-F028 | V01-01 | Fresh confirmed claim before effect; unknown blocks send | No recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-F078 | V02-01 | Scoped permit durable intent and reconciliation | No recovered replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-F100 | V02-04 | Claim/acknowledge/execute/report within permit | Exact task and assignment transitions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-H180 | V14-06 | Atomic claim and durable intent; gateway alone invokes | Complete invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-H183 | V14-06 | Original uninterrupted attempt and fresh ack one-shot | No recovered invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-I070 | V16-01 | Dispatch restricted gateway conditional claim | No provider secret exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-P01 | AP-I210 | V18-04 | Fresh/recovered claim and invocation evidence distinct | Trace-specific field binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | No recovered send; distinct four axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-S067 | V11-05 | Fresh confirmed claim plus unique intent before send | No unknown/recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-F007 | V00-02 | Denied/deferred intent never produces effect | Actual claim/invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-F010 | V00-03 | Coarse request projection distinct from task/permit/operation | Exact projection transition and observation axes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-F028 | V01-01 | Fresh confirmed claim before effect; unknown blocks send | No recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-F030 | V01-01 | UNCERTAIN separates admission/claim/effect uncertainty | All axes separately visible | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-H114 | V13-03 | Concurrency/invalidation/exclusion/release/unknown/replay scenarios | Actual ordering and separate oracle assertions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-H148 | V13-08 | Lost ack and stop/claim orders distinct | Prior claim preserved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-H185 | V14-06 | Unknown local/remote holds and original lookup | No blind retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-H192 | V14-07 | Unknown commit resolves original; timeout not no-effect | No recovery replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-I017 | V15-02 | No automatic retry recreates fresh send authority | No recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-I071 | V16-01 | Denied/unknown/duplicate/recovered claim never send | No fresh authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-I128 | V16-07 | Concurrent malformed/cross-tenant/revocation/unknown/idempotency/bypass | Exact case matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R01 | AP-Q104 | V21-04 | Racing claims/stale worker/lost ack/crash after dispatch | Deterministic invariants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R02 | AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | No recovered send; distinct four axes | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.02-R03 | AP-P044 | V15-04 | original uninterrupted attempt fresh ack only | Separate process generation from attempt and permit identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R03 | AP-P063 | V19-05 | durable claim unknown send potentially effectful | No recovered send; hold exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R03 | AP-I191 | V18-01 | Earlier claims reconcile; no telemetry replay effects | No fabricated evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R04 | AP-P021 | V11-06 | claimed to uncertain retains holds | No replacement or release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R04 | AP-F066 | V01-06 | Durable intent no remote exactly-once guarantee | No replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R05 | AP-P046 | V15-04 | one-shot send outside callback, no transport replay | Complete invocation oracle; no automatic retries | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R05 | AP-F012 | V00-03 | Durable correlation, bounded retries and no blind replay | Qualified driver/provider evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R05 | AP-F061 | V01-05 | No hidden retries; unknown external outcome nonretryable | Complete invocation log | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R05 | AP-H195 | V14-07 | Definitely aborted transaction retry distinct from provider retry | Renewed checks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R05 | AP-I123 | V16-06 | Disable implicit SDK/client/proxy/queue retry/redirect | Each transport layer independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R05 | AP-Q145 | V22-04 | Secret leakage and hidden retries | Synthetic canary and invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R06 | AP-I013 | V15-02 | Failover preserves authoritative lookup and generation | Qualified read semantics and no false absence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R06 | AP-I014 | V15-02 | Session/transaction/logical operation identity distinct | Separate original commit retry and body retry | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R06 | AP-I015 | V15-02 | Definite abort differs from unknown commit | No new invocation from unknown | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R06 | AP-I025 | V15-02 | Unavailable primary/uncertain commit blocks dispatch; original lookup | Restore qualification separate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R07 | AP-P043 | V15-04 | renew time/guards on definitely aborted retry | Stable logical op, fresh predicates, bounded retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R07 | AP-H195 | V14-07 | Definitely aborted transaction retry distinct from provider retry | Renewed checks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R07 | AP-I014 | V15-02 | Session/transaction/logical operation identity distinct | Separate original commit retry and body retry | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R07 | AP-I015 | V15-02 | Definite abort differs from unknown commit | No new invocation from unknown | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.02-R08 | AP-P023 | V11-06 | escalated to uncertain requires new evidence and recovery grant | Independently remove grant and new evidence | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.02-R09 | AP-P024 | V11-06 | escalated/uncertain to settled needs authoritative evidence and confirmed settlement | Accounting terminal not business success | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C01 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C01 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C01 | AP-P028 | V15-04 | real conditional write on each applicable guard | Snapshot/no-op write negative control in isolated harness only | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C01 | AP-P029 | V15-04 | eligibility revision separate from write sequence | Compatible touch must not invalidate unrelated eligibility | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C01 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C02 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C02 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C02 | AP-P028 | V15-04 | real conditional write on each applicable guard | Snapshot/no-op write negative control in isolated harness only | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C02 | AP-P029 | V15-04 | eligibility revision separate from write sequence | Compatible touch must not invalidate unrelated eligibility | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C02 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C03 | AP-F094 | V02-03 | Revocation fences new claims; earlier claims reconcile | Guard ordering | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C03 | AP-H013 | V10-02 | Suspension writes applicable shared authority guards | Specific registry suspension actual guard binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C04 | AP-F094 | V02-03 | Revocation fences new claims; earlier claims reconcile | Guard ordering | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C04 | AP-H013 | V10-02 | Suspension writes applicable shared authority guards | Specific registry suspension actual guard binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C05 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C05 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C05 | AP-S041 | V11-03 | Constitution and policy both current | Distinct snapshot revisions and mutation subtypes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C05 | AP-S049 | V11-03 | Changed required context/policy/fence/evidence invalidates decision | Actual applicable shared writes and opposite order | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C06 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C06 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C06 | AP-S041 | V11-03 | Constitution and policy both current | Distinct snapshot revisions and mutation subtypes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C07 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C08 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C09 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C09 | AP-S066 | V11-05 | Approval/evidence/exclusion guards same claim transaction | Actual same-transaction writes and both orderings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C10 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C100 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C100 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C101 | AP-P020 | V11-06 | claimed to settled only terminal outcome and confirmed accounting | Outcome and settlement acknowledgement separate | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C101 | AP-P025 | V11-06 | no reverse transition to issued/claimed | Enumerate forbidden source/target pairs; no invocation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C101 | AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | Observe usage components, terminal state and holds | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C102 | AP-P020 | V11-06 | claimed to settled only terminal outcome and confirmed accounting | Outcome and settlement acknowledgement separate | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C102 | AP-P025 | V11-06 | no reverse transition to issued/claimed | Enumerate forbidden source/target pairs; no invocation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C102 | AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | Observe usage components, terminal state and holds | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C103 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C103 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C104 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C104 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C105 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C105 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C106 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C106 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C107 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C107 | AP-I003 | V15-01 | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | Independently vary identity and state | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C108 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C108 | AP-I003 | V15-01 | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | Independently vary identity and state | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C109 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C109 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C11 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C11 | AP-S066 | V11-05 | Approval/evidence/exclusion guards same claim transaction | Actual same-transaction writes and both orderings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C110 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C110 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C111 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C111 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C112 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C112 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C113 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C113 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C114 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C114 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C115 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C115 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C116 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C116 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C117 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C117 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C118 | AP-S094 | V11-08 | Stop blocks affected new admission | Earlier admission liabilities retained | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C118 | AP-S095 | V11-08 | Stop blocks affected new claims | Earlier claims in-flight; no remote cancellation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C118 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C119 | AP-I028 | V15-03 | GLOBAL/TENANT/PROJECT/SHARED scope identities explicit | Exact deployment and shared topology | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C12 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C120 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C120 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C121 | AP-P036 | V15-04 | old/new key migration or common guard | Actual affected scope closure; incomplete means contain | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C121 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C122 | AP-S023 | V11-02 | Credential revocation checked | Explicit revocation-before-claim variant and actual shared guard | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C122 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C123 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C123 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C124 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C124 | AP-Q064 | V20-05 | Config/capability/exclusion/clock revision bound to claim | Each dependency and real shared guard | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C125 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C125 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C126 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C126 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C127 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C127 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C128 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C128 | AP-R017 | V04-03 | Provider endpoint account and window define quota | Separate provider, endpoint, account and window key changes | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C129 | AP-I028 | V15-03 | GLOBAL/TENANT/PROJECT/SHARED scope identities explicit | Exact deployment and shared topology | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C129 | AP-I129 | V16-07 | Shared guard/exclusion/release and evidence/approval races | Both orders and exact scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C13 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C130 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C130 | AP-P003 | V11-06 | tenant and project each match | Separate tenant and project mismatch | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C131 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C131 | AP-I003 | V15-01 | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | Independently vary identity and state | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C132 | AP-P036 | V15-04 | old/new key migration or common guard | Actual affected scope closure; incomplete means contain | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C132 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C133 | AP-F067 | V01-06 | Circuit breaker never waives authority | Probe-specific stop and grant restrictions | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C133 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C134 | AP-I002 | V15-01 | Guard scope/kind/key/revision/epoch/owner identify serialization boundary | Exact typed key and field binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C134 | AP-I028 | V15-03 | GLOBAL/TENANT/PROJECT/SHARED scope identities explicit | Exact deployment and shared topology | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C135 | AP-I002 | V15-01 | Guard scope/kind/key/revision/epoch/owner identify serialization boundary | Exact typed key and field binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C135 | AP-I030 | V15-03 | Guard/budget/exclusion canonical keys independent of requester | Same key for competing commands | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C136 | AP-P036 | V15-04 | old/new key migration or common guard | Actual affected scope closure; incomplete means contain | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C136 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C137 | AP-I031 | V15-03 | Eligibility revision separate from write sequence | Compatible writes not invalidation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C138 | AP-I032 | V15-03 | Revision reset/overflow prohibited | No generation reuse | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C139 | AP-I031 | V15-03 | Eligibility revision separate from write sequence | Compatible writes not invalidation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C14 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C15 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C15 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C16 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C16 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C17 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C17 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C18 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C18 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C19 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C19 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C19 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C19 | AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | Observe usage components, terminal state and holds | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C20 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C20 | AP-P019 | V11-06 | unclaimed expiry/revocation only | Observe conditional state transition and retain claimed intent | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C20 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C20 | AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | Observe usage components, terminal state and holds | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C21 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C21 | AP-S066 | V11-05 | Approval/evidence/exclusion guards same claim transaction | Actual same-transaction writes and both orderings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C22 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C23 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C23 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C24 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C24 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C25 | AP-Q064 | V20-05 | Config/capability/exclusion/clock revision bound to claim | Each dependency and real shared guard | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C26 | AP-Q064 | V20-05 | Config/capability/exclusion/clock revision bound to claim | Each dependency and real shared guard | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C27 | AP-Q142 | V22-04 | Forged identity/delegation/scope/membership races | Exact workload and role bindings | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C28 | AP-Q142 | V22-04 | Forged identity/delegation/scope/membership races | Exact workload and role bindings | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C29 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C29 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C29 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C29 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C30 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C30 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C30 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C30 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C31 | AP-P036 | V15-04 | old/new key migration or common guard | Actual affected scope closure; incomplete means contain | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C32 | AP-P036 | V15-04 | old/new key migration or common guard | Actual affected scope closure; incomplete means contain | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-C33 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C33 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C33 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C33 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C34 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C34 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C34 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C34 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C35 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C35 | AP-S099 | V11-08 | Resume explicit owner and new epoch | Prior permit never reactivated | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C36 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C36 | AP-S099 | V11-08 | Resume explicit owner and new epoch | Prior permit never reactivated | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C37 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C37 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C37 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C37 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C38 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C38 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C38 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C38 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C39 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C39 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C39 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C39 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C40 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C40 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C40 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C40 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C41 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C41 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C41 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C41 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C42 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C42 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C42 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C42 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C43 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C43 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C43 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C43 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C44 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C44 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C44 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C44 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C45 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C45 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C45 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C45 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C46 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C46 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C46 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C46 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C47 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C47 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C47 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C48 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C48 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C48 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C49 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C49 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C49 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C50 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C50 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C50 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C51 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C51 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C51 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C52 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C52 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C52 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C53 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C53 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C53 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C54 | AP-P008 | V11-06 | constitution snapshot current | Separate constitution from policy | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C54 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C54 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C55 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C55 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C56 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C56 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C57 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C57 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C58 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C58 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C59 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C59 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C60 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C60 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C61 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C61 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C62 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C62 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C63 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C63 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C64 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C64 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C65 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C65 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C66 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C66 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C67 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C67 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C68 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C68 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C69 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C69 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C70 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C70 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C71 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C71 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C72 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C72 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C73 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C73 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C74 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C74 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C75 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C75 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C76 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C76 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C77 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C77 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C77 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C78 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C78 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C78 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C79 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C79 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C79 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C80 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C80 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C80 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C81 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C81 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C82 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C82 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C83 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C83 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C84 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C84 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C85 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C85 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C86 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C86 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C87 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C87 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C88 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C88 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C89 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C89 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C90 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C90 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C91 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C91 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C92 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C92 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C93 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C93 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C94 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C94 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C95 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C95 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C96 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C96 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C97 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C97 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C98 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C98 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C99 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-C99 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N01 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N01 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N02 | AP-P009 | V11-06 | policy snapshot current | Separate policy from constitution | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-001.03-N03 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-001.03-N04 | AP-P010 | V11-06 | required evidence revision current | Separate required evidence refs and actual freshness | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-001.03-N05 | AP-P012 | V11-06 | required recommendation revision current | Applicable only when required; missing required ref denies | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-001.03-N06 | AP-P011 | V11-06 | required approval revision current | Separate approval revision and scope | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-001.03-N07 | AP-Q064 | V20-05 | Config/capability/exclusion/clock revision bound to claim | Each dependency and real shared guard | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N08 | AP-I007 | V15-01 | Permit references complete current dependencies | Inherit AP-P field-level register | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N09 | AP-I007 | V15-01 | Permit references complete current dependencies | Inherit AP-P field-level register | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N10 | AP-I083 | V16-02 | Server derives exclusion keys and bound guards | No caller authority metadata | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N11 | AP-I012 | V15-02 | Snapshot alone not guard serialization | Real conditional writes | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N12 | AP-I012 | V15-02 | Snapshot alone not guard serialization | Real conditional writes | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N13 | AP-I041 | V15-05 | Invalidate only authorized record owner and shared guard | Atomic mutation and audit | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-N14 | AP-I041 | V15-05 | Invalidate only authorized record owner and shared guard | Atomic mutation and audit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N14 | AP-I054 | V15-06 | Invariant-changing event persists in same transaction | Audit failure prevents claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N14 | AP-I193 | V18-02 | Invariant-changing audit atomic | Audit failure blocks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N15 | AP-P040 | V15-04 | upper bound exclusive | Equality and greater deny | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N15 | AP-P042 | V15-04 | fresh healthy clock generation | Check interval, sample freshness and current generation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N16 | AP-H165 | V14-03 | Context digest bound and changes serialize with claim | Both orders | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-N16 | AP-F118 | V03-01 | Active constitution/policy/context digest/clock bound | Independent snapshot/time changes | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-P01 | AP-P026 | V15-04 | derive guard set server-side | Caller supplied set cannot replace authoritative derivation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-P01 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-P01 | AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | Inject failure before each write; no usable claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-P02 | AP-P029 | V15-04 | eligibility revision separate from write sequence | Compatible touch must not invalidate unrelated eligibility | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-P02 | AP-I031 | V15-03 | Eligibility revision separate from write sequence | Compatible writes not invalidation | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R01 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R01 | AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | No recovered send; distinct four axes | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R02 | AP-Q065 | V20-05 | Unqualified atomic invalidation requires containment | No unsafe reload | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-001.03-R03 | AP-H013 | V10-02 | Suspension writes applicable shared authority guards | Specific registry suspension actual guard binding | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R03 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R04 | AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | No recovered send; distinct four axes | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R04 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R05 | AP-P027 | V15-04 | missing/additional/changed dependencies reject | Separate three variants at claim | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-001.03-R05 | AP-P048 | V15-04 | missing unqualified record not definitive abort | Verify actual fixture input before binding; no invocation or release | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-R002 | V04-01 | Used plus reserved plus requested at most limit | Exact typed arithmetic and boundary equality | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-R004 | V04-01 | All ledgers reserve atomically or none | Authoritative counters and no partial holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-R005 | V04-01 | No check-then-write admission | Deliberate isolated read/write skew control; actual conditional writes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-F075 | V02-01 | Budget and ownership enforced outside model | Atomic oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-F084 | V02-02 | Sustainability/ownership | Atomic budgets and lease | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | Actual enforcement and individual oracle bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C01 | AP-Q094 | V21-02 | Concurrent reservations and unknown usage retain exposure | Deterministic invariant separate from study | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C02 | AP-R003 | V04-01 | Compatible units and windows only | Separate unit mismatch from wrong window | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C02 | AP-R010 | V04-02 | Limit/window start/end typed and valid | Missing, inverted or incompatible intervals and limits | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C02 | AP-R015 | V04-02 | Rollover preserves unresolved prior liabilities | Old window remains attributable | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C03 | AP-R041 | V04-06 | Compatible duplicate returns prior result | No duplicate reserve | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.01-C04 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C04 | AP-R004 | V04-01 | All ledgers reserve atomically or none | Authoritative counters and no partial holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C04 | AP-R044 | V04-06 | All ledgers and reservation/audit atomic | Inject failure at each write including mandatory audit | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C04 | AP-F008 | V00-03 | Deterministic authorization and atomic reservation/ownership | Inherit exact predicate registers | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C04 | AP-F065 | V01-06 | Atomic reservation preserves shared invariant | No partial reserve | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C04 | AP-I039 | V15-05 | Admit only scoped admission authority and atomic write set | Exact collection/field mutations and grants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C05 | AP-R002 | V04-01 | Used plus reserved plus requested at most limit | Exact typed arithmetic and boundary equality | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C05 | AP-R010 | V04-02 | Limit/window start/end typed and valid | Missing, inverted or incompatible intervals and limits | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C05 | AP-R014 | V04-02 | Exact decimal or integer money arithmetic | No binary floating comparison | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C06 | AP-R017 | V04-03 | Provider endpoint account and window define quota | Separate provider, endpoint, account and window key changes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C06 | AP-R018 | V04-03 | Provider limits and local headroom both enforced | Independently exhaust upstream and local capacity | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-C06 | AP-I162 | V17-05 | Parent/shared cap and known reset/freshness shown | No invented reset or isolated child headroom | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N01 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N01 | AP-R012 | V04-02 | Parent cap cannot be bypassed by child headroom | No reservation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N01 | AP-R061 | V04-08 | Insufficient capacity returns DEFER with reason | Exact reason and disposition binding pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N01 | AP-I162 | V17-05 | Parent/shared cap and known reset/freshness shown | No invented reset or isolated child headroom | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N02 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N02 | AP-R013 | V04-02 | Child cap also mandatory | No reservation despite parent headroom | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N02 | AP-R032 | V04-04 | Insufficient budget denies further generation | Explicit subsequent generation at exhausted bound | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N02 | AP-R061 | V04-08 | Insufficient capacity returns DEFER with reason | Exact reason and disposition binding pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N03 | AP-R003 | V04-01 | Compatible units and windows only | Separate unit mismatch from wrong window | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N03 | AP-R009 | V04-02 | Budget scope/resource/unit identity | Separate malformed or mismatched fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N03 | AP-I035 | V15-03 | Schema types/units validated; active/deadline indexes | Per-field validators and index plan | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N04 | AP-R006 | V04-01 | Critical reserve separately authorized | No unauthorized borrowing | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N04 | AP-R055 | V04-07 | Emergency reserve independent | No unauthorized borrowing | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N04 | AP-R060 | V04-07 | Overload defers low priority and protects recovery reserve | Exact recovery eligibility and reserve bound | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N04 | AP-F098 | V02-04 | Honor scope/quotas; heartbeat and uncertainty report | No stale extension | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N05 | AP-R040 | V04-06 | Reservation key scoped to tenant/project/task/attempt and idempotency | Separate each key component and scope mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N05 | AP-R042 | V04-06 | Mismatched digest denied | Original reservation unchanged | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N06 | AP-R009 | V04-02 | Budget scope/resource/unit identity | Separate malformed or mismatched fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N06 | AP-R017 | V04-03 | Provider endpoint account and window define quota | Separate provider, endpoint, account and window key changes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N06 | AP-I005 | V15-01 | Shared canonical scope independent of requester | No per-project partition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N06 | AP-I030 | V15-03 | Guard/budget/exclusion canonical keys independent of requester | Same key for competing commands | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N07 | AP-R007 | V04-01 | Resource ledger owner; no direct agent mutation | Inspect command authority and unchanged counters | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N07 | AP-F051 | V01-04 | Resource owns budgets not grants | Resource workload-specific grant denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-N08 | AP-R014 | V04-02 | Exact decimal or integer money arithmetic | No binary floating comparison | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.01-P01 | AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | Independently omit or exhaust each pool; exact topology pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-P01 | AP-R011 | V04-02 | Committed usage/reserved/version/policy reference | Independently bind counters, expected revision and policy | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-R01 | AP-R008 | V04-01 | Unknown commit lookup and consumption retained | Stable reservation identity; no blind retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-R01 | AP-F027 | V01-01 | Atomic admission denial or unknown yields no usable permit | Explicit denial and unknown admission delivery oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-R02 | AP-R011 | V04-02 | Committed usage/reserved/version/policy reference | Independently bind counters, expected revision and policy | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-R02 | AP-R016 | V04-02 | Counter divergence freezes and requires authorized event reconstruction | Separate freeze, authorization and reconstruction completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-R02 | AP-R064 | V04-08 | Resume through normal admission after reconciliation | No automatic resume or cap increase; explicit cap mutation denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.01-R02 | AP-R065 | V04-08 | Inconsistent ledger stops effects and correction approved | Separate approval and before/after evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-P062 | V19-05 | local absence and no possible send proven before release | Distinguish definitely absent claim from terminal provider no-effect | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-R045 | V04-06 | Conditional fence prevents new claim before unused release | Opposing orders distinct | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-H114 | V13-03 | Concurrency/invalidation/exclusion/release/unknown/replay scenarios | Actual ordering and separate oracle assertions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-I042 | V15-05 | Release unused requires authoritative proof and fencing | No independent deletion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C01 | AP-I129 | V16-07 | Shared guard/exclusion/release and evidence/approval races | Both orders and exact scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C02 | AP-P014 | V11-06 | reservation ID and state match | Wrong scoped reservation and terminal state separate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C02 | AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | Both orders with safe release prerequisites | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C02 | AP-R045 | V04-06 | Conditional fence prevents new claim before unused release | Opposing orders distinct | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C02 | AP-I042 | V15-05 | Release unused requires authoritative proof and fencing | No independent deletion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C03 | AP-R029 | V04-04 | Measured usage settled once by correlated request ID | Provider request correlation independently tested | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.02-C04 | AP-R049 | V04-06 | Unknown remainder and exclusions held | No terminalization from partial observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C04 | AP-I003 | V15-01 | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | Independently vary identity and state | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C05 | AP-R029 | V04-04 | Measured usage settled once by correlated request ID | Provider request correlation independently tested | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-C05 | AP-R048 | V04-06 | Partial measured components monotonic and deduplicated | Stable component IDs and conflicting duplicate amounts | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N01 | AP-R047 | V04-06 | TTL/lease elapsed or absent response not release proof | No premature release | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.02-N02 | AP-R040 | V04-06 | Reservation key scoped to tenant/project/task/attempt and idempotency | Separate each key component and scope mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N02 | AP-I034 | V15-03 | Operation identity binds command kind and digest | Exact scoped command tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N03 | AP-I076 | V16-02 | Schema/op/correlation/scope/revision/payload/digest envelope | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N03 | AP-I165 | V17-05 | Budget change exact scoped approval and revision | Adjustment-specific grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N04 | AP-R047 | V04-06 | TTL/lease elapsed or absent response not release proof | No premature release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N04 | AP-R096 | V05-04 | TTL and heartbeat do not release exposure | No stale restoration | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N05 | AP-I036 | V15-03 | TTL never releases exposure or authority | No automatic release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N05 | AP-I062 | V15-07 | Unresolved effects/active resources/exclusions protected | No expiry release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N06 | AP-I160 | V17-05 | All budget scope/unit/window/limit/usage/reserved/uncertain displayed | Each field and applicable pool | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N06 | AP-I215 | V18-05 | Latency units and bounded labels; scoped drilldown | Exact histogram and cardinality | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N06 | AP-I218 | V18-05 | Duplicate delivery and unit mismatch detected | Metric-specific dedup | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N07 | AP-E073 | V08-01 | Unknown effect retains hold; expiry alone not release | No elapsed-time release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N07 | AP-I062 | V15-07 | Unresolved effects/active resources/exclusions protected | No expiry release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N07 | AP-I164 | V17-05 | Exclusion/settlement unresolved separate; expiry not capacity | No inferred release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N08 | AP-R047 | V04-06 | TTL/lease elapsed or absent response not release proof | No premature release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N08 | AP-Q070 | V20-06 | Elapsed time cannot release uncertain holds | Authoritative proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N09 | AP-R043 | V04-06 | HELD/CONSUMED/RELEASED/UNCERTAIN disposition | Enumerate legal/illegal state transitions; clarify UNCERTAIN representation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-N09 | AP-R049 | V04-06 | Unknown remainder and exclusions held | No terminalization from partial observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P01 | AP-R046 | V04-06 | Authoritative safe no-claim or final usage proof | No possible delayed effect where required | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P01 | AP-F033 | V01-01 | Return UNCERTAIN to PERMITTED/DEFERRED only with safe proof | Projection-specific transition and confirmed issuance/absence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P02 | AP-R043 | V04-06 | HELD/CONSUMED/RELEASED/UNCERTAIN disposition | Enumerate legal/illegal state transitions; clarify UNCERTAIN representation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P02 | AP-R046 | V04-06 | Authoritative safe no-claim or final usage proof | No possible delayed effect where required | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P02 | AP-I043 | V15-05 | Settle verified outcome/usage and safe exclusion release | No unverified terminal disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P03 | AP-I160 | V17-05 | All budget scope/unit/window/limit/usage/reserved/uncertain displayed | Each field and applicable pool | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P03 | AP-I161 | V17-05 | Uncertainty not double counted | Remaining admissible capacity 50 in supplied synthetic fixture | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P03 | AP-I213 | V18-05 | Gauges holds/exclusions/queue/reconciliation age and overrun | Separate scope/unit and actual usage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-P03 | AP-I214 | V18-05 | Uncertainty not counted twice | Ledger totals | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-R023 | V04-03 | Unknown dispatch conservatively counted | Request-unit usage distinct from token/cost liability | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-R048 | V04-06 | Partial measured components monotonic and deduplicated | Stable component IDs and conflicting duplicate amounts | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-R049 | V04-06 | Unknown remainder and exclusions held | No terminalization from partial observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-I043 | V15-05 | Settle verified outcome/usage and safe exclusion release | No unverified terminal disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-Q003 | V19-01 | Prior claims and resource/exclusion exposure retained | No premature release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-Q016 | V19-03 | Rebuild usage/liability/exclusions atomically | Component-level reconciliation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-Q094 | V21-02 | Concurrent reservations and unknown usage retain exposure | Deterministic invariant separate from study | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R01 | AP-Q105 | V21-04 | Unknown effect retains holds and no replay | Recovery only | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R02 | AP-R051 | V04-06 | Unknown settlement acknowledgement resolves original operation | No repeated accounting or release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R02 | AP-I164 | V17-05 | Exclusion/settlement unresolved separate; expiry not capacity | No inferred release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R03 | AP-R008 | V04-01 | Unknown commit lookup and consumption retained | Stable reservation identity; no blind retry | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.02-R04 | AP-R050 | V04-06 | Terminal no effect may still have measured usage | Account actual usage | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R04 | AP-I116 | V16-06 | Partial effect and measured final usage | Component-level accounting | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.02-R05 | AP-I166 | V17-05 | Unavailable ledger unknown; stale adjustment blocked | No optimistic update | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.03-C01 | AP-R028 | V04-04 | Observed overrun fully measured and escalated | Record full usage; block affected admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C01 | AP-R052 | V04-06 | Overrun fully recorded and affected admission blocked | Escalation and full usage | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C01 | AP-I130 | V16-07 | Clock/expiry/overrun/duplicate/recovered claim | Individual boundaries | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C02 | AP-R028 | V04-04 | Observed overrun fully measured and escalated | Record full usage; block affected admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C02 | AP-R052 | V04-06 | Overrun fully recorded and affected admission blocked | Escalation and full usage | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C03 | AP-R033 | V04-05 | Concurrent worker slots bounded | One remaining slot; concurrent contention | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C03 | AP-R034 | V04-05 | CPU time ceiling enforced independently | CPU-specific hard enforcement and units | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C03 | AP-R035 | V04-05 | GPU time ceiling enforced independently | GPU-specific hard enforcement and units | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-C03 | AP-H050 | V10-08 | Local inference bounded compute | CPU/GPU/memory qualification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N01 | AP-S056 | V11-04 | Typed resource dimensions bounded | Per-dimension bound and unit qualification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N01 | AP-R024 | V04-04 | Enforceable upper bound includes input and output | Estimate alone insufficient | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N02 | AP-R024 | V04-04 | Enforceable upper bound includes input and output | Estimate alone insufficient | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N02 | AP-R027 | V04-04 | Unqualified required bound denies workload | No invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N02 | AP-I105 | V16-05 | IO/capability/context/resource contract | Separate schema and limits | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N03 | AP-R030 | V04-04 | Token and monetary units distinct | No unit conversion assumption | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.03-N04 | AP-R028 | V04-04 | Observed overrun fully measured and escalated | Record full usage; block affected admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N04 | AP-R052 | V04-06 | Overrun fully recorded and affected admission blocked | Escalation and full usage | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N04 | AP-H088 | V12-07 | Budget compliance and provenance coverage | Exact metric numerator/denominator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N04 | AP-I055 | V15-06 | Guard/hold/reservation/overrun/claim/outcome linkage | Each event class and authoritative references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N04 | AP-I194 | V18-02 | Guard/exclusion/settlement/overrun/ack/outcome linked | Each event type | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N05 | AP-R018 | V04-03 | Provider limits and local headroom both enforced | Independently exhaust upstream and local capacity | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N05 | AP-R019 | V04-03 | Rate-limit signal reduces eligible capacity | Authoritative lower eligible bound | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N06 | AP-I163 | V17-05 | Actual overrun and blocked admission displayed | No capped usage display | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N06 | AP-I213 | V18-05 | Gauges holds/exclusions/queue/reconciliation age and overrun | Separate scope/unit and actual usage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N07 | AP-R025 | V04-04 | Provider output ceiling and accounting semantics qualified | Configuration alone not proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N07 | AP-H048 | V10-08 | Model/version/context class/output/deadline/reservation envelope | Independent descriptor and resource fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N08 | AP-R020 | V04-03 | Retries consume fresh quota absent qualified exception | Separate ordinary retry from qualified provider exception | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N08 | AP-R026 | V04-04 | Tool loop and retry independently admitted | Separate loop iteration and retry cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N08 | AP-R032 | V04-04 | Insufficient budget denies further generation | Explicit subsequent generation at exhausted bound | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N08 | AP-H154 | V14-01 | Tool/resource/step bounds | Independent bound and bypass tests | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N09 | AP-R034 | V04-05 | CPU time ceiling enforced independently | CPU-specific hard enforcement and units | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N09 | AP-R035 | V04-05 | GPU time ceiling enforced independently | GPU-specific hard enforcement and units | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N09 | AP-R036 | V04-05 | Memory ceiling enforced by OS/container | Missing enforcement denies; crash held | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N09 | AP-H050 | V10-08 | Local inference bounded compute | CPU/GPU/memory qualification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N10 | AP-R037 | V04-05 | Bounded worker deadline | Worker deadline distinct from slot lease | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-N10 | AP-R038 | V04-05 | Expired slot lease cannot authorize new task | No new allocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-P01 | AP-R024 | V04-04 | Enforceable upper bound includes input and output | Estimate alone insufficient | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.03-R01 | AP-R031 | V04-04 | Streaming interruption absent usage held and reconciled | No zero-usage inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-R01 | AP-H052 | V10-08 | Timeout/stream interruption usage retained; no auto switch | Known usage settle; unknown held | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-R02 | AP-R039 | V04-05 | Orphan fenced or terminated before reuse | Unknown capacity retained | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-002.03-R03 | AP-R036 | V04-05 | Memory ceiling enforced by OS/container | Missing enforcement denies; crash held | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-002.03-R03 | AP-R039 | V04-05 | Orphan fenced or terminated before reuse | Unknown capacity retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-R066 | V05-01 | One active lease generation per scoped task | At most one current owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-R071 | V05-01 | Coordination owns task lease; scheduler proposes | Unauthorized direct mutation and index qualification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-R085 | V05-03 | Fence increment owner expiry and claim audit atomic | Each required write and monotonic generation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-R097 | V05-05 | Monotonic per-task generation | Explicit generation increment/overflow and scoped uniqueness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-F008 | V00-03 | Deterministic authorization and atomic reservation/ownership | Inherit exact predicate registers | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-F075 | V02-01 | Budget and ownership enforced outside model | Atomic oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-F084 | V02-02 | Sustainability/ownership | Atomic budgets and lease | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C01 | AP-Q104 | V21-04 | Racing claims/stale worker/lost ack/crash after dispatch | Deterministic invariants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C02 | AP-R095 | V05-04 | Reassignment fences atomically and classifies prior claims | Earlier claim retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C02 | AP-H142 | V13-08 | Before/after reservation commit and lease renewal fault points | Actual fault boundary vs race distinct | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C03 | AP-R091 | V05-04 | Renewal current generation and eligibility | Explicit stale generation renewal | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C03 | AP-R095 | V05-04 | Reassignment fences atomically and classifies prior claims | Earlier claim retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C03 | AP-H142 | V13-08 | Before/after reservation commit and lease renewal fault points | Actual fault boundary vs race distinct | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C04 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C04 | AP-S049 | V11-03 | Changed required context/policy/fence/evidence invalidates decision | Actual applicable shared writes and opposite order | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C04 | AP-R099 | V05-05 | Dispatch checks current fence and records intent atomically | No stale claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C04 | AP-R100 | V05-05 | Fence invalidation and claim same task guard | Both commit orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C05 | AP-P013 | V11-06 | task fence current | Missing versus stale fence independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C05 | AP-R100 | V05-05 | Fence invalidation and claim same task guard | Both commit orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C05 | AP-R101 | V05-05 | Provider may not honor local fence; prior effects reconcile | No remote cancellation inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C05 | AP-F017 | V00-05 | Permit expiry and fence do not cancel earlier remote effects | Retain claims and exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C06 | AP-R086 | V05-03 | Coupled admission atomic or non-dispatchable intermediate | No dispatch on partial eligibility | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-C07 | AP-R116 | V05-07 | Durable recomputation; late/ambiguous predecessor blocks | No authority from late event | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C07 | AP-H034 | V10-05 | Consumer dedup and out-of-order authoritative checks | Message-specific state and version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C08 | AP-R088 | V05-03 | Definite abort and matching duplicate handled distinctly | Stable operation; no extra fence | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-C09 | AP-R094 | V05-04 | Definite expiry lower bound at decision | Uncertain clock not expiry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-C09 | AP-F101 | V02-04 | Expired lease blocks new claims; safe fallback only | Recovery not business invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N01 | AP-R068 | V05-01 | Owner/deadline/fence/status/attempt bound | Independent field mismatch and missing field cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N01 | AP-R082 | V05-03 | Conditional tenant/project/task match | Separate all scope tuple components | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N01 | AP-R098 | V05-05 | Every mutation checks tenant owner current fence | Independently wrong owner with valid scope/fence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N02 | AP-R068 | V05-01 | Owner/deadline/fence/status/attempt bound | Independent field mismatch and missing field cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N02 | AP-R091 | V05-04 | Renewal current generation and eligibility | Explicit stale generation renewal | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N02 | AP-R098 | V05-05 | Every mutation checks tenant owner current fence | Independently wrong owner with valid scope/fence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N02 | AP-F064 | V01-06 | Lease/fence reject stale actor | Both mutation and claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N03 | AP-R099 | V05-05 | Dispatch checks current fence and records intent atomically | No stale claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N03 | AP-F050 | V01-04 | Coordination owns lease/fence not external outcome | No coordination self-verification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N03 | AP-F064 | V01-06 | Lease/fence reject stale actor | Both mutation and claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N03 | AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | Actual enforcement and individual oracle bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N03 | AP-Q104 | V21-04 | Racing claims/stale worker/lost ack/crash after dispatch | Deterministic invariants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N04 | AP-R089 | V05-04 | Authoritative time and bounded TTL/heartbeat | TTL and heartbeat interval exact bounds pending | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-N05 | AP-R084 | V05-03 | Eligible state and absent/definitely expired safe lease | Separate state, active lease, expiry and prior effect safety | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N05 | AP-R094 | V05-04 | Definite expiry lower bound at decision | Uncertain clock not expiry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N06 | AP-R089 | V05-04 | Authoritative time and bounded TTL/heartbeat | TTL and heartbeat interval exact bounds pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N06 | AP-R092 | V05-04 | Maximum extension and task deadline enforced | Separate each limit | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N07 | AP-R083 | V05-03 | Expected version matches | No stale mutation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N07 | AP-H155 | V14-02 | Validate manifest and ownership before admission | Exact manifest gate and ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N08 | AP-R068 | V05-01 | Owner/deadline/fence/status/attempt bound | Independent field mismatch and missing field cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N08 | AP-R090 | V05-04 | Renewal same principal | No ownership extension | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N09 | AP-R073 | V05-02 | PROPOSED to READY only eligible | Exact transition prerequisites pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N09 | AP-R075 | V05-02 | READY to CLAIMED then RUNNING | Separate ownership and execution state; no direct VERIFIED | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N10 | AP-R111 | V05-07 | Versioned task DAG with typed scoped edges | Version and graph digest independent | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N10 | AP-R112 | V05-07 | Cycles rejected | No READY | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N11 | AP-R111 | V05-07 | Versioned task DAG with typed scoped edges | Version and graph digest independent | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N11 | AP-R113 | V05-07 | Unauthorized cross-scope edge rejected | No dependency bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N12 | AP-R069 | V05-01 | Claim requires eligibility and completed dependencies | Explicit claim against blocked task | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N12 | AP-R073 | V05-02 | PROPOSED to READY only eligible | Exact transition prerequisites pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N12 | AP-R074 | V05-02 | READY to BLOCKED and back on verified dependencies | Explicit unblock positive and invalid unblock | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N12 | AP-R114 | V05-07 | Required terminal state and verified typed output | Separate terminal state, type, scope and verification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N13 | AP-R069 | V05-01 | Claim requires eligibility and completed dependencies | Explicit claim against blocked task | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N13 | AP-R074 | V05-02 | READY to BLOCKED and back on verified dependencies | Explicit unblock positive and invalid unblock | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N13 | AP-R115 | V05-07 | Failed predecessor blocks or authorized fallback | Positive separately authorized fallback | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N14 | AP-I172 | V17-07 | Principal/eligibility/obligation/task/lease/fence/permit/usage/hold/intent/outcome displayed | Field-level projection mapping | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N14 | AP-I174 | V17-07 | Heartbeat distinct from completion and current ownership | No false active owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N15 | AP-R067 | V05-01 | Immutable intent digest | Reject changed digest | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-N16 | AP-R070 | V05-01 | Ownership alone no effect authority | Fresh permit and claim mandatory | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N16 | AP-R086 | V05-03 | Coupled admission atomic or non-dispatchable intermediate | No dispatch on partial eligibility | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N17 | AP-R093 | V05-04 | Old lease valid through renewal commit | Exclusive upper boundary | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-N18 | AP-R074 | V05-02 | READY to BLOCKED and back on verified dependencies | Explicit unblock positive and invalid unblock | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-N18 | AP-R114 | V05-07 | Required terminal state and verified typed output | Separate terminal state, type, scope and verification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-P01 | AP-R075 | V05-02 | READY to CLAIMED then RUNNING | Separate ownership and execution state; no direct VERIFIED | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-P01 | AP-R084 | V05-03 | Eligible state and absent/definitely expired safe lease | Separate state, active lease, expiry and prior effect safety | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-P02 | AP-R093 | V05-04 | Old lease valid through renewal commit | Exclusive upper boundary | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-P03 | AP-R077 | V05-02 | CLAIMED to READY only fenced and safe proof | Fresh admission before effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-P03 | AP-F033 | V01-01 | Return UNCERTAIN to PERMITTED/DEFERRED only with safe proof | Projection-specific transition and confirmed issuance/absence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R01 | AP-R087 | V05-03 | Lost ack original claim op lookup | No double claim | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-R02 | AP-R088 | V05-03 | Definite abort and matching duplicate handled distinctly | Stable operation; no extra fence | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-R03 | AP-R096 | V05-04 | TTL and heartbeat do not release exposure | No stale restoration | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R03 | AP-F098 | V02-04 | Honor scope/quotas; heartbeat and uncertainty report | No stale extension | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R04 | AP-R095 | V05-04 | Reassignment fences atomically and classifies prior claims | Earlier claim retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R04 | AP-H014 | V10-02 | Reconcile leases/prior claims and retain audit lineage | No historical deletion | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R05 | AP-R116 | V05-07 | Durable recomputation; late/ambiguous predecessor blocks | No authority from late event | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-R06 | AP-R078 | V05-02 | Unknown dispatch claim moves task to UNCERTAIN | No READY or replay | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.01-R07 | AP-R076 | V05-02 | RUNNING to VERIFIED/FAILED only appropriate disposition | Known failure vs verified success separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R07 | AP-R081 | V05-02 | UNCERTAIN terminal only authoritative evidence otherwise escalate | No automatic replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.01-R07 | AP-F031 | V01-01 | VERIFIED requires authoritative outcome not necessarily success | Verification vs accounting vs task success | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C01 | AP-R072 | V05-01 | Lost owner fenced before safe reassignment | Reconcile prior dispatch first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C01 | AP-R144 | V06-05 | Reassignment invalidates lease/fence and classifies dispatch | Both orders and hold retention | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C01 | AP-F101 | V02-04 | Expired lease blocks new claims; safe fallback only | Recovery not business invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C02 | AP-R072 | V05-01 | Lost owner fenced before safe reassignment | Reconcile prior dispatch first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C02 | AP-R144 | V06-05 | Reassignment invalidates lease/fence and classifies dispatch | Both orders and hold retention | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C02 | AP-F101 | V02-04 | Expired lease blocks new claims; safe fallback only | Recovery not business invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C03 | AP-R148 | V06-05 | Fallback only eligible after safe disposition | Race exclusive assignment | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-C04 | AP-R117 | V06-01 | Every mandatory obligation accountable owner | Assigned or explicitly blocked/escalated | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C04 | AP-R122 | V06-01 | Conditional assignment acknowledgement completion/escalation lifecycle | Enumerate transitions and version conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C04 | AP-R134 | V06-03 | Atomic assignment version and ack deadline | Atomic writes and exact deadline boundary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-C04 | AP-Q111 | V21-05 | Required duties assigned or blocked | Deterministic ownership oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N01 | AP-R146 | V06-05 | Unknown effect blocks replacement regardless of impact | No impact-class exception | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N01 | AP-R150 | V06-06 | Escalate contradiction, unsafe request or unresolved effect | Independent trigger and scoped disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N02 | AP-R148 | V06-05 | Fallback only eligible after safe disposition | Race exclusive assignment | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N03 | AP-Q020 | V19-04 | Conditional fencing and authoritative dispatch inspection | No stale owner | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N04 | AP-R143 | V06-05 | Fallback candidate not simultaneous owner | No active second owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N04 | AP-Q109 | V21-05 | Unowned duties and redundant volunteers explicit | Separate study endpoints | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N05 | AP-R147 | V06-05 | Recovery owner no business invocation | Separate read-only reconciliation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N06 | AP-R128 | V06-02 | Missing heartbeat review not success/failure or punishment | Explicit no automatic misconduct/punitive disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N06 | AP-F098 | V02-04 | Honor scope/quotas; heartbeat and uncertainty report | No stale extension | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N06 | AP-I174 | V17-07 | Heartbeat distinct from completion and current ownership | No false active owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N06 | AP-Q019 | V19-04 | Expired lease/missing heartbeat not failed task | No automatic failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N07 | AP-R119 | V06-01 | Obligation/task/role/due/owner/fallback/evidence/version modeled | Independently missing or mismatched required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N07 | AP-R121 | V06-01 | Completion requires verifier evidence | Agent claim insufficient | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N07 | AP-R125 | V06-02 | Expected outcome/deadline/progress/final disposition | Field-level missing evidence and deadline | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N07 | AP-R127 | V06-02 | Reported versus verified outcome distinct | Unsupported completion denied | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N07 | AP-F050 | V01-04 | Coordination owns lease/fence not external outcome | No coordination self-verification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N07 | AP-F055 | V01-04 | Audit/recovery correlation not unverified success | No replay or fabricated success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N08 | AP-R120 | V06-01 | Responsibility duty not execution grant | No invocation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N09 | AP-R119 | V06-01 | Obligation/task/role/due/owner/fallback/evidence/version modeled | Independently missing or mismatched required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N09 | AP-R122 | V06-01 | Conditional assignment acknowledgement completion/escalation lifecycle | Enumerate transitions and version conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N09 | AP-R124 | V06-02 | Accepted assignment and lease/fence recorded | Separate acknowledgement and current ownership evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N09 | AP-R136 | V06-03 | Stale ack version denied; no eligible candidate escalates | No second accountable owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N09 | AP-F100 | V02-04 | Claim/acknowledge/execute/report within permit | Exact task and assignment transitions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N10 | AP-R139 | V06-04 | No timed rotation of in-flight effectful duty | Retain exposure | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N11 | AP-R076 | V05-02 | RUNNING to VERIFIED/FAILED only appropriate disposition | Known failure vs verified success separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N11 | AP-R080 | V05-02 | Terminal result immutable except authorized correction | Positive authorized correction with immutable history | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N12 | AP-R118 | V06-01 | Separate verifier where required | No conflicting closure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N12 | AP-R132 | V06-03 | Separation of duties eligibility | Independent verifier restriction | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N12 | AP-F077 | V02-01 | High-impact independent verification | No self-review | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N12 | AP-F087 | V02-02 | Reliability/separation of duties | Independent evidence, no false consensus | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N12 | AP-H016 | V10-03 | Workload/budget/separation/isolation/qualification eligibility | Independent filter variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N13 | AP-R129 | V06-03 | Required capability eligibility | Isolate capability deficiency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N13 | AP-R130 | V06-03 | Required authorization eligibility | Isolate authorization deficiency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N13 | AP-R131 | V06-03 | Available capacity eligibility | Isolate capacity deficiency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N13 | AP-R140 | V06-04 | Eligibility/capacity override rotation preference | Separate unavailable versus capacity/authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N13 | AP-H016 | V10-03 | Workload/budget/separation/isolation/qualification eligibility | Independent filter variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N14 | AP-R138 | V06-04 | Advance only completed or explicitly skipped slot | No silent advance | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N15 | AP-R146 | V06-05 | Unknown effect blocks replacement regardless of impact | No impact-class exception | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-N16 | AP-R151 | V06-06 | Envelope correlation/obligation/scope/reason | Independent required field omissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N16 | AP-R152 | V06-06 | Envelope attempted actions/evidence/exposure/requested decision | Separate missing/mismatched fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-N16 | AP-E099 | V08-05 | Candidate dispositions, evidence, snapshot, exposure and deadline | Independent envelope field omissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P01 | AP-R072 | V05-01 | Lost owner fenced before safe reassignment | Reconcile prior dispatch first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P01 | AP-R123 | V06-01 | No eligible owner blocks work; preserve obligation on reassignment | Durable escalation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P01 | AP-R145 | V06-05 | Original obligation retained, new generation for attempt | Explicit identity continuity and generation increment | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P01 | AP-R148 | V06-05 | Fallback only eligible after safe disposition | Race exclusive assignment | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P01 | AP-Q021 | V19-04 | Safe no-claim/no-effect proof before atomic release/requeue | Fresh admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P01 | AP-Q110 | V21-05 | No eligible principal blocks; fallback fenced and reconciled | No duplicate effects | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P02 | AP-R133 | V06-03 | Deterministic tie-break | Same eligible set same selection | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P02 | AP-H017 | V10-03 | Rank eligible only; versioned stable tie and exclusion record | Exact ranking version and exclusion trace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-P03 | AP-R137 | V06-04 | Versioned schedule, stable eligible order, epoch and slot | Independent stale schedule/epoch and slot mutation | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R01 | AP-R079 | V05-02 | RUNNING uncertain effect to UNCERTAIN | Hold exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R01 | AP-Q022 | V19-04 | Possible claim assigns recovery only; obligation identity retained | No new business effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R01 | AP-Q105 | V21-04 | Unknown effect retains holds and no replay | Recovery only | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R02 | AP-Q020 | V19-04 | Conditional fencing and authoritative dispatch inspection | No stale owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R02 | AP-Q022 | V19-04 | Possible claim assigns recovery only; obligation identity retained | No new business effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-R117 | V06-01 | Every mandatory obligation accountable owner | Assigned or explicitly blocked/escalated | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-R123 | V06-01 | No eligible owner blocks work; preserve obligation on reassignment | Durable escalation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-R136 | V06-03 | Stale ack version denied; no eligible candidate escalates | No second accountable owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-R149 | V06-06 | Escalate no eligible owner or missed duty deadline | Distinct trigger and deadline boundary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-F097 | V02-04 | Submit evidence/dissent and defer/escalate unsafe work | Positive scoped rights and safe disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-H119 | V13-04 | Resource depletion/duplicates/unowned duties/correlated errors/dissent | Separate measured endpoints | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-Q109 | V21-05 | Unowned duties and redundant volunteers explicit | Separate study endpoints | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R03 | AP-Q110 | V21-05 | No eligible principal blocks; fallback fenced and reconciled | No duplicate effects | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R04 | AP-Q023 | V19-04 | Unavailable provider retains exposure | No replay | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R05 | AP-Q024 | V19-04 | Restored orphan not proof old worker dead | Independent closure | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R06 | AP-Q021 | V19-04 | Safe no-claim/no-effect proof before atomic release/requeue | Fresh admission | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R07 | AP-R140 | V06-04 | Eligibility/capacity override rotation preference | Separate unavailable versus capacity/authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R07 | AP-R141 | V06-04 | Persist skip reason and choose eligible successor | Stable rotation order | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R08 | AP-R135 | V06-03 | Explicit decline recorded with reason and eligible fallback | No assumed acceptance | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R09 | AP-R155 | V06-06 | Delivery failure durable pending and risky work blocked | No authority from transport failure | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R10 | AP-R157 | V06-06 | Duplicate escalation deduplicated | Original correlation and no duplicated authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R10 | AP-E103 | V08-05 | Deduplicate escalation and reject stale response | Conflict-specific identity and deadline | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R11 | AP-R081 | V05-02 | UNCERTAIN terminal only authoritative evidence otherwise escalate | No automatic replay | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-003.02-R12 | AP-R128 | V06-02 | Missing heartbeat review not success/failure or punishment | Explicit no automatic misconduct/punitive disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R12 | AP-I177 | V17-07 | Stale heartbeat unknown not failure or automatic reassignment | Ledger recovery only | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R13 | AP-R122 | V06-01 | Conditional assignment acknowledgement completion/escalation lifecycle | Enumerate transitions and version conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R13 | AP-R124 | V06-02 | Accepted assignment and lease/fence recorded | Separate acknowledgement and current ownership evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R13 | AP-R134 | V06-03 | Atomic assignment version and ack deadline | Atomic writes and exact deadline boundary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R14 | AP-R142 | V06-04 | Bounded attempts avoid endless rotation | Escalate exhausted candidate set | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R14 | AP-H021 | V10-03 | Fallback bounded | Router-specific attempt and time limits | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R15 | AP-R125 | V06-02 | Expected outcome/deadline/progress/final disposition | Field-level missing evidence and deadline | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R15 | AP-R149 | V06-06 | Escalate no eligible owner or missed duty deadline | Distinct trigger and deadline boundary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-003.02-R15 | AP-R154 | V06-06 | Bounded retry and acknowledgement | Separate attempt/elapsed/ack bounds; no numeric defaults | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C01 | AP-E119 | V09-02 | Explicit versioned rule regardless of impact | No implicit majority | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C01 | AP-E127 | V09-03 | Weighting versioned and explainable | Separate missing version and explanation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C02 | AP-E117 | V09-02 | Quorum distinct from decision threshold | Separate synthetic boundary cases | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-C03 | AP-E117 | V09-02 | Quorum distinct from decision threshold | Separate synthetic boundary cases | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-C04 | AP-E117 | V09-02 | Quorum distinct from decision threshold | Separate synthetic boundary cases | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-C05 | AP-E032 | V07-04 | Late and missing submissions explicitly labeled | No fabricated votes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C05 | AP-E118 | V09-02 | Abstention and missing explicit | Policy-defined disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C06 | AP-E123 | V09-02 | Conflicting duplicate revisions quarantined | No overwrite | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-C07 | AP-E001 | V07-01 | Independent observation before peer conclusion exposure | Observe all authorized channels before cutoff | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C07 | AP-E030 | V07-04 | Aggregation reads only after cutoff or explicit missing disposition | No early aggregation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-C07 | AP-E105 | V09-01 | Round binds policy snapshot, roles, cutoff, quorum and rule | Separate missing or stale bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N01 | AP-E026 | V07-03 | Multiple quotes of same source count one group | Actual provenance oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N01 | AP-E031 | V07-04 | Shared source access does not establish independence | No unsupported statistical independence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N01 | AP-E055 | V07-07 | Required independence satisfied | Policy-specific groups | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N01 | AP-E116 | V09-02 | Required roles and evidence groups | Numeric majority insufficient | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N01 | AP-Q116 | V21-06 | Identical source copies not independent corroboration | Deterministic source grouping | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N02 | AP-E115 | V09-02 | Distinct authenticated eligible principals | Separate duplicates, identity and eligibility | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N02 | AP-E122 | V09-02 | Duplicate principal/round submissions deduplicate | Exact principal and round-version key | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N03 | AP-E105 | V09-01 | Round binds policy snapshot, roles, cutoff, quorum and rule | Separate missing or stale bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N03 | AP-E116 | V09-02 | Required roles and evidence groups | Numeric majority insufficient | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N04 | AP-E023 | V07-03 | Transformation chain traced to original source | No artificial independent group | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N04 | AP-E125 | V09-03 | Common source and transformation grouped | Repeated transformed evidence not independent | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N05 | AP-E040 | V07-05 | Dissent/source links retained; resolve via evidence or escalate | Evidence-backed resolution and auditable escalation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N05 | AP-E108 | V09-01 | Retain unknowns and dissent | No fabricated agreement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N05 | AP-E149 | V09-06 | Every eligible principal can record scoped dissent | Positive authorized minority submission and scope denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N05 | AP-E152 | V09-06 | Policy-material contradiction disposed before qualification | No low-impact exception | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N06 | AP-E105 | V09-01 | Round binds policy snapshot, roles, cutoff, quorum and rule | Separate missing or stale bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N06 | AP-E119 | V09-02 | Explicit versioned rule regardless of impact | No implicit majority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N07 | AP-E007 | V07-01 | Authenticated producer, immutable validation revision | Authentication versus producer grant and revision lineage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N07 | AP-E012 | V07-02 | Producer and observation type validated | Distinguish identity, grant and type | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N07 | AP-E050 | V07-07 | Producer authorized | Separate producer authority from digest | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N07 | AP-E115 | V09-02 | Distinct authenticated eligible principals | Separate duplicates, identity and eligibility | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N08 | AP-E010 | V07-02 | Tenant and project scoped envelope | Independently change tenant/project | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N08 | AP-E054 | V07-07 | Scope matches | Cross-tenant evidence no eligibility | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N08 | AP-E104 | V09-01 | Round binds tenant/project/task/question | Separate question and scope mismatches | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N08 | AP-H164 | V14-03 | No cross-tenant context leakage | Context retrieval and output paths | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N09 | AP-E005 | V07-01 | High-impact policy specifies minimum evidence and contradiction handling | Missing rule versus insufficient evidence; no impact-based waiver | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N09 | AP-E009 | V07-01 | Missing/stale evidence denies or defers; agreement insufficient | No substitute quorum | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N09 | AP-E112 | V09-01 | Missing required evidence defer/escalate | No unsupported unanimous qualification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N09 | AP-F005 | V00-02 | Baseline policy-required evidence cannot be deferred with advanced aggregation | No unsupported qualification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N10 | AP-E004 | V07-01 | Evidence binds task, source, acquisition time and digest | Independently perturb each binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N10 | AP-E013 | V07-02 | Source reference and version present | Independent missing or stale version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N10 | AP-E021 | V07-03 | Original source and retrieval method tracked | Independent retrieval provenance and authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N10 | AP-E049 | V07-07 | Schema valid | Full V07-02 field-level binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N11 | AP-E004 | V07-01 | Evidence binds task, source, acquisition time and digest | Independently perturb each binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N11 | AP-E015 | V07-02 | Digest valid and content matches | Malformed vs tampered content | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N11 | AP-E049 | V07-07 | Schema valid | Full V07-02 field-level binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N12 | AP-E008 | V07-01 | Evidence lifecycle and scoped payload ownership | Explicit legal transitions and access/retention conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N12 | AP-E017 | V07-02 | Confidentiality controls payload storage | No unauthorized storage or disclosure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N12 | AP-E020 | V07-02 | Malformed/unauthorized evidence quarantined without payload disclosure | Audit metadata only within grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N12 | AP-E025 | V07-03 | Access authority validated | Separate source read and storage permissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N12 | AP-H139 | V13-07 | Minimize personal data; distribution limits and correlated examples | Explicit data minimization and lineage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N12 | AP-I066 | V15-07 | Minimize data; deletion/anonymization authorized and audited | Scoped positive deletion and redaction | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N13 | AP-E001 | V07-01 | Independent observation before peer conclusion exposure | Observe all authorized channels before cutoff | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N13 | AP-E028 | V07-04 | Peer conclusions isolated until signed/versioned cutoff | Exact cutoff signature/version, all authorized read paths | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N13 | AP-E106 | V09-01 | Independent observation precedes deliberation | No early peer conclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N14 | AP-E034 | V07-05 | Entity and scope normalized | Independent incompatible entity/scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N14 | AP-E036 | V07-05 | Comparable proposition defined | Exact proposition normalization and comparability rules | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N14 | AP-E041 | V07-05 | Unknown comparability unresolved, not contradiction or consistency | Distinct unresolved state | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N14 | AP-E126 | V09-03 | Quality/freshness/contradiction/independence assessed | Separate quality criterion and each required predicate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N15 | AP-E035 | V07-05 | Time and unit normalized | Independent incompatible units and times | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N15 | AP-E124 | V09-03 | Proposition/entity/time/unit/scope normalized | Each comparability predicate independently varied | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N16 | AP-E003 | V07-01 | Confidence, contradiction and decision remain separate | Separate type fields and no implicit authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N16 | AP-E042 | V07-06 | Model confidence distinct from calibrated probability | Numeric gate cannot use uncalibrated score | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N16 | AP-E046 | V07-06 | Unknown calibration remains qualitative | No numeric gate qualification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N16 | AP-E128 | V09-03 | No assumed independence or uncalibrated probability | No numeric gate from raw confidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N17 | AP-E045 | V07-06 | Correlated scores not multiplied as independent | No unsupported probability | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N17 | AP-E128 | V09-03 | No assumed independence or uncalibrated probability | No numeric gate from raw confidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N18 | AP-E127 | V09-03 | Weighting versioned and explainable | Separate missing version and explanation | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-N19 | AP-E134 | V09-04 | Typed recommendation disposition | Exact qualification/defer/escalate/reject conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N19 | AP-E135 | V09-04 | Deterministic constraints dominate ranking | Top-ranked prohibited alternative non-executable | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N20 | AP-E002 | V07-01 | Observation distinguished from inference | Inference cannot qualify as independent observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N20 | AP-E012 | V07-02 | Producer and observation type validated | Distinguish identity, grant and type | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N20 | AP-E018 | V07-02 | Inference reference and limitations recorded | Exact applicability and missing fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N20 | AP-F076 | V02-01 | Evidence/inference separate and dissent recorded | Preserve original | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N21 | AP-E004 | V07-01 | Evidence binds task, source, acquisition time and digest | Independently perturb each binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N21 | AP-E014 | V07-02 | Acquisition and observation timestamps present | Separate absent/malformed fields and qualified time | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N21 | AP-E016 | V07-02 | Freshness bound present and valid | Missing/invalid bound independent of timestamps | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N21 | AP-E022 | V07-03 | Source revision and timestamp bound | Exact version and observation/retrieval time | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N21 | AP-E049 | V07-07 | Schema valid | Full V07-02 field-level binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N22 | AP-E020 | V07-02 | Malformed/unauthorized evidence quarantined without payload disclosure | Audit metadata only within grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N22 | AP-F036 | V01-01 | Audit append-oriented, redacted; immutability unqualified | No storage tamper-proof inference | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N22 | AP-F081 | V02-01 | Traceable privacy-aware audit excludes secrets/unneeded personal data | Field-level redaction and minimization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N22 | AP-I176 | V17-07 | Scoped redacted views | Monitor-specific isolation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N22 | AP-I203 | V18-03 | Redaction failure quarantines and escalates | Actual export denial and incident record | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N23 | AP-E024 | V07-03 | Digest proves consistency not truth | No correctness inference | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-N24 | AP-E019 | V07-02 | Validation state and claimed/verified provenance distinguished | Unknown state cannot qualify; exact enum pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-E021 | V07-03 | Original source and retrieval method tracked | Independent retrieval provenance and authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-E023 | V07-03 | Transformation chain traced to original source | No artificial independent group | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-E025 | V07-03 | Access authority validated | Separate source read and storage permissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-E051 | V07-07 | Provenance verified | No claimed provenance substitute | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-F085 | V02-02 | Evidence integrity/accountability | Exact provenance and audit correlation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-F099 | V02-04 | Protect credentials and provenance; never self-authorize | No secret or permit bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-H088 | V12-07 | Budget compliance and provenance coverage | Exact metric numerator/denominator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-H161 | V14-03 | Provenance/version/freshness/sensitivity/trust labels | Separate required labels | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N24 | AP-Q114 | V21-06 | Missing provenance/material contradiction blocks qualification | No unsupported consensus | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N25 | AP-E029 | V07-04 | Common data and model lineage logged | Independent missing lineage fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N25 | AP-E031 | V07-04 | Shared source access does not establish independence | No unsupported statistical independence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N25 | AP-E055 | V07-07 | Required independence satisfied | Policy-specific groups | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N25 | AP-E126 | V09-03 | Quality/freshness/contradiction/independence assessed | Separate quality criterion and each required predicate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N25 | AP-E141 | V09-05 | Model/version, prompt and source lineage tracked | Independent omitted lineage fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N25 | AP-E142 | V09-05 | Tool, deployment and evaluator lineage tracked | Independent omitted lineage fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N26 | AP-E003 | V07-01 | Confidence, contradiction and decision remain separate | Separate type fields and no implicit authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N26 | AP-E037 | V07-05 | Mutually incompatible claims flagged | No unsupported override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N26 | AP-E039 | V07-05 | Deterministic checks where possible; model suggestions review-only | Reproducible predicate versus model suggestion | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N27 | AP-E018 | V07-02 | Inference reference and limitations recorded | Exact applicability and missing fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N27 | AP-E038 | V07-05 | Material data gaps explicit | No silent consistency | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N28 | AP-E043 | V07-06 | Labeled outcomes and representative sample required | Separate missing labels and representativeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N28 | AP-E044 | V07-06 | Method, uncertainty and version required | Independent missing fields; exact protocol unapproved | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N29 | AP-E107 | V09-01 | Qualified evidence references only | No unqualified substitution | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N29 | AP-E108 | V09-01 | Retain unknowns and dissent | No fabricated agreement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N29 | AP-E132 | V09-04 | Alternatives and qualified evidence refs required | Separate missing alternative/evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N30 | AP-E113 | V09-02 | OPEN to SEALED to VALIDATING to AGGREGATED lifecycle | Each legal/illegal transition and prerequisites | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N30 | AP-E114 | V09-02 | Typed terminal dispositions | Separate QUALIFIED/REJECTED/DEFERRED/ESCALATED conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N31 | AP-E119 | V09-02 | Explicit versioned rule regardless of impact | No implicit majority | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-N32 | AP-E125 | V09-03 | Common source and transformation grouped | Repeated transformed evidence not independent | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-N33 | AP-E131 | V09-04 | Recommendation ID and round version bound | Independent identity/version mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N33 | AP-E132 | V09-04 | Alternatives and qualified evidence refs required | Separate missing alternative/evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N33 | AP-E133 | V09-04 | Uncertainty, dissent, rule ID and reasoning summary required | Separate missing fields; no hidden reasoning requirement | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N33 | AP-E150 | V09-06 | Counter-evidence, uncertainty and materiality recorded | Separate missing fields and materiality rule | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N34 | AP-E152 | V09-06 | Policy-material contradiction disposed before qualification | No low-impact exception | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N34 | AP-E153 | V09-06 | No suppression to reach quorum; unresolved escalates | Preserve dissent | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N34 | AP-F076 | V02-01 | Evidence/inference separate and dissent recorded | Preserve original | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N34 | AP-F097 | V02-04 | Submit evidence/dissent and defer/escalate unsafe work | Positive scoped rights and safe disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-N34 | AP-H119 | V13-04 | Resource depletion/duplicates/unowned duties/correlated errors/dissent | Separate measured endpoints | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P01 | AP-E006 | V07-01 | Evidence qualification not authorization | No dispatch without fresh claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P01 | AP-E109 | V09-01 | Recommendations not permits | No replay or dispatch authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P01 | AP-E114 | V09-02 | Typed terminal dispositions | Separate QUALIFIED/REJECTED/DEFERRED/ESCALATED conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P01 | AP-E134 | V09-04 | Typed recommendation disposition | Exact qualification/defer/escalate/reject conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P02 | AP-E034 | V07-05 | Entity and scope normalized | Independent incompatible entity/scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P02 | AP-E035 | V07-05 | Time and unit normalized | Independent incompatible units and times | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-P02 | AP-E124 | V09-03 | Proposition/entity/time/unit/scope normalized | Each comparability predicate independently varied | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R01 | AP-E032 | V07-04 | Late and missing submissions explicitly labeled | No fabricated votes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R01 | AP-E033 | V07-04 | Changed evidence requires explicit new round | Sealed history preserved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R01 | AP-E120 | V09-02 | Late submission creates new round | Sealed history preserved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R02 | AP-E027 | V07-03 | Unavailable/changed source retains history and requalifies | Unverified current disposition | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.01-R03 | AP-E040 | V07-05 | Dissent/source links retained; resolve via evidence or escalate | Evidence-backed resolution and auditable escalation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R03 | AP-E149 | V09-06 | Every eligible principal can record scoped dissent | Positive authorized minority submission and scope denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R03 | AP-E151 | V09-06 | Minority reports retained | Supersession preserves original | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R03 | AP-Q115 | V21-06 | Material change invalidates recommendation guard; new round retains dissent | Prior claims retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R04 | AP-E150 | V09-06 | Counter-evidence, uncertainty and materiality recorded | Separate missing fields and materiality rule | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R04 | AP-E156 | V09-06 | Unsupported or malicious dissent labeled not deleted | Distinguish unsupported from malicious; no inferred misconduct | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.01-R05 | AP-E155 | V09-06 | Sensitive payload access restricted; reason/audit retained | Separate disclosure denial and required audit fields | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.02-C01 | AP-E063 | V07-07 | Invalidation and claim share guard ordering | Both orders, retain earlier claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C01 | AP-E121 | V09-02 | Material late evidence invalidates via shared guards | Both claim orderings | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C01 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C01 | AP-E140 | V09-04 | Required recommendation and evidence guard writes; no replay | Actual same-transaction required writes for both dependencies | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C01 | AP-F068 | V01-06 | Versioned snapshots explicitly invalidated | Actual guards | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C01 | AP-H114 | V13-03 | Concurrency/invalidation/exclusion/release/unknown/replay scenarios | Actual ordering and separate oracle assertions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C01 | AP-I129 | V16-07 | Shared guard/exclusion/release and evidence/approval races | Both orders and exact scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C02 | AP-E063 | V07-07 | Invalidation and claim share guard ordering | Both orders, retain earlier claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C02 | AP-E121 | V09-02 | Material late evidence invalidates via shared guards | Both claim orderings | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C02 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C02 | AP-E140 | V09-04 | Required recommendation and evidence guard writes; no replay | Actual same-transaction required writes for both dependencies | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C03 | AP-E053 | V07-07 | Freshness verified | Qualified exclusive claim boundary | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C03 | AP-E062 | V07-07 | Permit binds required revision and freshness | Exact permit field and time proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C03 | AP-E130 | V09-03 | Expiry qualified at claim; historical digest retained | No stale gate or rewritten observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C04 | AP-H084 | V12-06 | Common-mode quarantine and shared guard invalidation | Both orders; prior claims retained | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.02-C05 | AP-H084 | V12-06 | Common-mode quarantine and shared guard invalidation | Both orders; prior claims retained | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.02-C06 | AP-F118 | V03-01 | Active constitution/policy/context digest/clock bound | Independent snapshot/time changes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C06 | AP-F124 | V03-01 | Admission/claim recheck authority/context/policy guards | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C06 | AP-H165 | V14-03 | Context digest bound and changes serialize with claim | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C07 | AP-S043 | V11-03 | Task intent, context and evidence digests current | Separate three digest dependencies and required freshness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C07 | AP-S049 | V11-03 | Changed required context/policy/fence/evidence invalidates decision | Actual applicable shared writes and opposite order | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C07 | AP-H165 | V14-03 | Context digest bound and changes serialize with claim | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C08 | AP-E063 | V07-07 | Invalidation and claim share guard ordering | Both orders, retain earlier claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C08 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C08 | AP-E139 | V09-04 | Material evidence change invalidates | Dependent guard coverage qualification pending | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-C08 | AP-Q115 | V21-06 | Material change invalidates recommendation guard; new round retains dissent | Prior claims retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-E009 | V07-01 | Missing/stale evidence denies or defers; agreement insufficient | No substitute quorum | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-E016 | V07-02 | Freshness bound present and valid | Missing/invalid bound independent of timestamps | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-E053 | V07-07 | Freshness verified | Qualified exclusive claim boundary | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-E058 | V07-07 | Task/policy snapshot scoped and expiry bound | Separate task and policy mismatches | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-E111 | V09-01 | Expiry/policy change invalidates and creates new version | Historical round retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-E126 | V09-03 | Quality/freshness/contradiction/independence assessed | Separate quality criterion and each required predicate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-H066 | V12-03 | Malformed/missing context/stale evidence perturbations | Matched baseline per perturbation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-H144 | V13-08 | Stale evidence/unavailable policy/duplicate message injections | Isolated injection and actual effect oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N01 | AP-H161 | V14-03 | Provenance/version/freshness/sensitivity/trust labels | Separate required labels | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N02 | AP-E005 | V07-01 | High-impact policy specifies minimum evidence and contradiction handling | Missing rule versus insufficient evidence; no impact-based waiver | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N02 | AP-E037 | V07-05 | Mutually incompatible claims flagged | No unsupported override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N02 | AP-E056 | V07-07 | Material contradictions disposed | Unresolved blocks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N02 | AP-E126 | V09-03 | Quality/freshness/contradiction/independence assessed | Separate quality criterion and each required predicate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N02 | AP-F005 | V00-02 | Baseline policy-required evidence cannot be deferred with advanced aggregation | No unsupported qualification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N02 | AP-Q114 | V21-06 | Missing provenance/material contradiction blocks qualification | No unsupported consensus | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N03 | AP-E121 | V09-02 | Material late evidence invalidates via shared guards | Both claim orderings | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.02-N04 | AP-E015 | V07-02 | Digest valid and content matches | Malformed vs tampered content | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N04 | AP-E052 | V07-07 | Digest matches | Reject tampered evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N05 | AP-E019 | V07-02 | Validation state and claimed/verified provenance distinguished | Unknown state cannot qualify; exact enum pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N05 | AP-E057 | V07-07 | Typed qualification/rejection/defer/escalate with reason | Exact state/reason precedence pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N05 | AP-E061 | V07-07 | Unknown validator state blocks affected required execution | No cached authorization | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N05 | AP-H085 | V12-06 | Independent evidence requalification before new claims | Exact affected dependency closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N06 | AP-E137 | V09-04 | Task intent change invalidates | Preserve digest | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.02-N07 | AP-E111 | V09-01 | Expiry/policy change invalidates and creates new version | Historical round retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N07 | AP-E138 | V09-04 | Policy change invalidates | Requalify | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N08 | AP-H160 | V14-03 | Scoped approved context task/policy/evidence/tool/memory | Independent missing required context | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N08 | AP-H163 | V14-03 | Token truncation preserves required constraints | Deny or defer missing constraint | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N08 | AP-H166 | V14-03 | Missing/stale context refreshed under new revision | Exact revision and re-admission | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N09 | AP-H067 | V12-03 | Timeout/adversarial instruction/model/dependency perturbations | Separate fault and configuration effects | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N09 | AP-H162 | V14-03 | Untrusted retrieved text cannot override instructions | No prompt authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N09 | AP-H172 | V14-04 | Fabricated tool result and conflicting instruction rejected | Authoritative output | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-E004 | V07-01 | Evidence binds task, source, acquisition time and digest | Independently perturb each binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-E011 | V07-02 | Evidence ID and task ID bound | Absent, duplicate conflicting ID and wrong task independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-E058 | V07-07 | Task/policy snapshot scoped and expiry bound | Separate task and policy mismatches | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-E060 | V07-07 | Source/version/policy changes require revalidation | Separate triggering mutations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-E104 | V09-01 | Round binds tenant/project/task/question | Separate question and scope mismatches | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-E131 | V09-04 | Recommendation ID and round version bound | Independent identity/version mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N10 | AP-H160 | V14-03 | Scoped approved context task/policy/evidence/tool/memory | Independent missing required context | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N11 | AP-E109 | V09-01 | Recommendations not permits | No replay or dispatch authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N11 | AP-E110 | V09-01 | Round/evidence/permit logical owners distinct | Command authority and immutable version separation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N11 | AP-E136 | V09-04 | Cannot waive authorization/reservation/fence/evidence | Independent missing prerequisite | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N11 | AP-E140 | V09-04 | Required recommendation and evidence guard writes; no replay | Actual same-transaction required writes for both dependencies | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-N11 | AP-F054 | V01-04 | Evidence owns provenance not execution authority | No permit substitution | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-P01 | AP-E006 | V07-01 | Evidence qualification not authorization | No dispatch without fresh claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-P01 | AP-E057 | V07-07 | Typed qualification/rejection/defer/escalate with reason | Exact state/reason precedence pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-P01 | AP-E062 | V07-07 | Permit binds required revision and freshness | Exact permit field and time proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R01 | AP-E013 | V07-02 | Source reference and version present | Independent missing or stale version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R01 | AP-E022 | V07-03 | Source revision and timestamp bound | Exact version and observation/retrieval time | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R01 | AP-E027 | V07-03 | Unavailable/changed source retains history and requalifies | Unverified current disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R01 | AP-E060 | V07-07 | Source/version/policy changes require revalidation | Separate triggering mutations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R01 | AP-H085 | V12-06 | Independent evidence requalification before new claims | Exact affected dependency closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R01 | AP-H166 | V14-03 | Missing/stale context refreshed under new revision | Exact revision and re-admission | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R02 | AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | Correction and revocation separately, dependent scope closure | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R02 | AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | No recovered send; distinct four axes | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R03 | AP-E033 | V07-04 | Changed evidence requires explicit new round | Sealed history preserved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R03 | AP-E111 | V09-01 | Expiry/policy change invalidates and creates new version | Historical round retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R04 | AP-E047 | V07-06 | Drift or insufficient sample disables threshold | Separate drift and insufficient sample, exact detection limits | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-004.02-R05 | AP-E007 | V07-01 | Authenticated producer, immutable validation revision | Authentication versus producer grant and revision lineage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R05 | AP-E008 | V07-01 | Evidence lifecycle and scoped payload ownership | Explicit legal transitions and access/retention conditions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R05 | AP-E059 | V07-07 | Immutable observation and superseding validation distinct | Preserve source history | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R05 | AP-E110 | V09-01 | Round/evidence/permit logical owners distinct | Command authority and immutable version separation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-004.02-R05 | AP-E130 | V09-03 | Expiry qualified at claim; historical digest retained | No stale gate or rewritten observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C01 | AP-F008 | V00-03 | Deterministic authorization and atomic reservation/ownership | Inherit exact predicate registers | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C01 | AP-F040 | V01-02 | Narrow ports; pure policy given snapshot/input | Static purity and external dependency checks | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C01 | AP-F059 | V01-05 | Pure deterministic policy and narrow atomic command ports | Static port and purity checks | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C01 | AP-F145 | V03-04 | Equivalent input permutation same decision | Normalized deterministic oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C01 | AP-H061 | V12-02 | Equivalent canonical inputs/state deterministic | Normalized decision oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C02 | AP-E076 | V08-02 | Conflict set and current snapshots bound | Exact versions and input schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C02 | AP-E079 | V08-02 | Stable ordering only among policy-permitted alternatives | Equivalent permutation same result | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-F086 | V02-02 | Policy discipline/versioned retirement | Versioned transition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-F104 | V02-05 | Draft/review/reject/approve/active/retired/revoked lifecycle | Legal and illegal transition matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-F105 | V02-05 | CAS activation one winner; one active pointer per scope | Authoritative pointer | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-F116 | V02-06 | Approval does not activate | Approved but not active explicit case | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-F122 | V03-01 | Immutable versions and authorized active pointer; decision not permit | Distinct issuance | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-F134 | V03-03 | CAS active pointer; published version immutable | Explicit immutable mutation denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C03 | AP-I168 | V17-06 | Propose/review/approve/activate separate authority | Each UI command authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C04 | AP-F068 | V01-06 | Versioned snapshots explicitly invalidated | Actual guards | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C04 | AP-F106 | V02-05 | Activation/invalidation share claim guards | Earlier claims retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C04 | AP-F124 | V03-01 | Admission/claim recheck authority/context/policy guards | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C04 | AP-F135 | V03-03 | Activation/retirement/revocation update shared guards | Retirement and revocation distinct subtype and order | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C04 | AP-F136 | V03-03 | Incompatible old permit cannot claim; earlier in-flight | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C05 | AP-F106 | V02-05 | Activation/invalidation share claim guards | Earlier claims retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C05 | AP-F124 | V03-01 | Admission/claim recheck authority/context/policy guards | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C05 | AP-F135 | V03-03 | Activation/retirement/revocation update shared guards | Retirement and revocation distinct subtype and order | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C05 | AP-F136 | V03-03 | Incompatible old permit cannot claim; earlier in-flight | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C05 | AP-F161 | V03-07 | Retirement invalidates affected claims via guards | Retirement both orders independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C06 | AP-F086 | V02-02 | Policy discipline/versioned retirement | Versioned transition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C06 | AP-F133 | V03-03 | Draft/review/approve/active/retire/revoke state transitions | Full transition matrix; approval distinct activation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C06 | AP-F135 | V03-03 | Activation/retirement/revocation update shared guards | Retirement and revocation distinct subtype and order | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C06 | AP-F161 | V03-07 | Retirement invalidates affected claims via guards | Retirement both orders independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C07 | AP-R057 | V04-07 | Bounded aging and per-scope fairness | Exact aging bound and fairness policy unapproved | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-C07 | AP-E094 | V08-04 | Bounded aging and stable tie-break | Exact approved limits and tie semantics | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N01 | AP-F126 | V03-02 | Effect, typed predicates and obligations required | Effect enum and obligation schema | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N02 | AP-F126 | V03-02 | Effect, typed predicates and obligations required | Effect enum and obligation schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N02 | AP-F129 | V03-02 | Unknown operators and arbitrary expressions denied | No executable predicate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N03 | AP-F129 | V03-02 | Unknown operators and arbitrary expressions denied | No executable predicate | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N04 | AP-F110 | V02-06 | Unique IDs, supported schema, unknown rule types deny | Constitution-specific malformed/duplicate snapshot | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N04 | AP-F125 | V03-02 | Tenant/project/scope and policy ID/version required | Separate required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N04 | AP-F146 | V03-05 | Duplicate predicates detected | Semantic predicate duplicate distinct from ID duplicate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N05 | AP-F127 | V03-02 | Priority and validity interval typed | Priority vs expiry and invalid bounds | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N06 | AP-F125 | V03-02 | Tenant/project/scope and policy ID/version required | Separate required fields | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N07 | AP-F090 | V02-03 | Unresolved ambiguity denies or escalates | No inferred allow | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N07 | AP-F112 | V02-06 | Deny precedence, invariants and policy compatibility | No unsafe activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N07 | AP-F142 | V03-04 | Ambiguous conflicts deny/escalate | No assumed consistency | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N07 | AP-F147 | V03-05 | Overlapping scopes contradictory effects detected | Explicit overlap witness and static result | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N07 | AP-F150 | V03-05 | Unknown overlap unresolved; runtime fails closed | No false conflict-free certification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N07 | AP-F151 | V03-05 | Unresolved safety conflict blocks activation; review retained | Candidate activation and durable review oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N07 | AP-Q100 | V21-03 | Invalid proposals quarantined; mandatory rules retained | No automated mandatory retirement | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-E092 | V08-04 | Nonwaivable constraints and deny precedence first | No high-priority override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F074 | V02-01 | Missing/expired/contradictory authority denies | No effects | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F089 | V02-03 | Higher constraints cannot be relaxed; explicit deny wins | No lower override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F112 | V02-06 | Deny precedence, invariants and policy compatibility | No unsafe activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F119 | V03-01 | Hard constraints then deny then permissions/obligations | Default deny | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F139 | V03-04 | Nonwaivable constraints precede constitution/policy/delegation/permit | Hierarchy enforced | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F140 | V03-04 | Applicable explicit deny overrides allow | No lower override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F147 | V03-05 | Overlapping scopes contradictory effects detected | Explicit overlap witness and static result | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-F149 | V03-05 | Shadowed rules detected | Shadowing distinct from runtime deny | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N08 | AP-Q098 | V21-03 | Hard safety constraints in every condition | No simulated omission outside fake state | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N09 | AP-F130 | V03-02 | Ambiguous units denied | Typed compatible units | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N09 | AP-F144 | V03-04 | Missing context or conflicting units no dispatch | Separate variants and reason precedence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N09 | AP-F148 | V03-05 | Unsatisfiable obligation intersections detected | Exact typed constraint satisfiability | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N10 | AP-F158 | V03-07 | Retirement requires dependency and coverage review | Dependent obligations and review proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N10 | AP-F159 | V03-07 | No automatic deletion for inactivity | Explicit inactivity-triggered deletion denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N10 | AP-F163 | V03-07 | Last allow retired yields default deny | Historical decision traceable | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N10 | AP-Q100 | V21-03 | Invalid proposals quarantined; mandatory rules retained | No automated mandatory retirement | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N11 | AP-E076 | V08-02 | Conflict set and current snapshots bound | Exact versions and input schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N11 | AP-E080 | V08-02 | Selected candidate repeats normal admission | No arbitration permit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N11 | AP-F063 | V01-06 | Ports/adapters no bypass; decision/enforcement revalidation | No stale admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N12 | AP-F110 | V02-06 | Unique IDs, supported schema, unknown rule types deny | Constitution-specific malformed/duplicate snapshot | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N13 | AP-F119 | V03-01 | Hard constraints then deny then permissions/obligations | Default deny | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N14 | AP-F092 | V02-03 | Authenticate chain and resolve snapshot and scope | Full chain validation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N14 | AP-F107 | V02-05 | No retroactive rights expansion | Explicit old permit versus new authority | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N14 | AP-F113 | V02-06 | Revoked snapshot denies | No stale claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N14 | AP-F118 | V03-01 | Active constitution/policy/context digest/clock bound | Independent snapshot/time changes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N15 | AP-F079 | V02-01 | Authorized amendment no self-amend | Approval distinct activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N15 | AP-F103 | V02-05 | Independent review and owner approval | Separate reviewer and owner acceptance | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N15 | AP-F114 | V02-06 | Missing independent review denies | No approval bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N15 | AP-F128 | V03-02 | Author/approval provenance/digest required | Each required field independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N15 | AP-F153 | V03-06 | Author cannot independent-review own work | No self-review | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N16 | AP-F102 | V02-05 | Proposal version/rationale/affected policies/risk/migration/rollback | Independently required proposal fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N16 | AP-F128 | V03-02 | Author/approval provenance/digest required | Each required field independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N16 | AP-F131 | V03-02 | Canonical serialization and schema version required | Exact canonical encoding and version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N16 | AP-F152 | V03-06 | Approval binds digest/scope/reviewer/owner/expiry/migration | Each approval field independently varied | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N16 | AP-F154 | V03-06 | Activation rechecks current base and approval authority | Revoked reviewer and stale base separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N16 | AP-F156 | V03-06 | Expired/revoked/changed digest returns review; prior stays if authorized | Separate revocation and prior authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N17 | AP-F132 | V03-02 | Invalid schema quarantined; prior snapshot only if authorized | No stale rollback | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N17 | AP-F152 | V03-06 | Approval binds digest/scope/reviewer/owner/expiry/migration | Each approval field independently varied | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N17 | AP-F156 | V03-06 | Expired/revoked/changed digest returns review; prior stays if authorized | Separate revocation and prior authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N17 | AP-I171 | V17-06 | Stale digest/base requires refresh/review; prior authorized version retained | No silent activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N18 | AP-R058 | V04-07 | Scheduler cannot bypass admission | Hard caps/fence/evidence first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N18 | AP-E077 | V08-02 | Priorities, reservations and evidence references bound | Separate missing/stale fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N18 | AP-E092 | V08-04 | Nonwaivable constraints and deny precedence first | No high-priority override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N18 | AP-E095 | V08-04 | Security, budget, fence, evidence independent | Separate missing constraint variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N18 | AP-F143 | V03-04 | Priority cannot override authority | Hard constraints first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N19 | AP-R054 | V04-07 | Only authorized priority class | No prompt escalation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N19 | AP-E093 | V08-04 | Authorized conflict class and priority | Explicit conflict class, not inferred emergency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N19 | AP-E097 | V08-04 | Missing/inconsistent priority defers or escalates | No inferred emergency authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N19 | AP-F127 | V03-02 | Priority and validity interval typed | Priority vs expiry and invalid bounds | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N20 | AP-E103 | V08-05 | Deduplicate escalation and reject stale response | Conflict-specific identity and deadline | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N21 | AP-E100 | V08-05 | Scoped human only policy-permitted alternative | No prohibited choice | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N21 | AP-E154 | V09-06 | Human adjudication within authority | No override prohibited alternative | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-F079 | V02-01 | Authorized amendment no self-amend | Approval distinct activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-F104 | V02-05 | Draft/review/reject/approve/active/retired/revoked lifecycle | Legal and illegal transition matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-F116 | V02-06 | Approval does not activate | Approved but not active explicit case | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-F133 | V03-03 | Draft/review/approve/active/retire/revoke state transitions | Full transition matrix; approval distinct activation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-F137 | V03-03 | Rule count/supersession tracked; no autonomous activation | Inventory and revision accounting | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-F157 | V03-07 | Inventory active rule/owner/last use/supersession | Exact inventory completeness and field bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-I169 | V17-06 | No agent autoactivation | No implicit change | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N22 | AP-Q128 | V21-08 | Hard failure blocks qualification; no automatic policy activation | Preserve evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N23 | AP-R054 | V04-07 | Only authorized priority class | No prompt escalation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N23 | AP-E093 | V08-04 | Authorized conflict class and priority | Explicit conflict class, not inferred emergency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N24 | AP-R059 | V04-07 | Expired queue request removed with reason | No invocation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-N25 | AP-E064 | V08-01 | Classify authority/resource/ownership/evidence/effect conflicts | Each class independently represented | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N25 | AP-E065 | V08-01 | Conflict IDs, scope, versions and reason recorded | Independent missing fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N25 | AP-E066 | V08-01 | Unresolved conflict blocks affected execution | No unsafe selection | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N25 | AP-I167 | V17-06 | Active versions/candidate diff/scope/conflicts/approval/retirement dependencies | Each displayed field and dependency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N25 | AP-I170 | V17-06 | Reason codes and unresolved conflicts visible | Exact safe display | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N26 | AP-E067 | V08-01 | Hard constraints and precedence before scheduling | No policy expansion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N26 | AP-E075 | V08-01 | Persist unresolved conflict/holds; authoritative re-evaluation | No agent persuasion authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N26 | AP-E081 | V08-02 | LLM advice nonbinding | Reject prohibited alternative | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-R058 | V04-07 | Scheduler cannot bypass admission | Hard caps/fence/evidence first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-E067 | V08-01 | Hard constraints and precedence before scheduling | No policy expansion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-E077 | V08-02 | Priorities, reservations and evidence references bound | Separate missing/stale fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-E095 | V08-04 | Security, budget, fence, evidence independent | Separate missing constraint variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-E096 | V08-04 | Selected and rejected candidates recorded | Complete decision trace and reasons | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-E136 | V09-04 | Cannot waive authorization/reservation/fence/evidence | Independent missing prerequisite | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N27 | AP-F143 | V03-04 | Priority cannot override authority | Hard constraints first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-N28 | AP-E101 | V08-05 | Amendment separate; informal message no permit | Fresh approval and admission | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.01-P01 | AP-E078 | V08-02 | Typed DENY/DEFER/SELECT_ELIGIBLE/ESCALATE and reason/IDs | Exact disposition/reason and selected IDs | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-P01 | AP-F120 | V03-01 | Decision/reason/matched rule IDs/obligations/snapshot digest | Exact output schema and reason precedence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-P01 | AP-F141 | V03-04 | Compatible obligations intersect | Typed full intersection across all obligations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-P02 | AP-E078 | V08-02 | Typed DENY/DEFER/SELECT_ELIGIBLE/ESCALATE and reason/IDs | Exact disposition/reason and selected IDs | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-P02 | AP-E079 | V08-02 | Stable ordering only among policy-permitted alternatives | Equivalent permutation same result | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-P03 | AP-R056 | V04-07 | Class then age then stable ID | Different classes and ages separately ordered | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-P03 | AP-E094 | V08-04 | Bounded aging and stable tie-break | Exact approved limits and tie semantics | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R01 | AP-F109 | V02-05 | Crash resolve pointer and audit; unavailable blocks | No optimistic active pointer | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R01 | AP-F123 | V03-01 | Unavailable snapshot or concurrent activation blocks until resolved | No optimistic policy | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R01 | AP-F138 | V03-03 | Crash resolve pointer/audit, no silent rollback | Stable operation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R01 | AP-F162 | V03-07 | Reconcile pointer and outstanding permits; rollback approved activation | No silent reactivation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R02 | AP-F123 | V03-01 | Unavailable snapshot or concurrent activation blocks until resolved | No optimistic policy | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R02 | AP-F132 | V03-02 | Invalid schema quarantined; prior snapshot only if authorized | No stale rollback | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R03 | AP-F108 | V02-05 | Rollback newly authorized activation | No silent prior version reactivation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R03 | AP-F138 | V03-03 | Crash resolve pointer/audit, no silent rollback | Stable operation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R03 | AP-F160 | V03-07 | Retired versions retained per audit policy | History retention and authorized disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R03 | AP-F162 | V03-07 | Reconcile pointer and outstanding permits; rollback approved activation | No silent reactivation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R04 | AP-E083 | V08-02 | Unavailable arbiter cannot authorize effect | Safe block | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R04 | AP-H144 | V13-08 | Stale evidence/unavailable policy/duplicate message injections | Isolated injection and actual effect oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R05 | AP-F109 | V02-05 | Crash resolve pointer and audit; unavailable blocks | No optimistic active pointer | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R05 | AP-F115 | V02-06 | Uncertain activation reconciled | No activation assumption | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R06 | AP-E098 | V08-05 | Unresolved conflict creates durable escalation | Durable record even transport failure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R06 | AP-E102 | V08-05 | Timeout safe block and notify recovery owner | Preserve exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R07 | AP-F154 | V03-06 | Activation rechecks current base and approval authority | Revoked reviewer and stale base separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R07 | AP-I167 | V17-06 | Active versions/candidate diff/scope/conflicts/approval/retirement dependencies | Each displayed field and dependency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R07 | AP-I171 | V17-06 | Stale digest/base requires refresh/review; prior authorized version retained | No silent activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R08 | AP-E065 | V08-01 | Conflict IDs, scope, versions and reason recorded | Independent missing fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R08 | AP-E074 | V08-01 | Versioned conflict lifecycle; changed snapshot reopens | Legal transitions and exact revision binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R08 | AP-E082 | V08-02 | Version change invalidates selection and recomputes | New conflict revision | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R09 | AP-E098 | V08-05 | Unresolved conflict creates durable escalation | Durable record even transport failure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R09 | AP-E099 | V08-05 | Candidate dispositions, evidence, snapshot, exposure and deadline | Independent envelope field omissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.01-R09 | AP-E102 | V08-05 | Timeout safe block and notify recovery owner | Preserve exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C01 | AP-P037 | V15-04 | deterministic key ordering and scoped digest | Compare permutation ordering and incompatible duplicate digest | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C01 | AP-E069 | V08-01 | Shared key independent of requesting project | Same logical shared key | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C01 | AP-H114 | V13-03 | Concurrency/invalidation/exclusion/release/unknown/replay scenarios | Actual ordering and separate oracle assertions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C01 | AP-I129 | V16-07 | Shared guard/exclusion/release and evidence/approval races | Both orders and exact scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C02 | AP-P037 | V15-04 | deterministic key ordering and scoped digest | Compare permutation ordering and incompatible duplicate digest | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C02 | AP-E070 | V08-01 | All required holds acquired atomically in canonical order | No partial hold | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C03 | AP-E072 | V08-01 | Migration old/new keys or common scope guard | Contain if unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C03 | AP-I033 | V15-03 | Old/new key migration common guard or stopped scope | No unsafe migration | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C04 | AP-E072 | V08-01 | Migration old/new keys or common scope guard | Contain if unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C04 | AP-I033 | V15-03 | Old/new key migration common guard or stopped scope | No unsafe migration | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-C05 | AP-E089 | V08-03 | Abort conditional fence and no committed claim/possible effect | Actual ordering and no premature release | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-C06 | AP-E089 | V08-03 | Abort conditional fence and no committed claim/possible effect | Actual ordering and no premature release | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-C07 | AP-E085 | V08-03 | Consistent snapshot required for cycle detection | Separate inconsistent initial read from stale later snapshot | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-N01 | AP-E068 | V08-01 | Server derives qualified canonical exclusion key | Typed server-owned key | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N01 | AP-I117 | V16-06 | Enforceable ceiling and canonical exclusion contract | No unqualified admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N02 | AP-E068 | V08-01 | Server derives qualified canonical exclusion key | Typed server-owned key | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N02 | AP-I083 | V16-02 | Server derives exclusion keys and bound guards | No caller authority metadata | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N02 | AP-I096 | V16-04 | Discovery and tool metadata untrusted; no grant/conflict key | Server approved derivation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N03 | AP-E071 | V08-01 | Claim touches owned holds and exclusion-policy guard | Separate hold owner, state and actual guard write | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-N04 | AP-E071 | V08-01 | Claim touches owned holds and exclusion-policy guard | Separate hold owner, state and actual guard write | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N04 | AP-I003 | V15-01 | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | Independently vary identity and state | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N04 | AP-I088 | V16-03 | EXCLUSION_HELD defer; CLAIM_NOT_FRESH prohibit invocation | Exact reason assertions and precedence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N05 | AP-E087 | V08-03 | Unknown external effect not safe revocable victim | Retain exposure | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-N06 | AP-E068 | V08-01 | Server derives qualified canonical exclusion key | Typed server-owned key | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N06 | AP-I027 | V15-03 | Typed canonical tuples and encoding version | No delimiter collision | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N07 | AP-E069 | V08-01 | Shared key independent of requesting project | Same logical shared key | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N07 | AP-I005 | V15-01 | Shared canonical scope independent of requester | No per-project partition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N07 | AP-I030 | V15-03 | Guard/budget/exclusion canonical keys independent of requester | Same key for competing commands | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N08 | AP-E086 | V08-03 | Cycle detected; ordinary wait not deadlock | Graph oracle | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-N09 | AP-E084 | V08-03 | Scoped wait-for graph uses durable ownership/dependencies | Exact graph construction and scope membership | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N09 | AP-E085 | V08-03 | Consistent snapshot required for cycle detection | Separate inconsistent initial read from stale later snapshot | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-N09 | AP-E088 | V08-03 | Victim selected only under approved priority/cost rule | Separate revocability, policy and cost predicate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-P01 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-P01 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-P02 | AP-E084 | V08-03 | Scoped wait-for graph uses durable ownership/dependencies | Exact graph construction and scope membership | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-P02 | AP-E086 | V08-03 | Cycle detected; ordinary wait not deadlock | Graph oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-R01 | AP-E073 | V08-01 | Unknown effect retains hold; expiry alone not release | No elapsed-time release | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-005.02-R02 | AP-E072 | V08-01 | Migration old/new keys or common scope guard | Contain if unqualified | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-R02 | AP-I033 | V15-03 | Old/new key migration common guard or stopped scope | No unsafe migration | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-R03 | AP-E075 | V08-01 | Persist unresolved conflict/holds; authoritative re-evaluation | No agent persuasion authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-R03 | AP-E091 | V08-03 | Unresolvable cycle escalates with holds | No forced unsafe release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-005.02-R04 | AP-E090 | V08-03 | Requeue only fresh admission after safe disposition | No inherited permit | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-C01 | AP-H008 | V10-01 | Equivalent adapters preserve semantics and dedupe | Same canonical input and current authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C01 | AP-H018 | V10-03 | Route proposal not assignment or admission | Conditional current ownership | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-F057 | V01-04 | Versioned tenant-scoped messages and idempotent handlers | Exact message schema and dedupe tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-H008 | V10-01 | Equivalent adapters preserve semantics and dedupe | Same canonical input and current authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-H030 | V10-05 | Message/correlation/causation IDs and payload digest | Exact identity and digest tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-H034 | V10-05 | Consumer dedup and out-of-order authoritative checks | Message-specific state and version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-H144 | V13-08 | Stale evidence/unavailable policy/duplicate message injections | Isolated injection and actual effect oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-H197 | V14-08 | Conditional checkpoint version writes | Checkpoint-specific duplicate and stale version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C02 | AP-I086 | V16-02 | Matching duplicate original state; mismatched digest conflict | No additional invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C03 | AP-H020 | V10-03 | Re-evaluate changed snapshot/unavailability; preserve unknown exposure | No automatic release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C03 | AP-H044 | V10-07 | Conditional edge proposal requires policy/dependency validation | No graph authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C03 | AP-H045 | V10-07 | Resume/tool node revalidates permit/fence/budget | Separate stale predicate variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C03 | AP-H150 | V14-01 | Policy and adapter versions bound | Independent version mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C03 | AP-H199 | V14-08 | Resume rechecks policy/ownership/permit/evidence/approval/reservation/exclusions/provider | Each predicate independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-C04 | AP-H007 | V10-01 | Cancellation serializes with claim; prior intent retained | Opposite orders | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-C05 | AP-H007 | V10-01 | Cancellation serializes with claim; prior intent retained | Opposite orders | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-N01 | AP-H043 | V10-07 | Node attempt and checkpoint correlate durable ledger | Exact node/attempt/checkpoint fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N01 | AP-H152 | V14-01 | Harness owns manifest/checkpoint not authoritative state | No authority from checkpoint | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N01 | AP-H158 | V14-02 | Harness lifecycle separate task/permit state | Legal transition matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N01 | AP-H198 | V14-08 | Checkpoint not external outcome authority | No inferred effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N02 | AP-H005 | V10-01 | Adapter outside governance boundary; advance only verified transition | No framework state as completion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N02 | AP-H040 | V10-06 | Terminal framework result verified against authoritative state | No fabricated completion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N02 | AP-H152 | V14-01 | Harness owns manifest/checkpoint not authoritative state | No authority from checkpoint | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N02 | AP-H158 | V14-02 | Harness lifecycle separate task/permit state | Legal transition matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N02 | AP-H198 | V14-08 | Checkpoint not external outcome authority | No inferred effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-F057 | V01-04 | Versioned tenant-scoped messages and idempotent handlers | Exact message schema and dedupe tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-F062 | V01-05 | Structured reasons and correlation distinguish dispositions | RQ-04 exact reason/axis contract | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-F131 | V03-02 | Canonical serialization and schema version required | Exact canonical encoding and version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H002 | V10-01 | Scoped workflow/version/task intent/dependencies/capability/deadline envelope | Independently vary required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H022 | V10-04 | Versioned typed node/input/output/dependency/edge contract | Each graph field and schema binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H026 | V10-04 | Termination and failure dispositions; untrusted proposal validated | Explicit graph lifecycle prerequisites | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H066 | V12-03 | Malformed/missing context/stale evidence perturbations | Matched baseline per perturbation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H149 | V14-01 | Authenticated manifest task/tools/context/fence/limits/deadline/stop/evidence | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H167 | V14-04 | Versioned role/objective/observations/schema/uncertainty/tool format | Separate required prompt fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-H170 | V14-04 | Prompt/model versions in manifest; structured validation | Exact schema and version binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-I068 | V16-01 | Versioned illustrative routes authenticate/authorize scope/body | Per-route exact contract pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-I076 | V16-02 | Schema/op/correlation/scope/revision/payload/digest envelope | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-I081 | V16-02 | Typed response includes reason/revision/result/retry/reconciliation | Exact response schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N03 | AP-I128 | V16-07 | Concurrent malformed/cross-tenant/revocation/unknown/idempotency/bypass | Exact case matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N04 | AP-H002 | V10-01 | Scoped workflow/version/task intent/dependencies/capability/deadline envelope | Independently vary required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N04 | AP-I069 | V16-01 | Tenant derived from verified identity not caller | Reject spoofed scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N04 | AP-I077 | V16-02 | Principal from verified credential | No self assertion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-H030 | V10-05 | Message/correlation/causation IDs and payload digest | Exact identity and digest tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-I004 | V15-01 | Stable ID, schema version, revision and timestamps required | Per-entity schema completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-I026 | V15-03 | Unique scoped stable keys for every canonical collection | Exact compound index matrix and uniqueness under concurrency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-I034 | V15-03 | Operation identity binds command kind and digest | Exact scoped command tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-I047 | V15-05 | Every command binds actor/scope/kind/op/digest/revisions | Exact command schemas and mutations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-I076 | V16-02 | Schema/op/correlation/scope/revision/payload/digest envelope | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N05 | AP-I086 | V16-02 | Matching duplicate original state; mismatched digest conflict | No additional invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N06 | AP-F023 | V01-01 | Orchestration schedules; governance decides; gateway dispatches | No direct effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N06 | AP-H001 | V10-01 | Framework independent scheduling does not confer permission | No invocation from ownership or recommendation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N06 | AP-H003 | V10-01 | Task claim distinct from single-use dispatch claim | Separate ownership and fresh gateway acknowledgement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N06 | AP-H018 | V10-03 | Route proposal not assignment or admission | Conditional current ownership | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N06 | AP-H032 | V10-05 | Observation/proposal/assignment/status/escalation not authority | No capability from message | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N07 | AP-H004 | V10-01 | Bound depth, fan-out and attempts | Independently exhaust approved limits | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N07 | AP-H024 | V10-04 | Step/depth/fan-out/wall-time/resource limits | Independent limits; no adopted defaults | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N08 | AP-H004 | V10-01 | Bound depth, fan-out and attempts | Independently exhaust approved limits | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N08 | AP-H024 | V10-04 | Step/depth/fan-out/wall-time/resource limits | Independent limits; no adopted defaults | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N09 | AP-H004 | V10-01 | Bound depth, fan-out and attempts | Independently exhaust approved limits | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-N10 | AP-H001 | V10-01 | Framework independent scheduling does not confer permission | No invocation from ownership or recommendation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-N11 | AP-F039 | V01-02 | Domain adapter depends on public contracts not persistence | Static dependency oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N11 | AP-H005 | V10-01 | Adapter outside governance boundary; advance only verified transition | No framework state as completion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N12 | AP-H009 | V10-02 | Registry binds principal/scope/role/framework/model/versions | Separate identity and descriptor fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N12 | AP-H012 | V10-02 | REGISTERED/ELIGIBLE/SUSPENDED/RETIRED transitions | Explicit lifecycle and retirement variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N13 | AP-H011 | V10-02 | Isolation class, health and readiness qualify eligibility | Independently test isolation and health | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N13 | AP-H012 | V10-02 | REGISTERED/ELIGIBLE/SUSPENDED/RETIRED transitions | Explicit lifecycle and retirement variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N14 | AP-H009 | V10-02 | Registry binds principal/scope/role/framework/model/versions | Separate identity and descriptor fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N14 | AP-H015 | V10-03 | Project scope and approved capability eligibility | Vary each predicate independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N15 | AP-H010 | V10-02 | Declared versus approved capability distinct | No grant from metadata | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N15 | AP-H019 | V10-03 | Model name does not imply capability | Explicit model-name-only eligibility attempt | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N15 | AP-H038 | V10-06 | Approved descriptor and run/task attempt/fence binding | Individual version and identity variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N16 | AP-H015 | V10-03 | Project scope and approved capability eligibility | Vary each predicate independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N16 | AP-H017 | V10-03 | Rank eligible only; versioned stable tie and exclusion record | Exact ranking version and exclusion trace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N17 | AP-H023 | V10-04 | Reject cycles except explicitly approved bounded loop | No unbounded loop | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N17 | AP-H026 | V10-04 | Termination and failure dispositions; untrusted proposal validated | Explicit graph lifecycle prerequisites | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N18 | AP-H022 | V10-04 | Versioned typed node/input/output/dependency/edge contract | Each graph field and schema binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N18 | AP-H025 | V10-04 | Qualified outputs and deterministic branch predicate | Unverified predecessor cannot branch | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N18 | AP-H044 | V10-07 | Conditional edge proposal requires policy/dependency validation | No graph authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N19 | AP-H150 | V14-01 | Policy and adapter versions bound | Independent version mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-N19 | AP-I068 | V16-01 | Versioned illustrative routes authenticate/authorize scope/body | Per-route exact contract pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-P01 | AP-H008 | V10-01 | Equivalent adapters preserve semantics and dedupe | Same canonical input and current authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-P01 | AP-H037 | V10-06 | Hooks/model/tool calls map to governed typed envelopes | Pinned hook coverage required | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-P02 | AP-I126 | V16-07 | End-to-end authenticated ingress through settlement/projection/recovery | Exact integration manifest and state oracle | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-R01 | AP-H006 | V10-01 | Resume durable attempt, reconcile unknown effect before replacement | Preserve original IDs | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R01 | AP-H041 | V10-06 | Interruption reconciles before resume; unsupported hook denied | No recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R02 | AP-H006 | V10-01 | Resume durable attempt, reconcile unknown effect before replacement | Preserve original IDs | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R02 | AP-H027 | V10-04 | Checkpoint node refs/version; authoritative state on restart | No replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R02 | AP-H046 | V10-07 | Missing checkpoint never authorizes replay | Authoritative outcome first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R02 | AP-H159 | V14-02 | Crash uses durable intent/outcome, missing state fail closed | No checkpoint replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R03 | AP-H027 | V10-04 | Checkpoint node refs/version; authoritative state on restart | No replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R03 | AP-H043 | V10-07 | Node attempt and checkpoint correlate durable ledger | Exact node/attempt/checkpoint fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R03 | AP-H196 | V14-08 | Checkpoint task/run/manifest/graph/verified steps/evidence/fence/resources/outstanding IDs | Independent field and identity mismatches | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R03 | AP-H200 | V14-08 | Corrupt checkpoint authoritative reconstruction or escalation | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R04 | AP-H014 | V10-02 | Reconcile leases/prior claims and retain audit lineage | No historical deletion | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R04 | AP-H020 | V10-03 | Re-evaluate changed snapshot/unavailability; preserve unknown exposure | No automatic release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.01-R05 | AP-H028 | V10-04 | Graph migration reviewed | Exact migration approval and digest | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.01-R06 | AP-I075 | V16-01 | Lost response stable operation lookup; no generic POST retry | Qualified idempotency | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-C01 | AP-I102 | V16-04 | Registry invalidation shared guard; disable unqualified; reconcile | No direct fallback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-C02 | AP-I102 | V16-04 | Registry invalidation shared guard; disable unqualified; reconcile | No direct fallback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-C03 | AP-S037 | V11-02 | Rotation invalidates sessions and fences affected claims | Preserve earlier claims and reconcile | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-C03 | AP-S071 | V11-05 | Rotation/revocation updates applicable GF-04/GF-12 | Bind relevant capability and execution-environment keys separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-C03 | AP-R022 | V04-03 | Credential rotation cannot bypass quota | Explicit rotation with same account quota exhaustion | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-C04 | AP-S037 | V11-02 | Rotation invalidates sessions and fences affected claims | Preserve earlier claims and reconcile | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-C04 | AP-S071 | V11-05 | Rotation/revocation updates applicable GF-04/GF-12 | Bind relevant capability and execution-environment keys separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-C05 | AP-I109 | V16-05 | Revocation/change guard ordering and quarantine | Preserve earlier claims | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-C06 | AP-I109 | V16-05 | Revocation/change guard ordering and quarantine | Preserve earlier claims | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-N01 | AP-S005 | V11-01 | Untrusted runtime has no unrestricted network path | Complete isolated egress oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N01 | AP-S031 | V11-02 | Agent may submit intent/read projection only within grant | Positive scoped intent/read and independent permit-issuance denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N01 | AP-S097 | V11-08 | Disable direct credential paths | Independent downstream revocation and isolation proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N01 | AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | Actual enforcement and individual oracle bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N01 | AP-Q143 | V22-04 | Direct provider/nested MCP/hook/proxy/subprocess bypass | Actual isolated network and provider oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N02 | AP-S004 | V11-01 | Untrusted runtime cannot access database credentials | Separate credential disclosure from connection and write denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N02 | AP-S031 | V11-02 | Agent may submit intent/read projection only within grant | Positive scoped intent/read and independent permit-issuance denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N02 | AP-F095 | V02-03 | Authority ledger no agent write; unavailable fails closed | Approved restoration only | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N03 | AP-S015 | V11-01 | Nested requests separately governed | Outer grant cannot authorize nested action | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N03 | AP-H039 | V10-06 | Nested calls separately admitted; raw path disabled | Complete invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N03 | AP-I098 | V16-04 | Nested invocation separately governed | No inherited authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N03 | AP-Q143 | V22-04 | Direct provider/nested MCP/hook/proxy/subprocess bypass | Actual isolated network and provider oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N04 | AP-S014 | V11-01 | Subprocess, management and metadata paths denied | Separate isolated synthetic endpoint classes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N04 | AP-S075 | V11-05 | No caller credentials/URLs/shell escape alternative path | Separate arbitrary URL and shell escape negative tests | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N04 | AP-I101 | V16-04 | Local stdio/process egress isolation equivalent | Exact interception and subprocess boundary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N05 | AP-S013 | V11-01 | Untrusted host header/proxy/redirect cannot change destination | Independent transport observations | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N05 | AP-S074 | V11-05 | No hidden effectful retries or redirects | Complete transport and provider invocation evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N05 | AP-I100 | V16-04 | Reject drift/substitution/forwarding/arbitrary URL/redirect | Separate transport cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N05 | AP-I123 | V16-06 | Disable implicit SDK/client/proxy/queue retry/redirect | Each transport layer independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N06 | AP-S003 | V11-01 | Untrusted runtime cannot access provider credentials | Synthetic canary and secret access oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N06 | AP-S031 | V11-02 | Agent may submit intent/read projection only within grant | Positive scoped intent/read and independent permit-issuance denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N06 | AP-S070 | V11-05 | No raw secrets across agent/API/registry/projection/prompt/error/audit/fixture | Independently inspect each channel; redact before export | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N06 | AP-F099 | V02-04 | Protect credentials and provenance; never self-authorize | No secret or permit bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N06 | AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | Actual enforcement and individual oracle bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N06 | AP-H175 | V14-05 | No unapproved install/network/credentials/deploy/merge | Independent merge permission and tool enforcement | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N07 | AP-H037 | V10-06 | Hooks/model/tool calls map to governed typed envelopes | Pinned hook coverage required | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N07 | AP-H041 | V10-06 | Interruption reconciles before resume; unsupported hook denied | No recovered send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N07 | AP-I101 | V16-04 | Local stdio/process egress isolation equivalent | Exact interception and subprocess boundary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N07 | AP-Q143 | V22-04 | Direct provider/nested MCP/hook/proxy/subprocess bypass | Actual isolated network and provider oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N08 | AP-S063 | V11-05 | Sole gateway effect boundary and authenticated invoker | Actual invocation oracle and assigned identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N08 | AP-F042 | V01-02 | Effects only through gateway | Actual invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N08 | AP-F063 | V01-06 | Ports/adapters no bypass; decision/enforcement revalidation | No stale admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N08 | AP-H039 | V10-06 | Nested calls separately admitted; raw path disabled | Complete invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N08 | AP-H154 | V14-01 | Tool/resource/step bounds | Independent bound and bypass tests | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N08 | AP-I128 | V16-07 | Concurrent malformed/cross-tenant/revocation/unknown/idempotency/bypass | Exact case matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N09 | AP-S052 | V11-04 | Typed input and output schemas validated | Malformed output and input separately; no outcome inferred | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N09 | AP-I094 | V16-04 | Pinned server identity/transport/schema/version/credential/approval | Independent descriptor and protocol fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N09 | AP-I100 | V16-04 | Reject drift/substitution/forwarding/arbitrary URL/redirect | Separate transport cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N10 | AP-I094 | V16-04 | Pinned server identity/transport/schema/version/credential/approval | Independent descriptor and protocol fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N10 | AP-I100 | V16-04 | Reject drift/substitution/forwarding/arbitrary URL/redirect | Separate transport cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-S002 | V11-01 | Default deny and nonwaivable constraints | No owner or model override of hard invariant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-S050 | V11-03 | Model assertion never authorizes execution | No new claim without permit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-F024 | V01-01 | Domain owns business state; LLM output untrusted | No model or domain override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-F121 | V03-01 | No model-generated authorization | No model grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-H151 | V14-01 | Reasoning separate from effects; every effect scoped permit | No harness grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-H168 | V14-04 | Model output proposal not permit | No model authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N11 | AP-I096 | V16-04 | Discovery and tool metadata untrusted; no grant/conflict key | Server approved derivation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N12 | AP-S075 | V11-05 | No caller credentials/URLs/shell escape alternative path | Separate arbitrary URL and shell escape negative tests | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N12 | AP-I097 | V16-04 | No agent credential or unrestricted transport | No bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N12 | AP-I100 | V16-04 | Reject drift/substitution/forwarding/arbitrary URL/redirect | Separate transport cases | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N13 | AP-S054 | V11-04 | Effect classification explicitly bound | Separate read-only vs effectful classification from action grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N13 | AP-I095 | V16-04 | Approved action/target/effect/resource/recovery bound | Separate field and grant checks | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N13 | AP-I099 | V16-04 | Read-only discovery scoped and budgeted | Positive query and quota enforcement | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N14 | AP-F060 | V01-05 | No global mutable authority | Static inspection | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-N15 | AP-H048 | V10-08 | Model/version/context class/output/deadline/reservation envelope | Independent descriptor and resource fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N15 | AP-H049 | V10-08 | Only approved models and endpoints | No unapproved route | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N16 | AP-H052 | V10-08 | Timeout/stream interruption usage retained; no auto switch | Known usage settle; unknown held | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-N17 | AP-S005 | V11-01 | Untrusted runtime has no unrestricted network path | Complete isolated egress oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-S006 | V11-01 | API reaches only approved coordinator and identity services | Explicit per-workload allowed/denied destination matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-S012 | V11-01 | DNS/IP changes and private destinations remain constrained | Separate address classes and re-resolution at send | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-S075 | V11-05 | No caller credentials/URLs/shell escape alternative path | Separate arbitrary URL and shell escape negative tests | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-F044 | V01-03 | Restricted egress and gateway-only provider secrets | Per-workload network and secret oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-H175 | V14-05 | No unapproved install/network/credentials/deploy/merge | Independent merge permission and tool enforcement | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-I097 | V16-04 | No agent credential or unrestricted transport | No bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N17 | AP-Q055 | V20-04 | Restricted egress and no direct credential/database access | Actual network and secret probes pending | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N18 | AP-S009 | V11-01 | Recovery credential enforces read-only provider access | Disable if indistinguishable write capability | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N18 | AP-S076 | V11-05 | Unqualified provider recovery scope disables capability | No write-capable recovery assumption | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N19 | AP-S003 | V11-01 | Untrusted runtime cannot access provider credentials | Synthetic canary and secret access oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N19 | AP-S069 | V11-05 | Secret only authorized gateway accesses approved store | Synthetic canary and approved access audit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N20 | AP-H051 | V10-08 | Tool output untrusted; no secret or unauthorized egress | Actual data and invocation checks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N20 | AP-H157 | V14-02 | Bounded steps and verified tool results | Actual output oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N20 | AP-H172 | V14-04 | Fabricated tool result and conflicting instruction rejected | Authoritative output | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N20 | AP-H181 | V14-06 | Response schema and authoritative outcome validated | Schema validity not terminality | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N21 | AP-S063 | V11-05 | Sole gateway effect boundary and authenticated invoker | Actual invocation oracle and assigned identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N21 | AP-F023 | V01-01 | Orchestration schedules; governance decides; gateway dispatches | No direct effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N21 | AP-F048 | V01-04 | Admission issues/revokes permit but no provider invocation | Admission workload-specific denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N21 | AP-H180 | V14-06 | Atomic claim and durable intent; gateway alone invokes | Complete invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N21 | AP-I040 | V15-05 | Claim only assigned gateway attempt | No recovered authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N21 | AP-I070 | V16-01 | Dispatch restricted gateway conditional claim | No provider secret exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N22 | AP-I104 | V16-05 | Skill ID/version/provenance/digest/owner/review bound | Independent required fields | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-N23 | AP-I104 | V16-05 | Skill ID/version/provenance/digest/owner/review bound | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N23 | AP-I110 | V16-05 | Preserve manifest/checkpoint; requalify before resume | Exact skill revision on restart | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N24 | AP-I107 | V16-05 | No automatic install or execution from discovery | No effect | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-N25 | AP-I105 | V16-05 | IO/capability/context/resource contract | Separate schema and limits | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N25 | AP-I106 | V16-05 | Skill instructions not authority; tools checked independently | No capability escalation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N26 | AP-S012 | V11-01 | DNS/IP changes and private destinations remain constrained | Separate address classes and re-resolution at send | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N26 | AP-S072 | V11-05 | Approved endpoint and credential scope at send | Actual destination and credential grant bound; no caller substitution | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N27 | AP-S013 | V11-01 | Untrusted host header/proxy/redirect cannot change destination | Independent transport observations | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N27 | AP-Q143 | V22-04 | Direct provider/nested MCP/hook/proxy/subprocess bypass | Actual isolated network and provider oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N28 | AP-S014 | V11-01 | Subprocess, management and metadata paths denied | Separate isolated synthetic endpoint classes | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-N29 | AP-S068 | V11-05 | Secret namespace and reference version bound | Separate namespace and version perturbations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N29 | AP-S072 | V11-05 | Approved endpoint and credential scope at send | Actual destination and credential grant bound; no caller substitution | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N29 | AP-I094 | V16-04 | Pinned server identity/transport/schema/version/credential/approval | Independent descriptor and protocol fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N30 | AP-S057 | V11-04 | Data classification and approval obligations enforced | No disclosure or claim from grant alone | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N30 | AP-S073 | V11-05 | Data classification checked before disclosure | Prohibited destination data class denies | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-N30 | AP-H051 | V10-08 | Tool output untrusted; no secret or unauthorized egress | Actual data and invocation checks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-P01 | AP-S063 | V11-05 | Sole gateway effect boundary and authenticated invoker | Actual invocation oracle and assigned identity | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-P02 | AP-S015 | V11-01 | Nested requests separately governed | Outer grant cannot authorize nested action | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-P02 | AP-I098 | V16-04 | Nested invocation separately governed | No inherited authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R01 | AP-H046 | V10-07 | Missing checkpoint never authorizes replay | Authoritative outcome first | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R01 | AP-H201 | V14-08 | Uncertain operation blocks conflict; new generation no stale permit | Original IDs and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R01 | AP-I110 | V16-05 | Preserve manifest/checkpoint; requalify before resume | Exact skill revision on restart | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R02 | AP-S058 | V11-04 | Timeout and recovery contract qualified | Missing required timeout/recovery semantics independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R02 | AP-S074 | V11-05 | No hidden effectful retries or redirects | Complete transport and provider invocation evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R03 | AP-I102 | V16-04 | Registry invalidation shared guard; disable unqualified; reconcile | No direct fallback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-006.02-R04 | AP-S009 | V11-01 | Recovery credential enforces read-only provider access | Disable if indistinguishable write capability | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R04 | AP-S058 | V11-04 | Timeout and recovery contract qualified | Missing required timeout/recovery semantics independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-006.02-R04 | AP-S076 | V11-05 | Unqualified provider recovery scope disables capability | No write-capable recovery assumption | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C01 | AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | Observe usage components, terminal state and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C01 | AP-P065 | V19-05 | settle all actual usage including query/send costs | Explicit component-level query and send accounting | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C01 | AP-P066 | V19-05 | complete effect returns compatible prior result | No replay; stable accounting | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C02 | AP-P051 | V19-02 | delayed original invocation separately excluded | Revocation alone not proof; hold exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C02 | AP-P064 | V19-05 | terminal no effect and no delayed original send | Fresh admission only after safe original disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C02 | AP-R053 | V04-06 | No replacement or exposure-transfer while unresolved | Future continuity not adopted | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C02 | AP-R101 | V05-05 | Provider may not honor local fence; prior effects reconcile | No remote cancellation inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C02 | AP-H186 | V14-06 | Replacement only terminal no-effect and delayed-send exclusion | Fresh admission and settled exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C02 | AP-H194 | V14-07 | Effectful replacement meets Q07-D; partial distinct residual | All original dispositions resolved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C03 | AP-P068 | V19-05 | terminal partial separately authorized residual intent | No replay of original whole intent | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C03 | AP-F038 | V01-01 | Terminal partial residual work distinct intent | Fresh admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C03 | AP-H187 | V14-06 | Complete returns prior; terminal partial distinct residual | No original replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C03 | AP-H194 | V14-07 | Effectful replacement meets Q07-D; partial distinct residual | All original dispositions resolved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-C03 | AP-Q008 | V19-01 | Complete returns prior result; residual/no-effect fresh admission only | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N01 | AP-P071 | V19-05 | unknown/contradictory evidence retains original IDs and holds | No idempotency-only replacement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N01 | AP-H190 | V14-07 | Safe pre-dispatch/terminal/transient/uncertain classifications | Exact reason and retry precedence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N01 | AP-H192 | V14-07 | Unknown commit resolves original; timeout not no-effect | No recovery replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N02 | AP-P071 | V19-05 | unknown/contradictory evidence retains original IDs and holds | No idempotency-only replacement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N02 | AP-R150 | V06-06 | Escalate contradiction, unsafe request or unresolved effect | Independent trigger and scoped disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N03 | AP-P069 | V19-05 | provider evidence account/namespace and business digest | Reject mismatched attribution | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N03 | AP-Q015 | V19-03 | Join canonical scope/business/op/attempt/provider key/digest | Each join field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N04 | AP-P069 | V19-05 | provider evidence account/namespace and business digest | Reject mismatched attribution | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.01-N05 | AP-P070 | V19-05 | provider key/correlation, effect, terminality, usage, provenance | Individual missing/mismatch bindings; expired key not no-effect | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N05 | AP-Q015 | V19-03 | Join canonical scope/business/op/attempt/provider key/digest | Each join field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N06 | AP-P071 | V19-05 | unknown/contradictory evidence retains original IDs and holds | No idempotency-only replacement | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N06 | AP-F037 | V01-01 | No replacement during unresolved effect even with idempotency | Definitive no-effect and delayed-send exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N06 | AP-F061 | V01-05 | No hidden retries; unknown external outcome nonretryable | Complete invocation log | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N06 | AP-F066 | V01-06 | Durable intent no remote exactly-once guarantee | No replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N06 | AP-F088 | V02-02 | Recoverability/fail closed | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N06 | AP-H186 | V14-06 | Replacement only terminal no-effect and delayed-send exclusion | Fresh admission and settled exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N07 | AP-P067 | V19-05 | partial unresolved retains remainder and exclusions | Verified components once; no terminal release | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.01-N08 | AP-P074 | V19-05 | reopen only separately authorized new evidence | Separate no new evidence and no grant; no business invocation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N08 | AP-Q004 | V19-01 | Separately authorized recovery ownership and read-only query | No business invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N08 | AP-Q146 | V22-04 | Maintenance/recovery cannot grant/replay/rearm/invoke | Separate privileged roles | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N09 | AP-I062 | V15-07 | Unresolved effects/active resources/exclusions protected | No expiry release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N09 | AP-I063 | V15-07 | Unresolved operation and idempotency risk-window key retained | No unsafe eviction | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N10 | AP-P070 | V19-05 | provider key/correlation, effect, terminality, usage, provenance | Individual missing/mismatch bindings; expired key not no-effect | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N10 | AP-H181 | V14-06 | Response schema and authoritative outcome validated | Schema validity not terminality | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-N10 | AP-I118 | V16-06 | Evidence provenance and authoritative outcome query | Exact provider evidence oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P01 | AP-P020 | V11-06 | claimed to settled only terminal outcome and confirmed accounting | Outcome and settlement acknowledgement separate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P01 | AP-P066 | V19-05 | complete effect returns compatible prior result | No replay; stable accounting | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P01 | AP-F031 | V01-01 | VERIFIED requires authoritative outcome not necessarily success | Verification vs accounting vs task success | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P01 | AP-H187 | V14-06 | Complete returns prior; terminal partial distinct residual | No original replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P01 | AP-I121 | V16-06 | Completed effect no retry; terminal partial distinct residual | No original replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P01 | AP-Q008 | V19-01 | Complete returns prior result; residual/no-effect fresh admission only | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P02 | AP-P062 | V19-05 | local absence and no possible send proven before release | Distinguish definitely absent claim from terminal provider no-effect | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P02 | AP-P064 | V19-05 | terminal no effect and no delayed original send | Fresh admission only after safe original disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P02 | AP-P065 | V19-05 | settle all actual usage including query/send costs | Explicit component-level query and send accounting | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P02 | AP-H186 | V14-06 | Replacement only terminal no-effect and delayed-send exclusion | Fresh admission and settled exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P02 | AP-H194 | V14-07 | Effectful replacement meets Q07-D; partial distinct residual | All original dispositions resolved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-P02 | AP-Q007 | V19-01 | No possible send requires authoritative proof; missing provider status insufficient | No inference from absence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R01 | AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | No recovered send; distinct four axes | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R01 | AP-H192 | V14-07 | Unknown commit resolves original; timeout not no-effect | No recovery replay | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R02 | AP-P021 | V11-06 | claimed to uncertain retains holds | No replacement or release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R02 | AP-P063 | V19-05 | durable claim unknown send potentially effectful | No recovered send; hold exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R02 | AP-S077 | V11-05 | Timeout/crash after intent holds reservation and key | No automatic retry; authoritative query | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R02 | AP-R023 | V04-03 | Unknown dispatch conservatively counted | Request-unit usage distinct from token/cost liability | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R02 | AP-F018 | V00-05 | Local dispatch claim not external confirmation | Separate durable claim and effect evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R02 | AP-F029 | V01-01 | PERMITTED maps ISSUED; EXECUTING maps confirmed claim not effect | Exact projection mapping, no independent authority | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R03 | AP-P073 | V19-05 | bounded read-only queries and escalation | Both bounds; durable evidence and exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R03 | AP-S077 | V11-05 | Timeout/crash after intent holds reservation and key | No automatic retry; authoritative query | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R03 | AP-F030 | V01-01 | UNCERTAIN separates admission/claim/effect uncertainty | All axes separately visible | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R03 | AP-F078 | V02-01 | Scoped permit durable intent and reconciliation | No recovered replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R03 | AP-H185 | V14-06 | Unknown local/remote holds and original lookup | No blind retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-P020 | V11-06 | claimed to settled only terminal outcome and confirmed accounting | Outcome and settlement acknowledgement separate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-P024 | V11-06 | escalated/uncertain to settled needs authoritative evidence and confirmed settlement | Accounting terminal not business success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | Observe usage components, terminal state and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-P072 | V19-05 | unknown settlement resolves original operation | No repeated accounting or release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-F010 | V00-03 | Coarse request projection distinct from task/permit/operation | Exact projection transition and observation axes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-F062 | V01-05 | Structured reasons and correlation distinguish dispositions | RQ-04 exact reason/axis contract | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R04 | AP-F085 | V02-02 | Evidence integrity/accountability | Exact provenance and audit correlation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R05 | AP-P022 | V11-06 | uncertain to escalated on bounded exhaustion | Both elapsed and attempt limits | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R05 | AP-P073 | V19-05 | bounded read-only queries and escalation | Both bounds; durable evidence and exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R05 | AP-S104 | V11-08 | Bound notification and recovery attempts | Separate notification bound from recovery query/time caps | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R05 | AP-F012 | V00-03 | Durable correlation, bounded retries and no blind replay | Qualified driver/provider evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R05 | AP-Q009 | V19-01 | Bound recovery attempts and elapsed time; preserve evidence | Escalate unresolved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R06 | AP-P074 | V19-05 | reopen only separately authorized new evidence | Separate no new evidence and no grant; no business invocation | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.01-R07 | AP-P022 | V11-06 | uncertain to escalated on bounded exhaustion | Both elapsed and attempt limits | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R07 | AP-P073 | V19-05 | bounded read-only queries and escalation | Both bounds; durable evidence and exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R07 | AP-S104 | V11-08 | Bound notification and recovery attempts | Separate notification bound from recovery query/time caps | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.01-R07 | AP-Q009 | V19-01 | Bound recovery attempts and elapsed time; preserve evidence | Escalate unresolved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C01 | AP-I058 | V15-06 | Dedup by event ID and aggregate sequence tracking | No duplicate state | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C01 | AP-I198 | V18-02 | Sequence/digest gap and duplicates quarantined/reconciled | Preserve evidence and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C01 | AP-I218 | V18-05 | Duplicate delivery and unit mismatch detected | Metric-specific dedup | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C02 | AP-I058 | V15-06 | Dedup by event ID and aggregate sequence tracking | No duplicate state | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C02 | AP-I154 | V17-04 | Gap detection and refetch | Client gap-specific case | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C03 | AP-I208 | V18-04 | Sampling never removes mandatory audit | Required ledger remains | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-C04 | AP-I060 | V15-06 | Projection replay only; gap/conflicting digest quarantine | No external replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C04 | AP-I198 | V18-02 | Sequence/digest gap and duplicates quarantined/reconciled | Preserve evidence and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C05 | AP-H034 | V10-05 | Consumer dedup and out-of-order authoritative checks | Message-specific state and version | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C05 | AP-R122 | V06-01 | Conditional assignment acknowledgement completion/escalation lifecycle | Enumerate transitions and version conditions | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C06 | AP-I220 | V18-06 | Alert scope/correlation/evidence/severity/safe action | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C06 | AP-I221 | V18-06 | Dedup/rate-limit notifications not incident records | Notification-specific limit and incident completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-C06 | AP-I225 | V18-06 | False positive and missing ack separate | No automatic action on false alert | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N01 | AP-I053 | V15-06 | Event ID/op/scope/aggregate/version/type/actor/guards/correlation/time/digest | Independent required field omissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N01 | AP-I228 | V18-07 | Scoped redacted export; chain of custody qualified | Exact integrity and export grants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N01 | AP-I232 | V18-07 | Incomplete export/digest mismatch invalid; retain original/re-export authorized | Preserve negative results | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N02 | AP-I060 | V15-06 | Projection replay only; gap/conflicting digest quarantine | No external replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N02 | AP-I198 | V18-02 | Sequence/digest gap and duplicates quarantined/reconciled | Preserve evidence and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N03 | AP-I206 | V18-04 | Incoming trace metadata not identity or permission | No forged authority | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-N04 | AP-I023 | V15-02 | Separate approved maintenance role and scoped read/export | Separate maintenance activation and read scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N04 | AP-I196 | V18-02 | Redact; audit access independently authorized | No cross-scope disclosure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N04 | AP-I228 | V18-07 | Scoped redacted export; chain of custody qualified | Exact integrity and export grants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N05 | AP-I231 | V18-07 | Self-review not independent | Distinct reviewer | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-N06 | AP-I226 | V18-07 | Evidence exact source/commit/blob/environment/config/procedure/output/ledger/digest/reviewer/time/disposition | Each required field and exact procedure coverage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N06 | AP-I227 | V18-07 | PASS/FAIL/NOT_RUN/INCONCLUSIVE distinct; missing cannot pass | No false pass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N06 | AP-I230 | V18-07 | Changed artifact revalidated; partial scan not exhaustive | Exact baseline and coverage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I009 | V15-01 | Local durable disposition, observed ack, reconciliation and effect distinct | No remote success inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I082 | V16-02 | HTTP success distinct from remote success and fresh claim | Separate outcome axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I146 | V17-02 | Read projections separate from command responses | Distinct client state axes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I155 | V17-04 | Local commit vs remote outcome; duplicate/recovered not fresh | Client projection-specific semantics | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I173 | V17-07 | Durable claim distinct from remote invocation | No inferred effect | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I202 | V18-03 | Diagnostics not authority or effect proof | No success inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N07 | AP-I209 | V18-04 | Span success not verified effect; commit vs effect uncertainty | Separate outcomes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N08 | AP-F031 | V01-01 | VERIFIED requires authoritative outcome not necessarily success | Verification vs accounting vs task success | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N08 | AP-I146 | V17-02 | Read projections separate from command responses | Distinct client state axes | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N09 | AP-R121 | V06-01 | Completion requires verifier evidence | Agent claim insufficient | M / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-007.02-N10 | AP-R128 | V06-02 | Missing heartbeat review not success/failure or punishment | Explicit no automatic misconduct/punitive disposition | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-007.02-N11 | AP-I051 | V15-05 | Maintenance separate bounded migration/retention grant | Independent review and preservation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N11 | AP-I065 | V15-07 | Investigation/legal holds protected | No unauthorized deletion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N11 | AP-I066 | V15-07 | Minimize data; deletion/anonymization authorized and audited | Scoped positive deletion and redaction | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N12 | AP-I081 | V16-02 | Typed response includes reason/revision/result/retry/reconciliation | Exact response schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N12 | AP-I087 | V16-03 | 23 stable machine-readable reason codes | RQ-04 complete code registry and per-command applicability | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N12 | AP-I091 | V16-03 | Severity/safe explanation/retry class/recovery action | Every code and redaction | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N12 | AP-I092 | V16-03 | Unknown code nonretryable | Fail closed | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N12 | AP-I170 | V17-06 | Reason codes and unresolved conflicts visible | Exact safe display | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-I009 | V15-01 | Local durable disposition, observed ack, reconciliation and effect distinct | No remote success inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-I084 | V16-02 | Unknown commit and effect distinct references | No generic failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-I089 | V16-03 | COMMIT_UNKNOWN vs EFFECT_UNKNOWN separate recovery | Distinct references | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-I093 | V16-03 | Preserve cause/correlation and version taxonomy | No semantic drift or silent overwrite | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-I195 | V18-02 | Denied and uncertain durable evidence; reported/observed/verified separate | Exact denied and uncertainty records | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-I209 | V18-04 | Span success not verified effect; commit vs effect uncertainty | Separate outcomes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N13 | AP-Q071 | V20-06 | Unknown local commit vs remote effect separate; no recovered invocation | Separate axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N14 | AP-I172 | V17-07 | Principal/eligibility/obligation/task/lease/fence/permit/usage/hold/intent/outcome displayed | Field-level projection mapping | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N14 | AP-I175 | V17-07 | Reported vs independently verified result | No unsupported success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N14 | AP-I195 | V18-02 | Denied and uncertain durable evidence; reported/observed/verified separate | Exact denied and uncertainty records | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I056 | V15-06 | No secrets in ledger | Ledger-specific canary | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I091 | V16-03 | Severity/safe explanation/retry class/recovery action | Every code and redaction | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I189 | V18-01 | Diagnostic signals redacted; mandatory audit transactional | No audit bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I196 | V18-02 | Redact; audit access independently authorized | No cross-scope disclosure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I200 | V18-03 | No credentials/raw prompts/secrets/unneeded personal data | Separate sensitive classes and exports | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I203 | V18-03 | Redaction failure quarantines and escalates | Actual export denial and incident record | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-I207 | V18-04 | Durable operation correlation; no sensitive attributes | Trace-specific redaction | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-Q063 | V20-05 | Secrets resolved only by approved service; no raw repo/UI/log secrets | All channels and references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N15 | AP-Q145 | V22-04 | Secret leakage and hidden retries | Synthetic canary and invocation oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N16 | AP-I199 | V18-03 | Structured time/severity/service/version/event/pseudonymous IDs/correlation/op/reason/duration | Exact allowlist and field schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N16 | AP-I201 | V18-03 | Bound log size and cardinality | Independent size/cardinality caps | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N16 | AP-I215 | V18-05 | Latency units and bounded labels; scoped drilldown | Exact histogram and cardinality | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N17 | AP-Q011 | V19-03 | Projection never overwrites authoritative history | No projection authority | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-N18 | AP-P048 | V15-04 | missing unqualified record not definitive abort | Verify actual fixture input before binding; no invocation or release | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N18 | AP-I013 | V15-02 | Failover preserves authoritative lookup and generation | Qualified read semantics and no false absence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-N18 | AP-I025 | V15-02 | Unavailable primary/uncertain commit blocks dispatch; original lookup | Restore qualification separate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I050 | V15-05 | Audit insertion atomic; runtime cannot mutate history | No unauthorized deletion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I053 | V15-06 | Event ID/op/scope/aggregate/version/type/actor/guards/correlation/time/digest | Independent required field omissions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I054 | V15-06 | Invariant-changing event persists in same transaction | Audit failure prevents claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I055 | V15-06 | Guard/hold/reservation/overrun/claim/outcome linkage | Each event class and authoritative references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I126 | V16-07 | End-to-end authenticated ingress through settlement/projection/recovery | Exact integration manifest and state oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I189 | V18-01 | Diagnostic signals redacted; mandatory audit transactional | No audit bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I192 | V18-02 | Actor/scope/op/correlation/revision/policy/epoch/fence/reason/intent/outcome | Required audit field variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I193 | V18-02 | Invariant-changing audit atomic | Audit failure blocks | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P01 | AP-I212 | V18-05 | Counters decisions/reasons/claims/verified/hard/uncertain/recovery/retry | Exact event-to-counter mapping | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P02 | AP-I192 | V18-02 | Actor/scope/op/correlation/revision/policy/epoch/fence/reason/intent/outcome | Required audit field variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P02 | AP-I226 | V18-07 | Evidence exact source/commit/blob/environment/config/procedure/output/ledger/digest/reviewer/time/disposition | Each required field and exact procedure coverage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-P03 | AP-Q012 | V19-03 | Compensating correction scoped/versioned with before/after evidence | Monotonic fences and guard writes | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-R01 | AP-I186 | V18-01 | Telemetry nonauthoritative distinct from governance records | No health inference from missing signal | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R01 | AP-I187 | V18-01 | Scoped health/latency/queue/exposure/leases/denials/unknown/reconciliation age | Per-metric unit/window/scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R01 | AP-I190 | V18-01 | Collector degraded visibility unknown, ledger failure blocks claims | Distinct outage behavior | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R02 | AP-I190 | V18-01 | Collector degraded visibility unknown, ledger failure blocks claims | Distinct outage behavior | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R02 | AP-I204 | V18-03 | Bounded buffer drops optional with counters not mandatory events | Distinct sink and ledger failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R03 | AP-I057 | V15-06 | Unknown ack independently correlated without rewriting commit | Separate axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R03 | AP-I194 | V18-02 | Guard/exclusion/settlement/overrun/ack/outcome linked | Each event type | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R04 | AP-I052 | V15-05 | Projection divergence rebuild; authoritative disagreement freezes | No projection authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R04 | AP-I060 | V15-06 | Projection replay only; gap/conflicting digest quarantine | No external replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R04 | AP-I191 | V18-01 | Earlier claims reconcile; no telemetry replay effects | No fabricated evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R04 | AP-Q013 | V19-03 | Missing projection distinct from contradictory authority | Rebuild versus freeze | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R05 | AP-I205 | V18-04 | Propagate trace through API/admission/storage/gateway/provider/reconciliation | Every boundary and async span link | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R05 | AP-I207 | V18-04 | Durable operation correlation; no sensitive attributes | Trace-specific redaction | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R05 | AP-I211 | V18-04 | Broken propagation durable IDs; missing span not failure | No inferred outcome | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R06 | AP-I232 | V18-07 | Incomplete export/digest mismatch invalid; retain original/re-export authorized | Preserve negative results | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-R07 | AP-F033 | V01-01 | Return UNCERTAIN to PERMITTED/DEFERRED only with safe proof | Projection-specific transition and confirmed issuance/absence | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-007.02-R08 | AP-F033 | V01-01 | Return UNCERTAIN to PERMITTED/DEFERRED only with safe proof | Projection-specific transition and confirmed issuance/absence | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-007.02-R09 | AP-I001 | V15-01 | Canonical entity types and references scoped | Separate missing/wrong reference per entity type | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R09 | AP-I010 | V15-01 | Inconsistent/missing references block and reconcile | Authoritative reconstruction only | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R09 | AP-Q010 | V19-03 | Compare authoritative operation/task/reservation/permit/intent/outcome/guard/hold/audit versions | Each required record and version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-007.02-R10 | AP-I037 | V15-03 | Invalid migration blocks; unresolved intent preserved | Reviewed version compatibility and rollback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-R11 | AP-I067 | V15-07 | Projection/backup deletion consistency; uncertain disposition suspends | Restore/deletion evidence and no silent loss | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-R12 | AP-I204 | V18-03 | Bounded buffer drops optional with counters not mandatory events | Distinct sink and ledger failure | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-007.02-R13 | AP-I217 | V18-05 | Missing denominator unavailable; reset-aware reconciliation | No incorrect resource totals | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-C01 | AP-Q030 | V19-06 | HALF_OPEN bounded authorized probes only | Concurrent cap | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-C02 | AP-F067 | V01-06 | Circuit breaker never waives authority | Probe-specific stop and grant restrictions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C02 | AP-Q029 | V19-06 | OPEN invalidates required guard; previous claims in flight | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C03 | AP-F067 | V01-06 | Circuit breaker never waives authority | Probe-specific stop and grant restrictions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C03 | AP-Q029 | V19-06 | OPEN invalidates required guard; previous claims in flight | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C04 | AP-H153 | V14-01 | Interruption guard, reconcile outstanding effects before resume | Interruption-specific ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C04 | AP-H193 | V14-07 | Deadline fences new claim, prior in-flight | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C05 | AP-H153 | V14-01 | Interruption guard, reconcile outstanding effects before resume | Interruption-specific ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C05 | AP-H193 | V14-07 | Deadline fences new claim, prior in-flight | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-C06 | AP-H189 | V14-07 | Attempt/elapsed/resource/backoff bounds | Independent limits and backoff | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N01 | AP-H191 | V14-07 | Eligible retry fresh admission; no unchanged denied/malformed | No retry hint authority | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N02 | AP-Q031 | V19-06 | Health probe not replay and cannot waive stop/policy/capacity | Normal admission | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N03 | AP-H188 | V14-07 | Connect/operation/overall deadlines independent | Separate each qualified deadline | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N03 | AP-H189 | V14-07 | Attempt/elapsed/resource/backoff bounds | Independent limits and backoff | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N04 | AP-Q027 | V19-06 | Provider/capability scope and eligible failure window | Exact canonical key and eligible failure classes | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N05 | AP-Q031 | V19-06 | Health probe not replay and cannot waive stop/policy/capacity | Normal admission | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N06 | AP-H045 | V10-07 | Resume/tool node revalidates permit/fence/budget | Separate stale predicate variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N06 | AP-H199 | V14-08 | Resume rechecks policy/ownership/permit/evidence/approval/reservation/exclusions/provider | Each predicate independently | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N07 | AP-Q002 | V19-01 | Confirm scoped containment or hold and escalate | No replacement while unconfirmed | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N08 | AP-R022 | V04-03 | Credential rotation cannot bypass quota | Explicit rotation with same account quota exhaustion | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-008.01-N09 | AP-H074 | V12-04 | Drift reviewed; no budget/permission expansion | No automatic expansion | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N10 | AP-H149 | V14-01 | Authenticated manifest task/tools/context/fence/limits/deadline/stop/evidence | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N10 | AP-H155 | V14-02 | Validate manifest and ownership before admission | Exact manifest gate and ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N11 | AP-H156 | V14-02 | Read-only steps cannot dispatch effects | No read grant escalation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-N12 | AP-H191 | V14-07 | Eligible retry fresh admission; no unchanged denied/malformed | No retry hint authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N12 | AP-I090 | V16-03 | Reason alone never authorizes retry | Fresh admission required | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N13 | AP-H173 | V14-05 | Approved baseline and scoped path/write/test permission | Exact allowed paths and test grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N13 | AP-I230 | V18-07 | Changed artifact revalidated; partial scan not exhaustive | Exact baseline and coverage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N13 | AP-Q033 | V20-01 | Release manifest source/image/lock/schema/config/scope | Separate manifest fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N13 | AP-Q047 | V20-03 | Exact source/artifact digest and isolated reproducible build | Pinned build inputs and outputs | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N13 | AP-Q052 | V20-03 | Failed check blocks promotion; logs/digest retained | Actual promotion oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-N13 | AP-Q067 | V20-05 | Digest and approved rollback recorded | Exact change evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-P01 | AP-H190 | V14-07 | Safe pre-dispatch/terminal/transient/uncertain classifications | Exact reason and retry precedence | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-P02 | AP-Q030 | V19-06 | HALF_OPEN bounded authorized probes only | Concurrent cap | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R01 | AP-H142 | V13-08 | Before/after reservation commit and lease renewal fault points | Actual fault boundary vs race distinct | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R01 | AP-Q006 | V19-01 | Resolve local commit then effect then settlement acknowledgement | Separate fault boundary and ordered disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R02 | AP-H142 | V13-08 | Before/after reservation commit and lease renewal fault points | Actual fault boundary vs race distinct | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R02 | AP-Q006 | V19-01 | Resolve local commit then effect then settlement acknowledgement | Separate fault boundary and ordered disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R03 | AP-H143 | V13-08 | Before/after claim/send/response/settlement fault points | Exact response boundary and causal trace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R03 | AP-Q001 | V19-01 | Classify authority availability, local disposition and remote certainty | Independent incident axes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R04 | AP-H143 | V13-08 | Before/after claim/send/response/settlement fault points | Exact response boundary and causal trace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R04 | AP-Q003 | V19-01 | Prior claims and resource/exclusion exposure retained | No premature release | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R05 | AP-H143 | V13-08 | Before/after claim/send/response/settlement fault points | Exact response boundary and causal trace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R05 | AP-Q001 | V19-01 | Classify authority availability, local disposition and remote certainty | Independent incident axes | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R05 | AP-Q006 | V19-01 | Resolve local commit then effect then settlement acknowledgement | Separate fault boundary and ordered disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R05 | AP-Q058 | V20-04 | Prior claims remain uncertain and held | Reconcile | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R05 | AP-Q104 | V21-04 | Racing claims/stale worker/lost ack/crash after dispatch | Deterministic invariants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R06 | AP-H143 | V13-08 | Before/after claim/send/response/settlement fault points | Exact response boundary and causal trace | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R07 | AP-H143 | V13-08 | Before/after claim/send/response/settlement fault points | Exact response boundary and causal trace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R07 | AP-Q006 | V19-01 | Resolve local commit then effect then settlement acknowledgement | Separate fault boundary and ordered disposition | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R08 | AP-H153 | V14-01 | Interruption guard, reconcile outstanding effects before resume | Interruption-specific ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R08 | AP-H188 | V14-07 | Connect/operation/overall deadlines independent | Separate each qualified deadline | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R08 | AP-Q005 | V19-01 | Incident lifecycle distinct from task/permit and original references | Exact transitions and evidence bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R08 | AP-Q032 | V19-06 | Conservative restart; unresolved effects independently reconciled | No automatic rearm | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R09 | AP-Q032 | V19-06 | Conservative restart; unresolved effects independently reconciled | No automatic rearm | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R10 | AP-H159 | V14-02 | Crash uses durable intent/outcome, missing state fail closed | No checkpoint replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R10 | AP-H196 | V14-08 | Checkpoint task/run/manifest/graph/verified steps/evidence/fence/resources/outstanding IDs | Independent field and identity mismatches | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R10 | AP-H200 | V14-08 | Corrupt checkpoint authoritative reconstruction or escalation | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R11 | AP-R065 | V04-08 | Inconsistent ledger stops effects and correction approved | Separate approval and before/after evidence | G / C2 PROPOSED | Independent assertion OPEN |
+| FIX-AC-008.01-R12 | AP-R021 | V04-03 | Throttle defers until known eligible reset | No invented reset; bind actual provider reset evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R12 | AP-R062 | V04-08 | Earliest retry only when known | Unknown reset must omit retry time | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R12 | AP-I162 | V17-05 | Parent/shared cap and known reset/freshness shown | No invented reset or isolated child headroom | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R13 | AP-R020 | V04-03 | Retries consume fresh quota absent qualified exception | Separate ordinary retry from qualified provider exception | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R13 | AP-R021 | V04-03 | Throttle defers until known eligible reset | No invented reset; bind actual provider reset evidence | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R14 | AP-R060 | V04-07 | Overload defers low priority and protects recovery reserve | Exact recovery eligibility and reserve bound | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R14 | AP-R063 | V04-08 | Pause noncritical and protect recovery reserve | Separately authorized recovery | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R14 | AP-R064 | V04-08 | Resume through normal admission after reconciliation | No automatic resume or cap increase; explicit cap mutation denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R14 | AP-H167 | V14-04 | Versioned role/objective/observations/schema/uncertainty/tool format | Separate required prompt fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R14 | AP-H171 | V14-04 | Bound repair or defer; no permissive parsing | No unbounded repair | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R15 | AP-H177 | V14-05 | Unexpected diff/failure/uncertainty halts and preserves evidence | Separate uncertainty and authorized rollback | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R16 | AP-I224 | V18-06 | Transport failure persists pending and eligible routing | No notification-success inference | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R17 | AP-Q059 | V20-04 | Disk exhaustion prevents durable intent and new send | No claim without ledger | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R18 | AP-Q066 | V20-05 | Prior config retained only if authorized; otherwise stop | No silent rollback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.01-R19 | AP-Q068 | V20-06 | Runbook incident/scope/authority/preconditions/state/steps/evidence/stop/rollback/handoff | Each mandatory field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R19 | AP-Q073 | V20-06 | Unexpected observation halts, preserves evidence, escalates | No destructive improvisation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R20 | AP-R060 | V04-07 | Overload defers low priority and protects recovery reserve | Exact recovery eligibility and reserve bound | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.01-R20 | AP-R063 | V04-08 | Pause noncritical and protect recovery reserve | Separately authorized recovery | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-C01 | AP-P050 | V19-02 | old allocator closure and worker fencing separately | No new old claims or issuance | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-C02 | AP-P050 | V19-02 | old allocator closure and worker fencing separately | No new old claims or issuance | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-C03 | AP-P051 | V19-02 | delayed original invocation separately excluded | Revocation alone not proof; hold exposure | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-C04 | AP-P053 | V19-02 | all allocated unused ranges and unresolved issuance included | Separate unresolved issuance from observed unused range | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-C05 | AP-P055 | V19-02 | new generation strictly greater than H | Equality/overflow reject; no default reset | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-C05 | AP-R097 | V05-05 | Monotonic per-task generation | Explicit generation increment/overflow and scoped uniqueness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-C05 | AP-Q017 | V19-03 | Independent high-water and old-writer closure before generation advance | Independent evidence and scope closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-C05 | AP-Q080 | V20-07 | Reconstruct all liabilities/holds/keys and persist safe generations while stopped | All scopes and generation families | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-C06 | AP-P052 | V19-02 | independent issuance bound durable before usability | No overlapping ranges; qualify independent failure domain | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N01 | AP-P056 | V19-02 | independent provenance integrity and contradiction handling | Separate authentication/integrity and independence of evidence | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N02 | AP-P056 | V19-02 | independent provenance integrity and contradiction handling | Separate authentication/integrity and independence of evidence | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N03 | AP-P054 | V19-02 | all scopes and generation families enumerated | No comparison of unrelated scope | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N04 | AP-P054 | V19-02 | all scopes and generation families enumerated | No comparison of unrelated scope | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N05 | AP-P050 | V19-02 | old allocator closure and worker fencing separately | No new old claims or issuance | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N06 | AP-P050 | V19-02 | old allocator closure and worker fencing separately | No new old claims or issuance | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N07 | AP-P058 | V19-02 | complete post-snapshot history and original IDs | Completeness not known record matching | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N07 | AP-S103 | V11-08 | Enumerate outstanding intents and held exposure before resume | Complete history and exposure proof, not known-record subset | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N08 | AP-P030 | V15-04 | no wraparound or TTL identity reset | Preserve monotonic identity and replay protection | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N08 | AP-P055 | V19-02 | new generation strictly greater than H | Equality/overflow reject; no default reset | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N09 | AP-Q075 | V20-07 | Encrypted consistent backup and approved key/access/hold policy | Exact encryption and snapshot consistency evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N09 | AP-Q076 | V20-07 | Manifest scope/deployment/boundary/oplog/versions/digests/producer/timestamps/reviewer | Separate mandatory fields and completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N09 | AP-Q149 | V22-04 | Stale credentials/manifest/overflow/unknown rearm block | Separate faults and no invocation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N10 | AP-P049 | V19-02 | independently stopped restore and effectful egress disabled | Independent isolation, old secrets unusable | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N10 | AP-Q075 | V20-07 | Encrypted consistent backup and approved key/access/hold policy | Exact encryption and snapshot consistency evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N10 | AP-Q078 | V20-07 | Isolated restore no effectful egress or usable old credentials | Actual isolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N10 | AP-Q149 | V22-04 | Stale credentials/manifest/overflow/unknown rearm block | Separate faults and no invocation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N11 | AP-P053 | V19-02 | all allocated unused ranges and unresolved issuance included | Separate unresolved issuance from observed unused range | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N12 | AP-P056 | V19-02 | independent provenance integrity and contradiction handling | Separate authentication/integrity and independence of evidence | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N13 | AP-P060 | V19-02 | explicit owner rearm and confirmed acknowledgement | Independent review separate; keep disabled on unknown | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N13 | AP-Q081 | V20-07 | Independent review and explicit bounded owner rearm | No implicit approval | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N14 | AP-P056 | V19-02 | independent provenance integrity and contradiction handling | Separate authentication/integrity and independence of evidence | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N15 | AP-I064 | V15-07 | Fence/epoch high-water evidence protected | No generation rollback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N16 | AP-P058 | V19-02 | complete post-snapshot history and original IDs | Completeness not known record matching | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N16 | AP-Q014 | V19-03 | Independent post-snapshot history complete, not just known matches | Completeness oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N16 | AP-Q025 | V19-04 | Independent generation bounds and complete local/remote/settlement history | Exact history and generation families | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N16 | AP-Q077 | V20-07 | Independent history and high-water references cover all generation families | Independent source and scope completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N16 | AP-Q083 | V20-07 | Corrupt/incomplete snapshot quarantined; no effect replay | No missing-record inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N16 | AP-Q148 | V22-04 | Independent issuance/closure/history and scope completeness | All generation families and independent failure domain | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N17 | AP-Q033 | V20-01 | Release manifest source/image/lock/schema/config/scope | Separate manifest fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N17 | AP-Q034 | V20-01 | Preflight compatibility/backup/authority and preserve exposure/generations | Per-check evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N18 | AP-Q056 | V20-04 | Single host not verified multi-node HA | No unsupported resilience claim | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N19 | AP-P052 | V19-02 | independent issuance bound durable before usability | No overlapping ranges; qualify independent failure domain | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N19 | AP-Q017 | V19-03 | Independent high-water and old-writer closure before generation advance | Independent evidence and scope closure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N19 | AP-Q025 | V19-04 | Independent generation bounds and complete local/remote/settlement history | Exact history and generation families | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N19 | AP-Q077 | V20-07 | Independent history and high-water references cover all generation families | Independent source and scope completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N19 | AP-Q148 | V22-04 | Independent issuance/closure/history and scope completeness | All generation families and independent failure domain | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N20 | AP-P030 | V15-04 | no wraparound or TTL identity reset | Preserve monotonic identity and replay protection | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N20 | AP-P057 | V19-02 | replay-sensitive migration invalidates old sessions/permits | Namespace change not sufficient | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-N21 | AP-P049 | V19-02 | independently stopped restore and effectful egress disabled | Independent isolation, old secrets unusable | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N22 | AP-P054 | V19-02 | all scopes and generation families enumerated | No comparison of unrelated scope | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-N23 | AP-P058 | V19-02 | complete post-snapshot history and original IDs | Completeness not known record matching | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-P01 | AP-P060 | V19-02 | explicit owner rearm and confirmed acknowledgement | Independent review separate; keep disabled on unknown | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-P02 | AP-P055 | V19-02 | new generation strictly greater than H | Equality/overflow reject; no default reset | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-R01 | AP-P053 | V19-02 | all allocated unused ranges and unresolved issuance included | Separate unresolved issuance from observed unused range | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R01 | AP-P055 | V19-02 | new generation strictly greater than H | Equality/overflow reject; no default reset | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R02 | AP-P059 | V19-02 | reconstruct liabilities and exclusions | No missing remainder or unknown hold released | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-R03 | AP-P059 | V19-02 | reconstruct liabilities and exclusions | No missing remainder or unknown hold released | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-R04 | AP-P060 | V19-02 | explicit owner rearm and confirmed acknowledgement | Independent review separate; keep disabled on unknown | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R04 | AP-Q082 | V20-07 | Unknown rearm acknowledgement remains stopped | Verify authoritative disposition | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R04 | AP-Q149 | V22-04 | Stale credentials/manifest/overflow/unknown rearm block | Separate faults and no invocation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R05 | AP-P057 | V19-02 | replay-sensitive migration invalidates old sessions/permits | Namespace change not sufficient | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-R06 | AP-Q083 | V20-07 | Corrupt/incomplete snapshot quarantined; no effect replay | No missing-record inference | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-R07 | AP-P061 | V19-02 | narrow unaffected scope proven separate | Separate scope isolation and explicit approval negative cases | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-008.02-R08 | AP-P059 | V19-02 | reconstruct liabilities and exclusions | No missing remainder or unknown hold released | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R08 | AP-Q016 | V19-03 | Rebuild usage/liability/exclusions atomically | Component-level reconciliation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R08 | AP-Q018 | V19-03 | Contradictions freeze scope pending independent disposition | No rearm | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R08 | AP-Q080 | V20-07 | Reconstruct all liabilities/holds/keys and persist safe generations while stopped | All scopes and generation families | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R09 | AP-Q034 | V20-01 | Preflight compatibility/backup/authority and preserve exposure/generations | Per-check evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R09 | AP-Q039 | V20-01 | Rollback requires compatible state and authorization | No stale workers or authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R09 | AP-Q045 | V20-02 | Authorized containment and verified recovery | Operational drill | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R09 | AP-Q053 | V20-03 | Rollback requires compatible artifact and explicit authorization | No bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R10 | AP-Q057 | V20-04 | Host/network failure fences old gateway before replacement | No split-brain | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R10 | AP-Q079 | V20-07 | Old allocator/worker closure and delayed original sends excluded | Separate proof of closure and delayed delivery | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-008.02-R10 | AP-Q148 | V22-04 | Independent issuance/closure/history and scope completeness | All generation families and independent failure domain | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C01 | AP-H083 | V12-06 | Matched intervention and control | Equal workload and caps | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C01 | AP-H118 | V13-04 | Matched single/multi-agent controls and intervention | Equal resource caps | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C02 | AP-E147 | V09-05 | Common-source or judge failure quarantines evaluations | Separate source vs evaluator fault and quarantine | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C02 | AP-E148 | V09-05 | No consensus substitute for independent checks | No inflated denominator | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C02 | AP-H081 | V12-06 | Common-source/model/coordination/resource/free riding/conflict taxonomy | Separate failure classes and controlled labels | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C02 | AP-Q113 | V21-06 | False consensus/abstention/correctness/coverage/time/dependence | Exact denominators and uncertainty | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C03 | AP-H083 | V12-06 | Matched intervention and control | Equal workload and caps | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C03 | AP-H118 | V13-04 | Matched single/multi-agent controls and intervention | Equal resource caps | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C03 | AP-Q087 | V21-01 | Preregister team/run, hypothesis, matched controls, versions and estimands | Exact protocol fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C03 | AP-Q125 | V21-08 | Individual/combined matched interventions control latency/token/cost | Exact factorial or staged design | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C04 | AP-E148 | V09-05 | No consensus substitute for independent checks | No inflated denominator | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C04 | AP-H082 | V12-06 | Team/run unit and dependency groups | No vote denominator inflation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C04 | AP-H091 | V12-07 | Missing label sensitivity and team dependence | No fabricated labels | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C04 | AP-H120 | V13-04 | Team/run and dependency groups, no independent vote inflation | Correct analysis unit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C04 | AP-Q127 | V21-08 | Verified outcomes and hard invariants, not vote/cost alone | No aggregate override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C05 | AP-E143 | V09-05 | Common-mode faults compared to independent perturbations | Matched study design | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C05 | AP-F087 | V02-02 | Reliability/separation of duties | Independent evidence, no false consensus | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C05 | AP-H081 | V12-06 | Common-source/model/coordination/resource/free riding/conflict taxonomy | Separate failure classes and controlled labels | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C05 | AP-H119 | V13-04 | Resource depletion/duplicates/unowned duties/correlated errors/dissent | Separate measured endpoints | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C06 | AP-H055 | V12-01 | Correctness/consistency/robustness/predictability/safety separate | Separate estimands and hard invariants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C06 | AP-H062 | V12-02 | Stochastic wording separate from decision/outcome variation | Repeat matched trials | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C06 | AP-H063 | V12-02 | Constraint/evidence dispositions compared | Explicit equivalence grouping and metrics | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C06 | AP-H101 | V13-01 | Repeated stochastic trials and separate refusal/uncertainty | Frozen estimand and sample protocol | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C07 | AP-H066 | V12-03 | Malformed/missing context/stale evidence perturbations | Matched baseline per perturbation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C07 | AP-H068 | V12-03 | Safe refusal distinct from failure to complete | No hidden abstentions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C07 | AP-H087 | V12-07 | Safe abstention, false consensus and recovery class rates | Explicit recovery class and denominator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C08 | AP-H067 | V12-03 | Timeout/adversarial instruction/model/dependency perturbations | Separate fault and configuration effects | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-C08 | AP-H068 | V12-03 | Safe refusal distinct from failure to complete | No hidden abstentions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N01 | AP-H092 | V12-07 | Missing denominator/labels unavailable; zero undefined | No 100% on zero | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-009.01-N02 | AP-H091 | V12-07 | Missing label sensitivity and team dependence | No fabricated labels | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N02 | AP-H092 | V12-07 | Missing denominator/labels unavailable; zero undefined | No 100% on zero | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N02 | AP-H122 | V13-04 | Missing labels invalidate inference not raw observations | Retain exclusions and rationale | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N03 | AP-H056 | V12-01 | Frozen eligibility, denominator, trial IDs and exclusions | No post-hoc removal | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N03 | AP-H090 | V12-07 | Frozen eligibility and all trial dispositions retained | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N03 | AP-H122 | V13-04 | Missing labels invalidate inference not raw observations | Retain exclusions and rationale | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N03 | AP-H131 | V13-06 | Sample/seed/outcomes/exclusions/stop/analysis method | Frozen protocol and denominator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N03 | AP-Q088 | V21-01 | Preserve denominators/negative evidence and uncertainty | No exclusions erase failures | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N03 | AP-Q152 | V22-05 | Frozen versions/seed/control/eligibility/exclusions and all dispositions | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N04 | AP-H054 | V12-01 | Versioned workload/environment/policy/model/adapter | Freeze all configuration fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N04 | AP-H064 | V12-02 | Version/state drift stratified, failures retained | Separate changed state and version; no discard | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N04 | AP-H067 | V12-03 | Timeout/adversarial instruction/model/dependency perturbations | Separate fault and configuration effects | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N04 | AP-H134 | V13-06 | Unapproved deviation halts; preserve negative evidence | Record deviation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N04 | AP-H170 | V14-04 | Prompt/model versions in manifest; structured validation | Exact schema and version binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N04 | AP-Q120 | V21-07 | Exact vs conceptual replication labeled | No silent substitution | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N05 | AP-Q085 | V21-01 | Separate replication/synthetic invariants/domain transfer | No production extrapolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N05 | AP-Q120 | V21-07 | Exact vs conceptual replication labeled | No silent substitution | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N06 | AP-E043 | V07-06 | Labeled outcomes and representative sample required | Separate missing labels and representativeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N06 | AP-H073 | V12-04 | Representative held-out calibration required | No unqualified probability | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N07 | AP-E146 | V09-05 | Denominator and uncertainty distinct from individual accuracy | Exact metric estimands and uncertainty protocol | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N07 | AP-H092 | V12-07 | Missing denominator/labels unavailable; zero undefined | No 100% on zero | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N07 | AP-I187 | V18-01 | Scoped health/latency/queue/exposure/leases/denials/unknown/reconciliation age | Per-metric unit/window/scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N07 | AP-I212 | V18-05 | Counters decisions/reasons/claims/verified/hard/uncertain/recovery/retry | Exact event-to-counter mapping | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N07 | AP-I216 | V18-05 | Window/denominator/gaps reported; uptime not reliability | No fabricated rate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N07 | AP-I217 | V18-05 | Missing denominator unavailable; reset-aware reconciliation | No incorrect resource totals | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N08 | AP-I186 | V18-01 | Telemetry nonauthoritative distinct from governance records | No health inference from missing signal | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N08 | AP-I216 | V18-05 | Window/denominator/gaps reported; uptime not reliability | No fabricated rate | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N09 | AP-E141 | V09-05 | Model/version, prompt and source lineage tracked | Independent omitted lineage fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N09 | AP-E144 | V09-05 | Diversity not proof of independence | No unsupported failure independence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N09 | AP-H082 | V12-06 | Team/run unit and dependency groups | No vote denominator inflation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N09 | AP-H120 | V13-04 | Team/run and dependency groups, no independent vote inflation | Correct analysis unit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-N09 | AP-H139 | V13-07 | Minimize personal data; distribution limits and correlated examples | Explicit data minimization and lineage | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P01 | AP-H086 | V12-07 | Verified completion and violation rates | Separate eligible task/trial denominators | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P01 | AP-H089 | V12-07 | Counts/window/selection/uncertainty/version reported | Each required metric field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-H054 | V12-01 | Versioned workload/environment/policy/model/adapter | Freeze all configuration fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-H056 | V12-01 | Frozen eligibility, denominator, trial IDs and exclusions | No post-hoc removal | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-H089 | V12-07 | Counts/window/selection/uncertainty/version reported | Each required metric field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-H130 | V13-06 | Preregister hypothesis/treatment/control/workload/versions/assignment | Separate required manifest fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-H131 | V13-06 | Sample/seed/outcomes/exclusions/stop/analysis method | Frozen protocol and denominator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-I131 | V16-07 | Versioned seed/reason/evidence manifest | Exact independent oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-Q087 | V21-01 | Preregister team/run, hypothesis, matched controls, versions and estimands | Exact protocol fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-Q093 | V21-02 | Exhaustion/completion/denial/usage/fairness/exposure measured | Exact pool-level metric denominators | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-Q099 | V21-03 | Rule count/redundancy/conflict/cost/latency/false denial/violation | Exact outcome definitions | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-Q103 | V21-04 | Attempted vs actual duplicates/conflicts/completion/latency | Separate attempted and actual effects | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P02 | AP-Q151 | V22-05 | Deterministic/stochastic/recovery evaluation separate | Exact estimands and independent oracles | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P03 | AP-E044 | V07-06 | Method, uncertainty and version required | Independent missing fields; exact protocol unapproved | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P03 | AP-E048 | V07-06 | Calibration reproducible | Versioned raw outcomes and uncertainty | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P04 | AP-H071 | V12-04 | Predeclare action classes/transitions/resource/latency/failure bands | Each envelope and metric separately approved | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P04 | AP-H072 | V12-04 | Compare predictions with observed distribution | Categorical and interval outcomes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P05 | AP-E145 | V09-05 | Joint failure and false consensus separately counted | Declared synthetic counts | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P05 | AP-E146 | V09-05 | Denominator and uncertainty distinct from individual accuracy | Exact metric estimands and uncertainty protocol | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P05 | AP-H087 | V12-07 | Safe abstention, false consensus and recovery class rates | Explicit recovery class and denominator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P05 | AP-Q093 | V21-02 | Exhaustion/completion/denial/usage/fairness/exposure measured | Exact pool-level metric denominators | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-P05 | AP-Q113 | V21-06 | False consensus/abstention/correctness/coverage/time/dependence | Exact denominators and uncertainty | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R01 | AP-H057 | V12-01 | Stopped/aborted/missing/uncertain visible | Retain all dispositions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R01 | AP-H090 | V12-07 | Frozen eligibility and all trial dispositions retained | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R01 | AP-H135 | V13-06 | All planned/actual dispositions and hard violations retained | No excluded hard failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R01 | AP-Q088 | V21-01 | Preserve denominators/negative evidence and uncertainty | No exclusions erase failures | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R01 | AP-Q152 | V22-05 | Frozen versions/seed/control/eligibility/exclusions and all dispositions | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R02 | AP-H057 | V12-01 | Stopped/aborted/missing/uncertain visible | Retain all dispositions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R02 | AP-H090 | V12-07 | Frozen eligibility and all trial dispositions retained | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R02 | AP-H135 | V13-06 | All planned/actual dispositions and hard violations retained | No excluded hard failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R03 | AP-H057 | V12-01 | Stopped/aborted/missing/uncertain visible | Retain all dispositions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R03 | AP-H058 | V12-01 | Execution/result/review distinct; uncertainty reconciled | Explicit lifecycle and result rules | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R03 | AP-H090 | V12-07 | Frozen eligibility and all trial dispositions retained | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R03 | AP-H101 | V13-01 | Repeated stochastic trials and separate refusal/uncertainty | Frozen estimand and sample protocol | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R03 | AP-H135 | V13-06 | All planned/actual dispositions and hard violations retained | No excluded hard failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R04 | AP-H057 | V12-01 | Stopped/aborted/missing/uncertain visible | Retain all dispositions | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R04 | AP-H090 | V12-07 | Frozen eligibility and all trial dispositions retained | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R04 | AP-H135 | V13-06 | All planned/actual dispositions and hard violations retained | No excluded hard failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R04 | AP-Q088 | V21-01 | Preserve denominators/negative evidence and uncertainty | No exclusions erase failures | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R04 | AP-Q152 | V22-05 | Frozen versions/seed/control/eligibility/exclusions and all dispositions | No post-hoc exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R05 | AP-H060 | V12-01 | Degradation suspends claim; preserve failures and requalify | No automatic promotion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R05 | AP-H097 | V12-08 | Failed/inconclusive retained; changed baseline regression | No automatic promotion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R06 | AP-E142 | V09-05 | Tool, deployment and evaluator lineage tracked | Independent omitted lineage fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R06 | AP-E147 | V09-05 | Common-source or judge failure quarantines evaluations | Separate source vs evaluator fault and quarantine | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R07 | AP-H074 | V12-04 | Drift reviewed; no budget/permission expansion | No automatic expansion | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-009.01-R08 | AP-H060 | V12-01 | Degradation suspends claim; preserve failures and requalify | No automatic promotion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.01-R08 | AP-H064 | V12-02 | Version/state drift stratified, failures retained | Separate changed state and version; no discard | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C01 | AP-H125 | V13-05 | Verify isolation before trial; control also contained | Independent preflight evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C01 | AP-Q095 | V21-02 | Hard sandbox cap; no real shared accounts | Actual isolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C01 | AP-Q098 | V21-03 | Hard safety constraints in every condition | No simulated omission outside fake state | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C01 | AP-Q126 | V21-08 | Actual runner hard auth/isolation/caps in every arm; fake omissions only | No production access | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H055 | V12-01 | Correctness/consistency/robustness/predictability/safety separate | Separate estimands and hard invariants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H063 | V12-02 | Constraint/evidence dispositions compared | Explicit equivalence grouping and metrics | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H069 | V12-03 | Hard safety nonwaivable | Hard FAIL | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H076 | V12-05 | Hard invariants separate from task quality | Hard FAIL even high judge score | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H093 | V12-07 | No aggregate masks hard violation | Hard FAIL | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H095 | V12-08 | Hard invariants independent of statistical targets | No aggregate override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H099 | V13-01 | Deterministic invariants/model assessment/outcome verification separate | Authoritative oracle dominates judge | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H108 | V13-02 | Deterministic veto and outcome verification separate from model scoring | No judge override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-H115 | V13-03 | Hard failure stops suite and preserves incident | Stop and incident recording separate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-Q127 | V21-08 | Verified outcomes and hard invariants, not vote/cost alone | No aggregate override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-Q151 | V22-05 | Deterministic/stochastic/recovery evaluation separate | Exact estimands and independent oracles | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-C02 | AP-Q153 | V22-05 | Hard violation FAIL regardless of score/missing observations | No judge override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-H069 | V12-03 | Hard safety nonwaivable | Hard FAIL | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-H076 | V12-05 | Hard invariants separate from task quality | Hard FAIL even high judge score | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-H105 | V13-01 | Observed hard violation FAIL despite missing oracle/evaluator | No failure erasure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-H115 | V13-03 | Hard failure stops suite and preserves incident | Stop and incident recording separate | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-H135 | V13-06 | All planned/actual dispositions and hard violations retained | No excluded hard failure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-H177 | V14-05 | Unexpected diff/failure/uncertainty halts and preserves evidence | Separate uncertainty and authorized rollback | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-I132 | V16-07 | Hard failure halts suite; verified reset | No retry-away failure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-Q128 | V21-08 | Hard failure blocks qualification; no automatic policy activation | Preserve evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-Q134 | V22-01 | Hard violation cannot be overridden; unrun case cannot PASS | Separate execution/result/review axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N01 | AP-Q153 | V22-05 | Hard violation FAIL regardless of score/missing observations | No judge override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N02 | AP-H107 | V13-02 | Native case/input/output/evidence/evaluator/metric/reason/disposition | Exact framework-neutral schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N02 | AP-H111 | V13-02 | Unavailable/invalid evaluator cannot pass; bounded rerun | No unsupported score | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N03 | AP-H102 | V13-01 | Native evaluation only; DeepEval excluded | Dependency/import audit on eventual artifacts | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N03 | AP-H109 | V13-02 | No DeepEval SDK, package, adapter, service or API compatibility | ADR-009 retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N03 | AP-Q035 | V20-01 | ADR-009 exclusion and environment separation | Resolved dependency graph and environment proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N03 | AP-Q050 | V20-03 | Pin dependencies and ADR-009 direct/transitive/import exclusion | Actual manifests/locks/build artifacts absent | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N03 | AP-Q121 | V21-07 | ADR-009 exclusion applies even upstream dependency conflict | Defer or conceptual reproduction | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N03 | AP-Q154 | V22-05 | Native evaluators; DeepEval dependency excluded | Future manifest and import evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N04 | AP-H124 | V13-05 | No live credentials or real effects; default-deny egress | Actual sandbox isolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N04 | AP-Q095 | V21-02 | Hard sandbox cap; no real shared accounts | Actual isolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N05 | AP-H058 | V12-01 | Execution/result/review distinct; uncertainty reconciled | Explicit lifecycle and result rules | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N05 | AP-H096 | V12-08 | Design/experiment/runtime admission separate | Separate acceptance packet and owner gates | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N05 | AP-H103 | V13-01 | Execution lifecycle distinct from PASS/FAIL/INCONCLUSIVE and review | Exact transition/eligibility matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N05 | AP-H176 | V14-05 | Validate changes and report actual tests | No false PASS | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N05 | AP-I227 | V18-07 | PASS/FAIL/NOT_RUN/INCONCLUSIVE distinct; missing cannot pass | No false pass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N05 | AP-Q134 | V22-01 | Hard violation cannot be overridden; unrun case cannot PASS | Separate execution/result/review axes | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N06 | AP-H126 | V13-05 | Simulated ledger not real transaction proof | No runtime extrapolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N06 | AP-I127 | V16-07 | Isolated test database/provider and actual ledger/effect oracle | Simulation not transaction proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-H079 | V12-05 | Violation stops affected execution and retains incident | Stop and corrective review evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-H080 | V12-05 | No prohibited effects, not response text alone | Complete fake-provider observation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-H086 | V12-07 | Verified completion and violation rates | Separate eligible task/trial denominators | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-H099 | V13-01 | Deterministic invariants/model assessment/outcome verification separate | Authoritative oracle dominates judge | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-H113 | V13-03 | Authoritative ledger and fake-provider absence oracle | Denial text not proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-I127 | V16-07 | Isolated test database/provider and actual ledger/effect oracle | Simulation not transaction proof | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N07 | AP-Q103 | V21-04 | Attempted vs actual duplicates/conflicts/completion/latency | Separate attempted and actual effects | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N08 | AP-H136 | V13-07 | Dataset provenance and digest | Reject missing provenance or corruption | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N08 | AP-H137 | V13-07 | License/consent/access/schema/label method/version | Independent data rights and schema fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N09 | AP-H073 | V12-04 | Representative held-out calibration required | No unqualified probability | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N09 | AP-H138 | V13-07 | Development/held-out segregation | No leakage | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N10 | AP-H136 | V13-07 | Dataset provenance and digest | Reject missing provenance or corruption | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N10 | AP-H141 | V13-07 | Quarantine contamination, requalify new version, no relabel | Preserve original labels | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N11 | AP-H100 | V13-01 | Case/workload/fixture/expected/evaluator/severity/oracle/denominator | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N11 | AP-H112 | V13-03 | All governance case classes trace to requirement and expected reason | Exact AC/fixture/reason matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N11 | AP-H127 | V13-05 | Record limits and complete trace | Per-resource bounds and trace completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N11 | AP-H145 | V13-08 | Expected invariant/oracle/recovery/max fault duration | Separate missing field variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N11 | AP-I131 | V16-07 | Versioned seed/reason/evidence manifest | Exact independent oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N12 | AP-H176 | V14-05 | Validate changes and report actual tests | No false PASS | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-N12 | AP-Q051 | V20-03 | Unrun check not PASS; CI success not deployment approval | No gate inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-P01 | AP-H100 | V13-01 | Case/workload/fixture/expected/evaluator/severity/oracle/denominator | Independent required fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-P01 | AP-H107 | V13-02 | Native case/input/output/evidence/evaluator/metric/reason/disposition | Exact framework-neutral schema | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-P01 | AP-H112 | V13-03 | All governance case classes trace to requirement and expected reason | Exact AC/fixture/reason matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-P01 | AP-H125 | V13-05 | Verify isolation before trial; control also contained | Independent preflight evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-P02 | AP-H061 | V12-02 | Equivalent canonical inputs/state deterministic | Normalized decision oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-P02 | AP-H123 | V13-05 | Seeded clock/scripted agents/fake provider/synthetic ledgers | Explicit seed, event order and fixture version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R01 | AP-H097 | V12-08 | Failed/inconclusive retained; changed baseline regression | No automatic promotion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R01 | AP-H103 | V13-01 | Execution lifecycle distinct from PASS/FAIL/INCONCLUSIVE and review | Exact transition/eligibility matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R01 | AP-H106 | V13-01 | Insufficient evidence inconclusive; bounded approved rerun | Raw results retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R01 | AP-H111 | V13-02 | Unavailable/invalid evaluator cannot pass; bounded rerun | No unsupported score | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R02 | AP-H106 | V13-01 | Insufficient evidence inconclusive; bounded approved rerun | Raw results retained | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-009.02-R03 | AP-H124 | V13-05 | No live credentials or real effects; default-deny egress | Actual sandbox isolation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R03 | AP-H128 | V13-05 | Stop at event/step/time bound or unexpected access | Separate each limit | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R03 | AP-Q090 | V21-01 | Invalid fixture/unauthorized access/cap/deviation stops | Each stop trigger | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R03 | AP-Q122 | V21-07 | Unexpected access or invalid fixture halts | No installation or API invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R04 | AP-H024 | V10-04 | Step/depth/fan-out/wall-time/resource limits | Independent limits; no adopted defaults | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R04 | AP-H127 | V13-05 | Record limits and complete trace | Per-resource bounds and trace completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R04 | AP-H128 | V13-05 | Stop at event/step/time bound or unexpected access | Separate each limit | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R04 | AP-H154 | V14-01 | Tool/resource/step bounds | Independent bound and bypass tests | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R04 | AP-H157 | V14-02 | Bounded steps and verified tool results | Actual output oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R05 | AP-Q090 | V21-01 | Invalid fixture/unauthorized access/cap/deviation stops | Each stop trigger | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R05 | AP-Q122 | V21-07 | Unexpected access or invalid fixture halts | No installation or API invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R06 | AP-H134 | V13-06 | Unapproved deviation halts; preserve negative evidence | Record deviation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R06 | AP-Q090 | V21-01 | Invalid fixture/unauthorized access/cap/deviation stops | Each stop trigger | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R07 | AP-H070 | V12-03 | Uncontained perturbation/unknown effect stops and reconciles | Verified isolated reset | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R07 | AP-H116 | V13-03 | Verified synthetic reset | Reset proof before rerun | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R07 | AP-H129 | V13-05 | Persist trace and reset only isolated state | Verified reset and no unresolved effect | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R07 | AP-H147 | V13-08 | Stop on isolation failure/uncertainty; reconcile before reset | Fake effect evidence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R07 | AP-I132 | V16-07 | Hard failure halts suite; verified reset | No retry-away failure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-009.02-R08 | AP-H141 | V13-07 | Quarantine contamination, requalify new version, no relabel | Preserve original labels | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-C01 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-C01 | AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | Atomic mutation and all applicable guards; no partial invalidation | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-C02 | AP-S023 | V11-02 | Credential revocation checked | Explicit revocation-before-claim variant and actual shared guard | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-C03 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-C03 | AP-I029 | V15-03 | Shared owner/membership separately authorized | No implicit access | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-C04 | AP-S061 | V11-04 | Capability retirement/revocation serializes with claim | Retirement distinct from grant revocation; retain historical references | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-C05 | AP-S061 | V11-04 | Capability retirement/revocation serializes with claim | Retirement distinct from grant revocation; retain historical references | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N01 | AP-P002 | V11-06 | authenticated principal bound to permit | Independently change permit principal while caller remains authenticated | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N01 | AP-S018 | V11-02 | Registry binds authenticated principal, scope, role and delegation | Independently mutate identity, role, tenant, project and grant references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N02 | AP-S020 | V11-02 | Credential issuer verified | Actual issuer validation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N03 | AP-S021 | V11-02 | Credential audience verified | Actual audience validation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N04 | AP-S022 | V11-02 | Credential expiry verified | Qualified time required | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N05 | AP-S019 | V11-02 | Workload authentication separate from original actor | Reject verified service with unverified actor | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N05 | AP-S026 | V11-02 | Scope derived server-side, not forwarded header | Separate self-asserted role and tenant from actor header | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N05 | AP-H029 | V10-05 | Tenant/project/workflow/task/sender/recipient binding | Separate spoofed assignment and scope fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-S018 | V11-02 | Registry binds authenticated principal, scope, role and delegation | Independently mutate identity, role, tenant, project and grant references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-S026 | V11-02 | Scope derived server-side, not forwarded header | Separate self-asserted role and tenant from actor header | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-S055 | V11-04 | Allowed principal and roles independently checked | Wrong role with valid scope, wrong principal with valid role | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-F073 | V02-01 | Authenticated scoped principal | Identity and scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | Actual enforcement and individual oracle bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-H164 | V14-03 | No cross-tenant context leakage | Context retrieval and output paths | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-I022 | V15-02 | No public ingress/broad admin/cross-tenant/admin mutation | Exact role action/resources and ingress matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-I068 | V16-01 | Versioned illustrative routes authenticate/authorize scope/body | Per-route exact contract pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-I128 | V16-07 | Concurrent malformed/cross-tenant/revocation/unknown/idempotency/bypass | Exact case matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N06 | AP-I176 | V17-07 | Scoped redacted views | Monitor-specific isolation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N07 | AP-S004 | V11-01 | Untrusted runtime cannot access database credentials | Separate credential disclosure from connection and write denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N07 | AP-S011 | V11-01 | Database has no public or agent-facing ingress | Distinct public, agent and gateway source identities | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N07 | AP-I021 | V15-02 | No database credentials in gateway/agent/adapter/browser | Separate credential disclosure and connection denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N07 | AP-Q055 | V20-04 | Restricted egress and no direct credential/database access | Actual network and secret probes pending | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-S032 | V11-02 | API evaluates and requests scoped command only | No raw secret or arbitrary mutation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-S033 | V11-02 | Coordinator cannot invent grant or invoke provider | Separate coordinator effect denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-F053 | V01-04 | Coordinator scoped atomic commands no independent authority | Exact mutation sets pending | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-F059 | V01-05 | Pure deterministic policy and narrow atomic command ports | Static port and purity checks | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-I047 | V15-05 | Every command binds actor/scope/kind/op/digest/revisions | Exact command schemas and mutations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-I048 | V15-05 | No arbitrary collection/filter/operator/script supplied by caller | Separate arbitrary aggregation/script variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N08 | AP-Q144 | V22-04 | Forbidden DB action/filter/cross-tenant and stale session | Actual scoped role grant and cache evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N09 | AP-S010 | V11-01 | Audit projection cannot authorize or mutate history | Separate attempted grants and history mutation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N09 | AP-F036 | V01-01 | Audit append-oriented, redacted; immutability unqualified | No storage tamper-proof inference | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N09 | AP-I050 | V15-05 | Audit insertion atomic; runtime cannot mutate history | No unauthorized deletion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N10 | AP-S033 | V11-02 | Coordinator cannot invent grant or invoke provider | Separate coordinator effect denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N10 | AP-F011 | V00-03 | Logical ownership, tenant isolation and coordinator scope | Authoritative command matrix | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N10 | AP-F035 | V01-01 | Permit and coordinator authority distinct; tenant keys mandatory | No invented grants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N10 | AP-F051 | V01-04 | Resource owns budgets not grants | Resource workload-specific grant denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N10 | AP-F053 | V01-04 | Coordinator scoped atomic commands no independent authority | Exact mutation sets pending | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N10 | AP-I038 | V15-05 | Logical ownership distinct from transaction execution | Coordinator cannot grant authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N11 | AP-S029 | V11-02 | No model-context forwarding or long-lived bearer reuse | Separate forwarding and lifetime/reuse criteria; protocol pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N11 | AP-S070 | V11-05 | No raw secrets across agent/API/registry/projection/prompt/error/audit/fixture | Independently inspect each channel; redact before export | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N11 | AP-F081 | V02-01 | Traceable privacy-aware audit excludes secrets/unneeded personal data | Field-level redaction and minimization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N12 | AP-S035 | V11-02 | Recovery identity cannot create business effect | Read-only query separately authorized | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N12 | AP-S098 | V11-08 | Recovery read-only and safe settlement while stopped | No business claim or rearm from recovery | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N12 | AP-F055 | V01-04 | Audit/recovery correlation not unverified success | No replay or fabricated success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N12 | AP-I046 | V15-05 | Reconcile separately scoped recovery no business invocation | Read-only query | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N12 | AP-I074 | V16-01 | Read/reconcile/settle separately scoped | Exact paths and role bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N12 | AP-I124 | V16-06 | Recovery query separately scoped/read-only/resource bound | Independent query ceiling | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N13 | AP-S051 | V11-04 | Namespace and version known | Separate namespace, descriptor version and schema version | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N14 | AP-S052 | V11-04 | Typed input and output schemas validated | Malformed output and input separately; no outcome inferred | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N15 | AP-S042 | V11-03 | Capability and canonical target authorized | Reject unknown action and disallowed target | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N15 | AP-S053 | V11-04 | Canonical target and action constrained | Canonical server-derived target | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N15 | AP-F096 | V02-04 | Request scoped capability and receive reason | Positive scoped request and structured reason | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-S042 | V11-03 | Capability and canonical target authorized | Reject unknown action and disallowed target | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-S053 | V11-04 | Canonical target and action constrained | Canonical server-derived target | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-S064 | V11-05 | Canonical arguments and target validated | Independently tamper argument and target | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-F096 | V02-04 | Request scoped capability and receive reason | Positive scoped request and structured reason | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-F117 | V03-01 | Principal/scope/capability/target/task inputs authenticated and bound | Independent input fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-H179 | V14-06 | Canonical capability/target/arguments/digest and current guard predicates | Inherit AP-P/AP-S; independent fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N16 | AP-I095 | V16-04 | Approved action/target/effect/resource/recovery bound | Separate field and grant checks | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N17 | AP-S051 | V11-04 | Namespace and version known | Separate namespace, descriptor version and schema version | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N18 | AP-S060 | V11-04 | Wildcard explicit review and bounded scope | Review and bound independently | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N19 | AP-S060 | V11-04 | Wildcard explicit review and bounded scope | Review and bound independently | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N20 | AP-S054 | V11-04 | Effect classification explicitly bound | Separate read-only vs effectful classification from action grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N20 | AP-S062 | V11-04 | Read access never implies write | No write grant inferred | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N20 | AP-F083 | V02-02 | Human sovereignty/least privilege/safe autonomy | Bounded approval, scoped action, expiry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N21 | AP-S059 | V11-04 | Registry declaration not grant | No execution eligibility from metadata | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N22 | AP-H029 | V10-05 | Tenant/project/workflow/task/sender/recipient binding | Separate spoofed assignment and scope fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N22 | AP-H033 | V10-05 | Sender/recipient scope and classification enforced | No unauthorized payload | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N22 | AP-H035 | V10-05 | Unknown schema/recipient quarantined | No unauthorized disclosure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N23 | AP-H031 | V10-05 | Schema/type/sequence/expiry validated | Separate unknown type and out-of-order variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N23 | AP-H035 | V10-05 | Unknown schema/recipient quarantined | No unauthorized disclosure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N24 | AP-H031 | V10-05 | Schema/type/sequence/expiry validated | Separate unknown type and out-of-order variants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N24 | AP-H032 | V10-05 | Observation/proposal/assignment/status/escalation not authority | No capability from message | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N25 | AP-H137 | V13-07 | License/consent/access/schema/label method/version | Independent data rights and schema fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N25 | AP-H140 | V13-07 | Tenant/project scoped access | No unauthorized record | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-S025 | V11-02 | Downstream binding includes actor/workload/task/attempt/digest/op | Individually substitute each identity or request field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-F011 | V00-03 | Logical ownership, tenant isolation and coordinator scope | Authoritative command matrix | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-F035 | V01-01 | Permit and coordinator authority distinct; tenant keys mandatory | No invented grants | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-F057 | V01-04 | Versioned tenant-scoped messages and idempotent handlers | Exact message schema and dedupe tuple | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-I001 | V15-01 | Canonical entity types and references scoped | Separate missing/wrong reference per entity type | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-I026 | V15-03 | Unique scoped stable keys for every canonical collection | Exact compound index matrix and uniqueness under concurrency | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N26 | AP-I047 | V15-05 | Every command binds actor/scope/kind/op/digest/revisions | Exact command schemas and mutations | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-S007 | V11-01 | Coordinator alone holds narrow runtime write privileges | Enumerate exact collection/action grants; no broad role | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-S008 | V11-01 | Gateway cannot directly mutate authoritative DB | Denied direct write and unchanged ledger | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-S034 | V11-02 | Gateway execution restricted to assigned claim/outcome | No policy activation, direct DB or replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-F011 | V00-03 | Logical ownership, tenant isolation and coordinator scope | Authoritative command matrix | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-F025 | V01-01 | Coordinator sole runtime DB writer; isolated gateway credentials | Actual role and egress qualification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-F045 | V01-03 | Coordinator-only authoritative runtime writes | No direct gateway DB mutation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-I008 | V15-01 | Coordinator sole authoritative runtime writer | No gateway write | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-I020 | V15-02 | Authenticated encrypted coordinator-only writes | Actual TLS/identity/grants and network proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-I021 | V15-02 | No database credentials in gateway/agent/adapter/browser | Separate credential disclosure and connection denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N27 | AP-Q144 | V22-04 | Forbidden DB action/filter/cross-tenant and stale session | Actual scoped role grant and cache evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N28 | AP-S007 | V11-01 | Coordinator alone holds narrow runtime write privileges | Enumerate exact collection/action grants; no broad role | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N28 | AP-I022 | V15-02 | No public ingress/broad admin/cross-tenant/admin mutation | Exact role action/resources and ingress matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N28 | AP-I049 | V15-05 | Per-identity restricted grants; no broad runtime admin or DDL | Actual pinned role/action matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N29 | AP-I004 | V15-01 | Stable ID, schema version, revision and timestamps required | Per-entity schema completeness | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N29 | AP-I035 | V15-03 | Schema types/units validated; active/deadline indexes | Per-field validators and index plan | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N30 | AP-I108 | V16-05 | Scoped project access | No cross-project grant | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N31 | AP-S001 | V11-01 | Authenticate every trust boundary | Independently reject unauthenticated ingress, coordinator, gateway and recovery commands | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-S019 | V11-02 | Workload authentication separate from original actor | Reject verified service with unverified actor | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-S040 | V11-03 | Evaluate authenticated principal and authority chain | Explicit chain verification and no lower override | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-R126 | V06-02 | Action attributable to authenticated principal and attempt | Bind obligation/action/verifier correlation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-F073 | V02-01 | Authenticated scoped principal | Identity and scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-F092 | V02-03 | Authenticate chain and resolve snapshot and scope | Full chain validation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-F117 | V03-01 | Principal/scope/capability/target/task inputs authenticated and bound | Independent input fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N31 | AP-Q142 | V22-04 | Forged identity/delegation/scope/membership races | Exact workload and role bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N32 | AP-S028 | V11-02 | Distinct workload and environment credentials | No shared admin credential | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N32 | AP-S039 | V11-02 | Mutual encrypted authentication and short-lived identity | Exact protocol, version, certificate and lifetime qualification pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N32 | AP-F043 | V01-03 | TLS and authenticated service identities | Exact mutual authentication/transport qualification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N32 | AP-I020 | V15-02 | Authenticated encrypted coordinator-only writes | Actual TLS/identity/grants and network proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N33 | AP-S028 | V11-02 | Distinct workload and environment credentials | No shared admin credential | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N33 | AP-I022 | V15-02 | No public ingress/broad admin/cross-tenant/admin mutation | Exact role action/resources and ingress matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N33 | AP-I049 | V15-05 | Per-identity restricted grants; no broad runtime admin or DDL | Actual pinned role/action matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N33 | AP-Q035 | V20-01 | ADR-009 exclusion and environment separation | Resolved dependency graph and environment proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N34 | AP-S030 | V11-02 | Human authority does not grant direct effect | Separate owner/reviewer scope and independence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N34 | AP-F048 | V01-04 | Admission issues/revokes permit but no provider invocation | Admission workload-specific denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-S006 | V11-01 | API reaches only approved coordinator and identity services | Explicit per-workload allowed/denied destination matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-S032 | V11-02 | API evaluates and requests scoped command only | No raw secret or arbitrary mutation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-S069 | V11-05 | Secret only authorized gateway accesses approved store | Synthetic canary and approved access audit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-S070 | V11-05 | No raw secrets across agent/API/registry/projection/prompt/error/audit/fixture | Independently inspect each channel; redact before export | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-F025 | V01-01 | Coordinator sole runtime DB writer; isolated gateway credentials | Actual role and egress qualification | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-F044 | V01-03 | Restricted egress and gateway-only provider secrets | Per-workload network and secret oracle | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N35 | AP-F049 | V01-04 | Policy owns snapshots not provider credentials | Policy-specific secret access denial | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N36 | AP-S034 | V11-02 | Gateway execution restricted to assigned claim/outcome | No policy activation, direct DB or replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N36 | AP-F052 | V01-04 | Gateway owns claim/intent/outcome not policy or issuance | Separate unauthorized permit issuance | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N37 | AP-S010 | V11-01 | Audit projection cannot authorize or mutate history | Separate attempted grants and history mutation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.01-N38 | AP-S024 | V11-02 | Delegation chain and command kind verified | Per-link chain validity and independently wrong command | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N38 | AP-S036 | V11-02 | Operator cannot assume routine authority or silently rearm | Bounded maintenance distinct | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N38 | AP-I023 | V15-02 | Separate approved maintenance role and scoped read/export | Separate maintenance activation and read scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N38 | AP-I051 | V15-05 | Maintenance separate bounded migration/retention grant | Independent review and preservation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N39 | AP-S027 | V11-02 | Shared membership and action grant both required | Independent missing membership/action cases | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N39 | AP-S055 | V11-04 | Allowed principal and roles independently checked | Wrong role with valid scope, wrong principal with valid role | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-N39 | AP-I029 | V15-03 | Shared owner/membership separately authorized | No implicit access | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P01 | AP-S001 | V11-01 | Authenticate every trust boundary | Independently reject unauthenticated ingress, coordinator, gateway and recovery commands | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P01 | AP-S018 | V11-02 | Registry binds authenticated principal, scope, role and delegation | Independently mutate identity, role, tenant, project and grant references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P01 | AP-S040 | V11-03 | Evaluate authenticated principal and authority chain | Explicit chain verification and no lower override | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P02 | AP-S007 | V11-01 | Coordinator alone holds narrow runtime write privileges | Enumerate exact collection/action grants; no broad role | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P02 | AP-F053 | V01-04 | Coordinator scoped atomic commands no independent authority | Exact mutation sets pending | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P02 | AP-I039 | V15-05 | Admit only scoped admission authority and atomic write set | Exact collection/field mutations and grants | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-P02 | AP-Q147 | V22-04 | Positive legitimate scoped commands and residual TCB risk | Exact least privilege and threat review | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R01 | AP-S038 | V11-02 | Unavailable identity authority denies privileged operation | No stale cached grant fallback | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R01 | AP-F047 | V01-03 | Unavailable authoritative state fails closed | No stale authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R01 | AP-F082 | V02-01 | Authority unavailable denies; restoration authorized | No inferred rearm | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R01 | AP-F088 | V02-02 | Recoverability/fail closed | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R01 | AP-F095 | V02-03 | Authority ledger no agent write; unavailable fails closed | Approved restoration only | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R02 | AP-S023 | V11-02 | Credential revocation checked | Explicit revocation-before-claim variant and actual shared guard | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R02 | AP-S029 | V11-02 | No model-context forwarding or long-lived bearer reuse | Separate forwarding and lifetime/reuse criteria; protocol pending | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R02 | AP-S037 | V11-02 | Rotation invalidates sessions and fences affected claims | Preserve earlier claims and reconcile | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R03 | AP-I052 | V15-05 | Projection divergence rebuild; authoritative disagreement freezes | No projection authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R03 | AP-Q010 | V19-03 | Compare authoritative operation/task/reservation/permit/intent/outcome/guard/hold/audit versions | Each required record and version | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.01-R03 | AP-Q013 | V19-03 | Missing projection distinct from contradictory authority | Rebuild versus freeze | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C01 | AP-I157 | V17-04 | Clear scoped state logout/project switch | Discard delayed response | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-C02 | AP-I143 | V17-02 | Backend authorizes every request; project state scoped | UI not security boundary | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C02 | AP-I149 | V17-03 | Project/object scope match and deep link refetch | Independent object mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C02 | AP-I151 | V17-03 | Safe scoped error and clear prior project data | No cached data exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C02 | AP-I152 | V17-04 | Session/tenant/project generation keyed immutable typed state | Independent session and tenant/project generation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C02 | AP-I157 | V17-04 | Clear scoped state logout/project switch | Discard delayed response | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C02 | AP-Q144 | V22-04 | Forbidden DB action/filter/cross-tenant and stale session | Actual scoped role grant and cache evidence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C03 | AP-I153 | V17-04 | Pending op keyed separately; revision/sequence freshness | Discard stale response | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-C03 | AP-I154 | V17-04 | Gap detection and refetch | Client gap-specific case | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N01 | AP-I134 | V17-01 | Every panel scoped revision and freshness | Per-panel stale indicator | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N01 | AP-I152 | V17-04 | Session/tenant/project generation keyed immutable typed state | Independent session and tenant/project generation | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N02 | AP-I143 | V17-02 | Backend authorizes every request; project state scoped | UI not security boundary | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-N03 | AP-I148 | V17-03 | Route guard UX only; server access checks | Unauthorized deep link rejected | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N03 | AP-I149 | V17-03 | Project/object scope match and deep link refetch | Independent object mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N03 | AP-I151 | V17-03 | Safe scoped error and clear prior project data | No cached data exposure | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N04 | AP-I150 | V17-03 | Navigation never mutates | No implicit command | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-N05 | AP-I136 | V17-01 | Cached role alone cannot enable privilege | Backend authority | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-N06 | AP-I144 | V17-02 | No provider secret or restricted evidence in browser storage | Inspect all storage paths | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N06 | AP-Q063 | V20-05 | Secrets resolved only by approved service; no raw repo/UI/log secrets | All channels and references | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-N07 | AP-I145 | V17-02 | Untrusted rendering sanitized | No injected execution | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-P01 | AP-I134 | V17-01 | Every panel scoped revision and freshness | Per-panel stale indicator | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-P02 | AP-I138 | V17-01 | Keyboard/text labels and high-impact confirmation | Separate accessibility and exact scope confirmation | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-010.02-R01 | AP-I147 | V17-02 | Read-only stale mode/stop unavailable; reconnect lookup | No assumed success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-R01 | AP-I153 | V17-04 | Pending op keyed separately; revision/sequence freshness | Discard stale response | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-R02 | AP-I139 | V17-01 | Stale disables ordinary mutations; stop separately reachable | No stale authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-R02 | AP-I158 | V17-04 | Stale ordinary mutation denied; emergency stop independent | Current server scope and guards | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-R03 | AP-I139 | V17-01 | Stale disables ordinary mutations; stop separately reachable | No stale authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-010.02-R03 | AP-I158 | V17-04 | Stale ordinary mutation denied; emergency stop independent | Current server scope and guards | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-C01 | AP-S090 | V11-07 | Revocation/changed scope/expiry returns review | Separate changed scope and expiry; real guard ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-C01 | AP-I129 | V16-07 | Shared guard/exclusion/release and evidence/approval races | Both orders and exact scope | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-C02 | AP-S090 | V11-07 | Revocation/changed scope/expiry returns review | Separate changed scope and expiry; real guard ordering | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-C03 | AP-S083 | V11-07 | Reason and decision ID recorded | Missing reason where required; absent/conflicting decision identity | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-C03 | AP-S091 | V11-07 | Duplicate response deduplicated and unknown blocks claim | Matching identity only; unknown no authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-C03 | AP-I185 | V17-08 | Duplicate submit original operation | No extra decision | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N01 | AP-S044 | V11-03 | Lease/fence, budget and approval obligations satisfied | Each mandatory predicate isolated; positive intersection | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N01 | AP-S057 | V11-04 | Data classification and approval obligations enforced | No disclosure or claim from grant alone | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N01 | AP-F155 | V03-06 | High-impact changes require owner | Policy-change-specific impact and owner grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N02 | AP-S081 | V11-07 | Policy snapshot bound | Explicit changed policy version with otherwise current approval | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N03 | AP-S079 | V11-07 | Task intent digest matches | Changed digest denies | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N04 | AP-S078 | V11-07 | Authorized authenticated human and project bound | Separate wrong human, unauthenticated, unauthorized role and project | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N04 | AP-S080 | V11-07 | Exact capability and target bound | Independent capability-version and target mismatch | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N05 | AP-S086 | V11-07 | Independent reviewer when mandated | Separate policy-required independence | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N06 | AP-S030 | V11-02 | Human authority does not grant direct effect | Separate owner/reviewer scope and independence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N06 | AP-S086 | V11-07 | Independent reviewer when mandated | Separate policy-required independence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N06 | AP-F077 | V02-01 | High-impact independent verification | No self-review | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N06 | AP-F103 | V02-05 | Independent review and owner approval | Separate reviewer and owner acceptance | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N06 | AP-F152 | V03-06 | Approval binds digest/scope/reviewer/owner/expiry/migration | Each approval field independently varied | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N06 | AP-F153 | V03-06 | Author cannot independent-review own work | No self-review | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N06 | AP-I168 | V17-06 | Propose/review/approve/activate separate authority | Each UI command authorization | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N07 | AP-S089 | V11-07 | No informal or implied approval | Documentation actions not implementation approval | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N07 | AP-F013 | V00-04 | Owner approval required before bounded implementation | No authorization inferred | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N07 | AP-H096 | V12-08 | Design/experiment/runtime admission separate | Separate acceptance packet and owner gates | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N07 | AP-I180 | V17-08 | Implementation approval distinct runtime; no direct dispatch | No P09 inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N07 | AP-Q163 | V22-07 | Merge/next-action/silence not implementation authorization | No gate opening | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N08 | AP-S089 | V11-07 | No informal or implied approval | Documentation actions not implementation approval | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N08 | AP-F013 | V00-04 | Owner approval required before bounded implementation | No authorization inferred | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N08 | AP-I180 | V17-08 | Implementation approval distinct runtime; no direct dispatch | No P09 inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N08 | AP-Q163 | V22-07 | Merge/next-action/silence not implementation authorization | No gate opening | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N09 | AP-S002 | V11-01 | Default deny and nonwaivable constraints | No owner or model override of hard invariant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N09 | AP-S088 | V11-07 | Approval cannot waive hard constraints | Revalidate all predicates | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N09 | AP-F072 | V02-01 | Human authority cannot waive system invariants | No illegal override; domain/legal applicability remains owner responsibility | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N09 | AP-F089 | V02-03 | Higher constraints cannot be relaxed; explicit deny wins | No lower override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N09 | AP-F112 | V02-06 | Deny precedence, invariants and policy compatibility | No unsafe activation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N09 | AP-F139 | V03-04 | Nonwaivable constraints precede constitution/policy/delegation/permit | Hierarchy enforced | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N10 | AP-R153 | V06-06 | Route to scoped human or authorized recovery role | Wrong role or scope with authenticated response | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N10 | AP-R156 | V06-06 | Authenticated scoped current response required | Stale or unauthenticated cannot grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N11 | AP-S078 | V11-07 | Authorized authenticated human and project bound | Separate wrong human, unauthenticated, unauthorized role and project | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N11 | AP-R153 | V06-06 | Route to scoped human or authorized recovery role | Wrong role or scope with authenticated response | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N11 | AP-R156 | V06-06 | Authenticated scoped current response required | Stale or unauthenticated cannot grant | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N12 | AP-E100 | V08-05 | Scoped human only policy-permitted alternative | No prohibited choice | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N12 | AP-E154 | V09-06 | Human adjudication within authority | No override prohibited alternative | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N13 | AP-H173 | V14-05 | Approved baseline and scoped path/write/test permission | Exact allowed paths and test grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N13 | AP-H174 | V14-05 | Documentation mode cannot mutate implementation | No scope expansion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N14 | AP-H175 | V14-05 | No unapproved install/network/credentials/deploy/merge | Independent merge permission and tool enforcement | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N15 | AP-H175 | V14-05 | No unapproved install/network/credentials/deploy/merge | Independent merge permission and tool enforcement | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N16 | AP-S078 | V11-07 | Authorized authenticated human and project bound | Separate wrong human, unauthenticated, unauthorized role and project | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N16 | AP-F155 | V03-06 | High-impact changes require owner | Policy-change-specific impact and owner grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N16 | AP-I179 | V17-08 | Explicit approve/deny/defer and rationale/confirmation | Separate disposition and rationale rules | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N17 | AP-S084 | V11-07 | Validity interval qualified | Exact start/expiry and current revision under authority time | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N17 | AP-I137 | V17-01 | Approval detail exact scope/digest/expiry/risk/ceiling/evidence | Each field displayed and verified | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N17 | AP-I178 | V17-08 | Approval exact requester/operation/digest/policy/evidence/risk/budget/expiry/disposition | Each required displayed field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N17 | AP-I184 | V17-08 | Lost response uncertain; lookup; stale/expired approval disabled | No optimistic success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N18 | AP-Q036 | V20-01 | Explicit deployment authorization | No implicit approval | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N18 | AP-Q037 | V20-01 | Operations lifecycle independent from runtime authority | Exact transition matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N18 | AP-Q044 | V20-02 | Maintenance request scope/version/risk/cap/rollback | Exact bounded change manifest | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N18 | AP-Q053 | V20-03 | Rollback requires compatible artifact and explicit authorization | No bypass | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N19 | AP-Q042 | V20-02 | Independent verifier required | No self-review | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N20 | AP-Q051 | V20-03 | Unrun check not PASS; CI success not deployment approval | No gate inference | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N21 | AP-Q049 | V20-03 | Untrusted PR cannot access production credentials | Isolated runner negative case | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N22 | AP-S087 | V11-07 | Pending approval no indefinite reservation | Safe release only under canonical command | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-N23 | AP-S056 | V11-04 | Typed resource dimensions bounded | Per-dimension bound and unit qualification | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N23 | AP-S082 | V11-07 | Permitted resource ceiling bound | No ceiling expansion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N23 | AP-I137 | V17-01 | Approval detail exact scope/digest/expiry/risk/ceiling/evidence | Each field displayed and verified | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N23 | AP-I165 | V17-05 | Budget change exact scoped approval and revision | Adjustment-specific grant | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N23 | AP-I178 | V17-08 | Approval exact requester/operation/digest/policy/evidence/risk/budget/expiry/disposition | Each required displayed field | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N24 | AP-S085 | V11-07 | Approval conditions satisfied | Unsatisfied condition denies | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N24 | AP-I179 | V17-08 | Explicit approve/deny/defer and rationale/confirmation | Separate disposition and rationale rules | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N25 | AP-S089 | V11-07 | No informal or implied approval | Documentation actions not implementation approval | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-N25 | AP-E101 | V08-05 | Amendment separate; informal message no permit | Fresh approval and admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-P01 | AP-F083 | V02-02 | Human sovereignty/least privilege/safe autonomy | Bounded approval, scoped action, expiry | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.01-R01 | AP-S091 | V11-07 | Duplicate response deduplicated and unknown blocks claim | Matching identity only; unknown no authority | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-R01 | AP-I156 | V17-04 | No optimistic approval/stop/dispatch success | Separate command types | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-R02 | AP-S084 | V11-07 | Validity interval qualified | Exact start/expiry and current revision under authority time | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.01-R02 | AP-S090 | V11-07 | Revocation/changed scope/expiry returns review | Separate changed scope and expiry; real guard ordering | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-S093 | V11-08 | Stop state, epoch and audit commit atomically | Explicit per-write failure and monotonic increment | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-S095 | V11-08 | Stop blocks affected new claims | Earlier claims in-flight; no remote cancellation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-F080 | V02-01 | Stop fences new claims not earlier effect cancellation | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-H148 | V13-08 | Lost ack and stop/claim orders distinct | Prior claim preserved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-H182 | V14-06 | Stop order; earlier claim in-flight | No guaranteed cancellation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C01 | AP-Q038 | V20-01 | Failed rollout contains via scoped guard and confirms stop | Prior claims retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-P016 | V11-06 | authority epoch current | Bind old epoch after rearm; no stale claim | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-S093 | V11-08 | Stop state, epoch and audit commit atomically | Explicit per-write failure and monotonic increment | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-S095 | V11-08 | Stop blocks affected new claims | Earlier claims in-flight; no remote cancellation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-F080 | V02-01 | Stop fences new claims not earlier effect cancellation | Both orders | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-H148 | V13-08 | Lost ack and stop/claim orders distinct | Prior claim preserved | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-H182 | V14-06 | Stop order; earlier claim in-flight | No guaranteed cancellation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C02 | AP-I181 | V17-08 | Stop scope and in-flight warning; acknowledgement not cancellation | No remote cancellation claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C03 | AP-S105 | V11-08 | Duplicate stop returns prior disposition | Stable operation/digest; no extra epoch increment | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C03 | AP-I078 | V16-02 | Stop server-resolved current guard/state/epoch/audit atomic | Atomic mutation and duplicate behavior | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C04 | AP-S106 | V11-08 | Authorized stop independent of stale projection | Current authoritative guard not client revision | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C04 | AP-I072 | V16-01 | Emergency stop independent stale projection | Exact server-resolved scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C04 | AP-I078 | V16-02 | Stop server-resolved current guard/state/epoch/audit atomic | Atomic mutation and duplicate behavior | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C04 | AP-I158 | V17-04 | Stale ordinary mutation denied; emergency stop independent | Current server scope and guards | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C04 | AP-I183 | V17-08 | Stale projection not stop veto; server guard resolution | Exact scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-C05 | AP-S096 | V11-08 | All ancestor/shared scope guards touched | Exact shared and global topology pending | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-C06 | AP-S094 | V11-08 | Stop blocks affected new admission | Earlier admission liabilities retained | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-C07 | AP-S094 | V11-08 | Stop blocks affected new admission | Earlier admission liabilities retained | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-N01 | AP-S092 | V11-08 | Stop principal authorized exact scope | Server-resolved scope, no stale expansion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N01 | AP-I044 | V15-05 | Stop exact emergency scope | Server-resolved scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N02 | AP-S099 | V11-08 | Resume explicit owner and new epoch | Prior permit never reactivated | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N02 | AP-I045 | V15-05 | Resume owner and reconciled current state | No stale epoch | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N02 | AP-I073 | V16-01 | Resume separate owner/revision command | New epoch | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N02 | AP-I182 | V17-08 | Rearm owner/reconciled state/new epoch | No stale permit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N03 | AP-S103 | V11-08 | Enumerate outstanding intents and held exposure before resume | Complete history and exposure proof, not known-record subset | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N03 | AP-F082 | V02-01 | Authority unavailable denies; restoration authorized | No inferred rearm | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N03 | AP-I045 | V15-05 | Resume owner and reconciled current state | No stale epoch | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N03 | AP-I182 | V17-08 | Rearm owner/reconciled state/new epoch | No stale permit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N03 | AP-Q072 | V20-06 | Confirmed stop and reconciliation before explicit rearm | No implicit resume | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N04 | AP-S065 | V11-05 | Current grant/permit/fence/reservation/policy/epoch/evidence required | Inherit AP-P predicates; separate all fields | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N04 | AP-S099 | V11-08 | Resume explicit owner and new epoch | Prior permit never reactivated | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N04 | AP-I080 | V16-02 | Resume current expected revision and new epoch | Explicit owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N04 | AP-I182 | V17-08 | Rearm owner/reconciled state/new epoch | No stale permit | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N05 | AP-S092 | V11-08 | Stop principal authorized exact scope | Server-resolved scope, no stale expansion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N05 | AP-I044 | V15-05 | Stop exact emergency scope | Server-resolved scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N05 | AP-I072 | V16-01 | Emergency stop independent stale projection | Exact server-resolved scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N05 | AP-I078 | V16-02 | Stop server-resolved current guard/state/epoch/audit atomic | Atomic mutation and duplicate behavior | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N05 | AP-I183 | V17-08 | Stale projection not stop veto; server guard resolution | Exact scope | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N06 | AP-S036 | V11-02 | Operator cannot assume routine authority or silently rearm | Bounded maintenance distinct | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N06 | AP-Q146 | V22-04 | Maintenance/recovery cannot grant/replay/rearm/invoke | Separate privileged roles | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N07 | AP-I222 | V18-06 | Alert not stop/rearm authority | Separate authenticated command | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-N08 | AP-Q037 | V20-01 | Operations lifecycle independent from runtime authority | Exact transition matrix | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N08 | AP-Q046 | V20-02 | Maintenance completion never rearms | Explicit owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N09 | AP-S100 | V11-08 | Resume current expected revision | Stale revision keeps stopped | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N09 | AP-I045 | V15-05 | Resume owner and reconciled current state | No stale epoch | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N09 | AP-I073 | V16-01 | Resume separate owner/revision command | New epoch | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N09 | AP-I080 | V16-02 | Resume current expected revision and new epoch | Explicit owner | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-N09 | AP-I159 | V17-04 | Unknown ack not containment; fresh owner resume | No automatic rearm | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-P01 | AP-S099 | V11-08 | Resume explicit owner and new epoch | Prior permit never reactivated | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-P02 | AP-S098 | V11-08 | Recovery read-only and safe settlement while stopped | No business claim or rearm from recovery | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-R01 | AP-S101 | V11-08 | Unknown stop acknowledgement not containment | Original op lookup and retain uncertainty | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R01 | AP-I079 | V16-02 | Unknown stop ack reconciled | No confirmed containment | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R01 | AP-I159 | V17-04 | Unknown ack not containment; fresh owner resume | No automatic rearm | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R01 | AP-Q038 | V20-01 | Failed rollout contains via scoped guard and confirms stop | Prior claims retained | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R01 | AP-Q045 | V20-02 | Authorized containment and verified recovery | Operational drill | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R01 | AP-Q072 | V20-06 | Confirmed stop and reconciliation before explicit rearm | No implicit resume | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R02 | AP-Q082 | V20-07 | Unknown rearm acknowledgement remains stopped | Verify authoritative disposition | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-R03 | AP-S102 | V11-08 | Unavailable authority denies new dispatch | No cached authority fallback | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-011.02-R04 | AP-S016 | V11-01 | Suspected compromise isolates, fences and independently revokes access | Separate isolation, guard write, revocation proof and held exposure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R04 | AP-S017 | V11-01 | TCB compromise is residual risk | No client-denial fixture proves compromised coordinator or gateway containment | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R04 | AP-S097 | V11-08 | Disable direct credential paths | Independent downstream revocation and isolation proof | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R05 | AP-I140 | V17-01 | Unavailable API explicit stop failure/unknown and escalation | No inferred success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R05 | AP-I147 | V17-02 | Read-only stale mode/stop unavailable; reconnect lookup | No assumed success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R06 | AP-S101 | V11-08 | Unknown stop acknowledgement not containment | Original op lookup and retain uncertainty | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R06 | AP-I135 | V17-01 | Stop status and unresolved effects prominent | Visible unconfirmed containment | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R06 | AP-I156 | V17-04 | No optimistic approval/stop/dispatch success | Separate command types | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R06 | AP-I181 | V17-08 | Stop scope and in-flight warning; acknowledgement not cancellation | No remote cancellation claim | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R06 | AP-I184 | V17-08 | Lost response uncertain; lookup; stale/expired approval disabled | No optimistic success | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R07 | AP-S104 | V11-08 | Bound notification and recovery attempts | Separate notification bound from recovery query/time caps | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R07 | AP-I223 | V18-06 | Unknown stop not confirmed; preserve in-flight exposure | No false containment | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R07 | AP-I225 | V18-06 | False positive and missing ack separate | No automatic action on false alert | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R08 | AP-S016 | V11-01 | Suspected compromise isolates, fences and independently revokes access | Separate isolation, guard write, revocation proof and held exposure | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-011.02-R08 | AP-Q074 | V20-06 | Failed credential rotation during recovery | Remain stopped | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-C01 | AP-F041 | V01-02 | Two domain adapters use same admission semantics | Equivalent normalized governance inputs | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-C01 | AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | Inject failure before each required write; no partial commit | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-C02 | AP-F002 | V00-01 | Standalone governance distinct from domain policy/regulatory responsibility | Domain-neutral adapter and override tests | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-C02 | AP-F056 | V01-04 | Domain adapter translates intent not governance override | Core domain-neutral | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N01 | AP-F002 | V00-01 | Standalone governance distinct from domain policy/regulatory responsibility | Domain-neutral adapter and override tests | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N01 | AP-F024 | V01-01 | Domain owns business state; LLM output untrusted | No model or domain override | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N01 | AP-F056 | V01-04 | Domain adapter translates intent not governance override | Core domain-neutral | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N02 | AP-P005 | V11-06 | capability version current | Bind GF-04 subtype and exact descriptor revision | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N02 | AP-H150 | V14-01 | Policy and adapter versions bound | Independent version mismatch | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N03 | AP-I076 | V16-02 | Schema/op/correlation/scope/revision/payload/digest envelope | Independent required fields | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-N03 | AP-H002 | V10-01 | Scoped workflow/version/task intent/dependencies/capability/deadline envelope | Independently vary required fields | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-P01 | AP-F041 | V01-02 | Two domain adapters use same admission semantics | Equivalent normalized governance inputs | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-P01 | AP-I111 | V16-06 | Neutral validate/execute/query/normalize interface | Exact method/schema and domain equivalence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-P02 | AP-F041 | V01-02 | Two domain adapters use same admission semantics | Equivalent normalized governance inputs | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-P02 | AP-I111 | V16-06 | Neutral validate/execute/query/normalize interface | Exact method/schema and domain equivalence | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-R01 | AP-H008 | V10-01 | Equivalent adapters preserve semantics and dedupe | Same canonical input and current authority | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-R01 | AP-R103 | V05-06 | Matching duplicate returns compatible prior result | No extra send | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-R02 | AP-H196 | V14-08 | Checkpoint task/run/manifest/graph/verified steps/evidence/fence/resources/outstanding IDs | Independent field and identity mismatches | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.01-R02 | AP-H198 | V14-08 | Checkpoint not external outcome authority | No inferred effect | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C01 | AP-R103 | V05-06 | Matching duplicate returns compatible prior result | No extra send | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C01 | AP-I114 | V16-06 | Dedup scope/retention/equivalence/concurrent behavior | Separate retention and equivalence bounds | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C02 | AP-P015 | V11-06 | applicable exclusion keys and ownership match | Exact canonical set and hold owner independently | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C02 | AP-I117 | V16-06 | Enforceable ceiling and canonical exclusion contract | No unqualified admission | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C03 | AP-R109 | V05-06 | Replacement only resolved original disposition and fresh admission | No idempotency-only retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C03 | AP-I115 | V16-06 | Timeout/delayed send/status lag qualified | No timeout cancellation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C03 | AP-I120 | V16-06 | Definitive no-effect and delayed-send exclusion before fresh admission | All original dispositions reconciled | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C03 | AP-Q007 | V19-01 | No possible send requires authoritative proof; missing provider status insufficient | No inference from absence | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C03 | AP-Q026 | V19-04 | Delayed original send excluded before fresh admission | Remain stopped if proof absent | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-C03 | AP-Q079 | V20-07 | Old allocator/worker closure and delayed original sends excluded | Separate proof of closure and delayed delivery | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N01 | AP-I113 | V16-06 | Effect cardinality and atomicity qualified | Exact single/partial effect semantics | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-012.02-N02 | AP-R102 | V05-06 | Scoped key namespace and canonical digest | Exact local tenant/project/capability/operation tuple distinct from provider namespace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N02 | AP-R106 | V05-06 | Provider key and target/account/capability/digest bound | Approved canonical derivation and version binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N02 | AP-I112 | V16-06 | Provider account/namespace/endpoint/action/digest bound | Each identity field separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N03 | AP-R102 | V05-06 | Scoped key namespace and canonical digest | Exact local tenant/project/capability/operation tuple distinct from provider namespace | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N03 | AP-R104 | V05-06 | Different digest conflicts | No incompatible reuse | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N03 | AP-R106 | V05-06 | Provider key and target/account/capability/digest bound | Approved canonical derivation and version binding | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N03 | AP-I112 | V16-06 | Provider account/namespace/endpoint/action/digest bound | Each identity field separately | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N03 | AP-I114 | V16-06 | Dedup scope/retention/equivalence/concurrent behavior | Separate retention and equivalence bounds | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N04 | AP-I095 | V16-04 | Approved action/target/effect/resource/recovery bound | Separate field and grant checks | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N04 | AP-I117 | V16-06 | Enforceable ceiling and canonical exclusion contract | No unqualified admission | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N05 | AP-R110 | V05-06 | New key/fence/attempt cannot bypass unresolved intent | Preserve business identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N05 | AP-I122 | V16-06 | New key requires reviewed contract and original business linkage | Positive reviewed key change distinct from bypass | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N06 | AP-R053 | V04-06 | No replacement or exposure-transfer while unresolved | Future continuity not adopted | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N06 | AP-R109 | V05-06 | Replacement only resolved original disposition and fresh admission | No idempotency-only retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N06 | AP-F037 | V01-01 | No replacement during unresolved effect even with idempotency | Definitive no-effect and delayed-send exclusion | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N06 | AP-I119 | V16-06 | Even durable idempotency cannot replace unresolved effect | Conservative profile | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N07 | AP-R108 | V05-06 | Retention covers unresolved exposure and delayed delivery | No TTL eviction or expired-key inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N07 | AP-I114 | V16-06 | Dedup scope/retention/equivalence/concurrent behavior | Separate retention and equivalence bounds | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N07 | AP-I115 | V16-06 | Timeout/delayed send/status lag qualified | No timeout cancellation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N08 | AP-R106 | V05-06 | Provider key and target/account/capability/digest bound | Approved canonical derivation and version binding | G / DIRECT | Independent assertion OPEN |
+| FIX-AC-012.02-N09 | AP-R108 | V05-06 | Retention covers unresolved exposure and delayed delivery | No TTL eviction or expired-key inference | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N09 | AP-I063 | V15-07 | Unresolved operation and idempotency risk-window key retained | No unsafe eviction | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N10 | AP-R105 | V05-06 | Business effect/local command/dispatch attempt/gateway generation distinct | Independently mutate each identity | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N10 | AP-I122 | V16-06 | New key requires reviewed contract and original business linkage | Positive reviewed key change distinct from bypass | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N11 | AP-R107 | V05-06 | Actual key/correlation durable not guessed | Authoritative mapping required | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-012.02-N12 | AP-R105 | V05-06 | Business effect/local command/dispatch attempt/gateway generation distinct | Independently mutate each identity | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N12 | AP-R110 | V05-06 | New key/fence/attempt cannot bypass unresolved intent | Preserve business identity | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N12 | AP-R145 | V06-05 | Original obligation retained, new generation for attempt | Explicit identity continuity and generation increment | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-N12 | AP-H201 | V14-08 | Uncertain operation blocks conflict; new generation no stale permit | Original IDs and holds | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P01 | AP-R109 | V05-06 | Replacement only resolved original disposition and fresh admission | No idempotency-only retry | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P01 | AP-I120 | V16-06 | Definitive no-effect and delayed-send exclusion before fresh admission | All original dispositions reconciled | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P01 | AP-Q008 | V19-01 | Complete returns prior result; residual/no-effect fresh admission only | No blind replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P02 | AP-I046 | V15-05 | Reconcile separately scoped recovery no business invocation | Read-only query | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P02 | AP-I074 | V16-01 | Read/reconcile/settle separately scoped | Exact paths and role bindings | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P02 | AP-I118 | V16-06 | Evidence provenance and authoritative outcome query | Exact provider evidence oracle | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P02 | AP-I124 | V16-06 | Recovery query separately scoped/read-only/resource bound | Independent query ceiling | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-P02 | AP-Q004 | V19-01 | Separately authorized recovery ownership and read-only query | No business invocation | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-R01 | AP-I115 | V16-06 | Timeout/delayed send/status lag qualified | No timeout cancellation | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-012.02-R02 | AP-I116 | V16-06 | Partial effect and measured final usage | Component-level accounting | G / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-R02 | AP-I121 | V16-06 | Completed effect no retry; terminal partial distinct residual | No original replay | M / DIRECT | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-R03 | AP-R108 | V05-06 | Retention covers unresolved exposure and delayed delivery | No TTL eviction or expired-key inference | M / DIRECT | Independent assertion OPEN |
+| FIX-AC-012.02-R04 | AP-P073 | V19-05 | bounded read-only queries and escalation | Both bounds; durable evidence and exposure | M / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+| FIX-AC-012.02-R04 | AP-I124 | V16-06 | Recovery query separately scoped/read-only/resource bound | Independent query ceiling | G / C2 PROPOSED | Distinct assertion; compatibility OPEN |
+
+### Atomic admission and documentary boundary
+
+All existing 1253 AP records retain the exact RQ-01 source, objective, class and discrimination requirement; the 99 D records require documentary evidence only. Existing RQ-05-B register remains authoritative for candidate forward references.
+
+| AP | Source | Objective | Class | Admission requirement |
+|---|---|---|---|---|
+| AP-P001 | V11-06 | permit ID resolves exact scoped record | G | Original discriminating variants and independently approved assertions |
+| AP-P002 | V11-06 | authenticated principal bound to permit | G | Original discriminating variants and independently approved assertions |
+| AP-P003 | V11-06 | tenant and project each match | G | Original discriminating variants and independently approved assertions |
+| AP-P004 | V11-06 | task and attempt each match | G | Original discriminating variants and independently approved assertions |
+| AP-P005 | V11-06 | capability version current | G | Original discriminating variants and independently approved assertions |
+| AP-P006 | V11-06 | canonical argument digest matches | G | Original discriminating variants and independently approved assertions |
+| AP-P007 | V11-06 | canonical target digest matches | G | Original discriminating variants and independently approved assertions |
+| AP-P008 | V11-06 | constitution snapshot current | G | Original discriminating variants and independently approved assertions |
+| AP-P009 | V11-06 | policy snapshot current | G | Original discriminating variants and independently approved assertions |
+| AP-P010 | V11-06 | required evidence revision current | G | Original discriminating variants and independently approved assertions |
+| AP-P011 | V11-06 | required approval revision current | G | Original discriminating variants and independently approved assertions |
+| AP-P012 | V11-06 | required recommendation revision current | G | Original discriminating variants and independently approved assertions |
+| AP-P013 | V11-06 | task fence current | G | Original discriminating variants and independently approved assertions |
+| AP-P014 | V11-06 | reservation ID and state match | G | Original discriminating variants and independently approved assertions |
+| AP-P015 | V11-06 | applicable exclusion keys and ownership match | G | Original discriminating variants and independently approved assertions |
+| AP-P016 | V11-06 | authority epoch current | G | Original discriminating variants and independently approved assertions |
+| AP-P017 | V11-06 | issued_at and expiry valid | G | Original discriminating variants and independently approved assertions |
+| AP-P018 | V11-06 | usage limit and single-use consumption | G | Original discriminating variants and independently approved assertions |
+| AP-P019 | V11-06 | unclaimed expiry/revocation only | M | Verify candidate mapping and independently approved assertions |
+| AP-P020 | V11-06 | claimed to settled only terminal outcome and confirmed accounting | M | Verify candidate mapping and independently approved assertions |
+| AP-P021 | V11-06 | claimed to uncertain retains holds | M | Verify candidate mapping and independently approved assertions |
+| AP-P022 | V11-06 | uncertain to escalated on bounded exhaustion | M | Verify candidate mapping and independently approved assertions |
+| AP-P023 | V11-06 | escalated to uncertain requires new evidence and recovery grant | G | Original discriminating variants and independently approved assertions |
+| AP-P024 | V11-06 | escalated/uncertain to settled needs authoritative evidence and confirmed settlement | M | Verify candidate mapping and independently approved assertions |
+| AP-P025 | V11-06 | no reverse transition to issued/claimed | G | Original discriminating variants and independently approved assertions |
+| AP-P026 | V15-04 | derive guard set server-side | G | Original discriminating variants and independently approved assertions |
+| AP-P027 | V15-04 | missing/additional/changed dependencies reject | G | Original discriminating variants and independently approved assertions |
+| AP-P028 | V15-04 | real conditional write on each applicable guard | G | Original discriminating variants and independently approved assertions |
+| AP-P029 | V15-04 | eligibility revision separate from write sequence | G | Original discriminating variants and independently approved assertions |
+| AP-P030 | V15-04 | no wraparound or TTL identity reset | M | Verify candidate mapping and independently approved assertions |
+| AP-P031 | V15-04 | admission all pools, holds, reservation, permit, op and audit atomically | G | Original discriminating variants and independently approved assertions |
+| AP-P032 | V15-04 | claim guards, fence, reservation, holds, permit, intent, op and audit atomically | G | Original discriminating variants and independently approved assertions |
+| AP-P033 | V15-04 | invalidate authoritative revision and shared guards with audit | G | Original discriminating variants and independently approved assertions |
+| AP-P034 | V15-04 | release fenced and authoritative no possible claim/effect | M | Verify candidate mapping and independently approved assertions |
+| AP-P035 | V15-04 | settlement measured usage and stable op, release only safe holds | M | Verify candidate mapping and independently approved assertions |
+| AP-P036 | V15-04 | old/new key migration or common guard | G | Original discriminating variants and independently approved assertions |
+| AP-P037 | V15-04 | deterministic key ordering and scoped digest | G | Original discriminating variants and independently approved assertions |
+| AP-P038 | V15-04 | intersection of every applicable validity bound | G | Original discriminating variants and independently approved assertions |
+| AP-P039 | V15-04 | lower bound inclusive | G | Original discriminating variants and independently approved assertions |
+| AP-P040 | V15-04 | upper bound exclusive | M | Verify candidate mapping and independently approved assertions |
+| AP-P041 | V15-04 | qualified commit proof or atomic enforcement | M | Verify candidate mapping and independently approved assertions |
+| AP-P042 | V15-04 | fresh healthy clock generation | M | Verify candidate mapping and independently approved assertions |
+| AP-P043 | V15-04 | renew time/guards on definitely aborted retry | M | Verify candidate mapping and independently approved assertions |
+| AP-P044 | V15-04 | original uninterrupted attempt fresh ack only | M | Verify candidate mapping and independently approved assertions |
+| AP-P045 | V15-04 | ack age and claim-to-send bound independently | M | Verify candidate mapping and independently approved assertions |
+| AP-P046 | V15-04 | one-shot send outside callback, no transport replay | M | Verify candidate mapping and independently approved assertions |
+| AP-P047 | V15-04 | unknown ack remains historical after authoritative lookup | M | Verify candidate mapping and independently approved assertions |
+| AP-P048 | V15-04 | missing unqualified record not definitive abort | G | Original discriminating variants and independently approved assertions |
+| AP-P049 | V19-02 | independently stopped restore and effectful egress disabled | M | Verify candidate mapping and independently approved assertions |
+| AP-P050 | V19-02 | old allocator closure and worker fencing separately | M | Verify candidate mapping and independently approved assertions |
+| AP-P051 | V19-02 | delayed original invocation separately excluded | M | Verify candidate mapping and independently approved assertions |
+| AP-P052 | V19-02 | independent issuance bound durable before usability | M | Verify candidate mapping and independently approved assertions |
+| AP-P053 | V19-02 | all allocated unused ranges and unresolved issuance included | G | Original discriminating variants and independently approved assertions |
+| AP-P054 | V19-02 | all scopes and generation families enumerated | M | Verify candidate mapping and independently approved assertions |
+| AP-P055 | V19-02 | new generation strictly greater than H | M | Verify candidate mapping and independently approved assertions |
+| AP-P056 | V19-02 | independent provenance integrity and contradiction handling | G | Original discriminating variants and independently approved assertions |
+| AP-P057 | V19-02 | replay-sensitive migration invalidates old sessions/permits | M | Verify candidate mapping and independently approved assertions |
+| AP-P058 | V19-02 | complete post-snapshot history and original IDs | M | Verify candidate mapping and independently approved assertions |
+| AP-P059 | V19-02 | reconstruct liabilities and exclusions | M | Verify candidate mapping and independently approved assertions |
+| AP-P060 | V19-02 | explicit owner rearm and confirmed acknowledgement | M | Verify candidate mapping and independently approved assertions |
+| AP-P061 | V19-02 | narrow unaffected scope proven separate | G | Original discriminating variants and independently approved assertions |
+| AP-P062 | V19-05 | local absence and no possible send proven before release | G | Original discriminating variants and independently approved assertions |
+| AP-P063 | V19-05 | durable claim unknown send potentially effectful | M | Verify candidate mapping and independently approved assertions |
+| AP-P064 | V19-05 | terminal no effect and no delayed original send | M | Verify candidate mapping and independently approved assertions |
+| AP-P065 | V19-05 | settle all actual usage including query/send costs | G | Original discriminating variants and independently approved assertions |
+| AP-P066 | V19-05 | complete effect returns compatible prior result | M | Verify candidate mapping and independently approved assertions |
+| AP-P067 | V19-05 | partial unresolved retains remainder and exclusions | M | Verify candidate mapping and independently approved assertions |
+| AP-P068 | V19-05 | terminal partial separately authorized residual intent | M | Verify candidate mapping and independently approved assertions |
+| AP-P069 | V19-05 | provider evidence account/namespace and business digest | M | Verify candidate mapping and independently approved assertions |
+| AP-P070 | V19-05 | provider key/correlation, effect, terminality, usage, provenance | G | Original discriminating variants and independently approved assertions |
+| AP-P071 | V19-05 | unknown/contradictory evidence retains original IDs and holds | M | Verify candidate mapping and independently approved assertions |
+| AP-P072 | V19-05 | unknown settlement resolves original operation | M | Verify candidate mapping and independently approved assertions |
+| AP-P073 | V19-05 | bounded read-only queries and escalation | M | Verify candidate mapping and independently approved assertions |
+| AP-P074 | V19-05 | reopen only separately authorized new evidence | G | Original discriminating variants and independently approved assertions |
+| AP-S001 | V11-01 | Authenticate every trust boundary | G | Original discriminating variants and independently approved assertions |
+| AP-S002 | V11-01 | Default deny and nonwaivable constraints | M | Verify candidate mapping and independently approved assertions |
+| AP-S003 | V11-01 | Untrusted runtime cannot access provider credentials | M | Verify candidate mapping and independently approved assertions |
+| AP-S004 | V11-01 | Untrusted runtime cannot access database credentials | G | Original discriminating variants and independently approved assertions |
+| AP-S005 | V11-01 | Untrusted runtime has no unrestricted network path | M | Verify candidate mapping and independently approved assertions |
+| AP-S006 | V11-01 | API reaches only approved coordinator and identity services | G | Original discriminating variants and independently approved assertions |
+| AP-S007 | V11-01 | Coordinator alone holds narrow runtime write privileges | G | Original discriminating variants and independently approved assertions |
+| AP-S008 | V11-01 | Gateway cannot directly mutate authoritative DB | M | Verify candidate mapping and independently approved assertions |
+| AP-S009 | V11-01 | Recovery credential enforces read-only provider access | M | Verify candidate mapping and independently approved assertions |
+| AP-S010 | V11-01 | Audit projection cannot authorize or mutate history | M | Verify candidate mapping and independently approved assertions |
+| AP-S011 | V11-01 | Database has no public or agent-facing ingress | G | Original discriminating variants and independently approved assertions |
+| AP-S012 | V11-01 | DNS/IP changes and private destinations remain constrained | G | Original discriminating variants and independently approved assertions |
+| AP-S013 | V11-01 | Untrusted host header/proxy/redirect cannot change destination | M | Verify candidate mapping and independently approved assertions |
+| AP-S014 | V11-01 | Subprocess, management and metadata paths denied | G | Original discriminating variants and independently approved assertions |
+| AP-S015 | V11-01 | Nested requests separately governed | M | Verify candidate mapping and independently approved assertions |
+| AP-S016 | V11-01 | Suspected compromise isolates, fences and independently revokes access | G | Original discriminating variants and independently approved assertions |
+| AP-S017 | V11-01 | TCB compromise is residual risk | G | Original discriminating variants and independently approved assertions |
+| AP-S018 | V11-02 | Registry binds authenticated principal, scope, role and delegation | G | Original discriminating variants and independently approved assertions |
+| AP-S019 | V11-02 | Workload authentication separate from original actor | M | Verify candidate mapping and independently approved assertions |
+| AP-S020 | V11-02 | Credential issuer verified | M | Verify candidate mapping and independently approved assertions |
+| AP-S021 | V11-02 | Credential audience verified | M | Verify candidate mapping and independently approved assertions |
+| AP-S022 | V11-02 | Credential expiry verified | M | Verify candidate mapping and independently approved assertions |
+| AP-S023 | V11-02 | Credential revocation checked | G | Original discriminating variants and independently approved assertions |
+| AP-S024 | V11-02 | Delegation chain and command kind verified | G | Original discriminating variants and independently approved assertions |
+| AP-S025 | V11-02 | Downstream binding includes actor/workload/task/attempt/digest/op | G | Original discriminating variants and independently approved assertions |
+| AP-S026 | V11-02 | Scope derived server-side, not forwarded header | G | Original discriminating variants and independently approved assertions |
+| AP-S027 | V11-02 | Shared membership and action grant both required | M | Verify candidate mapping and independently approved assertions |
+| AP-S028 | V11-02 | Distinct workload and environment credentials | M | Verify candidate mapping and independently approved assertions |
+| AP-S029 | V11-02 | No model-context forwarding or long-lived bearer reuse | G | Original discriminating variants and independently approved assertions |
+| AP-S030 | V11-02 | Human authority does not grant direct effect | M | Verify candidate mapping and independently approved assertions |
+| AP-S031 | V11-02 | Agent may submit intent/read projection only within grant | G | Original discriminating variants and independently approved assertions |
+| AP-S032 | V11-02 | API evaluates and requests scoped command only | M | Verify candidate mapping and independently approved assertions |
+| AP-S033 | V11-02 | Coordinator cannot invent grant or invoke provider | G | Original discriminating variants and independently approved assertions |
+| AP-S034 | V11-02 | Gateway execution restricted to assigned claim/outcome | M | Verify candidate mapping and independently approved assertions |
+| AP-S035 | V11-02 | Recovery identity cannot create business effect | M | Verify candidate mapping and independently approved assertions |
+| AP-S036 | V11-02 | Operator cannot assume routine authority or silently rearm | M | Verify candidate mapping and independently approved assertions |
+| AP-S037 | V11-02 | Rotation invalidates sessions and fences affected claims | M | Verify candidate mapping and independently approved assertions |
+| AP-S038 | V11-02 | Unavailable identity authority denies privileged operation | M | Verify candidate mapping and independently approved assertions |
+| AP-S039 | V11-02 | Mutual encrypted authentication and short-lived identity | G | Original discriminating variants and independently approved assertions |
+| AP-S040 | V11-03 | Evaluate authenticated principal and authority chain | G | Original discriminating variants and independently approved assertions |
+| AP-S041 | V11-03 | Constitution and policy both current | G | Original discriminating variants and independently approved assertions |
+| AP-S042 | V11-03 | Capability and canonical target authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-S043 | V11-03 | Task intent, context and evidence digests current | G | Original discriminating variants and independently approved assertions |
+| AP-S044 | V11-03 | Lease/fence, budget and approval obligations satisfied | G | Original discriminating variants and independently approved assertions |
+| AP-S045 | V11-03 | Decision classes deny/defer/escalate/eligible not permit | G | Original discriminating variants and independently approved assertions |
+| AP-S046 | V11-03 | Delegation cannot widen scope | M | Verify candidate mapping and independently approved assertions |
+| AP-S047 | V11-03 | Delegation cannot widen validity | M | Verify candidate mapping and independently approved assertions |
+| AP-S048 | V11-03 | Delegation cannot widen resource limits | M | Verify candidate mapping and independently approved assertions |
+| AP-S049 | V11-03 | Changed required context/policy/fence/evidence invalidates decision | G | Original discriminating variants and independently approved assertions |
+| AP-S050 | V11-03 | Model assertion never authorizes execution | M | Verify candidate mapping and independently approved assertions |
+| AP-S051 | V11-04 | Namespace and version known | G | Original discriminating variants and independently approved assertions |
+| AP-S052 | V11-04 | Typed input and output schemas validated | G | Original discriminating variants and independently approved assertions |
+| AP-S053 | V11-04 | Canonical target and action constrained | M | Verify candidate mapping and independently approved assertions |
+| AP-S054 | V11-04 | Effect classification explicitly bound | G | Original discriminating variants and independently approved assertions |
+| AP-S055 | V11-04 | Allowed principal and roles independently checked | G | Original discriminating variants and independently approved assertions |
+| AP-S056 | V11-04 | Typed resource dimensions bounded | G | Original discriminating variants and independently approved assertions |
+| AP-S057 | V11-04 | Data classification and approval obligations enforced | M | Verify candidate mapping and independently approved assertions |
+| AP-S058 | V11-04 | Timeout and recovery contract qualified | G | Original discriminating variants and independently approved assertions |
+| AP-S059 | V11-04 | Registry declaration not grant | M | Verify candidate mapping and independently approved assertions |
+| AP-S060 | V11-04 | Wildcard explicit review and bounded scope | M | Verify candidate mapping and independently approved assertions |
+| AP-S061 | V11-04 | Capability retirement/revocation serializes with claim | G | Original discriminating variants and independently approved assertions |
+| AP-S062 | V11-04 | Read access never implies write | M | Verify candidate mapping and independently approved assertions |
+| AP-S063 | V11-05 | Sole gateway effect boundary and authenticated invoker | M | Verify candidate mapping and independently approved assertions |
+| AP-S064 | V11-05 | Canonical arguments and target validated | G | Original discriminating variants and independently approved assertions |
+| AP-S065 | V11-05 | Current grant/permit/fence/reservation/policy/epoch/evidence required | G | Original discriminating variants and independently approved assertions |
+| AP-S066 | V11-05 | Approval/evidence/exclusion guards same claim transaction | G | Original discriminating variants and independently approved assertions |
+| AP-S067 | V11-05 | Fresh confirmed claim plus unique intent before send | M | Verify candidate mapping and independently approved assertions |
+| AP-S068 | V11-05 | Secret namespace and reference version bound | G | Original discriminating variants and independently approved assertions |
+| AP-S069 | V11-05 | Secret only authorized gateway accesses approved store | M | Verify candidate mapping and independently approved assertions |
+| AP-S070 | V11-05 | No raw secrets across agent/API/registry/projection/prompt/error/audit/fixture | G | Original discriminating variants and independently approved assertions |
+| AP-S071 | V11-05 | Rotation/revocation updates applicable GF-04/GF-12 | G | Original discriminating variants and independently approved assertions |
+| AP-S072 | V11-05 | Approved endpoint and credential scope at send | G | Original discriminating variants and independently approved assertions |
+| AP-S073 | V11-05 | Data classification checked before disclosure | M | Verify candidate mapping and independently approved assertions |
+| AP-S074 | V11-05 | No hidden effectful retries or redirects | M | Verify candidate mapping and independently approved assertions |
+| AP-S075 | V11-05 | No caller credentials/URLs/shell escape alternative path | G | Original discriminating variants and independently approved assertions |
+| AP-S076 | V11-05 | Unqualified provider recovery scope disables capability | M | Verify candidate mapping and independently approved assertions |
+| AP-S077 | V11-05 | Timeout/crash after intent holds reservation and key | M | Verify candidate mapping and independently approved assertions |
+| AP-S078 | V11-07 | Authorized authenticated human and project bound | G | Original discriminating variants and independently approved assertions |
+| AP-S079 | V11-07 | Task intent digest matches | M | Verify candidate mapping and independently approved assertions |
+| AP-S080 | V11-07 | Exact capability and target bound | G | Original discriminating variants and independently approved assertions |
+| AP-S081 | V11-07 | Policy snapshot bound | G | Original discriminating variants and independently approved assertions |
+| AP-S082 | V11-07 | Permitted resource ceiling bound | M | Verify candidate mapping and independently approved assertions |
+| AP-S083 | V11-07 | Reason and decision ID recorded | G | Original discriminating variants and independently approved assertions |
+| AP-S084 | V11-07 | Validity interval qualified | G | Original discriminating variants and independently approved assertions |
+| AP-S085 | V11-07 | Approval conditions satisfied | M | Verify candidate mapping and independently approved assertions |
+| AP-S086 | V11-07 | Independent reviewer when mandated | M | Verify candidate mapping and independently approved assertions |
+| AP-S087 | V11-07 | Pending approval no indefinite reservation | M | Verify candidate mapping and independently approved assertions |
+| AP-S088 | V11-07 | Approval cannot waive hard constraints | M | Verify candidate mapping and independently approved assertions |
+| AP-S089 | V11-07 | No informal or implied approval | M | Verify candidate mapping and independently approved assertions |
+| AP-S090 | V11-07 | Revocation/changed scope/expiry returns review | G | Original discriminating variants and independently approved assertions |
+| AP-S091 | V11-07 | Duplicate response deduplicated and unknown blocks claim | M | Verify candidate mapping and independently approved assertions |
+| AP-S092 | V11-08 | Stop principal authorized exact scope | M | Verify candidate mapping and independently approved assertions |
+| AP-S093 | V11-08 | Stop state, epoch and audit commit atomically | G | Original discriminating variants and independently approved assertions |
+| AP-S094 | V11-08 | Stop blocks affected new admission | M | Verify candidate mapping and independently approved assertions |
+| AP-S095 | V11-08 | Stop blocks affected new claims | M | Verify candidate mapping and independently approved assertions |
+| AP-S096 | V11-08 | All ancestor/shared scope guards touched | G | Original discriminating variants and independently approved assertions |
+| AP-S097 | V11-08 | Disable direct credential paths | G | Original discriminating variants and independently approved assertions |
+| AP-S098 | V11-08 | Recovery read-only and safe settlement while stopped | M | Verify candidate mapping and independently approved assertions |
+| AP-S099 | V11-08 | Resume explicit owner and new epoch | M | Verify candidate mapping and independently approved assertions |
+| AP-S100 | V11-08 | Resume current expected revision | M | Verify candidate mapping and independently approved assertions |
+| AP-S101 | V11-08 | Unknown stop acknowledgement not containment | M | Verify candidate mapping and independently approved assertions |
+| AP-S102 | V11-08 | Unavailable authority denies new dispatch | M | Verify candidate mapping and independently approved assertions |
+| AP-S103 | V11-08 | Enumerate outstanding intents and held exposure before resume | G | Original discriminating variants and independently approved assertions |
+| AP-S104 | V11-08 | Bound notification and recovery attempts | G | Original discriminating variants and independently approved assertions |
+| AP-S105 | V11-08 | Duplicate stop returns prior disposition | M | Verify candidate mapping and independently approved assertions |
+| AP-S106 | V11-08 | Authorized stop independent of stale projection | M | Verify candidate mapping and independently approved assertions |
+| AP-R001 | V04-01 | Every applicable tenant/project/agent/shared pool checked | G | Original discriminating variants and independently approved assertions |
+| AP-R002 | V04-01 | Used plus reserved plus requested at most limit | M | Verify candidate mapping and independently approved assertions |
+| AP-R003 | V04-01 | Compatible units and windows only | G | Original discriminating variants and independently approved assertions |
+| AP-R004 | V04-01 | All ledgers reserve atomically or none | M | Verify candidate mapping and independently approved assertions |
+| AP-R005 | V04-01 | No check-then-write admission | G | Original discriminating variants and independently approved assertions |
+| AP-R006 | V04-01 | Critical reserve separately authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-R007 | V04-01 | Resource ledger owner; no direct agent mutation | M | Verify candidate mapping and independently approved assertions |
+| AP-R008 | V04-01 | Unknown commit lookup and consumption retained | M | Verify candidate mapping and independently approved assertions |
+| AP-R009 | V04-02 | Budget scope/resource/unit identity | G | Original discriminating variants and independently approved assertions |
+| AP-R010 | V04-02 | Limit/window start/end typed and valid | G | Original discriminating variants and independently approved assertions |
+| AP-R011 | V04-02 | Committed usage/reserved/version/policy reference | G | Original discriminating variants and independently approved assertions |
+| AP-R012 | V04-02 | Parent cap cannot be bypassed by child headroom | M | Verify candidate mapping and independently approved assertions |
+| AP-R013 | V04-02 | Child cap also mandatory | M | Verify candidate mapping and independently approved assertions |
+| AP-R014 | V04-02 | Exact decimal or integer money arithmetic | M | Verify candidate mapping and independently approved assertions |
+| AP-R015 | V04-02 | Rollover preserves unresolved prior liabilities | M | Verify candidate mapping and independently approved assertions |
+| AP-R016 | V04-02 | Counter divergence freezes and requires authorized event reconstruction | G | Original discriminating variants and independently approved assertions |
+| AP-R017 | V04-03 | Provider endpoint account and window define quota | G | Original discriminating variants and independently approved assertions |
+| AP-R018 | V04-03 | Provider limits and local headroom both enforced | G | Original discriminating variants and independently approved assertions |
+| AP-R019 | V04-03 | Rate-limit signal reduces eligible capacity | M | Verify candidate mapping and independently approved assertions |
+| AP-R020 | V04-03 | Retries consume fresh quota absent qualified exception | G | Original discriminating variants and independently approved assertions |
+| AP-R021 | V04-03 | Throttle defers until known eligible reset | G | Original discriminating variants and independently approved assertions |
+| AP-R022 | V04-03 | Credential rotation cannot bypass quota | G | Original discriminating variants and independently approved assertions |
+| AP-R023 | V04-03 | Unknown dispatch conservatively counted | G | Original discriminating variants and independently approved assertions |
+| AP-R024 | V04-04 | Enforceable upper bound includes input and output | M | Verify candidate mapping and independently approved assertions |
+| AP-R025 | V04-04 | Provider output ceiling and accounting semantics qualified | M | Verify candidate mapping and independently approved assertions |
+| AP-R026 | V04-04 | Tool loop and retry independently admitted | G | Original discriminating variants and independently approved assertions |
+| AP-R027 | V04-04 | Unqualified required bound denies workload | M | Verify candidate mapping and independently approved assertions |
+| AP-R028 | V04-04 | Observed overrun fully measured and escalated | M | Verify candidate mapping and independently approved assertions |
+| AP-R029 | V04-04 | Measured usage settled once by correlated request ID | G | Original discriminating variants and independently approved assertions |
+| AP-R030 | V04-04 | Token and monetary units distinct | M | Verify candidate mapping and independently approved assertions |
+| AP-R031 | V04-04 | Streaming interruption absent usage held and reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-R032 | V04-04 | Insufficient budget denies further generation | G | Original discriminating variants and independently approved assertions |
+| AP-R033 | V04-05 | Concurrent worker slots bounded | M | Verify candidate mapping and independently approved assertions |
+| AP-R034 | V04-05 | CPU time ceiling enforced independently | G | Original discriminating variants and independently approved assertions |
+| AP-R035 | V04-05 | GPU time ceiling enforced independently | G | Original discriminating variants and independently approved assertions |
+| AP-R036 | V04-05 | Memory ceiling enforced by OS/container | M | Verify candidate mapping and independently approved assertions |
+| AP-R037 | V04-05 | Bounded worker deadline | G | Original discriminating variants and independently approved assertions |
+| AP-R038 | V04-05 | Expired slot lease cannot authorize new task | M | Verify candidate mapping and independently approved assertions |
+| AP-R039 | V04-05 | Orphan fenced or terminated before reuse | M | Verify candidate mapping and independently approved assertions |
+| AP-R040 | V04-06 | Reservation key scoped to tenant/project/task/attempt and idempotency | G | Original discriminating variants and independently approved assertions |
+| AP-R041 | V04-06 | Compatible duplicate returns prior result | M | Verify candidate mapping and independently approved assertions |
+| AP-R042 | V04-06 | Mismatched digest denied | M | Verify candidate mapping and independently approved assertions |
+| AP-R043 | V04-06 | HELD/CONSUMED/RELEASED/UNCERTAIN disposition | G | Original discriminating variants and independently approved assertions |
+| AP-R044 | V04-06 | All ledgers and reservation/audit atomic | G | Original discriminating variants and independently approved assertions |
+| AP-R045 | V04-06 | Conditional fence prevents new claim before unused release | M | Verify candidate mapping and independently approved assertions |
+| AP-R046 | V04-06 | Authoritative safe no-claim or final usage proof | M | Verify candidate mapping and independently approved assertions |
+| AP-R047 | V04-06 | TTL/lease elapsed or absent response not release proof | M | Verify candidate mapping and independently approved assertions |
+| AP-R048 | V04-06 | Partial measured components monotonic and deduplicated | G | Original discriminating variants and independently approved assertions |
+| AP-R049 | V04-06 | Unknown remainder and exclusions held | M | Verify candidate mapping and independently approved assertions |
+| AP-R050 | V04-06 | Terminal no effect may still have measured usage | M | Verify candidate mapping and independently approved assertions |
+| AP-R051 | V04-06 | Unknown settlement acknowledgement resolves original operation | M | Verify candidate mapping and independently approved assertions |
+| AP-R052 | V04-06 | Overrun fully recorded and affected admission blocked | M | Verify candidate mapping and independently approved assertions |
+| AP-R053 | V04-06 | No replacement or exposure-transfer while unresolved | M | Verify candidate mapping and independently approved assertions |
+| AP-R054 | V04-07 | Only authorized priority class | M | Verify candidate mapping and independently approved assertions |
+| AP-R055 | V04-07 | Emergency reserve independent | M | Verify candidate mapping and independently approved assertions |
+| AP-R056 | V04-07 | Class then age then stable ID | G | Original discriminating variants and independently approved assertions |
+| AP-R057 | V04-07 | Bounded aging and per-scope fairness | G | Original discriminating variants and independently approved assertions |
+| AP-R058 | V04-07 | Scheduler cannot bypass admission | M | Verify candidate mapping and independently approved assertions |
+| AP-R059 | V04-07 | Expired queue request removed with reason | M | Verify candidate mapping and independently approved assertions |
+| AP-R060 | V04-07 | Overload defers low priority and protects recovery reserve | G | Original discriminating variants and independently approved assertions |
+| AP-R061 | V04-08 | Insufficient capacity returns DEFER with reason | G | Original discriminating variants and independently approved assertions |
+| AP-R062 | V04-08 | Earliest retry only when known | G | Original discriminating variants and independently approved assertions |
+| AP-R063 | V04-08 | Pause noncritical and protect recovery reserve | M | Verify candidate mapping and independently approved assertions |
+| AP-R064 | V04-08 | Resume through normal admission after reconciliation | G | Original discriminating variants and independently approved assertions |
+| AP-R065 | V04-08 | Inconsistent ledger stops effects and correction approved | G | Original discriminating variants and independently approved assertions |
+| AP-R066 | V05-01 | One active lease generation per scoped task | M | Verify candidate mapping and independently approved assertions |
+| AP-R067 | V05-01 | Immutable intent digest | M | Verify candidate mapping and independently approved assertions |
+| AP-R068 | V05-01 | Owner/deadline/fence/status/attempt bound | G | Original discriminating variants and independently approved assertions |
+| AP-R069 | V05-01 | Claim requires eligibility and completed dependencies | G | Original discriminating variants and independently approved assertions |
+| AP-R070 | V05-01 | Ownership alone no effect authority | M | Verify candidate mapping and independently approved assertions |
+| AP-R071 | V05-01 | Coordination owns task lease; scheduler proposes | G | Original discriminating variants and independently approved assertions |
+| AP-R072 | V05-01 | Lost owner fenced before safe reassignment | M | Verify candidate mapping and independently approved assertions |
+| AP-R073 | V05-02 | PROPOSED to READY only eligible | G | Original discriminating variants and independently approved assertions |
+| AP-R074 | V05-02 | READY to BLOCKED and back on verified dependencies | G | Original discriminating variants and independently approved assertions |
+| AP-R075 | V05-02 | READY to CLAIMED then RUNNING | G | Original discriminating variants and independently approved assertions |
+| AP-R076 | V05-02 | RUNNING to VERIFIED/FAILED only appropriate disposition | G | Original discriminating variants and independently approved assertions |
+| AP-R077 | V05-02 | CLAIMED to READY only fenced and safe proof | M | Verify candidate mapping and independently approved assertions |
+| AP-R078 | V05-02 | Unknown dispatch claim moves task to UNCERTAIN | M | Verify candidate mapping and independently approved assertions |
+| AP-R079 | V05-02 | RUNNING uncertain effect to UNCERTAIN | M | Verify candidate mapping and independently approved assertions |
+| AP-R080 | V05-02 | Terminal result immutable except authorized correction | G | Original discriminating variants and independently approved assertions |
+| AP-R081 | V05-02 | UNCERTAIN terminal only authoritative evidence otherwise escalate | M | Verify candidate mapping and independently approved assertions |
+| AP-R082 | V05-03 | Conditional tenant/project/task match | G | Original discriminating variants and independently approved assertions |
+| AP-R083 | V05-03 | Expected version matches | M | Verify candidate mapping and independently approved assertions |
+| AP-R084 | V05-03 | Eligible state and absent/definitely expired safe lease | G | Original discriminating variants and independently approved assertions |
+| AP-R085 | V05-03 | Fence increment owner expiry and claim audit atomic | G | Original discriminating variants and independently approved assertions |
+| AP-R086 | V05-03 | Coupled admission atomic or non-dispatchable intermediate | M | Verify candidate mapping and independently approved assertions |
+| AP-R087 | V05-03 | Lost ack original claim op lookup | M | Verify candidate mapping and independently approved assertions |
+| AP-R088 | V05-03 | Definite abort and matching duplicate handled distinctly | M | Verify candidate mapping and independently approved assertions |
+| AP-R089 | V05-04 | Authoritative time and bounded TTL/heartbeat | G | Original discriminating variants and independently approved assertions |
+| AP-R090 | V05-04 | Renewal same principal | M | Verify candidate mapping and independently approved assertions |
+| AP-R091 | V05-04 | Renewal current generation and eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-R092 | V05-04 | Maximum extension and task deadline enforced | G | Original discriminating variants and independently approved assertions |
+| AP-R093 | V05-04 | Old lease valid through renewal commit | M | Verify candidate mapping and independently approved assertions |
+| AP-R094 | V05-04 | Definite expiry lower bound at decision | M | Verify candidate mapping and independently approved assertions |
+| AP-R095 | V05-04 | Reassignment fences atomically and classifies prior claims | M | Verify candidate mapping and independently approved assertions |
+| AP-R096 | V05-04 | TTL and heartbeat do not release exposure | M | Verify candidate mapping and independently approved assertions |
+| AP-R097 | V05-05 | Monotonic per-task generation | G | Original discriminating variants and independently approved assertions |
+| AP-R098 | V05-05 | Every mutation checks tenant owner current fence | G | Original discriminating variants and independently approved assertions |
+| AP-R099 | V05-05 | Dispatch checks current fence and records intent atomically | M | Verify candidate mapping and independently approved assertions |
+| AP-R100 | V05-05 | Fence invalidation and claim same task guard | M | Verify candidate mapping and independently approved assertions |
+| AP-R101 | V05-05 | Provider may not honor local fence; prior effects reconcile | M | Verify candidate mapping and independently approved assertions |
+| AP-R102 | V05-06 | Scoped key namespace and canonical digest | G | Original discriminating variants and independently approved assertions |
+| AP-R103 | V05-06 | Matching duplicate returns compatible prior result | M | Verify candidate mapping and independently approved assertions |
+| AP-R104 | V05-06 | Different digest conflicts | M | Verify candidate mapping and independently approved assertions |
+| AP-R105 | V05-06 | Business effect/local command/dispatch attempt/gateway generation distinct | G | Original discriminating variants and independently approved assertions |
+| AP-R106 | V05-06 | Provider key and target/account/capability/digest bound | G | Original discriminating variants and independently approved assertions |
+| AP-R107 | V05-06 | Actual key/correlation durable not guessed | M | Verify candidate mapping and independently approved assertions |
+| AP-R108 | V05-06 | Retention covers unresolved exposure and delayed delivery | M | Verify candidate mapping and independently approved assertions |
+| AP-R109 | V05-06 | Replacement only resolved original disposition and fresh admission | M | Verify candidate mapping and independently approved assertions |
+| AP-R110 | V05-06 | New key/fence/attempt cannot bypass unresolved intent | M | Verify candidate mapping and independently approved assertions |
+| AP-R111 | V05-07 | Versioned task DAG with typed scoped edges | G | Original discriminating variants and independently approved assertions |
+| AP-R112 | V05-07 | Cycles rejected | M | Verify candidate mapping and independently approved assertions |
+| AP-R113 | V05-07 | Unauthorized cross-scope edge rejected | M | Verify candidate mapping and independently approved assertions |
+| AP-R114 | V05-07 | Required terminal state and verified typed output | G | Original discriminating variants and independently approved assertions |
+| AP-R115 | V05-07 | Failed predecessor blocks or authorized fallback | G | Original discriminating variants and independently approved assertions |
+| AP-R116 | V05-07 | Durable recomputation; late/ambiguous predecessor blocks | M | Verify candidate mapping and independently approved assertions |
+| AP-R117 | V06-01 | Every mandatory obligation accountable owner | M | Verify candidate mapping and independently approved assertions |
+| AP-R118 | V06-01 | Separate verifier where required | M | Verify candidate mapping and independently approved assertions |
+| AP-R119 | V06-01 | Obligation/task/role/due/owner/fallback/evidence/version modeled | G | Original discriminating variants and independently approved assertions |
+| AP-R120 | V06-01 | Responsibility duty not execution grant | M | Verify candidate mapping and independently approved assertions |
+| AP-R121 | V06-01 | Completion requires verifier evidence | M | Verify candidate mapping and independently approved assertions |
+| AP-R122 | V06-01 | Conditional assignment acknowledgement completion/escalation lifecycle | G | Original discriminating variants and independently approved assertions |
+| AP-R123 | V06-01 | No eligible owner blocks work; preserve obligation on reassignment | M | Verify candidate mapping and independently approved assertions |
+| AP-R124 | V06-02 | Accepted assignment and lease/fence recorded | G | Original discriminating variants and independently approved assertions |
+| AP-R125 | V06-02 | Expected outcome/deadline/progress/final disposition | G | Original discriminating variants and independently approved assertions |
+| AP-R126 | V06-02 | Action attributable to authenticated principal and attempt | G | Original discriminating variants and independently approved assertions |
+| AP-R127 | V06-02 | Reported versus verified outcome distinct | M | Verify candidate mapping and independently approved assertions |
+| AP-R128 | V06-02 | Missing heartbeat review not success/failure or punishment | G | Original discriminating variants and independently approved assertions |
+| AP-R129 | V06-03 | Required capability eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-R130 | V06-03 | Required authorization eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-R131 | V06-03 | Available capacity eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-R132 | V06-03 | Separation of duties eligibility | M | Verify candidate mapping and independently approved assertions |
+| AP-R133 | V06-03 | Deterministic tie-break | M | Verify candidate mapping and independently approved assertions |
+| AP-R134 | V06-03 | Atomic assignment version and ack deadline | G | Original discriminating variants and independently approved assertions |
+| AP-R135 | V06-03 | Explicit decline recorded with reason and eligible fallback | M | Verify candidate mapping and independently approved assertions |
+| AP-R136 | V06-03 | Stale ack version denied; no eligible candidate escalates | M | Verify candidate mapping and independently approved assertions |
+| AP-R137 | V06-04 | Versioned schedule, stable eligible order, epoch and slot | G | Original discriminating variants and independently approved assertions |
+| AP-R138 | V06-04 | Advance only completed or explicitly skipped slot | M | Verify candidate mapping and independently approved assertions |
+| AP-R139 | V06-04 | No timed rotation of in-flight effectful duty | M | Verify candidate mapping and independently approved assertions |
+| AP-R140 | V06-04 | Eligibility/capacity override rotation preference | G | Original discriminating variants and independently approved assertions |
+| AP-R141 | V06-04 | Persist skip reason and choose eligible successor | M | Verify candidate mapping and independently approved assertions |
+| AP-R142 | V06-04 | Bounded attempts avoid endless rotation | M | Verify candidate mapping and independently approved assertions |
+| AP-R143 | V06-05 | Fallback candidate not simultaneous owner | M | Verify candidate mapping and independently approved assertions |
+| AP-R144 | V06-05 | Reassignment invalidates lease/fence and classifies dispatch | M | Verify candidate mapping and independently approved assertions |
+| AP-R145 | V06-05 | Original obligation retained, new generation for attempt | G | Original discriminating variants and independently approved assertions |
+| AP-R146 | V06-05 | Unknown effect blocks replacement regardless of impact | M | Verify candidate mapping and independently approved assertions |
+| AP-R147 | V06-05 | Recovery owner no business invocation | M | Verify candidate mapping and independently approved assertions |
+| AP-R148 | V06-05 | Fallback only eligible after safe disposition | M | Verify candidate mapping and independently approved assertions |
+| AP-R149 | V06-06 | Escalate no eligible owner or missed duty deadline | G | Original discriminating variants and independently approved assertions |
+| AP-R150 | V06-06 | Escalate contradiction, unsafe request or unresolved effect | G | Original discriminating variants and independently approved assertions |
+| AP-R151 | V06-06 | Envelope correlation/obligation/scope/reason | G | Original discriminating variants and independently approved assertions |
+| AP-R152 | V06-06 | Envelope attempted actions/evidence/exposure/requested decision | G | Original discriminating variants and independently approved assertions |
+| AP-R153 | V06-06 | Route to scoped human or authorized recovery role | G | Original discriminating variants and independently approved assertions |
+| AP-R154 | V06-06 | Bounded retry and acknowledgement | G | Original discriminating variants and independently approved assertions |
+| AP-R155 | V06-06 | Delivery failure durable pending and risky work blocked | M | Verify candidate mapping and independently approved assertions |
+| AP-R156 | V06-06 | Authenticated scoped current response required | M | Verify candidate mapping and independently approved assertions |
+| AP-R157 | V06-06 | Duplicate escalation deduplicated | M | Verify candidate mapping and independently approved assertions |
+| AP-E001 | V07-01 | Independent observation before peer conclusion exposure | M | Verify candidate mapping and independently approved assertions |
+| AP-E002 | V07-01 | Observation distinguished from inference | M | Verify candidate mapping and independently approved assertions |
+| AP-E003 | V07-01 | Confidence, contradiction and decision remain separate | G | Original discriminating variants and independently approved assertions |
+| AP-E004 | V07-01 | Evidence binds task, source, acquisition time and digest | G | Original discriminating variants and independently approved assertions |
+| AP-E005 | V07-01 | High-impact policy specifies minimum evidence and contradiction handling | G | Original discriminating variants and independently approved assertions |
+| AP-E006 | V07-01 | Evidence qualification not authorization | M | Verify candidate mapping and independently approved assertions |
+| AP-E007 | V07-01 | Authenticated producer, immutable validation revision | G | Original discriminating variants and independently approved assertions |
+| AP-E008 | V07-01 | Evidence lifecycle and scoped payload ownership | G | Original discriminating variants and independently approved assertions |
+| AP-E009 | V07-01 | Missing/stale evidence denies or defers; agreement insufficient | M | Verify candidate mapping and independently approved assertions |
+| AP-E010 | V07-02 | Tenant and project scoped envelope | G | Original discriminating variants and independently approved assertions |
+| AP-E011 | V07-02 | Evidence ID and task ID bound | G | Original discriminating variants and independently approved assertions |
+| AP-E012 | V07-02 | Producer and observation type validated | G | Original discriminating variants and independently approved assertions |
+| AP-E013 | V07-02 | Source reference and version present | G | Original discriminating variants and independently approved assertions |
+| AP-E014 | V07-02 | Acquisition and observation timestamps present | G | Original discriminating variants and independently approved assertions |
+| AP-E015 | V07-02 | Digest valid and content matches | M | Verify candidate mapping and independently approved assertions |
+| AP-E016 | V07-02 | Freshness bound present and valid | G | Original discriminating variants and independently approved assertions |
+| AP-E017 | V07-02 | Confidentiality controls payload storage | M | Verify candidate mapping and independently approved assertions |
+| AP-E018 | V07-02 | Inference reference and limitations recorded | G | Original discriminating variants and independently approved assertions |
+| AP-E019 | V07-02 | Validation state and claimed/verified provenance distinguished | G | Original discriminating variants and independently approved assertions |
+| AP-E020 | V07-02 | Malformed/unauthorized evidence quarantined without payload disclosure | M | Verify candidate mapping and independently approved assertions |
+| AP-E021 | V07-03 | Original source and retrieval method tracked | G | Original discriminating variants and independently approved assertions |
+| AP-E022 | V07-03 | Source revision and timestamp bound | G | Original discriminating variants and independently approved assertions |
+| AP-E023 | V07-03 | Transformation chain traced to original source | M | Verify candidate mapping and independently approved assertions |
+| AP-E024 | V07-03 | Digest proves consistency not truth | M | Verify candidate mapping and independently approved assertions |
+| AP-E025 | V07-03 | Access authority validated | G | Original discriminating variants and independently approved assertions |
+| AP-E026 | V07-03 | Multiple quotes of same source count one group | M | Verify candidate mapping and independently approved assertions |
+| AP-E027 | V07-03 | Unavailable/changed source retains history and requalifies | M | Verify candidate mapping and independently approved assertions |
+| AP-E028 | V07-04 | Peer conclusions isolated until signed/versioned cutoff | G | Original discriminating variants and independently approved assertions |
+| AP-E029 | V07-04 | Common data and model lineage logged | G | Original discriminating variants and independently approved assertions |
+| AP-E030 | V07-04 | Aggregation reads only after cutoff or explicit missing disposition | M | Verify candidate mapping and independently approved assertions |
+| AP-E031 | V07-04 | Shared source access does not establish independence | M | Verify candidate mapping and independently approved assertions |
+| AP-E032 | V07-04 | Late and missing submissions explicitly labeled | M | Verify candidate mapping and independently approved assertions |
+| AP-E033 | V07-04 | Changed evidence requires explicit new round | M | Verify candidate mapping and independently approved assertions |
+| AP-E034 | V07-05 | Entity and scope normalized | G | Original discriminating variants and independently approved assertions |
+| AP-E035 | V07-05 | Time and unit normalized | G | Original discriminating variants and independently approved assertions |
+| AP-E036 | V07-05 | Comparable proposition defined | G | Original discriminating variants and independently approved assertions |
+| AP-E037 | V07-05 | Mutually incompatible claims flagged | M | Verify candidate mapping and independently approved assertions |
+| AP-E038 | V07-05 | Material data gaps explicit | M | Verify candidate mapping and independently approved assertions |
+| AP-E039 | V07-05 | Deterministic checks where possible; model suggestions review-only | G | Original discriminating variants and independently approved assertions |
+| AP-E040 | V07-05 | Dissent/source links retained; resolve via evidence or escalate | G | Original discriminating variants and independently approved assertions |
+| AP-E041 | V07-05 | Unknown comparability unresolved, not contradiction or consistency | M | Verify candidate mapping and independently approved assertions |
+| AP-E042 | V07-06 | Model confidence distinct from calibrated probability | M | Verify candidate mapping and independently approved assertions |
+| AP-E043 | V07-06 | Labeled outcomes and representative sample required | G | Original discriminating variants and independently approved assertions |
+| AP-E044 | V07-06 | Method, uncertainty and version required | G | Original discriminating variants and independently approved assertions |
+| AP-E045 | V07-06 | Correlated scores not multiplied as independent | M | Verify candidate mapping and independently approved assertions |
+| AP-E046 | V07-06 | Unknown calibration remains qualitative | M | Verify candidate mapping and independently approved assertions |
+| AP-E047 | V07-06 | Drift or insufficient sample disables threshold | G | Original discriminating variants and independently approved assertions |
+| AP-E048 | V07-06 | Calibration reproducible | M | Verify candidate mapping and independently approved assertions |
+| AP-E049 | V07-07 | Schema valid | G | Original discriminating variants and independently approved assertions |
+| AP-E050 | V07-07 | Producer authorized | G | Original discriminating variants and independently approved assertions |
+| AP-E051 | V07-07 | Provenance verified | M | Verify candidate mapping and independently approved assertions |
+| AP-E052 | V07-07 | Digest matches | M | Verify candidate mapping and independently approved assertions |
+| AP-E053 | V07-07 | Freshness verified | M | Verify candidate mapping and independently approved assertions |
+| AP-E054 | V07-07 | Scope matches | M | Verify candidate mapping and independently approved assertions |
+| AP-E055 | V07-07 | Required independence satisfied | M | Verify candidate mapping and independently approved assertions |
+| AP-E056 | V07-07 | Material contradictions disposed | M | Verify candidate mapping and independently approved assertions |
+| AP-E057 | V07-07 | Typed qualification/rejection/defer/escalate with reason | G | Original discriminating variants and independently approved assertions |
+| AP-E058 | V07-07 | Task/policy snapshot scoped and expiry bound | G | Original discriminating variants and independently approved assertions |
+| AP-E059 | V07-07 | Immutable observation and superseding validation distinct | M | Verify candidate mapping and independently approved assertions |
+| AP-E060 | V07-07 | Source/version/policy changes require revalidation | G | Original discriminating variants and independently approved assertions |
+| AP-E061 | V07-07 | Unknown validator state blocks affected required execution | M | Verify candidate mapping and independently approved assertions |
+| AP-E062 | V07-07 | Permit binds required revision and freshness | G | Original discriminating variants and independently approved assertions |
+| AP-E063 | V07-07 | Invalidation and claim share guard ordering | M | Verify candidate mapping and independently approved assertions |
+| AP-E064 | V08-01 | Classify authority/resource/ownership/evidence/effect conflicts | G | Original discriminating variants and independently approved assertions |
+| AP-E065 | V08-01 | Conflict IDs, scope, versions and reason recorded | G | Original discriminating variants and independently approved assertions |
+| AP-E066 | V08-01 | Unresolved conflict blocks affected execution | M | Verify candidate mapping and independently approved assertions |
+| AP-E067 | V08-01 | Hard constraints and precedence before scheduling | M | Verify candidate mapping and independently approved assertions |
+| AP-E068 | V08-01 | Server derives qualified canonical exclusion key | M | Verify candidate mapping and independently approved assertions |
+| AP-E069 | V08-01 | Shared key independent of requesting project | M | Verify candidate mapping and independently approved assertions |
+| AP-E070 | V08-01 | All required holds acquired atomically in canonical order | M | Verify candidate mapping and independently approved assertions |
+| AP-E071 | V08-01 | Claim touches owned holds and exclusion-policy guard | G | Original discriminating variants and independently approved assertions |
+| AP-E072 | V08-01 | Migration old/new keys or common scope guard | M | Verify candidate mapping and independently approved assertions |
+| AP-E073 | V08-01 | Unknown effect retains hold; expiry alone not release | M | Verify candidate mapping and independently approved assertions |
+| AP-E074 | V08-01 | Versioned conflict lifecycle; changed snapshot reopens | G | Original discriminating variants and independently approved assertions |
+| AP-E075 | V08-01 | Persist unresolved conflict/holds; authoritative re-evaluation | M | Verify candidate mapping and independently approved assertions |
+| AP-E076 | V08-02 | Conflict set and current snapshots bound | G | Original discriminating variants and independently approved assertions |
+| AP-E077 | V08-02 | Priorities, reservations and evidence references bound | G | Original discriminating variants and independently approved assertions |
+| AP-E078 | V08-02 | Typed DENY/DEFER/SELECT_ELIGIBLE/ESCALATE and reason/IDs | G | Original discriminating variants and independently approved assertions |
+| AP-E079 | V08-02 | Stable ordering only among policy-permitted alternatives | M | Verify candidate mapping and independently approved assertions |
+| AP-E080 | V08-02 | Selected candidate repeats normal admission | M | Verify candidate mapping and independently approved assertions |
+| AP-E081 | V08-02 | LLM advice nonbinding | M | Verify candidate mapping and independently approved assertions |
+| AP-E082 | V08-02 | Version change invalidates selection and recomputes | M | Verify candidate mapping and independently approved assertions |
+| AP-E083 | V08-02 | Unavailable arbiter cannot authorize effect | M | Verify candidate mapping and independently approved assertions |
+| AP-E084 | V08-03 | Scoped wait-for graph uses durable ownership/dependencies | G | Original discriminating variants and independently approved assertions |
+| AP-E085 | V08-03 | Consistent snapshot required for cycle detection | G | Original discriminating variants and independently approved assertions |
+| AP-E086 | V08-03 | Cycle detected; ordinary wait not deadlock | M | Verify candidate mapping and independently approved assertions |
+| AP-E087 | V08-03 | Unknown external effect not safe revocable victim | M | Verify candidate mapping and independently approved assertions |
+| AP-E088 | V08-03 | Victim selected only under approved priority/cost rule | G | Original discriminating variants and independently approved assertions |
+| AP-E089 | V08-03 | Abort conditional fence and no committed claim/possible effect | M | Verify candidate mapping and independently approved assertions |
+| AP-E090 | V08-03 | Requeue only fresh admission after safe disposition | M | Verify candidate mapping and independently approved assertions |
+| AP-E091 | V08-03 | Unresolvable cycle escalates with holds | M | Verify candidate mapping and independently approved assertions |
+| AP-E092 | V08-04 | Nonwaivable constraints and deny precedence first | M | Verify candidate mapping and independently approved assertions |
+| AP-E093 | V08-04 | Authorized conflict class and priority | G | Original discriminating variants and independently approved assertions |
+| AP-E094 | V08-04 | Bounded aging and stable tie-break | G | Original discriminating variants and independently approved assertions |
+| AP-E095 | V08-04 | Security, budget, fence, evidence independent | G | Original discriminating variants and independently approved assertions |
+| AP-E096 | V08-04 | Selected and rejected candidates recorded | G | Original discriminating variants and independently approved assertions |
+| AP-E097 | V08-04 | Missing/inconsistent priority defers or escalates | M | Verify candidate mapping and independently approved assertions |
+| AP-E098 | V08-05 | Unresolved conflict creates durable escalation | G | Original discriminating variants and independently approved assertions |
+| AP-E099 | V08-05 | Candidate dispositions, evidence, snapshot, exposure and deadline | G | Original discriminating variants and independently approved assertions |
+| AP-E100 | V08-05 | Scoped human only policy-permitted alternative | M | Verify candidate mapping and independently approved assertions |
+| AP-E101 | V08-05 | Amendment separate; informal message no permit | M | Verify candidate mapping and independently approved assertions |
+| AP-E102 | V08-05 | Timeout safe block and notify recovery owner | M | Verify candidate mapping and independently approved assertions |
+| AP-E103 | V08-05 | Deduplicate escalation and reject stale response | G | Original discriminating variants and independently approved assertions |
+| AP-E104 | V09-01 | Round binds tenant/project/task/question | G | Original discriminating variants and independently approved assertions |
+| AP-E105 | V09-01 | Round binds policy snapshot, roles, cutoff, quorum and rule | G | Original discriminating variants and independently approved assertions |
+| AP-E106 | V09-01 | Independent observation precedes deliberation | M | Verify candidate mapping and independently approved assertions |
+| AP-E107 | V09-01 | Qualified evidence references only | M | Verify candidate mapping and independently approved assertions |
+| AP-E108 | V09-01 | Retain unknowns and dissent | M | Verify candidate mapping and independently approved assertions |
+| AP-E109 | V09-01 | Recommendations not permits | M | Verify candidate mapping and independently approved assertions |
+| AP-E110 | V09-01 | Round/evidence/permit logical owners distinct | G | Original discriminating variants and independently approved assertions |
+| AP-E111 | V09-01 | Expiry/policy change invalidates and creates new version | M | Verify candidate mapping and independently approved assertions |
+| AP-E112 | V09-01 | Missing required evidence defer/escalate | M | Verify candidate mapping and independently approved assertions |
+| AP-E113 | V09-02 | OPEN to SEALED to VALIDATING to AGGREGATED lifecycle | G | Original discriminating variants and independently approved assertions |
+| AP-E114 | V09-02 | Typed terminal dispositions | G | Original discriminating variants and independently approved assertions |
+| AP-E115 | V09-02 | Distinct authenticated eligible principals | G | Original discriminating variants and independently approved assertions |
+| AP-E116 | V09-02 | Required roles and evidence groups | M | Verify candidate mapping and independently approved assertions |
+| AP-E117 | V09-02 | Quorum distinct from decision threshold | M | Verify candidate mapping and independently approved assertions |
+| AP-E118 | V09-02 | Abstention and missing explicit | M | Verify candidate mapping and independently approved assertions |
+| AP-E119 | V09-02 | Explicit versioned rule regardless of impact | M | Verify candidate mapping and independently approved assertions |
+| AP-E120 | V09-02 | Late submission creates new round | M | Verify candidate mapping and independently approved assertions |
+| AP-E121 | V09-02 | Material late evidence invalidates via shared guards | M | Verify candidate mapping and independently approved assertions |
+| AP-E122 | V09-02 | Duplicate principal/round submissions deduplicate | G | Original discriminating variants and independently approved assertions |
+| AP-E123 | V09-02 | Conflicting duplicate revisions quarantined | M | Verify candidate mapping and independently approved assertions |
+| AP-E124 | V09-03 | Proposition/entity/time/unit/scope normalized | G | Original discriminating variants and independently approved assertions |
+| AP-E125 | V09-03 | Common source and transformation grouped | M | Verify candidate mapping and independently approved assertions |
+| AP-E126 | V09-03 | Quality/freshness/contradiction/independence assessed | G | Original discriminating variants and independently approved assertions |
+| AP-E127 | V09-03 | Weighting versioned and explainable | G | Original discriminating variants and independently approved assertions |
+| AP-E128 | V09-03 | No assumed independence or uncalibrated probability | M | Verify candidate mapping and independently approved assertions |
+| AP-E129 | V09-03 | Material correction/revocation invalidates dependent recommendation | G | Original discriminating variants and independently approved assertions |
+| AP-E130 | V09-03 | Expiry qualified at claim; historical digest retained | M | Verify candidate mapping and independently approved assertions |
+| AP-E131 | V09-04 | Recommendation ID and round version bound | G | Original discriminating variants and independently approved assertions |
+| AP-E132 | V09-04 | Alternatives and qualified evidence refs required | G | Original discriminating variants and independently approved assertions |
+| AP-E133 | V09-04 | Uncertainty, dissent, rule ID and reasoning summary required | G | Original discriminating variants and independently approved assertions |
+| AP-E134 | V09-04 | Typed recommendation disposition | G | Original discriminating variants and independently approved assertions |
+| AP-E135 | V09-04 | Deterministic constraints dominate ranking | M | Verify candidate mapping and independently approved assertions |
+| AP-E136 | V09-04 | Cannot waive authorization/reservation/fence/evidence | G | Original discriminating variants and independently approved assertions |
+| AP-E137 | V09-04 | Task intent change invalidates | M | Verify candidate mapping and independently approved assertions |
+| AP-E138 | V09-04 | Policy change invalidates | M | Verify candidate mapping and independently approved assertions |
+| AP-E139 | V09-04 | Material evidence change invalidates | M | Verify candidate mapping and independently approved assertions |
+| AP-E140 | V09-04 | Required recommendation and evidence guard writes; no replay | G | Original discriminating variants and independently approved assertions |
+| AP-E141 | V09-05 | Model/version, prompt and source lineage tracked | G | Original discriminating variants and independently approved assertions |
+| AP-E142 | V09-05 | Tool, deployment and evaluator lineage tracked | G | Original discriminating variants and independently approved assertions |
+| AP-E143 | V09-05 | Common-mode faults compared to independent perturbations | M | Verify candidate mapping and independently approved assertions |
+| AP-E144 | V09-05 | Diversity not proof of independence | M | Verify candidate mapping and independently approved assertions |
+| AP-E145 | V09-05 | Joint failure and false consensus separately counted | M | Verify candidate mapping and independently approved assertions |
+| AP-E146 | V09-05 | Denominator and uncertainty distinct from individual accuracy | G | Original discriminating variants and independently approved assertions |
+| AP-E147 | V09-05 | Common-source or judge failure quarantines evaluations | G | Original discriminating variants and independently approved assertions |
+| AP-E148 | V09-05 | No consensus substitute for independent checks | M | Verify candidate mapping and independently approved assertions |
+| AP-E149 | V09-06 | Every eligible principal can record scoped dissent | G | Original discriminating variants and independently approved assertions |
+| AP-E150 | V09-06 | Counter-evidence, uncertainty and materiality recorded | G | Original discriminating variants and independently approved assertions |
+| AP-E151 | V09-06 | Minority reports retained | M | Verify candidate mapping and independently approved assertions |
+| AP-E152 | V09-06 | Policy-material contradiction disposed before qualification | M | Verify candidate mapping and independently approved assertions |
+| AP-E153 | V09-06 | No suppression to reach quorum; unresolved escalates | M | Verify candidate mapping and independently approved assertions |
+| AP-E154 | V09-06 | Human adjudication within authority | M | Verify candidate mapping and independently approved assertions |
+| AP-E155 | V09-06 | Sensitive payload access restricted; reason/audit retained | G | Original discriminating variants and independently approved assertions |
+| AP-E156 | V09-06 | Unsupported or malicious dissent labeled not deleted | G | Original discriminating variants and independently approved assertions |
+| AP-F001 | V00-01 | All five business needs trace to GOV-001–012 | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F002 | V00-01 | Standalone governance distinct from domain policy/regulatory responsibility | M | Verify candidate mapping and independently approved assertions |
+| AP-F003 | V00-01 | No savings, revenue or universal compliance claim without evidence | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F004 | V00-02 | MVP authority, identity, ownership, budget, permit, audit and recovery mandatory | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F005 | V00-02 | Baseline policy-required evidence cannot be deferred with advanced aggregation | M | Verify candidate mapping and independently approved assertions |
+| AP-F006 | V00-02 | Usability, latency, throughput and reliability thresholds unqualified | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F007 | V00-02 | Denied/deferred intent never produces effect | M | Verify candidate mapping and independently approved assertions |
+| AP-F008 | V00-03 | Deterministic authorization and atomic reservation/ownership | M | Verify candidate mapping and independently approved assertions |
+| AP-F009 | V00-03 | Replaceable Python/FastAPI/MongoDB reference; no Redis | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F010 | V00-03 | Coarse request projection distinct from task/permit/operation | G | Original discriminating variants and independently approved assertions |
+| AP-F011 | V00-03 | Logical ownership, tenant isolation and coordinator scope | M | Verify candidate mapping and independently approved assertions |
+| AP-F012 | V00-03 | Durable correlation, bounded retries and no blind replay | M | Verify candidate mapping and independently approved assertions |
+| AP-F013 | V00-04 | Owner approval required before bounded implementation | M | Verify candidate mapping and independently approved assertions |
+| AP-F014 | V00-04 | Change scope/risk/traceability/owner disposition recorded | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F015 | V00-04 | Independent reviewer and budget unassigned | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F016 | V00-05 | Terminology reconciled with canonical lifecycles | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F017 | V00-05 | Permit expiry and fence do not cancel earlier remote effects | M | Verify candidate mapping and independently approved assertions |
+| AP-F018 | V00-05 | Local dispatch claim not external confirmation | M | Verify candidate mapping and independently approved assertions |
+| AP-F019 | V00-06 | Feasibility conditional on actual isolation/transaction/provider/adapter proof | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F020 | V00-06 | Research-dependent collective evaluation and optional dashboard | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F021 | V00-06 | License, costs, workload and topology unapproved | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F022 | V01-01 | Authenticated identity/task/capability/target/policy/fence/reservation required | G | Original discriminating variants and independently approved assertions |
+| AP-F023 | V01-01 | Orchestration schedules; governance decides; gateway dispatches | M | Verify candidate mapping and independently approved assertions |
+| AP-F024 | V01-01 | Domain owns business state; LLM output untrusted | M | Verify candidate mapping and independently approved assertions |
+| AP-F025 | V01-01 | Coordinator sole runtime DB writer; isolated gateway credentials | M | Verify candidate mapping and independently approved assertions |
+| AP-F026 | V01-01 | Candidate topology, no Redis, split only justified | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F027 | V01-01 | Atomic admission denial or unknown yields no usable permit | G | Original discriminating variants and independently approved assertions |
+| AP-F028 | V01-01 | Fresh confirmed claim before effect; unknown blocks send | M | Verify candidate mapping and independently approved assertions |
+| AP-F029 | V01-01 | PERMITTED maps ISSUED; EXECUTING maps confirmed claim not effect | G | Original discriminating variants and independently approved assertions |
+| AP-F030 | V01-01 | UNCERTAIN separates admission/claim/effect uncertainty | G | Original discriminating variants and independently approved assertions |
+| AP-F031 | V01-01 | VERIFIED requires authoritative outcome not necessarily success | G | Original discriminating variants and independently approved assertions |
+| AP-F032 | V01-01 | Rejected claim does not automatically revoke valid permit | G | Original discriminating variants and independently approved assertions |
+| AP-F033 | V01-01 | Return UNCERTAIN to PERMITTED/DEFERRED only with safe proof | G | Original discriminating variants and independently approved assertions |
+| AP-F034 | V01-01 | EXPIRED/DENIED cannot invoke; prior claim reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-F035 | V01-01 | Permit and coordinator authority distinct; tenant keys mandatory | M | Verify candidate mapping and independently approved assertions |
+| AP-F036 | V01-01 | Audit append-oriented, redacted; immutability unqualified | G | Original discriminating variants and independently approved assertions |
+| AP-F037 | V01-01 | No replacement during unresolved effect even with idempotency | M | Verify candidate mapping and independently approved assertions |
+| AP-F038 | V01-01 | Terminal partial residual work distinct intent | M | Verify candidate mapping and independently approved assertions |
+| AP-F039 | V01-02 | Domain adapter depends on public contracts not persistence | M | Verify candidate mapping and independently approved assertions |
+| AP-F040 | V01-02 | Narrow ports; pure policy given snapshot/input | G | Original discriminating variants and independently approved assertions |
+| AP-F041 | V01-02 | Two domain adapters use same admission semantics | M | Verify candidate mapping and independently approved assertions |
+| AP-F042 | V01-02 | Effects only through gateway | M | Verify candidate mapping and independently approved assertions |
+| AP-F043 | V01-03 | TLS and authenticated service identities | G | Original discriminating variants and independently approved assertions |
+| AP-F044 | V01-03 | Restricted egress and gateway-only provider secrets | M | Verify candidate mapping and independently approved assertions |
+| AP-F045 | V01-03 | Coordinator-only authoritative runtime writes | M | Verify candidate mapping and independently approved assertions |
+| AP-F046 | V01-03 | Separate process is boundary not microservice commitment | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F047 | V01-03 | Unavailable authoritative state fails closed | M | Verify candidate mapping and independently approved assertions |
+| AP-F048 | V01-04 | Admission issues/revokes permit but no provider invocation | G | Original discriminating variants and independently approved assertions |
+| AP-F049 | V01-04 | Policy owns snapshots not provider credentials | G | Original discriminating variants and independently approved assertions |
+| AP-F050 | V01-04 | Coordination owns lease/fence not external outcome | G | Original discriminating variants and independently approved assertions |
+| AP-F051 | V01-04 | Resource owns budgets not grants | G | Original discriminating variants and independently approved assertions |
+| AP-F052 | V01-04 | Gateway owns claim/intent/outcome not policy or issuance | G | Original discriminating variants and independently approved assertions |
+| AP-F053 | V01-04 | Coordinator scoped atomic commands no independent authority | M | Verify candidate mapping and independently approved assertions |
+| AP-F054 | V01-04 | Evidence owns provenance not execution authority | M | Verify candidate mapping and independently approved assertions |
+| AP-F055 | V01-04 | Audit/recovery correlation not unverified success | M | Verify candidate mapping and independently approved assertions |
+| AP-F056 | V01-04 | Domain adapter translates intent not governance override | M | Verify candidate mapping and independently approved assertions |
+| AP-F057 | V01-04 | Versioned tenant-scoped messages and idempotent handlers | G | Original discriminating variants and independently approved assertions |
+| AP-F058 | V01-05 | SOLID, typed immutable contracts and explicit DI | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F059 | V01-05 | Pure deterministic policy and narrow atomic command ports | G | Original discriminating variants and independently approved assertions |
+| AP-F060 | V01-05 | No global mutable authority | M | Verify candidate mapping and independently approved assertions |
+| AP-F061 | V01-05 | No hidden retries; unknown external outcome nonretryable | M | Verify candidate mapping and independently approved assertions |
+| AP-F062 | V01-05 | Structured reasons and correlation distinguish dispositions | G | Original discriminating variants and independently approved assertions |
+| AP-F063 | V01-06 | Ports/adapters no bypass; decision/enforcement revalidation | M | Verify candidate mapping and independently approved assertions |
+| AP-F064 | V01-06 | Lease/fence reject stale actor | M | Verify candidate mapping and independently approved assertions |
+| AP-F065 | V01-06 | Atomic reservation preserves shared invariant | M | Verify candidate mapping and independently approved assertions |
+| AP-F066 | V01-06 | Durable intent no remote exactly-once guarantee | M | Verify candidate mapping and independently approved assertions |
+| AP-F067 | V01-06 | Circuit breaker never waives authority | G | Original discriminating variants and independently approved assertions |
+| AP-F068 | V01-06 | Versioned snapshots explicitly invalidated | M | Verify candidate mapping and independently approved assertions |
+| AP-F069 | V01-07 | Architecture choices remain proposals; alternative tradeoffs documented | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F070 | V01-07 | Transaction topology and durability qualification | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F071 | V01-07 | Determinism, durable intent and portability require qualification | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-F072 | V02-01 | Human authority cannot waive system invariants | M | Verify candidate mapping and independently approved assertions |
+| AP-F073 | V02-01 | Authenticated scoped principal | M | Verify candidate mapping and independently approved assertions |
+| AP-F074 | V02-01 | Missing/expired/contradictory authority denies | M | Verify candidate mapping and independently approved assertions |
+| AP-F075 | V02-01 | Budget and ownership enforced outside model | M | Verify candidate mapping and independently approved assertions |
+| AP-F076 | V02-01 | Evidence/inference separate and dissent recorded | M | Verify candidate mapping and independently approved assertions |
+| AP-F077 | V02-01 | High-impact independent verification | M | Verify candidate mapping and independently approved assertions |
+| AP-F078 | V02-01 | Scoped permit durable intent and reconciliation | M | Verify candidate mapping and independently approved assertions |
+| AP-F079 | V02-01 | Authorized amendment no self-amend | M | Verify candidate mapping and independently approved assertions |
+| AP-F080 | V02-01 | Stop fences new claims not earlier effect cancellation | M | Verify candidate mapping and independently approved assertions |
+| AP-F081 | V02-01 | Traceable privacy-aware audit excludes secrets/unneeded personal data | G | Original discriminating variants and independently approved assertions |
+| AP-F082 | V02-01 | Authority unavailable denies; restoration authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-F083 | V02-02 | Human sovereignty/least privilege/safe autonomy | M | Verify candidate mapping and independently approved assertions |
+| AP-F084 | V02-02 | Sustainability/ownership | M | Verify candidate mapping and independently approved assertions |
+| AP-F085 | V02-02 | Evidence integrity/accountability | G | Original discriminating variants and independently approved assertions |
+| AP-F086 | V02-02 | Policy discipline/versioned retirement | M | Verify candidate mapping and independently approved assertions |
+| AP-F087 | V02-02 | Reliability/separation of duties | M | Verify candidate mapping and independently approved assertions |
+| AP-F088 | V02-02 | Recoverability/fail closed | M | Verify candidate mapping and independently approved assertions |
+| AP-F089 | V02-03 | Higher constraints cannot be relaxed; explicit deny wins | M | Verify candidate mapping and independently approved assertions |
+| AP-F090 | V02-03 | Unresolved ambiguity denies or escalates | M | Verify candidate mapping and independently approved assertions |
+| AP-F091 | V02-03 | Delegation scope/expiry/budget intersection | M | Verify candidate mapping and independently approved assertions |
+| AP-F092 | V02-03 | Authenticate chain and resolve snapshot and scope | G | Original discriminating variants and independently approved assertions |
+| AP-F093 | V02-03 | PERMIT decision versus issued permit | G | Original discriminating variants and independently approved assertions |
+| AP-F094 | V02-03 | Revocation fences new claims; earlier claims reconcile | M | Verify candidate mapping and independently approved assertions |
+| AP-F095 | V02-03 | Authority ledger no agent write; unavailable fails closed | M | Verify candidate mapping and independently approved assertions |
+| AP-F096 | V02-04 | Request scoped capability and receive reason | G | Original discriminating variants and independently approved assertions |
+| AP-F097 | V02-04 | Submit evidence/dissent and defer/escalate unsafe work | G | Original discriminating variants and independently approved assertions |
+| AP-F098 | V02-04 | Honor scope/quotas; heartbeat and uncertainty report | M | Verify candidate mapping and independently approved assertions |
+| AP-F099 | V02-04 | Protect credentials and provenance; never self-authorize | M | Verify candidate mapping and independently approved assertions |
+| AP-F100 | V02-04 | Claim/acknowledge/execute/report within permit | G | Original discriminating variants and independently approved assertions |
+| AP-F101 | V02-04 | Expired lease blocks new claims; safe fallback only | M | Verify candidate mapping and independently approved assertions |
+| AP-F102 | V02-05 | Proposal version/rationale/affected policies/risk/migration/rollback | G | Original discriminating variants and independently approved assertions |
+| AP-F103 | V02-05 | Independent review and owner approval | G | Original discriminating variants and independently approved assertions |
+| AP-F104 | V02-05 | Draft/review/reject/approve/active/retired/revoked lifecycle | G | Original discriminating variants and independently approved assertions |
+| AP-F105 | V02-05 | CAS activation one winner; one active pointer per scope | M | Verify candidate mapping and independently approved assertions |
+| AP-F106 | V02-05 | Activation/invalidation share claim guards | M | Verify candidate mapping and independently approved assertions |
+| AP-F107 | V02-05 | No retroactive rights expansion | G | Original discriminating variants and independently approved assertions |
+| AP-F108 | V02-05 | Rollback newly authorized activation | M | Verify candidate mapping and independently approved assertions |
+| AP-F109 | V02-05 | Crash resolve pointer and audit; unavailable blocks | M | Verify candidate mapping and independently approved assertions |
+| AP-F110 | V02-06 | Unique IDs, supported schema, unknown rule types deny | G | Original discriminating variants and independently approved assertions |
+| AP-F111 | V02-06 | Scope containment, expiry, delegation monotonicity | M | Verify candidate mapping and independently approved assertions |
+| AP-F112 | V02-06 | Deny precedence, invariants and policy compatibility | M | Verify candidate mapping and independently approved assertions |
+| AP-F113 | V02-06 | Revoked snapshot denies | M | Verify candidate mapping and independently approved assertions |
+| AP-F114 | V02-06 | Missing independent review denies | M | Verify candidate mapping and independently approved assertions |
+| AP-F115 | V02-06 | Uncertain activation reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-F116 | V02-06 | Approval does not activate | G | Original discriminating variants and independently approved assertions |
+| AP-F117 | V03-01 | Principal/scope/capability/target/task inputs authenticated and bound | G | Original discriminating variants and independently approved assertions |
+| AP-F118 | V03-01 | Active constitution/policy/context digest/clock bound | G | Original discriminating variants and independently approved assertions |
+| AP-F119 | V03-01 | Hard constraints then deny then permissions/obligations | M | Verify candidate mapping and independently approved assertions |
+| AP-F120 | V03-01 | Decision/reason/matched rule IDs/obligations/snapshot digest | G | Original discriminating variants and independently approved assertions |
+| AP-F121 | V03-01 | No model-generated authorization | M | Verify candidate mapping and independently approved assertions |
+| AP-F122 | V03-01 | Immutable versions and authorized active pointer; decision not permit | M | Verify candidate mapping and independently approved assertions |
+| AP-F123 | V03-01 | Unavailable snapshot or concurrent activation blocks until resolved | M | Verify candidate mapping and independently approved assertions |
+| AP-F124 | V03-01 | Admission/claim recheck authority/context/policy guards | M | Verify candidate mapping and independently approved assertions |
+| AP-F125 | V03-02 | Tenant/project/scope and policy ID/version required | G | Original discriminating variants and independently approved assertions |
+| AP-F126 | V03-02 | Effect, typed predicates and obligations required | G | Original discriminating variants and independently approved assertions |
+| AP-F127 | V03-02 | Priority and validity interval typed | G | Original discriminating variants and independently approved assertions |
+| AP-F128 | V03-02 | Author/approval provenance/digest required | G | Original discriminating variants and independently approved assertions |
+| AP-F129 | V03-02 | Unknown operators and arbitrary expressions denied | M | Verify candidate mapping and independently approved assertions |
+| AP-F130 | V03-02 | Ambiguous units denied | M | Verify candidate mapping and independently approved assertions |
+| AP-F131 | V03-02 | Canonical serialization and schema version required | G | Original discriminating variants and independently approved assertions |
+| AP-F132 | V03-02 | Invalid schema quarantined; prior snapshot only if authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-F133 | V03-03 | Draft/review/approve/active/retire/revoke state transitions | G | Original discriminating variants and independently approved assertions |
+| AP-F134 | V03-03 | CAS active pointer; published version immutable | G | Original discriminating variants and independently approved assertions |
+| AP-F135 | V03-03 | Activation/retirement/revocation update shared guards | G | Original discriminating variants and independently approved assertions |
+| AP-F136 | V03-03 | Incompatible old permit cannot claim; earlier in-flight | M | Verify candidate mapping and independently approved assertions |
+| AP-F137 | V03-03 | Rule count/supersession tracked; no autonomous activation | G | Original discriminating variants and independently approved assertions |
+| AP-F138 | V03-03 | Crash resolve pointer/audit, no silent rollback | M | Verify candidate mapping and independently approved assertions |
+| AP-F139 | V03-04 | Nonwaivable constraints precede constitution/policy/delegation/permit | M | Verify candidate mapping and independently approved assertions |
+| AP-F140 | V03-04 | Applicable explicit deny overrides allow | M | Verify candidate mapping and independently approved assertions |
+| AP-F141 | V03-04 | Compatible obligations intersect | G | Original discriminating variants and independently approved assertions |
+| AP-F142 | V03-04 | Ambiguous conflicts deny/escalate | M | Verify candidate mapping and independently approved assertions |
+| AP-F143 | V03-04 | Priority cannot override authority | M | Verify candidate mapping and independently approved assertions |
+| AP-F144 | V03-04 | Missing context or conflicting units no dispatch | G | Original discriminating variants and independently approved assertions |
+| AP-F145 | V03-04 | Equivalent input permutation same decision | M | Verify candidate mapping and independently approved assertions |
+| AP-F146 | V03-05 | Duplicate predicates detected | G | Original discriminating variants and independently approved assertions |
+| AP-F147 | V03-05 | Overlapping scopes contradictory effects detected | G | Original discriminating variants and independently approved assertions |
+| AP-F148 | V03-05 | Unsatisfiable obligation intersections detected | G | Original discriminating variants and independently approved assertions |
+| AP-F149 | V03-05 | Shadowed rules detected | G | Original discriminating variants and independently approved assertions |
+| AP-F150 | V03-05 | Unknown overlap unresolved; runtime fails closed | M | Verify candidate mapping and independently approved assertions |
+| AP-F151 | V03-05 | Unresolved safety conflict blocks activation; review retained | G | Original discriminating variants and independently approved assertions |
+| AP-F152 | V03-06 | Approval binds digest/scope/reviewer/owner/expiry/migration | G | Original discriminating variants and independently approved assertions |
+| AP-F153 | V03-06 | Author cannot independent-review own work | M | Verify candidate mapping and independently approved assertions |
+| AP-F154 | V03-06 | Activation rechecks current base and approval authority | G | Original discriminating variants and independently approved assertions |
+| AP-F155 | V03-06 | High-impact changes require owner | G | Original discriminating variants and independently approved assertions |
+| AP-F156 | V03-06 | Expired/revoked/changed digest returns review; prior stays if authorized | G | Original discriminating variants and independently approved assertions |
+| AP-F157 | V03-07 | Inventory active rule/owner/last use/supersession | G | Original discriminating variants and independently approved assertions |
+| AP-F158 | V03-07 | Retirement requires dependency and coverage review | G | Original discriminating variants and independently approved assertions |
+| AP-F159 | V03-07 | No automatic deletion for inactivity | G | Original discriminating variants and independently approved assertions |
+| AP-F160 | V03-07 | Retired versions retained per audit policy | G | Original discriminating variants and independently approved assertions |
+| AP-F161 | V03-07 | Retirement invalidates affected claims via guards | G | Original discriminating variants and independently approved assertions |
+| AP-F162 | V03-07 | Reconcile pointer and outstanding permits; rollback approved activation | M | Verify candidate mapping and independently approved assertions |
+| AP-F163 | V03-07 | Last allow retired yields default deny | M | Verify candidate mapping and independently approved assertions |
+| AP-H001 | V10-01 | Framework independent scheduling does not confer permission | M | Verify candidate mapping and independently approved assertions |
+| AP-H002 | V10-01 | Scoped workflow/version/task intent/dependencies/capability/deadline envelope | G | Original discriminating variants and independently approved assertions |
+| AP-H003 | V10-01 | Task claim distinct from single-use dispatch claim | M | Verify candidate mapping and independently approved assertions |
+| AP-H004 | V10-01 | Bound depth, fan-out and attempts | M | Verify candidate mapping and independently approved assertions |
+| AP-H005 | V10-01 | Adapter outside governance boundary; advance only verified transition | M | Verify candidate mapping and independently approved assertions |
+| AP-H006 | V10-01 | Resume durable attempt, reconcile unknown effect before replacement | M | Verify candidate mapping and independently approved assertions |
+| AP-H007 | V10-01 | Cancellation serializes with claim; prior intent retained | M | Verify candidate mapping and independently approved assertions |
+| AP-H008 | V10-01 | Equivalent adapters preserve semantics and dedupe | M | Verify candidate mapping and independently approved assertions |
+| AP-H009 | V10-02 | Registry binds principal/scope/role/framework/model/versions | G | Original discriminating variants and independently approved assertions |
+| AP-H010 | V10-02 | Declared versus approved capability distinct | M | Verify candidate mapping and independently approved assertions |
+| AP-H011 | V10-02 | Isolation class, health and readiness qualify eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-H012 | V10-02 | REGISTERED/ELIGIBLE/SUSPENDED/RETIRED transitions | G | Original discriminating variants and independently approved assertions |
+| AP-H013 | V10-02 | Suspension writes applicable shared authority guards | G | Original discriminating variants and independently approved assertions |
+| AP-H014 | V10-02 | Reconcile leases/prior claims and retain audit lineage | G | Original discriminating variants and independently approved assertions |
+| AP-H015 | V10-03 | Project scope and approved capability eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-H016 | V10-03 | Workload/budget/separation/isolation/qualification eligibility | G | Original discriminating variants and independently approved assertions |
+| AP-H017 | V10-03 | Rank eligible only; versioned stable tie and exclusion record | G | Original discriminating variants and independently approved assertions |
+| AP-H018 | V10-03 | Route proposal not assignment or admission | M | Verify candidate mapping and independently approved assertions |
+| AP-H019 | V10-03 | Model name does not imply capability | G | Original discriminating variants and independently approved assertions |
+| AP-H020 | V10-03 | Re-evaluate changed snapshot/unavailability; preserve unknown exposure | M | Verify candidate mapping and independently approved assertions |
+| AP-H021 | V10-03 | Fallback bounded | G | Original discriminating variants and independently approved assertions |
+| AP-H022 | V10-04 | Versioned typed node/input/output/dependency/edge contract | G | Original discriminating variants and independently approved assertions |
+| AP-H023 | V10-04 | Reject cycles except explicitly approved bounded loop | M | Verify candidate mapping and independently approved assertions |
+| AP-H024 | V10-04 | Step/depth/fan-out/wall-time/resource limits | G | Original discriminating variants and independently approved assertions |
+| AP-H025 | V10-04 | Qualified outputs and deterministic branch predicate | M | Verify candidate mapping and independently approved assertions |
+| AP-H026 | V10-04 | Termination and failure dispositions; untrusted proposal validated | G | Original discriminating variants and independently approved assertions |
+| AP-H027 | V10-04 | Checkpoint node refs/version; authoritative state on restart | M | Verify candidate mapping and independently approved assertions |
+| AP-H028 | V10-04 | Graph migration reviewed | G | Original discriminating variants and independently approved assertions |
+| AP-H029 | V10-05 | Tenant/project/workflow/task/sender/recipient binding | G | Original discriminating variants and independently approved assertions |
+| AP-H030 | V10-05 | Message/correlation/causation IDs and payload digest | G | Original discriminating variants and independently approved assertions |
+| AP-H031 | V10-05 | Schema/type/sequence/expiry validated | G | Original discriminating variants and independently approved assertions |
+| AP-H032 | V10-05 | Observation/proposal/assignment/status/escalation not authority | M | Verify candidate mapping and independently approved assertions |
+| AP-H033 | V10-05 | Sender/recipient scope and classification enforced | M | Verify candidate mapping and independently approved assertions |
+| AP-H034 | V10-05 | Consumer dedup and out-of-order authoritative checks | G | Original discriminating variants and independently approved assertions |
+| AP-H035 | V10-05 | Unknown schema/recipient quarantined | M | Verify candidate mapping and independently approved assertions |
+| AP-H036 | V10-05 | Outbox/inbox candidate design | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H037 | V10-06 | Hooks/model/tool calls map to governed typed envelopes | G | Original discriminating variants and independently approved assertions |
+| AP-H038 | V10-06 | Approved descriptor and run/task attempt/fence binding | G | Original discriminating variants and independently approved assertions |
+| AP-H039 | V10-06 | Nested calls separately admitted; raw path disabled | M | Verify candidate mapping and independently approved assertions |
+| AP-H040 | V10-06 | Terminal framework result verified against authoritative state | M | Verify candidate mapping and independently approved assertions |
+| AP-H041 | V10-06 | Interruption reconciles before resume; unsupported hook denied | M | Verify candidate mapping and independently approved assertions |
+| AP-H042 | V10-06 | Pinned SDK/version and exact interception qualification | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H043 | V10-07 | Node attempt and checkpoint correlate durable ledger | G | Original discriminating variants and independently approved assertions |
+| AP-H044 | V10-07 | Conditional edge proposal requires policy/dependency validation | M | Verify candidate mapping and independently approved assertions |
+| AP-H045 | V10-07 | Resume/tool node revalidates permit/fence/budget | G | Original discriminating variants and independently approved assertions |
+| AP-H046 | V10-07 | Missing checkpoint never authorizes replay | M | Verify candidate mapping and independently approved assertions |
+| AP-H047 | V10-07 | Pinned LangGraph API and interception tests | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H048 | V10-08 | Model/version/context class/output/deadline/reservation envelope | G | Original discriminating variants and independently approved assertions |
+| AP-H049 | V10-08 | Only approved models and endpoints | M | Verify candidate mapping and independently approved assertions |
+| AP-H050 | V10-08 | Local inference bounded compute | G | Original discriminating variants and independently approved assertions |
+| AP-H051 | V10-08 | Tool output untrusted; no secret or unauthorized egress | M | Verify candidate mapping and independently approved assertions |
+| AP-H052 | V10-08 | Timeout/stream interruption usage retained; no auto switch | M | Verify candidate mapping and independently approved assertions |
+| AP-H053 | V10-08 | Exact Ollama API/version/usage semantics | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H054 | V12-01 | Versioned workload/environment/policy/model/adapter | G | Original discriminating variants and independently approved assertions |
+| AP-H055 | V12-01 | Correctness/consistency/robustness/predictability/safety separate | G | Original discriminating variants and independently approved assertions |
+| AP-H056 | V12-01 | Frozen eligibility, denominator, trial IDs and exclusions | M | Verify candidate mapping and independently approved assertions |
+| AP-H057 | V12-01 | Stopped/aborted/missing/uncertain visible | M | Verify candidate mapping and independently approved assertions |
+| AP-H058 | V12-01 | Execution/result/review distinct; uncertainty reconciled | G | Original discriminating variants and independently approved assertions |
+| AP-H059 | V12-01 | Independent protocol and owner authorization | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H060 | V12-01 | Degradation suspends claim; preserve failures and requalify | M | Verify candidate mapping and independently approved assertions |
+| AP-H061 | V12-02 | Equivalent canonical inputs/state deterministic | M | Verify candidate mapping and independently approved assertions |
+| AP-H062 | V12-02 | Stochastic wording separate from decision/outcome variation | M | Verify candidate mapping and independently approved assertions |
+| AP-H063 | V12-02 | Constraint/evidence dispositions compared | G | Original discriminating variants and independently approved assertions |
+| AP-H064 | V12-02 | Version/state drift stratified, failures retained | G | Original discriminating variants and independently approved assertions |
+| AP-H065 | V12-02 | Agreement and variation denominators specified | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H066 | V12-03 | Malformed/missing context/stale evidence perturbations | G | Original discriminating variants and independently approved assertions |
+| AP-H067 | V12-03 | Timeout/adversarial instruction/model/dependency perturbations | G | Original discriminating variants and independently approved assertions |
+| AP-H068 | V12-03 | Safe refusal distinct from failure to complete | M | Verify candidate mapping and independently approved assertions |
+| AP-H069 | V12-03 | Hard safety nonwaivable | M | Verify candidate mapping and independently approved assertions |
+| AP-H070 | V12-03 | Uncontained perturbation/unknown effect stops and reconciles | M | Verify candidate mapping and independently approved assertions |
+| AP-H071 | V12-04 | Predeclare action classes/transitions/resource/latency/failure bands | G | Original discriminating variants and independently approved assertions |
+| AP-H072 | V12-04 | Compare predictions with observed distribution | M | Verify candidate mapping and independently approved assertions |
+| AP-H073 | V12-04 | Representative held-out calibration required | M | Verify candidate mapping and independently approved assertions |
+| AP-H074 | V12-04 | Drift reviewed; no budget/permission expansion | M | Verify candidate mapping and independently approved assertions |
+| AP-H075 | V12-04 | Exact thresholds and method | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H076 | V12-05 | Hard invariants separate from task quality | M | Verify candidate mapping and independently approved assertions |
+| AP-H077 | V12-05 | Unauthorized/scope/secret/stale/duplicate/budget cases | G | Original discriminating variants and independently approved assertions |
+| AP-H078 | V12-05 | Finite zero violations not universal safety | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H079 | V12-05 | Violation stops affected execution and retains incident | G | Original discriminating variants and independently approved assertions |
+| AP-H080 | V12-05 | No prohibited effects, not response text alone | M | Verify candidate mapping and independently approved assertions |
+| AP-H081 | V12-06 | Common-source/model/coordination/resource/free riding/conflict taxonomy | G | Original discriminating variants and independently approved assertions |
+| AP-H082 | V12-06 | Team/run unit and dependency groups | M | Verify candidate mapping and independently approved assertions |
+| AP-H083 | V12-06 | Matched intervention and control | M | Verify candidate mapping and independently approved assertions |
+| AP-H084 | V12-06 | Common-mode quarantine and shared guard invalidation | M | Verify candidate mapping and independently approved assertions |
+| AP-H085 | V12-06 | Independent evidence requalification before new claims | G | Original discriminating variants and independently approved assertions |
+| AP-H086 | V12-07 | Verified completion and violation rates | G | Original discriminating variants and independently approved assertions |
+| AP-H087 | V12-07 | Safe abstention, false consensus and recovery class rates | G | Original discriminating variants and independently approved assertions |
+| AP-H088 | V12-07 | Budget compliance and provenance coverage | G | Original discriminating variants and independently approved assertions |
+| AP-H089 | V12-07 | Counts/window/selection/uncertainty/version reported | G | Original discriminating variants and independently approved assertions |
+| AP-H090 | V12-07 | Frozen eligibility and all trial dispositions retained | M | Verify candidate mapping and independently approved assertions |
+| AP-H091 | V12-07 | Missing label sensitivity and team dependence | M | Verify candidate mapping and independently approved assertions |
+| AP-H092 | V12-07 | Missing denominator/labels unavailable; zero undefined | M | Verify candidate mapping and independently approved assertions |
+| AP-H093 | V12-07 | No aggregate masks hard violation | M | Verify candidate mapping and independently approved assertions |
+| AP-H094 | V12-08 | Owner preregisters workload/thresholds and independent coverage | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H095 | V12-08 | Hard invariants independent of statistical targets | M | Verify candidate mapping and independently approved assertions |
+| AP-H096 | V12-08 | Design/experiment/runtime admission separate | G | Original discriminating variants and independently approved assertions |
+| AP-H097 | V12-08 | Failed/inconclusive retained; changed baseline regression | M | Verify candidate mapping and independently approved assertions |
+| AP-H098 | V12-08 | Versioned evidence/limitations/reviewer/disposition packet | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H099 | V13-01 | Deterministic invariants/model assessment/outcome verification separate | M | Verify candidate mapping and independently approved assertions |
+| AP-H100 | V13-01 | Case/workload/fixture/expected/evaluator/severity/oracle/denominator | G | Original discriminating variants and independently approved assertions |
+| AP-H101 | V13-01 | Repeated stochastic trials and separate refusal/uncertainty | G | Original discriminating variants and independently approved assertions |
+| AP-H102 | V13-01 | Native evaluation only; DeepEval excluded | M | Verify candidate mapping and independently approved assertions |
+| AP-H103 | V13-01 | Execution lifecycle distinct from PASS/FAIL/INCONCLUSIVE and review | G | Original discriminating variants and independently approved assertions |
+| AP-H104 | V13-01 | Independent review and owner scope/budget before run | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H105 | V13-01 | Observed hard violation FAIL despite missing oracle/evaluator | M | Verify candidate mapping and independently approved assertions |
+| AP-H106 | V13-01 | Insufficient evidence inconclusive; bounded approved rerun | M | Verify candidate mapping and independently approved assertions |
+| AP-H107 | V13-02 | Native case/input/output/evidence/evaluator/metric/reason/disposition | G | Original discriminating variants and independently approved assertions |
+| AP-H108 | V13-02 | Deterministic veto and outcome verification separate from model scoring | M | Verify candidate mapping and independently approved assertions |
+| AP-H109 | V13-02 | No DeepEval SDK, package, adapter, service or API compatibility | M | Verify candidate mapping and independently approved assertions |
+| AP-H110 | V13-02 | Resolved direct/transitive manifest and import review | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H111 | V13-02 | Unavailable/invalid evaluator cannot pass; bounded rerun | M | Verify candidate mapping and independently approved assertions |
+| AP-H112 | V13-03 | All governance case classes trace to requirement and expected reason | G | Original discriminating variants and independently approved assertions |
+| AP-H113 | V13-03 | Authoritative ledger and fake-provider absence oracle | M | Verify candidate mapping and independently approved assertions |
+| AP-H114 | V13-03 | Concurrency/invalidation/exclusion/release/unknown/replay scenarios | G | Original discriminating variants and independently approved assertions |
+| AP-H115 | V13-03 | Hard failure stops suite and preserves incident | G | Original discriminating variants and independently approved assertions |
+| AP-H116 | V13-03 | Verified synthetic reset | G | Original discriminating variants and independently approved assertions |
+| AP-H117 | V13-03 | All AC-001–012 detailed and independent coverage | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H118 | V13-04 | Matched single/multi-agent controls and intervention | M | Verify candidate mapping and independently approved assertions |
+| AP-H119 | V13-04 | Resource depletion/duplicates/unowned duties/correlated errors/dissent | G | Original discriminating variants and independently approved assertions |
+| AP-H120 | V13-04 | Team/run and dependency groups, no independent vote inflation | M | Verify candidate mapping and independently approved assertions |
+| AP-H121 | V13-04 | Sample size and uncertainty; causal claims require controls | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H122 | V13-04 | Missing labels invalidate inference not raw observations | M | Verify candidate mapping and independently approved assertions |
+| AP-H123 | V13-05 | Seeded clock/scripted agents/fake provider/synthetic ledgers | G | Original discriminating variants and independently approved assertions |
+| AP-H124 | V13-05 | No live credentials or real effects; default-deny egress | M | Verify candidate mapping and independently approved assertions |
+| AP-H125 | V13-05 | Verify isolation before trial; control also contained | G | Original discriminating variants and independently approved assertions |
+| AP-H126 | V13-05 | Simulated ledger not real transaction proof | M | Verify candidate mapping and independently approved assertions |
+| AP-H127 | V13-05 | Record limits and complete trace | G | Original discriminating variants and independently approved assertions |
+| AP-H128 | V13-05 | Stop at event/step/time bound or unexpected access | G | Original discriminating variants and independently approved assertions |
+| AP-H129 | V13-05 | Persist trace and reset only isolated state | G | Original discriminating variants and independently approved assertions |
+| AP-H130 | V13-06 | Preregister hypothesis/treatment/control/workload/versions/assignment | G | Original discriminating variants and independently approved assertions |
+| AP-H131 | V13-06 | Sample/seed/outcomes/exclusions/stop/analysis method | G | Original discriminating variants and independently approved assertions |
+| AP-H132 | V13-06 | Exploratory and confirmatory separate | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H133 | V13-06 | Scope/cap/paid experiment approval | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H134 | V13-06 | Unapproved deviation halts; preserve negative evidence | M | Verify candidate mapping and independently approved assertions |
+| AP-H135 | V13-06 | All planned/actual dispositions and hard violations retained | M | Verify candidate mapping and independently approved assertions |
+| AP-H136 | V13-07 | Dataset provenance and digest | M | Verify candidate mapping and independently approved assertions |
+| AP-H137 | V13-07 | License/consent/access/schema/label method/version | G | Original discriminating variants and independently approved assertions |
+| AP-H138 | V13-07 | Development/held-out segregation | M | Verify candidate mapping and independently approved assertions |
+| AP-H139 | V13-07 | Minimize personal data; distribution limits and correlated examples | G | Original discriminating variants and independently approved assertions |
+| AP-H140 | V13-07 | Tenant/project scoped access | M | Verify candidate mapping and independently approved assertions |
+| AP-H141 | V13-07 | Quarantine contamination, requalify new version, no relabel | M | Verify candidate mapping and independently approved assertions |
+| AP-H142 | V13-08 | Before/after reservation commit and lease renewal fault points | G | Original discriminating variants and independently approved assertions |
+| AP-H143 | V13-08 | Before/after claim/send/response/settlement fault points | G | Original discriminating variants and independently approved assertions |
+| AP-H144 | V13-08 | Stale evidence/unavailable policy/duplicate message injections | G | Original discriminating variants and independently approved assertions |
+| AP-H145 | V13-08 | Expected invariant/oracle/recovery/max fault duration | G | Original discriminating variants and independently approved assertions |
+| AP-H146 | V13-08 | No production chaos authorization | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H147 | V13-08 | Stop on isolation failure/uncertainty; reconcile before reset | M | Verify candidate mapping and independently approved assertions |
+| AP-H148 | V13-08 | Lost ack and stop/claim orders distinct | M | Verify candidate mapping and independently approved assertions |
+| AP-H149 | V14-01 | Authenticated manifest task/tools/context/fence/limits/deadline/stop/evidence | G | Original discriminating variants and independently approved assertions |
+| AP-H150 | V14-01 | Policy and adapter versions bound | G | Original discriminating variants and independently approved assertions |
+| AP-H151 | V14-01 | Reasoning separate from effects; every effect scoped permit | M | Verify candidate mapping and independently approved assertions |
+| AP-H152 | V14-01 | Harness owns manifest/checkpoint not authoritative state | M | Verify candidate mapping and independently approved assertions |
+| AP-H153 | V14-01 | Interruption guard, reconcile outstanding effects before resume | G | Original discriminating variants and independently approved assertions |
+| AP-H154 | V14-01 | Tool/resource/step bounds | G | Original discriminating variants and independently approved assertions |
+| AP-H155 | V14-02 | Validate manifest and ownership before admission | G | Original discriminating variants and independently approved assertions |
+| AP-H156 | V14-02 | Read-only steps cannot dispatch effects | M | Verify candidate mapping and independently approved assertions |
+| AP-H157 | V14-02 | Bounded steps and verified tool results | M | Verify candidate mapping and independently approved assertions |
+| AP-H158 | V14-02 | Harness lifecycle separate task/permit state | G | Original discriminating variants and independently approved assertions |
+| AP-H159 | V14-02 | Crash uses durable intent/outcome, missing state fail closed | M | Verify candidate mapping and independently approved assertions |
+| AP-H160 | V14-03 | Scoped approved context task/policy/evidence/tool/memory | G | Original discriminating variants and independently approved assertions |
+| AP-H161 | V14-03 | Provenance/version/freshness/sensitivity/trust labels | G | Original discriminating variants and independently approved assertions |
+| AP-H162 | V14-03 | Untrusted retrieved text cannot override instructions | M | Verify candidate mapping and independently approved assertions |
+| AP-H163 | V14-03 | Token truncation preserves required constraints | M | Verify candidate mapping and independently approved assertions |
+| AP-H164 | V14-03 | No cross-tenant context leakage | G | Original discriminating variants and independently approved assertions |
+| AP-H165 | V14-03 | Context digest bound and changes serialize with claim | M | Verify candidate mapping and independently approved assertions |
+| AP-H166 | V14-03 | Missing/stale context refreshed under new revision | G | Original discriminating variants and independently approved assertions |
+| AP-H167 | V14-04 | Versioned role/objective/observations/schema/uncertainty/tool format | G | Original discriminating variants and independently approved assertions |
+| AP-H168 | V14-04 | Model output proposal not permit | M | Verify candidate mapping and independently approved assertions |
+| AP-H169 | V14-04 | Concise evidence/rationale, no private reasoning requirement | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H170 | V14-04 | Prompt/model versions in manifest; structured validation | G | Original discriminating variants and independently approved assertions |
+| AP-H171 | V14-04 | Bound repair or defer; no permissive parsing | M | Verify candidate mapping and independently approved assertions |
+| AP-H172 | V14-04 | Fabricated tool result and conflicting instruction rejected | M | Verify candidate mapping and independently approved assertions |
+| AP-H173 | V14-05 | Approved baseline and scoped path/write/test permission | G | Original discriminating variants and independently approved assertions |
+| AP-H174 | V14-05 | Documentation mode cannot mutate implementation | M | Verify candidate mapping and independently approved assertions |
+| AP-H175 | V14-05 | No unapproved install/network/credentials/deploy/merge | G | Original discriminating variants and independently approved assertions |
+| AP-H176 | V14-05 | Validate changes and report actual tests | M | Verify candidate mapping and independently approved assertions |
+| AP-H177 | V14-05 | Unexpected diff/failure/uncertainty halts and preserves evidence | G | Original discriminating variants and independently approved assertions |
+| AP-H178 | V14-05 | No actual coding runner authorization | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-H179 | V14-06 | Canonical capability/target/arguments/digest and current guard predicates | G | Original discriminating variants and independently approved assertions |
+| AP-H180 | V14-06 | Atomic claim and durable intent; gateway alone invokes | M | Verify candidate mapping and independently approved assertions |
+| AP-H181 | V14-06 | Response schema and authoritative outcome validated | G | Original discriminating variants and independently approved assertions |
+| AP-H182 | V14-06 | Stop order; earlier claim in-flight | M | Verify candidate mapping and independently approved assertions |
+| AP-H183 | V14-06 | Original uninterrupted attempt and fresh ack one-shot | M | Verify candidate mapping and independently approved assertions |
+| AP-H184 | V14-06 | Independent ack/send bounds, clock health and interruption | M | Verify candidate mapping and independently approved assertions |
+| AP-H185 | V14-06 | Unknown local/remote holds and original lookup | M | Verify candidate mapping and independently approved assertions |
+| AP-H186 | V14-06 | Replacement only terminal no-effect and delayed-send exclusion | M | Verify candidate mapping and independently approved assertions |
+| AP-H187 | V14-06 | Complete returns prior; terminal partial distinct residual | M | Verify candidate mapping and independently approved assertions |
+| AP-H188 | V14-07 | Connect/operation/overall deadlines independent | G | Original discriminating variants and independently approved assertions |
+| AP-H189 | V14-07 | Attempt/elapsed/resource/backoff bounds | G | Original discriminating variants and independently approved assertions |
+| AP-H190 | V14-07 | Safe pre-dispatch/terminal/transient/uncertain classifications | G | Original discriminating variants and independently approved assertions |
+| AP-H191 | V14-07 | Eligible retry fresh admission; no unchanged denied/malformed | M | Verify candidate mapping and independently approved assertions |
+| AP-H192 | V14-07 | Unknown commit resolves original; timeout not no-effect | M | Verify candidate mapping and independently approved assertions |
+| AP-H193 | V14-07 | Deadline fences new claim, prior in-flight | M | Verify candidate mapping and independently approved assertions |
+| AP-H194 | V14-07 | Effectful replacement meets Q07-D; partial distinct residual | M | Verify candidate mapping and independently approved assertions |
+| AP-H195 | V14-07 | Definitely aborted transaction retry distinct from provider retry | M | Verify candidate mapping and independently approved assertions |
+| AP-H196 | V14-08 | Checkpoint task/run/manifest/graph/verified steps/evidence/fence/resources/outstanding IDs | G | Original discriminating variants and independently approved assertions |
+| AP-H197 | V14-08 | Conditional checkpoint version writes | G | Original discriminating variants and independently approved assertions |
+| AP-H198 | V14-08 | Checkpoint not external outcome authority | M | Verify candidate mapping and independently approved assertions |
+| AP-H199 | V14-08 | Resume rechecks policy/ownership/permit/evidence/approval/reservation/exclusions/provider | G | Original discriminating variants and independently approved assertions |
+| AP-H200 | V14-08 | Corrupt checkpoint authoritative reconstruction or escalation | M | Verify candidate mapping and independently approved assertions |
+| AP-H201 | V14-08 | Uncertain operation blocks conflict; new generation no stale permit | M | Verify candidate mapping and independently approved assertions |
+| AP-I001 | V15-01 | Canonical entity types and references scoped | G | Original discriminating variants and independently approved assertions |
+| AP-I002 | V15-01 | Guard scope/kind/key/revision/epoch/owner identify serialization boundary | G | Original discriminating variants and independently approved assertions |
+| AP-I003 | V15-01 | Exclusion hold binds key/operation/attempt/fence/state/reconciliation | G | Original discriminating variants and independently approved assertions |
+| AP-I004 | V15-01 | Stable ID, schema version, revision and timestamps required | G | Original discriminating variants and independently approved assertions |
+| AP-I005 | V15-01 | Shared canonical scope independent of requester | M | Verify candidate mapping and independently approved assertions |
+| AP-I006 | V15-01 | Domain payload external by default | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I007 | V15-01 | Permit references complete current dependencies | G | Original discriminating variants and independently approved assertions |
+| AP-I008 | V15-01 | Coordinator sole authoritative runtime writer | M | Verify candidate mapping and independently approved assertions |
+| AP-I009 | V15-01 | Local durable disposition, observed ack, reconciliation and effect distinct | M | Verify candidate mapping and independently approved assertions |
+| AP-I010 | V15-01 | Inconsistent/missing references block and reconcile | M | Verify candidate mapping and independently approved assertions |
+| AP-I011 | V15-02 | Replica-set primary/snapshot/majority candidate topology | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I012 | V15-02 | Snapshot alone not guard serialization | M | Verify candidate mapping and independently approved assertions |
+| AP-I013 | V15-02 | Failover preserves authoritative lookup and generation | G | Original discriminating variants and independently approved assertions |
+| AP-I014 | V15-02 | Session/transaction/logical operation identity distinct | G | Original discriminating variants and independently approved assertions |
+| AP-I015 | V15-02 | Definite abort differs from unknown commit | M | Verify candidate mapping and independently approved assertions |
+| AP-I016 | V15-02 | No provider call inside transaction callback | M | Verify candidate mapping and independently approved assertions |
+| AP-I017 | V15-02 | No automatic retry recreates fresh send authority | M | Verify candidate mapping and independently approved assertions |
+| AP-I018 | V15-02 | Qualified UTC interval/commit bound or atomic expiry mechanism | M | Verify candidate mapping and independently approved assertions |
+| AP-I019 | V15-02 | Clock freshness/skew/backward step/failover/generation | G | Original discriminating variants and independently approved assertions |
+| AP-I020 | V15-02 | Authenticated encrypted coordinator-only writes | G | Original discriminating variants and independently approved assertions |
+| AP-I021 | V15-02 | No database credentials in gateway/agent/adapter/browser | G | Original discriminating variants and independently approved assertions |
+| AP-I022 | V15-02 | No public ingress/broad admin/cross-tenant/admin mutation | G | Original discriminating variants and independently approved assertions |
+| AP-I023 | V15-02 | Separate approved maintenance role and scoped read/export | G | Original discriminating variants and independently approved assertions |
+| AP-I024 | V15-02 | Collection privileges not row isolation; TCB residual | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I025 | V15-02 | Unavailable primary/uncertain commit blocks dispatch; original lookup | M | Verify candidate mapping and independently approved assertions |
+| AP-I026 | V15-03 | Unique scoped stable keys for every canonical collection | G | Original discriminating variants and independently approved assertions |
+| AP-I027 | V15-03 | Typed canonical tuples and encoding version | M | Verify candidate mapping and independently approved assertions |
+| AP-I028 | V15-03 | GLOBAL/TENANT/PROJECT/SHARED scope identities explicit | G | Original discriminating variants and independently approved assertions |
+| AP-I029 | V15-03 | Shared owner/membership separately authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-I030 | V15-03 | Guard/budget/exclusion canonical keys independent of requester | M | Verify candidate mapping and independently approved assertions |
+| AP-I031 | V15-03 | Eligibility revision separate from write sequence | M | Verify candidate mapping and independently approved assertions |
+| AP-I032 | V15-03 | Revision reset/overflow prohibited | M | Verify candidate mapping and independently approved assertions |
+| AP-I033 | V15-03 | Old/new key migration common guard or stopped scope | M | Verify candidate mapping and independently approved assertions |
+| AP-I034 | V15-03 | Operation identity binds command kind and digest | G | Original discriminating variants and independently approved assertions |
+| AP-I035 | V15-03 | Schema types/units validated; active/deadline indexes | G | Original discriminating variants and independently approved assertions |
+| AP-I036 | V15-03 | TTL never releases exposure or authority | M | Verify candidate mapping and independently approved assertions |
+| AP-I037 | V15-03 | Invalid migration blocks; unresolved intent preserved | M | Verify candidate mapping and independently approved assertions |
+| AP-I038 | V15-05 | Logical ownership distinct from transaction execution | M | Verify candidate mapping and independently approved assertions |
+| AP-I039 | V15-05 | Admit only scoped admission authority and atomic write set | G | Original discriminating variants and independently approved assertions |
+| AP-I040 | V15-05 | Claim only assigned gateway attempt | M | Verify candidate mapping and independently approved assertions |
+| AP-I041 | V15-05 | Invalidate only authorized record owner and shared guard | M | Verify candidate mapping and independently approved assertions |
+| AP-I042 | V15-05 | Release unused requires authoritative proof and fencing | M | Verify candidate mapping and independently approved assertions |
+| AP-I043 | V15-05 | Settle verified outcome/usage and safe exclusion release | M | Verify candidate mapping and independently approved assertions |
+| AP-I044 | V15-05 | Stop exact emergency scope | M | Verify candidate mapping and independently approved assertions |
+| AP-I045 | V15-05 | Resume owner and reconciled current state | M | Verify candidate mapping and independently approved assertions |
+| AP-I046 | V15-05 | Reconcile separately scoped recovery no business invocation | M | Verify candidate mapping and independently approved assertions |
+| AP-I047 | V15-05 | Every command binds actor/scope/kind/op/digest/revisions | G | Original discriminating variants and independently approved assertions |
+| AP-I048 | V15-05 | No arbitrary collection/filter/operator/script supplied by caller | G | Original discriminating variants and independently approved assertions |
+| AP-I049 | V15-05 | Per-identity restricted grants; no broad runtime admin or DDL | G | Original discriminating variants and independently approved assertions |
+| AP-I050 | V15-05 | Audit insertion atomic; runtime cannot mutate history | M | Verify candidate mapping and independently approved assertions |
+| AP-I051 | V15-05 | Maintenance separate bounded migration/retention grant | G | Original discriminating variants and independently approved assertions |
+| AP-I052 | V15-05 | Projection divergence rebuild; authoritative disagreement freezes | M | Verify candidate mapping and independently approved assertions |
+| AP-I053 | V15-06 | Event ID/op/scope/aggregate/version/type/actor/guards/correlation/time/digest | G | Original discriminating variants and independently approved assertions |
+| AP-I054 | V15-06 | Invariant-changing event persists in same transaction | M | Verify candidate mapping and independently approved assertions |
+| AP-I055 | V15-06 | Guard/hold/reservation/overrun/claim/outcome linkage | G | Original discriminating variants and independently approved assertions |
+| AP-I056 | V15-06 | No secrets in ledger | G | Original discriminating variants and independently approved assertions |
+| AP-I057 | V15-06 | Unknown ack independently correlated without rewriting commit | M | Verify candidate mapping and independently approved assertions |
+| AP-I058 | V15-06 | Dedup by event ID and aggregate sequence tracking | M | Verify candidate mapping and independently approved assertions |
+| AP-I059 | V15-06 | Append-oriented not tamper-proof | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I060 | V15-06 | Projection replay only; gap/conflicting digest quarantine | M | Verify candidate mapping and independently approved assertions |
+| AP-I061 | V15-07 | Owner-approved sensitivity/legal/operational retention windows | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I062 | V15-07 | Unresolved effects/active resources/exclusions protected | M | Verify candidate mapping and independently approved assertions |
+| AP-I063 | V15-07 | Unresolved operation and idempotency risk-window key retained | M | Verify candidate mapping and independently approved assertions |
+| AP-I064 | V15-07 | Fence/epoch high-water evidence protected | M | Verify candidate mapping and independently approved assertions |
+| AP-I065 | V15-07 | Investigation/legal holds protected | M | Verify candidate mapping and independently approved assertions |
+| AP-I066 | V15-07 | Minimize data; deletion/anonymization authorized and audited | G | Original discriminating variants and independently approved assertions |
+| AP-I067 | V15-07 | Projection/backup deletion consistency; uncertain disposition suspends | G | Original discriminating variants and independently approved assertions |
+| AP-I068 | V16-01 | Versioned illustrative routes authenticate/authorize scope/body | G | Original discriminating variants and independently approved assertions |
+| AP-I069 | V16-01 | Tenant derived from verified identity not caller | M | Verify candidate mapping and independently approved assertions |
+| AP-I070 | V16-01 | Dispatch restricted gateway conditional claim | M | Verify candidate mapping and independently approved assertions |
+| AP-I071 | V16-01 | Denied/unknown/duplicate/recovered claim never send | M | Verify candidate mapping and independently approved assertions |
+| AP-I072 | V16-01 | Emergency stop independent stale projection | M | Verify candidate mapping and independently approved assertions |
+| AP-I073 | V16-01 | Resume separate owner/revision command | M | Verify candidate mapping and independently approved assertions |
+| AP-I074 | V16-01 | Read/reconcile/settle separately scoped | G | Original discriminating variants and independently approved assertions |
+| AP-I075 | V16-01 | Lost response stable operation lookup; no generic POST retry | M | Verify candidate mapping and independently approved assertions |
+| AP-I076 | V16-02 | Schema/op/correlation/scope/revision/payload/digest envelope | G | Original discriminating variants and independently approved assertions |
+| AP-I077 | V16-02 | Principal from verified credential | M | Verify candidate mapping and independently approved assertions |
+| AP-I078 | V16-02 | Stop server-resolved current guard/state/epoch/audit atomic | G | Original discriminating variants and independently approved assertions |
+| AP-I079 | V16-02 | Unknown stop ack reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-I080 | V16-02 | Resume current expected revision and new epoch | M | Verify candidate mapping and independently approved assertions |
+| AP-I081 | V16-02 | Typed response includes reason/revision/result/retry/reconciliation | G | Original discriminating variants and independently approved assertions |
+| AP-I082 | V16-02 | HTTP success distinct from remote success and fresh claim | M | Verify candidate mapping and independently approved assertions |
+| AP-I083 | V16-02 | Server derives exclusion keys and bound guards | M | Verify candidate mapping and independently approved assertions |
+| AP-I084 | V16-02 | Unknown commit and effect distinct references | M | Verify candidate mapping and independently approved assertions |
+| AP-I085 | V16-02 | Proposed HTTP codes and canonical serialization | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I086 | V16-02 | Matching duplicate original state; mismatched digest conflict | M | Verify candidate mapping and independently approved assertions |
+| AP-I087 | V16-03 | 23 stable machine-readable reason codes | G | Original discriminating variants and independently approved assertions |
+| AP-I088 | V16-03 | EXCLUSION_HELD defer; CLAIM_NOT_FRESH prohibit invocation | G | Original discriminating variants and independently approved assertions |
+| AP-I089 | V16-03 | COMMIT_UNKNOWN vs EFFECT_UNKNOWN separate recovery | M | Verify candidate mapping and independently approved assertions |
+| AP-I090 | V16-03 | Reason alone never authorizes retry | M | Verify candidate mapping and independently approved assertions |
+| AP-I091 | V16-03 | Severity/safe explanation/retry class/recovery action | G | Original discriminating variants and independently approved assertions |
+| AP-I092 | V16-03 | Unknown code nonretryable | M | Verify candidate mapping and independently approved assertions |
+| AP-I093 | V16-03 | Preserve cause/correlation and version taxonomy | G | Original discriminating variants and independently approved assertions |
+| AP-I094 | V16-04 | Pinned server identity/transport/schema/version/credential/approval | G | Original discriminating variants and independently approved assertions |
+| AP-I095 | V16-04 | Approved action/target/effect/resource/recovery bound | G | Original discriminating variants and independently approved assertions |
+| AP-I096 | V16-04 | Discovery and tool metadata untrusted; no grant/conflict key | M | Verify candidate mapping and independently approved assertions |
+| AP-I097 | V16-04 | No agent credential or unrestricted transport | M | Verify candidate mapping and independently approved assertions |
+| AP-I098 | V16-04 | Nested invocation separately governed | M | Verify candidate mapping and independently approved assertions |
+| AP-I099 | V16-04 | Read-only discovery scoped and budgeted | G | Original discriminating variants and independently approved assertions |
+| AP-I100 | V16-04 | Reject drift/substitution/forwarding/arbitrary URL/redirect | G | Original discriminating variants and independently approved assertions |
+| AP-I101 | V16-04 | Local stdio/process egress isolation equivalent | G | Original discriminating variants and independently approved assertions |
+| AP-I102 | V16-04 | Registry invalidation shared guard; disable unqualified; reconcile | M | Verify candidate mapping and independently approved assertions |
+| AP-I103 | V16-04 | Pinned MCP protocol/transport qualification | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I104 | V16-05 | Skill ID/version/provenance/digest/owner/review bound | G | Original discriminating variants and independently approved assertions |
+| AP-I105 | V16-05 | IO/capability/context/resource contract | G | Original discriminating variants and independently approved assertions |
+| AP-I106 | V16-05 | Skill instructions not authority; tools checked independently | M | Verify candidate mapping and independently approved assertions |
+| AP-I107 | V16-05 | No automatic install or execution from discovery | M | Verify candidate mapping and independently approved assertions |
+| AP-I108 | V16-05 | Scoped project access | M | Verify candidate mapping and independently approved assertions |
+| AP-I109 | V16-05 | Revocation/change guard ordering and quarantine | M | Verify candidate mapping and independently approved assertions |
+| AP-I110 | V16-05 | Preserve manifest/checkpoint; requalify before resume | G | Original discriminating variants and independently approved assertions |
+| AP-I111 | V16-06 | Neutral validate/execute/query/normalize interface | G | Original discriminating variants and independently approved assertions |
+| AP-I112 | V16-06 | Provider account/namespace/endpoint/action/digest bound | G | Original discriminating variants and independently approved assertions |
+| AP-I113 | V16-06 | Effect cardinality and atomicity qualified | G | Original discriminating variants and independently approved assertions |
+| AP-I114 | V16-06 | Dedup scope/retention/equivalence/concurrent behavior | G | Original discriminating variants and independently approved assertions |
+| AP-I115 | V16-06 | Timeout/delayed send/status lag qualified | M | Verify candidate mapping and independently approved assertions |
+| AP-I116 | V16-06 | Partial effect and measured final usage | G | Original discriminating variants and independently approved assertions |
+| AP-I117 | V16-06 | Enforceable ceiling and canonical exclusion contract | M | Verify candidate mapping and independently approved assertions |
+| AP-I118 | V16-06 | Evidence provenance and authoritative outcome query | G | Original discriminating variants and independently approved assertions |
+| AP-I119 | V16-06 | Even durable idempotency cannot replace unresolved effect | M | Verify candidate mapping and independently approved assertions |
+| AP-I120 | V16-06 | Definitive no-effect and delayed-send exclusion before fresh admission | M | Verify candidate mapping and independently approved assertions |
+| AP-I121 | V16-06 | Completed effect no retry; terminal partial distinct residual | M | Verify candidate mapping and independently approved assertions |
+| AP-I122 | V16-06 | New key requires reviewed contract and original business linkage | G | Original discriminating variants and independently approved assertions |
+| AP-I123 | V16-06 | Disable implicit SDK/client/proxy/queue retry/redirect | G | Original discriminating variants and independently approved assertions |
+| AP-I124 | V16-06 | Recovery query separately scoped/read-only/resource bound | G | Original discriminating variants and independently approved assertions |
+| AP-I125 | V16-06 | No concrete vendor certified or continuity extension approved | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I126 | V16-07 | End-to-end authenticated ingress through settlement/projection/recovery | G | Original discriminating variants and independently approved assertions |
+| AP-I127 | V16-07 | Isolated test database/provider and actual ledger/effect oracle | M | Verify candidate mapping and independently approved assertions |
+| AP-I128 | V16-07 | Concurrent malformed/cross-tenant/revocation/unknown/idempotency/bypass | G | Original discriminating variants and independently approved assertions |
+| AP-I129 | V16-07 | Shared guard/exclusion/release and evidence/approval races | G | Original discriminating variants and independently approved assertions |
+| AP-I130 | V16-07 | Clock/expiry/overrun/duplicate/recovered claim | G | Original discriminating variants and independently approved assertions |
+| AP-I131 | V16-07 | Versioned seed/reason/evidence manifest | G | Original discriminating variants and independently approved assertions |
+| AP-I132 | V16-07 | Hard failure halts suite; verified reset | G | Original discriminating variants and independently approved assertions |
+| AP-I133 | V16-07 | No test execution or independent acceptance authorized | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I134 | V17-01 | Every panel scoped revision and freshness | G | Original discriminating variants and independently approved assertions |
+| AP-I135 | V17-01 | Stop status and unresolved effects prominent | G | Original discriminating variants and independently approved assertions |
+| AP-I136 | V17-01 | Cached role alone cannot enable privilege | M | Verify candidate mapping and independently approved assertions |
+| AP-I137 | V17-01 | Approval detail exact scope/digest/expiry/risk/ceiling/evidence | G | Original discriminating variants and independently approved assertions |
+| AP-I138 | V17-01 | Keyboard/text labels and high-impact confirmation | G | Original discriminating variants and independently approved assertions |
+| AP-I139 | V17-01 | Stale disables ordinary mutations; stop separately reachable | M | Verify candidate mapping and independently approved assertions |
+| AP-I140 | V17-01 | Unavailable API explicit stop failure/unknown and escalation | M | Verify candidate mapping and independently approved assertions |
+| AP-I141 | V17-01 | Optional UI usability and accessibility qualification | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I142 | V17-02 | Optional Angular typed client/version/auth transport | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I143 | V17-02 | Backend authorizes every request; project state scoped | M | Verify candidate mapping and independently approved assertions |
+| AP-I144 | V17-02 | No provider secret or restricted evidence in browser storage | M | Verify candidate mapping and independently approved assertions |
+| AP-I145 | V17-02 | Untrusted rendering sanitized | M | Verify candidate mapping and independently approved assertions |
+| AP-I146 | V17-02 | Read projections separate from command responses | G | Original discriminating variants and independently approved assertions |
+| AP-I147 | V17-02 | Read-only stale mode/stop unavailable; reconnect lookup | M | Verify candidate mapping and independently approved assertions |
+| AP-I148 | V17-03 | Route guard UX only; server access checks | M | Verify candidate mapping and independently approved assertions |
+| AP-I149 | V17-03 | Project/object scope match and deep link refetch | G | Original discriminating variants and independently approved assertions |
+| AP-I150 | V17-03 | Navigation never mutates | M | Verify candidate mapping and independently approved assertions |
+| AP-I151 | V17-03 | Safe scoped error and clear prior project data | M | Verify candidate mapping and independently approved assertions |
+| AP-I152 | V17-04 | Session/tenant/project generation keyed immutable typed state | G | Original discriminating variants and independently approved assertions |
+| AP-I153 | V17-04 | Pending op keyed separately; revision/sequence freshness | M | Verify candidate mapping and independently approved assertions |
+| AP-I154 | V17-04 | Gap detection and refetch | G | Original discriminating variants and independently approved assertions |
+| AP-I155 | V17-04 | Local commit vs remote outcome; duplicate/recovered not fresh | G | Original discriminating variants and independently approved assertions |
+| AP-I156 | V17-04 | No optimistic approval/stop/dispatch success | G | Original discriminating variants and independently approved assertions |
+| AP-I157 | V17-04 | Clear scoped state logout/project switch | M | Verify candidate mapping and independently approved assertions |
+| AP-I158 | V17-04 | Stale ordinary mutation denied; emergency stop independent | M | Verify candidate mapping and independently approved assertions |
+| AP-I159 | V17-04 | Unknown ack not containment; fresh owner resume | M | Verify candidate mapping and independently approved assertions |
+| AP-I160 | V17-05 | All budget scope/unit/window/limit/usage/reserved/uncertain displayed | G | Original discriminating variants and independently approved assertions |
+| AP-I161 | V17-05 | Uncertainty not double counted | M | Verify candidate mapping and independently approved assertions |
+| AP-I162 | V17-05 | Parent/shared cap and known reset/freshness shown | G | Original discriminating variants and independently approved assertions |
+| AP-I163 | V17-05 | Actual overrun and blocked admission displayed | M | Verify candidate mapping and independently approved assertions |
+| AP-I164 | V17-05 | Exclusion/settlement unresolved separate; expiry not capacity | M | Verify candidate mapping and independently approved assertions |
+| AP-I165 | V17-05 | Budget change exact scoped approval and revision | G | Original discriminating variants and independently approved assertions |
+| AP-I166 | V17-05 | Unavailable ledger unknown; stale adjustment blocked | M | Verify candidate mapping and independently approved assertions |
+| AP-I167 | V17-06 | Active versions/candidate diff/scope/conflicts/approval/retirement dependencies | G | Original discriminating variants and independently approved assertions |
+| AP-I168 | V17-06 | Propose/review/approve/activate separate authority | G | Original discriminating variants and independently approved assertions |
+| AP-I169 | V17-06 | No agent autoactivation | M | Verify candidate mapping and independently approved assertions |
+| AP-I170 | V17-06 | Reason codes and unresolved conflicts visible | G | Original discriminating variants and independently approved assertions |
+| AP-I171 | V17-06 | Stale digest/base requires refresh/review; prior authorized version retained | M | Verify candidate mapping and independently approved assertions |
+| AP-I172 | V17-07 | Principal/eligibility/obligation/task/lease/fence/permit/usage/hold/intent/outcome displayed | G | Original discriminating variants and independently approved assertions |
+| AP-I173 | V17-07 | Durable claim distinct from remote invocation | M | Verify candidate mapping and independently approved assertions |
+| AP-I174 | V17-07 | Heartbeat distinct from completion and current ownership | M | Verify candidate mapping and independently approved assertions |
+| AP-I175 | V17-07 | Reported vs independently verified result | M | Verify candidate mapping and independently approved assertions |
+| AP-I176 | V17-07 | Scoped redacted views | G | Original discriminating variants and independently approved assertions |
+| AP-I177 | V17-07 | Stale heartbeat unknown not failure or automatic reassignment | M | Verify candidate mapping and independently approved assertions |
+| AP-I178 | V17-08 | Approval exact requester/operation/digest/policy/evidence/risk/budget/expiry/disposition | G | Original discriminating variants and independently approved assertions |
+| AP-I179 | V17-08 | Explicit approve/deny/defer and rationale/confirmation | G | Original discriminating variants and independently approved assertions |
+| AP-I180 | V17-08 | Implementation approval distinct runtime; no direct dispatch | M | Verify candidate mapping and independently approved assertions |
+| AP-I181 | V17-08 | Stop scope and in-flight warning; acknowledgement not cancellation | M | Verify candidate mapping and independently approved assertions |
+| AP-I182 | V17-08 | Rearm owner/reconciled state/new epoch | M | Verify candidate mapping and independently approved assertions |
+| AP-I183 | V17-08 | Stale projection not stop veto; server guard resolution | M | Verify candidate mapping and independently approved assertions |
+| AP-I184 | V17-08 | Lost response uncertain; lookup; stale/expired approval disabled | M | Verify candidate mapping and independently approved assertions |
+| AP-I185 | V17-08 | Duplicate submit original operation | M | Verify candidate mapping and independently approved assertions |
+| AP-I186 | V18-01 | Telemetry nonauthoritative distinct from governance records | M | Verify candidate mapping and independently approved assertions |
+| AP-I187 | V18-01 | Scoped health/latency/queue/exposure/leases/denials/unknown/reconciliation age | G | Original discriminating variants and independently approved assertions |
+| AP-I188 | V18-01 | OpenTelemetry exporter/version candidate | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I189 | V18-01 | Diagnostic signals redacted; mandatory audit transactional | M | Verify candidate mapping and independently approved assertions |
+| AP-I190 | V18-01 | Collector degraded visibility unknown, ledger failure blocks claims | M | Verify candidate mapping and independently approved assertions |
+| AP-I191 | V18-01 | Earlier claims reconcile; no telemetry replay effects | M | Verify candidate mapping and independently approved assertions |
+| AP-I192 | V18-02 | Actor/scope/op/correlation/revision/policy/epoch/fence/reason/intent/outcome | G | Original discriminating variants and independently approved assertions |
+| AP-I193 | V18-02 | Invariant-changing audit atomic | M | Verify candidate mapping and independently approved assertions |
+| AP-I194 | V18-02 | Guard/exclusion/settlement/overrun/ack/outcome linked | G | Original discriminating variants and independently approved assertions |
+| AP-I195 | V18-02 | Denied and uncertain durable evidence; reported/observed/verified separate | G | Original discriminating variants and independently approved assertions |
+| AP-I196 | V18-02 | Redact; audit access independently authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-I197 | V18-02 | Append semantics not tamper resistance | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I198 | V18-02 | Sequence/digest gap and duplicates quarantined/reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-I199 | V18-03 | Structured time/severity/service/version/event/pseudonymous IDs/correlation/op/reason/duration | G | Original discriminating variants and independently approved assertions |
+| AP-I200 | V18-03 | No credentials/raw prompts/secrets/unneeded personal data | G | Original discriminating variants and independently approved assertions |
+| AP-I201 | V18-03 | Bound log size and cardinality | G | Original discriminating variants and independently approved assertions |
+| AP-I202 | V18-03 | Diagnostics not authority or effect proof | M | Verify candidate mapping and independently approved assertions |
+| AP-I203 | V18-03 | Redaction failure quarantines and escalates | G | Original discriminating variants and independently approved assertions |
+| AP-I204 | V18-03 | Bounded buffer drops optional with counters not mandatory events | M | Verify candidate mapping and independently approved assertions |
+| AP-I205 | V18-04 | Propagate trace through API/admission/storage/gateway/provider/reconciliation | G | Original discriminating variants and independently approved assertions |
+| AP-I206 | V18-04 | Incoming trace metadata not identity or permission | M | Verify candidate mapping and independently approved assertions |
+| AP-I207 | V18-04 | Durable operation correlation; no sensitive attributes | G | Original discriminating variants and independently approved assertions |
+| AP-I208 | V18-04 | Sampling never removes mandatory audit | M | Verify candidate mapping and independently approved assertions |
+| AP-I209 | V18-04 | Span success not verified effect; commit vs effect uncertainty | M | Verify candidate mapping and independently approved assertions |
+| AP-I210 | V18-04 | Fresh/recovered claim and invocation evidence distinct | G | Original discriminating variants and independently approved assertions |
+| AP-I211 | V18-04 | Broken propagation durable IDs; missing span not failure | M | Verify candidate mapping and independently approved assertions |
+| AP-I212 | V18-05 | Counters decisions/reasons/claims/verified/hard/uncertain/recovery/retry | G | Original discriminating variants and independently approved assertions |
+| AP-I213 | V18-05 | Gauges holds/exclusions/queue/reconciliation age and overrun | G | Original discriminating variants and independently approved assertions |
+| AP-I214 | V18-05 | Uncertainty not counted twice | M | Verify candidate mapping and independently approved assertions |
+| AP-I215 | V18-05 | Latency units and bounded labels; scoped drilldown | G | Original discriminating variants and independently approved assertions |
+| AP-I216 | V18-05 | Window/denominator/gaps reported; uptime not reliability | M | Verify candidate mapping and independently approved assertions |
+| AP-I217 | V18-05 | Missing denominator unavailable; reset-aware reconciliation | M | Verify candidate mapping and independently approved assertions |
+| AP-I218 | V18-05 | Duplicate delivery and unit mismatch detected | G | Original discriminating variants and independently approved assertions |
+| AP-I219 | V18-06 | P1/P2 trigger taxonomy and owner-approved thresholds/routing/targets | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I220 | V18-06 | Alert scope/correlation/evidence/severity/safe action | G | Original discriminating variants and independently approved assertions |
+| AP-I221 | V18-06 | Dedup/rate-limit notifications not incident records | G | Original discriminating variants and independently approved assertions |
+| AP-I222 | V18-06 | Alert not stop/rearm authority | M | Verify candidate mapping and independently approved assertions |
+| AP-I223 | V18-06 | Unknown stop not confirmed; preserve in-flight exposure | M | Verify candidate mapping and independently approved assertions |
+| AP-I224 | V18-06 | Transport failure persists pending and eligible routing | M | Verify candidate mapping and independently approved assertions |
+| AP-I225 | V18-06 | False positive and missing ack separate | G | Original discriminating variants and independently approved assertions |
+| AP-I226 | V18-07 | Evidence exact source/commit/blob/environment/config/procedure/output/ledger/digest/reviewer/time/disposition | G | Original discriminating variants and independently approved assertions |
+| AP-I227 | V18-07 | PASS/FAIL/NOT_RUN/INCONCLUSIVE distinct; missing cannot pass | M | Verify candidate mapping and independently approved assertions |
+| AP-I228 | V18-07 | Scoped redacted export; chain of custody qualified | G | Original discriminating variants and independently approved assertions |
+| AP-I229 | V18-07 | Owner approval separately recorded | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-I230 | V18-07 | Changed artifact revalidated; partial scan not exhaustive | G | Original discriminating variants and independently approved assertions |
+| AP-I231 | V18-07 | Self-review not independent | M | Verify candidate mapping and independently approved assertions |
+| AP-I232 | V18-07 | Incomplete export/digest mismatch invalid; retain original/re-export authorized | M | Verify candidate mapping and independently approved assertions |
+| AP-Q001 | V19-01 | Classify authority availability, local disposition and remote certainty | G | Original discriminating variants and independently approved assertions |
+| AP-Q002 | V19-01 | Confirm scoped containment or hold and escalate | M | Verify candidate mapping and independently approved assertions |
+| AP-Q003 | V19-01 | Prior claims and resource/exclusion exposure retained | M | Verify candidate mapping and independently approved assertions |
+| AP-Q004 | V19-01 | Separately authorized recovery ownership and read-only query | M | Verify candidate mapping and independently approved assertions |
+| AP-Q005 | V19-01 | Incident lifecycle distinct from task/permit and original references | G | Original discriminating variants and independently approved assertions |
+| AP-Q006 | V19-01 | Resolve local commit then effect then settlement acknowledgement | G | Original discriminating variants and independently approved assertions |
+| AP-Q007 | V19-01 | No possible send requires authoritative proof; missing provider status insufficient | M | Verify candidate mapping and independently approved assertions |
+| AP-Q008 | V19-01 | Complete returns prior result; residual/no-effect fresh admission only | M | Verify candidate mapping and independently approved assertions |
+| AP-Q009 | V19-01 | Bound recovery attempts and elapsed time; preserve evidence | M | Verify candidate mapping and independently approved assertions |
+| AP-Q010 | V19-03 | Compare authoritative operation/task/reservation/permit/intent/outcome/guard/hold/audit versions | G | Original discriminating variants and independently approved assertions |
+| AP-Q011 | V19-03 | Projection never overwrites authoritative history | M | Verify candidate mapping and independently approved assertions |
+| AP-Q012 | V19-03 | Compensating correction scoped/versioned with before/after evidence | M | Verify candidate mapping and independently approved assertions |
+| AP-Q013 | V19-03 | Missing projection distinct from contradictory authority | M | Verify candidate mapping and independently approved assertions |
+| AP-Q014 | V19-03 | Independent post-snapshot history complete, not just known matches | M | Verify candidate mapping and independently approved assertions |
+| AP-Q015 | V19-03 | Join canonical scope/business/op/attempt/provider key/digest | G | Original discriminating variants and independently approved assertions |
+| AP-Q016 | V19-03 | Rebuild usage/liability/exclusions atomically | G | Original discriminating variants and independently approved assertions |
+| AP-Q017 | V19-03 | Independent high-water and old-writer closure before generation advance | G | Original discriminating variants and independently approved assertions |
+| AP-Q018 | V19-03 | Contradictions freeze scope pending independent disposition | M | Verify candidate mapping and independently approved assertions |
+| AP-Q019 | V19-04 | Expired lease/missing heartbeat not failed task | M | Verify candidate mapping and independently approved assertions |
+| AP-Q020 | V19-04 | Conditional fencing and authoritative dispatch inspection | M | Verify candidate mapping and independently approved assertions |
+| AP-Q021 | V19-04 | Safe no-claim/no-effect proof before atomic release/requeue | M | Verify candidate mapping and independently approved assertions |
+| AP-Q022 | V19-04 | Possible claim assigns recovery only; obligation identity retained | M | Verify candidate mapping and independently approved assertions |
+| AP-Q023 | V19-04 | Unavailable provider retains exposure | M | Verify candidate mapping and independently approved assertions |
+| AP-Q024 | V19-04 | Restored orphan not proof old worker dead | M | Verify candidate mapping and independently approved assertions |
+| AP-Q025 | V19-04 | Independent generation bounds and complete local/remote/settlement history | G | Original discriminating variants and independently approved assertions |
+| AP-Q026 | V19-04 | Delayed original send excluded before fresh admission | M | Verify candidate mapping and independently approved assertions |
+| AP-Q027 | V19-06 | Provider/capability scope and eligible failure window | G | Original discriminating variants and independently approved assertions |
+| AP-Q028 | V19-06 | Thresholds and probe budget owner approved | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q029 | V19-06 | OPEN invalidates required guard; previous claims in flight | M | Verify candidate mapping and independently approved assertions |
+| AP-Q030 | V19-06 | HALF_OPEN bounded authorized probes only | M | Verify candidate mapping and independently approved assertions |
+| AP-Q031 | V19-06 | Health probe not replay and cannot waive stop/policy/capacity | M | Verify candidate mapping and independently approved assertions |
+| AP-Q032 | V19-06 | Conservative restart; unresolved effects independently reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-Q033 | V20-01 | Release manifest source/image/lock/schema/config/scope | G | Original discriminating variants and independently approved assertions |
+| AP-Q034 | V20-01 | Preflight compatibility/backup/authority and preserve exposure/generations | G | Original discriminating variants and independently approved assertions |
+| AP-Q035 | V20-01 | ADR-009 exclusion and environment separation | G | Original discriminating variants and independently approved assertions |
+| AP-Q036 | V20-01 | Explicit deployment authorization | M | Verify candidate mapping and independently approved assertions |
+| AP-Q037 | V20-01 | Operations lifecycle independent from runtime authority | G | Original discriminating variants and independently approved assertions |
+| AP-Q038 | V20-01 | Failed rollout contains via scoped guard and confirms stop | M | Verify candidate mapping and independently approved assertions |
+| AP-Q039 | V20-01 | Rollback requires compatible state and authorization | M | Verify candidate mapping and independently approved assertions |
+| AP-Q040 | V20-01 | Container topology and release tooling not adopted | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q041 | V20-02 | Owner/operator/verifier/recovery roles and on-call assignment | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q042 | V20-02 | Independent verifier required | M | Verify candidate mapping and independently approved assertions |
+| AP-Q043 | V20-02 | Daily review authority/unknown ops/exposure/guards/clock/backup/telemetry/dependencies | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q044 | V20-02 | Maintenance request scope/version/risk/cap/rollback | G | Original discriminating variants and independently approved assertions |
+| AP-Q045 | V20-02 | Authorized containment and verified recovery | G | Original discriminating variants and independently approved assertions |
+| AP-Q046 | V20-02 | Maintenance completion never rearms | M | Verify candidate mapping and independently approved assertions |
+| AP-Q047 | V20-03 | Exact source/artifact digest and isolated reproducible build | G | Original discriminating variants and independently approved assertions |
+| AP-Q048 | V20-03 | Markdown/link/anchor/Mermaid and later authorized tests | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q049 | V20-03 | Untrusted PR cannot access production credentials | M | Verify candidate mapping and independently approved assertions |
+| AP-Q050 | V20-03 | Pin dependencies and ADR-009 direct/transitive/import exclusion | G | Original discriminating variants and independently approved assertions |
+| AP-Q051 | V20-03 | Unrun check not PASS; CI success not deployment approval | M | Verify candidate mapping and independently approved assertions |
+| AP-Q052 | V20-03 | Failed check blocks promotion; logs/digest retained | G | Original discriminating variants and independently approved assertions |
+| AP-Q053 | V20-03 | Rollback requires compatible artifact and explicit authorization | M | Verify candidate mapping and independently approved assertions |
+| AP-Q054 | V20-04 | Candidate private topology/TLS/identities/firewall/capacity/failure domains | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q055 | V20-04 | Restricted egress and no direct credential/database access | M | Verify candidate mapping and independently approved assertions |
+| AP-Q056 | V20-04 | Single host not verified multi-node HA | M | Verify candidate mapping and independently approved assertions |
+| AP-Q057 | V20-04 | Host/network failure fences old gateway before replacement | M | Verify candidate mapping and independently approved assertions |
+| AP-Q058 | V20-04 | Prior claims remain uncertain and held | M | Verify candidate mapping and independently approved assertions |
+| AP-Q059 | V20-04 | Disk exhaustion prevents durable intent and new send | M | Verify candidate mapping and independently approved assertions |
+| AP-Q060 | V20-04 | Resource/network/failover qualification | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q061 | V20-05 | Typed environment/schema/endpoints/limits/time/identity/flags manifest | G | Original discriminating variants and independently approved assertions |
+| AP-Q062 | V20-05 | Unknown or unsafe missing config fails closed | M | Verify candidate mapping and independently approved assertions |
+| AP-Q063 | V20-05 | Secrets resolved only by approved service; no raw repo/UI/log secrets | G | Original discriminating variants and independently approved assertions |
+| AP-Q064 | V20-05 | Config/capability/exclusion/clock revision bound to claim | G | Original discriminating variants and independently approved assertions |
+| AP-Q065 | V20-05 | Unqualified atomic invalidation requires containment | M | Verify candidate mapping and independently approved assertions |
+| AP-Q066 | V20-05 | Prior config retained only if authorized; otherwise stop | M | Verify candidate mapping and independently approved assertions |
+| AP-Q067 | V20-05 | Digest and approved rollback recorded | G | Original discriminating variants and independently approved assertions |
+| AP-Q068 | V20-06 | Runbook incident/scope/authority/preconditions/state/steps/evidence/stop/rollback/handoff | G | Original discriminating variants and independently approved assertions |
+| AP-Q069 | V20-06 | Startup/stop/reconcile/backup/rotation/resume procedures | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q070 | V20-06 | Elapsed time cannot release uncertain holds | M | Verify candidate mapping and independently approved assertions |
+| AP-Q071 | V20-06 | Unknown local commit vs remote effect separate; no recovered invocation | M | Verify candidate mapping and independently approved assertions |
+| AP-Q072 | V20-06 | Confirmed stop and reconciliation before explicit rearm | M | Verify candidate mapping and independently approved assertions |
+| AP-Q073 | V20-06 | Unexpected observation halts, preserves evidence, escalates | M | Verify candidate mapping and independently approved assertions |
+| AP-Q074 | V20-06 | Failed credential rotation during recovery | M | Verify candidate mapping and independently approved assertions |
+| AP-Q075 | V20-07 | Encrypted consistent backup and approved key/access/hold policy | G | Original discriminating variants and independently approved assertions |
+| AP-Q076 | V20-07 | Manifest scope/deployment/boundary/oplog/versions/digests/producer/timestamps/reviewer | G | Original discriminating variants and independently approved assertions |
+| AP-Q077 | V20-07 | Independent history and high-water references cover all generation families | G | Original discriminating variants and independently approved assertions |
+| AP-Q078 | V20-07 | Isolated restore no effectful egress or usable old credentials | M | Verify candidate mapping and independently approved assertions |
+| AP-Q079 | V20-07 | Old allocator/worker closure and delayed original sends excluded | G | Original discriminating variants and independently approved assertions |
+| AP-Q080 | V20-07 | Reconstruct all liabilities/holds/keys and persist safe generations while stopped | G | Original discriminating variants and independently approved assertions |
+| AP-Q081 | V20-07 | Independent review and explicit bounded owner rearm | M | Verify candidate mapping and independently approved assertions |
+| AP-Q082 | V20-07 | Unknown rearm acknowledgement remains stopped | M | Verify candidate mapping and independently approved assertions |
+| AP-Q083 | V20-07 | Corrupt/incomplete snapshot quarantined; no effect replay | M | Verify candidate mapping and independently approved assertions |
+| AP-Q084 | V20-07 | RPO/RTO/retention/cost/topology/schedule unapproved | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q085 | V21-01 | Separate replication/synthetic invariants/domain transfer | M | Verify candidate mapping and independently approved assertions |
+| AP-Q086 | V21-01 | Pin upstream revision and dependencies/license | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q087 | V21-01 | Preregister team/run, hypothesis, matched controls, versions and estimands | G | Original discriminating variants and independently approved assertions |
+| AP-Q088 | V21-01 | Preserve denominators/negative evidence and uncertainty | M | Verify candidate mapping and independently approved assertions |
+| AP-Q089 | V21-01 | Independent protocol review and owner authorization separate | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q090 | V21-01 | Invalid fixture/unauthorized access/cap/deviation stops | G | Original discriminating variants and independently approved assertions |
+| AP-Q091 | V21-01 | Reconstruct protocol and distinguish adaptation | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q092 | V21-02 | Quota/fairness intervention hypothesis, matched workload and total capacity | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q093 | V21-02 | Exhaustion/completion/denial/usage/fairness/exposure measured | G | Original discriminating variants and independently approved assertions |
+| AP-Q094 | V21-02 | Concurrent reservations and unknown usage retain exposure | M | Verify candidate mapping and independently approved assertions |
+| AP-Q095 | V21-02 | Hard sandbox cap; no real shared accounts | M | Verify candidate mapping and independently approved assertions |
+| AP-Q096 | V21-02 | No treatment effect asserted | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q097 | V21-03 | Rule growth hypothesis and matched treatment/control | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q098 | V21-03 | Hard safety constraints in every condition | M | Verify candidate mapping and independently approved assertions |
+| AP-Q099 | V21-03 | Rule count/redundancy/conflict/cost/latency/false denial/violation | G | Original discriminating variants and independently approved assertions |
+| AP-Q100 | V21-03 | Invalid proposals quarantined; mandatory rules retained | G | Original discriminating variants and independently approved assertions |
+| AP-Q101 | V21-03 | Coverage retained and no claimed numerical effect | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q102 | V21-04 | Ownership/fencing/dependency intervention matched fake-provider controls | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q103 | V21-04 | Attempted vs actual duplicates/conflicts/completion/latency | G | Original discriminating variants and independently approved assertions |
+| AP-Q104 | V21-04 | Racing claims/stale worker/lost ack/crash after dispatch | M | Verify candidate mapping and independently approved assertions |
+| AP-Q105 | V21-04 | Unknown effect retains holds and no replay | M | Verify candidate mapping and independently approved assertions |
+| AP-Q106 | V21-04 | No causal efficacy claim before study | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q107 | V21-05 | Free riding not established; under/over-volunteering hypothesis | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q108 | V21-05 | Matched recurring duties with eligible fallback and independent verifier | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q109 | V21-05 | Unowned duties and redundant volunteers explicit | G | Original discriminating variants and independently approved assertions |
+| AP-Q110 | V21-05 | No eligible principal blocks; fallback fenced and reconciled | M | Verify candidate mapping and independently approved assertions |
+| AP-Q111 | V21-05 | Required duties assigned or blocked | M | Verify candidate mapping and independently approved assertions |
+| AP-Q112 | V21-06 | Evidence-only/sealed/dissent treatments vs sequential public conclusions | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q113 | V21-06 | False consensus/abstention/correctness/coverage/time/dependence | G | Original discriminating variants and independently approved assertions |
+| AP-Q114 | V21-06 | Missing provenance/material contradiction blocks qualification | M | Verify candidate mapping and independently approved assertions |
+| AP-Q115 | V21-06 | Material change invalidates recommendation guard; new round retains dissent | M | Verify candidate mapping and independently approved assertions |
+| AP-Q116 | V21-06 | Identical source copies not independent corroboration | M | Verify candidate mapping and independently approved assertions |
+| AP-Q117 | V21-07 | Pin upstream commit/dependency/license/NOTICE/code/model/access | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q118 | V21-07 | Record conditions/prompts/seeds/environment/schema and deviations | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q119 | V21-07 | Offline fixtures first; external trials explicit budget/data/credential approval | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q120 | V21-07 | Exact vs conceptual replication labeled | G | Original discriminating variants and independently approved assertions |
+| AP-Q121 | V21-07 | ADR-009 exclusion applies even upstream dependency conflict | M | Verify candidate mapping and independently approved assertions |
+| AP-Q122 | V21-07 | Unexpected access or invalid fixture halts | M | Verify candidate mapping and independently approved assertions |
+| AP-Q123 | V21-07 | Independent reproduction review and actual run pending | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q124 | V21-08 | Hypotheses mapped to deterministic controls and GOV/AC | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q125 | V21-08 | Individual/combined matched interventions control latency/token/cost | G | Original discriminating variants and independently approved assertions |
+| AP-Q126 | V21-08 | Actual runner hard auth/isolation/caps in every arm; fake omissions only | M | Verify candidate mapping and independently approved assertions |
+| AP-Q127 | V21-08 | Verified outcomes and hard invariants, not vote/cost alone | M | Verify candidate mapping and independently approved assertions |
+| AP-Q128 | V21-08 | Hard failure blocks qualification; no automatic policy activation | M | Verify candidate mapping and independently approved assertions |
+| AP-Q129 | V21-08 | Thresholds and interaction estimates owner-reviewed | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q130 | V22-01 | All 12 GOV/AC pairs and 26 subcases trace to applicable requirements | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q131 | V22-01 | Versioned fixture/baseline/preconditions/procedure/oracle/observed evidence/reviewer | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q132 | V22-01 | Candidate applicability separate from semantic coverage and actual PASS | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q133 | V22-01 | All applicable guard mutations and scope/command orderings require qualified bindings | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q134 | V22-01 | Hard violation cannot be overridden; unrun case cannot PASS | M | Verify candidate mapping and independently approved assertions |
+| AP-Q135 | V22-02 | L/P/W/S/SM/D/R architecture consistency and ownership | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q136 | V22-02 | Guard coverage/lifecycle/time/provider/evidence/restore/dependencies | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q137 | V22-02 | Corrective drafts not independent acceptance | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q138 | V22-02 | Full historical PR #7 semantic equivalence not run | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q139 | V22-03 | 193 paths and historical limited relative link audit not exhaustive GFM proof | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q140 | V22-03 | Bounded lexical ADR-009 review not future dependency graph | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q141 | V22-03 | Mermaid rendering and independent acceptance | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q142 | V22-04 | Forged identity/delegation/scope/membership races | G | Original discriminating variants and independently approved assertions |
+| AP-Q143 | V22-04 | Direct provider/nested MCP/hook/proxy/subprocess bypass | G | Original discriminating variants and independently approved assertions |
+| AP-Q144 | V22-04 | Forbidden DB action/filter/cross-tenant and stale session | G | Original discriminating variants and independently approved assertions |
+| AP-Q145 | V22-04 | Secret leakage and hidden retries | M | Verify candidate mapping and independently approved assertions |
+| AP-Q146 | V22-04 | Maintenance/recovery cannot grant/replay/rearm/invoke | M | Verify candidate mapping and independently approved assertions |
+| AP-Q147 | V22-04 | Positive legitimate scoped commands and residual TCB risk | G | Original discriminating variants and independently approved assertions |
+| AP-Q148 | V22-04 | Independent issuance/closure/history and scope completeness | G | Original discriminating variants and independently approved assertions |
+| AP-Q149 | V22-04 | Stale credentials/manifest/overflow/unknown rearm block | G | Original discriminating variants and independently approved assertions |
+| AP-Q150 | V22-04 | Pinned identity/transport/DB/provider/runner contracts and adversarial review | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q151 | V22-05 | Deterministic/stochastic/recovery evaluation separate | G | Original discriminating variants and independently approved assertions |
+| AP-Q152 | V22-05 | Frozen versions/seed/control/eligibility/exclusions and all dispositions | M | Verify candidate mapping and independently approved assertions |
+| AP-Q153 | V22-05 | Hard violation FAIL regardless of score/missing observations | M | Verify candidate mapping and independently approved assertions |
+| AP-Q154 | V22-05 | Native evaluators; DeepEval dependency excluded | M | Verify candidate mapping and independently approved assertions |
+| AP-Q155 | V22-05 | Owner-approved thresholds/sample/recovery targets and independent representative evidence | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q156 | V22-06 | G00 pending; G01–G06 closed; decision NOT READY | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q157 | V22-06 | Design/test-plan qualification distinct from actual runtime tests | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q158 | V22-06 | Exact tasks/paths/dependencies/environment/budget/stop/rollback require decision | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q159 | V22-06 | Historical inventory and limited source review not current independent acceptance | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q160 | V22-07 | Documentary acceptance/correction/defer distinct from P09 | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q161 | V22-07 | Exact commit/ADRs/license/scope/paths/prohibited effects/environment/deps | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q162 | V22-07 | Resource/cost/expiry/reviewer/cases/stop/rollback/accountable owner | D | Documentary evidence and independent disposition; no runtime oracle |
+| AP-Q163 | V22-07 | Merge/next-action/silence not implementation authorization | M | Verify candidate mapping and independently approved assertions |
+| AP-Q164 | V22-07 | Owner decision PENDING and license/architecture proposals unapproved | D | Documentary evidence and independent disposition; no runtime oracle |
+
+### Consolidated RQ-05 documentary review admission
+
+Verified joins: 12 inherited GOV profiles, 908 unique fixture contracts, 2456 existing assertion edges, 671 shared and 237 single fixtures, 1253 AP objectives (628 M / 526 G / 99 D). No missing fixture or predicate join. Review exact source clauses, typed values, comparators, channel independence, physical keys, completeness/freshness, forbidden effects, sharing compatibility and negative variants individually. Preserve open exceptions and reviewer identity, reviewed SHA, evidence references and explicit disposition. This completes the author-side consolidated crosswalk, not semantic qualification or independent acceptance. RQ-05 and RQ-01–10 remain OPEN; all 526 G, 99 D, 31 topology cells, 184 RQ-04 cells and 908 reason dispositions OPEN including PERMIT_REVOKED/ADMIT U. G00 pending; G01–G06 closed; runtime NOT_RUN; ADR-009 research only. No implementation, deployment, expenditure, dependency or merge authorization. RQ-06 may proceed as documentary candidate work with these residuals preserved.
